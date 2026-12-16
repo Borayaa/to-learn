@@ -6,9 +6,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import esbuild from 'esbuild';
 import { marked } from 'marked';
-import { ROOT, WEIGHTS, loadResources, readJson, sha256, convert, splitBlocks, blockTitle } from './lib.mjs';
+import { ROOT, WEIGHTS, loadResources, loadSeries, loadVerbatim, loadGlossary, readJson, sha256, convert, splitBlocks, blockTitle } from './lib.mjs';
 
-const PUB = path.join(ROOT, 'public');
+const PUB = process.env.TL_OUT ? path.resolve(process.env.TL_OUT) : path.join(ROOT, 'public');
+fs.mkdirSync(PUB, { recursive: true });
 const DATA = path.join(PUB, 'data');
 fs.rmSync(DATA, { recursive: true, force: true });
 fs.mkdirSync(path.join(DATA, 'v'), { recursive: true });
@@ -27,11 +28,11 @@ writeGlobal('resources.js', 'TL_RESOURCES', {
 writeGlobal('details.js', 'TL_DETAILS', Object.fromEntries(resources.map((r) => [r.id, { serves: r.serves || [], note: r.review_note || '', evidence: r.evidence || {}, license: r.license || '', points: r.key_points || [], price: r.price || '' }])));
 
 // 2. Statistical series.
-const series = exists('research/series.json') ? readJson(path.join(ROOT, 'research/series.json')) : [];
+const series = loadSeries();
 const seriesIds = new Set(series.map((s) => s.series_id));
 
 // 3. Word-for-word texts: one script for each resource, loaded when a reader opens it.
-const cfg = exists('verbatim.config.json') ? readJson(path.join(ROOT, 'verbatim.config.json')) : { sources: [], order: [], linkOnly: {} };
+const cfg = loadVerbatim(resources);
 const blocks = [];
 const perResource = new Map();
 for (const s of cfg.sources) {
@@ -74,7 +75,7 @@ writeGlobal('verbatim.js', 'TL_VERBATIM', { order, linkOnly: cfg.linkOnly || {},
 if (process.argv.includes('--index')) for (const b of blocks) console.log(b.id.padEnd(64), String(b.text.length).padStart(6), b.title);
 
 // 4. The long reading.
-const glossary = exists('src/glossary.json') ? readJson(path.join(ROOT, 'src/glossary.json')) : {};
+const glossary = loadGlossary();
 const terms = new Map(Object.keys(glossary).map((k) => [k.toLowerCase(), k]));
 const htmlEsc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const usedSeries = new Set();

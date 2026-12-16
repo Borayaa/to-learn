@@ -185,3 +185,43 @@ export function blockTitle(text, file) {
 
 /** Licenses that permit a copy of the text. A resource with another license is a link only. */
 export const OPEN = /^(CC0|CC BY(-SA|-NC|-NC-SA|-ND|-NC-ND)? ?\d|MIT|Apache|BSD|ISC|public domain|Open Government|Community Specification|PSF|GNU Free Documentation|Indonesian law)/i;
+
+const dirJson = (rel) => { const d = path.join(ROOT, rel); return fs.existsSync(d) ? fs.readdirSync(d).filter((f) => f.endsWith('.json')).sort().map((f) => [f, readJson(path.join(d, f))]) : []; };
+/** All statistical series (research/series/*.json). A series id is unique. */
+export function loadSeries() {
+  const out = []; const seen = new Set();
+  for (const [f, list] of dirJson('research/series')) for (const s of list) { if (seen.has(s.series_id)) throw new Error('duplicate series ' + s.series_id + ' in ' + f); seen.add(s.series_id); out.push(s); }
+  return out;
+}
+/** The glossary (src/glossary/*.json): term -> definition. The first definition of a term wins. */
+export function loadGlossary() {
+  const out = {}; const low = new Set();
+  for (const [, g] of dirJson('src/glossary')) for (const [k, v] of Object.entries(g)) { if (low.has(k.toLowerCase())) continue; low.add(k.toLowerCase()); out[k] = v; }
+  return out;
+}
+/**
+ * The word-for-word plan (research/verbatim/*.json): { sources, order, linkOnly }. Full text shows only for a resource
+ * that is accessible, has an overall score of 90 or more and a license that permits a copy. The sections of the
+ * learning order follow the chapters.
+ */
+export function loadVerbatim(resources) {
+  const by = new Map(resources.map((r) => [r.id, r]));
+  const cfg = { sources: [], order: [], linkOnly: {} };
+  const chapters = fs.existsSync(path.join(ROOT, 'src/chapters')) ? fs.readdirSync(path.join(ROOT, 'src/chapters')).filter((f) => f.endsWith('.md')).sort().map((f) => f.replace(/^\d+-/, '').replace(/\.md$/, '')) : [];
+  const ok = (rid) => { const r = by.get(rid); return r && r.access === 'open' && r.overall >= 90; };
+  for (const [f, part] of dirJson('research/verbatim')) {
+    for (const s of part.sources || []) {
+      if (!by.has(s.resource_id)) throw new Error(f + ': source of an unknown resource ' + s.resource_id);
+      if (!ok(s.resource_id)) continue;
+      if (!OPEN.test(s.license || '')) throw new Error(f + ': license does not permit a copy: ' + s.resource_id + ' ' + s.license);
+      cfg.sources.push(s);
+    }
+    for (const sec of part.order || []) { const blocks = sec.blocks.filter((b) => ok(b.split(':')[0])); if (blocks.length) cfg.order.push({ ...sec, blocks }); }
+    for (const [rid, v] of Object.entries(part.linkOnly || {})) { if (!by.has(rid)) throw new Error(f + ': link-only note of an unknown resource ' + rid); cfg.linkOnly[rid] = v; }
+  }
+  const pos = (sec) => { const i = chapters.indexOf(sec.chapter); return i < 0 ? 999 : i; };
+  cfg.order = cfg.order.map((s, i) => [s, i]).sort((a, b) => pos(a[0]) - pos(b[0]) || a[1] - b[1]).map((x) => x[0]);
+  const withText = new Set(cfg.sources.map((s) => s.resource_id));
+  for (const rid of Object.keys(cfg.linkOnly)) if (withText.has(rid) || !by.get(rid) || by.get(rid).overall < 90) delete cfg.linkOnly[rid];
+  return cfg;
+}
