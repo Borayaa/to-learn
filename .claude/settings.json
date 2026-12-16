@@ -1,0 +1,6 @@
+{
+  "env": {
+    "CLAUDE_CODE_EFFORT_LEVEL": "max",
+    "CLAUDE_CODE_SUBAGENT_EFFORT": "max"
+  }
+}

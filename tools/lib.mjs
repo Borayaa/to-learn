@@ -1,0 +1,182 @@
+// Shared helpers of build.mjs and check.mjs.
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+import { JSDOM } from 'jsdom';
+
+export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+export const WEIGHTS = { relevancy: 0.5, credibility: 0.3, impact: 0.2 };
+export const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('hex');
+export const readJson = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
+export const overall = (r) =>
+  Math.round((WEIGHTS.relevancy * r.relevancy + WEIGHTS.credibility * r.credibility + WEIGHTS.impact * r.impact) * 10) / 10;
+
+/** All resource records (research/resources/*.json) with the computed overall score, best first. */
+export function loadResources() {
+  const dir = path.join(ROOT, 'research/resources');
+  const out = [];
+  const seen = new Set();
+  for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
+    for (const r of readJson(path.join(dir, f))) {
+      if (seen.has(r.id)) throw new Error('duplicate resource id ' + r.id);
+      seen.add(r.id);
+      for (const k of ['credibility', 'relevancy', 'impact']) {
+        if (typeof r[k] !== 'number' || r[k] < 1 || r[k] > 100) throw new Error(r.id + ': bad ' + k);
+      }
+      out.push({ ...r, overall: overall(r) });
+    }
+  }
+  return out.sort((a, b) => b.overall - a.overall || a.id.localeCompare(b.id));
+}
+
+/**
+ * Convert a saved source file to the text that tabs 2 and 3 show. A pure function of the file, so check.mjs can run
+ * it again. Markdown, MDX, RST and plain text stay as they are, without the YAML front matter (metadata, not content).
+ * HTML becomes Markdown: the same words in the same order, with marks for headings, lists, links, tables and code.
+ */
+export function convert(raw, file, opts = {}) {
+  if (/\.x?html?$/i.test(file)) return htmlToMarkdown(raw, opts);
+  const text = raw.replace(/\r\n/g, '\n');
+  if (/\.mdx?$/i.test(file) && text.startsWith('---\n')) {
+    const end = text.indexOf('\n---\n', 4);
+    if (end > 0) return text.slice(end + 5);
+  }
+  return text;
+}
+
+const DROP = 'script,style,noscript,template,button,svg,iframe,form,nav,video,audio,object,embed,' +
+  'devsite-feedback,devsite-recommendations,devsite-thumb-rating,devsite-hats-survey,devsite-page-rating,devsite-video,' +
+  'devsite-content-footer,devsite-actions,devsite-bookmark,.devsite-article-meta,.nocontent,.devsite-floating-action-buttons,.recommendations';
+
+/** The main element of a saved page after the page furniture is out. */
+export function mainElement(html, { selector, drop, url } = {}) {
+  const doc = new JSDOM(html, { url: url || 'https://example.org/' }).window.document;
+  const el = doc.querySelector(selector || '.devsite-article-body, main, article, body');
+  if (!el) throw new Error('selector finds nothing: ' + selector);
+  el.querySelectorAll(DROP + (drop ? ',' + drop : '')).forEach((n) => n.remove());
+  const h1 = doc.querySelector('h1.devsite-page-title') || (el.querySelector('h1') ? null : doc.querySelector('h1'));
+  return { el, h1: h1 && !el.contains(h1) ? h1 : null };
+}
+
+export function htmlToMarkdown(html, opts = {}) {
+  const { el, h1 } = mainElement(html, opts);
+  const plain = opts.plain;
+  const esc = (s) => (plain ? s : s.replace(/([*_\x60\\])/g, '\\$1').replace(/</g, '&lt;'));
+  const wrap = (mark, s) => { const t = s.trim(); return !t || plain ? s : s.replace(t, () => mark + t + mark); };
+  const inline = (n) => {
+    let s = '';
+    for (const c of n.childNodes) {
+      if (c.nodeType === 3) { s += esc(c.textContent.replace(/\s+/g, ' ')); continue; }
+      if (c.nodeType !== 1) continue;
+      const t = c.tagName.toLowerCase();
+      if (t === 'code' || t === 'kbd' || t === 'samp' || t === 'tt') { const v = c.textContent.replace(/\s+/g, ' ').trim(); s += plain ? v : '\x60' + v + '\x60'; }
+      else if (t === 'br') s += plain ? ' ' : '<br>';
+      else if (t === 'b' || t === 'strong') s += wrap('**', inline(c));
+      else if (t === 'i' || t === 'em' || t === 'cite' || t === 'dfn') s += wrap('*', inline(c));
+      else if (t === 'sup' || t === 'sub') s += plain ? inline(c) : '<' + t + '>' + inline(c) + '</' + t + '>';
+      else if (t === 'img') s += plain ? '' : '![' + (c.getAttribute('alt') || '').replace(/[\[\]\n]/g, ' ').trim() + '](' + encodeURI(c.src || '') + ')';
+      else if (t === 'a' && c.getAttribute('href') && !plain && inline(c).trim()) {
+        const v = inline(c); const href = c.href;
+        s += /^https?:/.test(href) && !/\]\(/.test(v) ? v.replace(v.trim(), () => '[' + v.trim() + '](' + href.replace(/\)/g, '%29').replace(/\(/g, '%28').replace(/ /g, '%20') + ')') : v;
+      } else if (t === 'pre') s += ' ' + c.textContent + ' ';
+      else s += inline(c);
+    }
+    return s;
+  };
+  const out = [];
+  const BLOCK = /^(p|div|section|article|main|ul|ol|dl|table|pre|blockquote|figure|h[1-6]|aside|details|summary|header|footer|hr|center|address|fieldset|devsite-code|devsite-selector|li|dd|dt|tbody|thead|tr)$/;
+  const hasBlock = (n) => [...n.children].some((c) => BLOCK.test(c.tagName.toLowerCase()) || (/^[a-z]+-/.test(c.tagName.toLowerCase()) && hasBlock(c)) || (/^(span|a|b|i|em|strong|font)$/i.test(c.tagName) && hasBlock(c)));
+  const push = (s, pad = '') => { const v = s.replace(/[ \t]+/g, ' ').trim(); if (v) out.push(pad + v, ''); };
+  const code = (c, pad = '') => { const v = c.textContent.replace(/^\n+|\s+$/g, ''); if (!v) return; if (plain) out.push(v, ''); else out.push(pad + '\x60\x60\x60', ...v.split('\n').map((l) => pad + l), pad + '\x60\x60\x60', ''); };
+  const walk = (n, pad = '') => {
+    let run = null; // loose inline content between blocks
+    const flush = () => { if (run) { push(inline(run), pad); run = null; } };
+    for (const c of [...n.childNodes]) {
+      const t = c.nodeType === 1 ? c.tagName.toLowerCase() : '';
+      const block = c.nodeType === 1 && (BLOCK.test(t) || hasBlock(c));
+      if (!block) { if (c.nodeType === 3 || c.nodeType === 1) { run = run || n.ownerDocument.createElement('span'); run.appendChild(c.cloneNode(true)); } continue; }
+      flush();
+      if (/^h[1-6]$/.test(t)) { const v = inline(c).replace(/\s+/g, ' ').trim(); if (v) out.push(plain ? v : '#'.repeat(Number(t[1])) + ' ' + v, ''); }
+      else if (t === 'pre') code(c, pad);
+      else if (t === 'hr') { if (!plain) out.push('', '---', ''); }
+      else if (t === 'ul' || t === 'ol') list(c, t, pad);
+      else if (t === 'dl') { for (const d of c.children) { const k = d.tagName.toLowerCase(); if (k === 'dt') push(wrap('**', inline(d)), pad); else if (hasBlock(d)) walk(d, pad); else push(inline(d), pad); } }
+      else if (t === 'table') table(c, pad);
+      else if (t === 'blockquote') { const at = out.length; hasBlock(c) ? walk(c, '') : push(inline(c)); if (!plain) for (let i = at; i < out.length; i++) out[i] = pad + '> ' + out[i]; out.push(''); }
+      else if (t === 'p' && !hasBlock(c)) push(inline(c), pad);
+      else if (hasBlock(c)) walk(c, pad);
+      else push(inline(c), pad);
+    }
+    flush();
+  };
+  const list = (c, t, pad) => {
+    let i = Number(c.getAttribute('start') || 1) - 1;
+    for (const li of c.children) {
+      if (li.tagName.toLowerCase() !== 'li') { const at = li.tagName.toLowerCase(); if (at === 'ul' || at === 'ol') list(li, at, pad + '  '); else walk({ childNodes: [li], ownerDocument: c.ownerDocument }, pad); continue; }
+      i++;
+      const mark = plain ? '' : t === 'ol' ? i + '. ' : '- ';
+      const sub = pad + ' '.repeat(mark.length);
+      const at = out.length;
+      if (hasBlock(li)) walk(li, sub); else push(inline(li), sub);
+      if (out.length > at) out[at] = pad + mark + out[at].slice(sub.length); else if (mark) continue;
+      if (!hasBlock(li) && out[out.length - 1] === '') out.pop();
+    }
+    out.push('');
+  };
+  const table = (c, pad) => {
+    const rows = [...c.querySelectorAll('tr')].filter((tr) => tr.closest('table') === c);
+    const cap = c.querySelector('caption'); if (cap) push(wrap('**', inline(cap)), pad);
+    const cells = rows.map((tr) => [...tr.children].map((td) => inline(td).replace(/\s+/g, ' ').trim()));
+    const n = Math.max(0, ...cells.map((r) => r.length));
+    if (!n) return;
+    if (plain) { for (const r of cells) out.push(r.join(' ')); out.push(''); return; }
+    const line = (r) => pad + '| ' + Array.from({ length: n }, (_, k) => (r[k] || '').replace(/\|/g, '\\|')).join(' | ') + ' |';
+    out.push(line(cells[0]), pad + '|' + ' --- |'.repeat(n), ...cells.slice(1).map(line), '');
+  };
+  if (h1) { const v = inline(h1).replace(/\s+/g, ' ').trim(); if (v) out.push(plain ? v : '# ' + v, ''); }
+  if (hasBlock(el)) walk(el); else push(inline(el));
+  return out.join('\n').replace(/[ \t]+$/gm, '').replace(/\n{3,}/g, '\n\n').trim() + '\n';
+}
+
+/** Split converted text into parts at level-1 and level-2 headings. The parts are exact, touching substrings. */
+export function splitBlocks(text, file) {
+  if (/\.txt$/i.test(file)) return text.trim() ? [{ start: 0, end: text.length, text }] : [];
+  const lines = text.split('\n');
+  const starts = [0];
+  let pos = 0;
+  let fence = null;
+  const rst = /\.rst$/i.test(file);
+  const rule = (l) => /^(-{4,}|={4,})\s*$/.test(l || '');
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    const m = line.match(/^\s*(\x60{3,}|~{3,})/);
+    if (m) fence = fence ? (line.trim().startsWith(fence) ? null : fence) : m[1];
+    if (!fence && i > 0) {
+      const mdHead = !rst && /^#{1,2} \S/.test(line);
+      const rstHead = rst && rule(lines[i + 1]) && line.trim() && !rule(line) && !rule(lines[i - 1]);
+      if ((mdHead || rstHead) && pos > 0) starts.push(pos);
+    }
+    pos += line.length + 1;
+  }
+  const blocks = [];
+  for (let i = 0; i < starts.length; i++) {
+    const end = i + 1 < starts.length ? starts[i + 1] : text.length;
+    const body = text.slice(starts[i], end);
+    if (body.trim()) blocks.push({ start: starts[i], end, text: body });
+  }
+  return blocks;
+}
+
+export function blockTitle(text, file) {
+  const lines = text.split('\n').map((l) => l.trim()).filter(Boolean);
+  for (let i = 0; i < Math.min(lines.length, 8); i++) {
+    const h = lines[i].match(/^#{1,6}\s+(.*)$/);
+    if (h) return h[1].replace(/\s*\{[#/][^}]*\}\s*$/, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[*_\x60\\]/g, '');
+    if (/\.rst$/i.test(file) && /^(-{4,}|={4,}|~{4,})$/.test(lines[i + 1] || '')) return lines[i];
+  }
+  return lines[0] ? lines[0].replace(/<[^>]+>/g, '').slice(0, 70) : '(untitled)';
+}
+
+/** Licenses that permit a copy of the text. A resource with another license is a link only. */
+export const OPEN = /^(CC0|CC BY(-SA|-NC|-NC-SA|-ND|-NC-ND)? ?\d|MIT|Apache|BSD|ISC|public domain|Open Government|Community Specification|PSF|GNU Free Documentation|Indonesian law)/i;

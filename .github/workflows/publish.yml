@@ -1,0 +1,32 @@
+# Build, check and publish the site on each push to main.
+# Publishing needs one repository secret, CLOUDFLARE_API_TOKEN (Workers Scripts: edit, Workers Routes: edit, DNS: edit,
+# Zone: read). Without the secret, the workflow only builds and checks.
+name: publish
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: publish
+  cancel-in-progress: true
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: corepack enable && pnpm install --frozen-lockfile
+      - name: Build and check
+        if: ${{ hashFiles('public/index.html') != '' }}
+        run: pnpm run build && pnpm run check
+      - name: Publish
+        if: ${{ env.CLOUDFLARE_API_TOKEN != '' && hashFiles('public/index.html') != '' }}
+        run: pnpm exec wrangler deploy

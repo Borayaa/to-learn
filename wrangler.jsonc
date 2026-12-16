@@ -1,0 +1,16 @@
+// The site is static files. Publish with "pnpm run deploy" (needs "wrangler login" or CLOUDFLARE_API_TOKEN).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "to-learn",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": { "directory": "./public" },
+  // Two routes on purpose. Another Worker of this zone has a wildcard route, and a route runs before a custom domain.
+  // So the custom domain makes the DNS record and the certificate, and the second line wins against the wildcard.
+  "routes": [
+    { "pattern": "study.blacksnake.my.id", "custom_domain": true },
+    { "pattern": "study.blacksnake.my.id/*", "zone_name": "blacksnake.my.id" }
+  ],
+  "observability": { "enabled": true }
+}
