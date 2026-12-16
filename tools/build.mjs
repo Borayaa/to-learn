@@ -22,7 +22,7 @@ const byId = new Map(resources.map((r) => [r.id, r]));
 const built = process.env.BUILD_DATE || new Date().toISOString().slice(0, 10);
 writeGlobal('resources.js', 'TL_RESOURCES', {
   weights: WEIGHTS, built,
-  rows: resources.map((r) => ({ id: r.id, title: r.title, authors: r.authors || '', year: r.year || null, type: r.type, url: r.url, free: r.free !== false, area: r.area, review: r.review, c: r.credibility, r: r.relevancy, i: r.impact, overall: r.overall })),
+  rows: resources.map((r) => ({ id: r.id, title: r.title, authors: r.authors || '', year: r.year || null, type: r.type, url: r.url, free: r.free !== false, access: r.access, area: r.area, review: r.review, c: r.credibility, r: r.relevancy, i: r.impact, overall: r.overall })),
 });
 writeGlobal('details.js', 'TL_DETAILS', Object.fromEntries(resources.map((r) => [r.id, { serves: r.serves || [], note: r.review_note || '', evidence: r.evidence || {}, license: r.license || '', points: r.key_points || [], price: r.price || '' }])));
 

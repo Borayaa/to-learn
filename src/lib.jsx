@@ -15,6 +15,13 @@ export const DEPTH = {
   full: 'Read in full', 'main parts': 'Main parts read', 'abstract only': 'Only the abstract was read',
   'search results only': 'Not opened, only search results seen', 'public page only': 'Paid, only its public page seen',
 };
+/** How a reader can get to a resource. All four kinds are in the table, with scores. */
+export const ACCESS = {
+  open: ['Accessible', 'Free, and the text opened.'],
+  paid: ['Paid', 'It costs money. Listed only, not used.'],
+  blocked: ['Blocked', 'Free for people, but the site refuses automatic requests. The scores are provisional.'],
+  human: ['Needs a person', 'A person must sign in, pass a check or ask first, or the site does not permit AI tools. The scores are provisional.'],
+};
 export const DEPTH_RANK = { full: 0, 'main parts': 1, 'abstract only': 2, 'search results only': 3, 'public page only': 4 };
 
 export const fmt = (n, d = 0) => Number(n).toLocaleString('en-US', { maximumFractionDigits: d, minimumFractionDigits: 0 });

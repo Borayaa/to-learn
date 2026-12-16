@@ -7,6 +7,8 @@ import { JSDOM } from 'jsdom';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const WEIGHTS = { relevancy: 0.5, credibility: 0.3, impact: 0.2 };
+/** open: free and the text opened. paid: costs money. blocked: the site refuses automatic requests. human: a person must act first. */
+export const ACCESS = ['open', 'paid', 'blocked', 'human'];
 export const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('hex');
 export const readJson = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 export const overall = (r) =>
@@ -24,7 +26,10 @@ export function loadResources() {
       for (const k of ['credibility', 'relevancy', 'impact']) {
         if (typeof r[k] !== 'number' || r[k] < 1 || r[k] > 100) throw new Error(r.id + ': bad ' + k);
       }
-      out.push({ ...r, overall: overall(r) });
+      const access = r.free === false ? 'paid' : r.access || 'open';
+      if (!ACCESS.includes(access)) throw new Error(r.id + ': bad access ' + access);
+      if (access === 'open' && r.review === 'search results only') throw new Error(r.id + ': accessible, but nobody opened it. Open it, or say why not (blocked or human)');
+      out.push({ ...r, access, overall: overall(r) });
     }
   }
   return out.sort((a, b) => b.overall - a.overall || a.id.localeCompare(b.id));
