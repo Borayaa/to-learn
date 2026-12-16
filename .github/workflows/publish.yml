@@ -1,15 +1,16 @@
-# Build, check and publish the site on each push to main.
+# Build and check on each push to main and on each pull request. Publish only from main.
 # Publishing needs one repository secret, CLOUDFLARE_API_TOKEN (Workers Scripts: edit, Workers Routes: edit, DNS: edit,
 # Zone: read). Without the secret, the workflow only builds and checks.
 name: publish
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 permissions:
   contents: read
 concurrency:
-  group: publish
+  group: publish-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   site:
@@ -28,5 +29,5 @@ jobs:
         if: ${{ hashFiles('public/index.html') != '' }}
         run: pnpm run build && pnpm run check
       - name: Publish
-        if: ${{ env.CLOUDFLARE_API_TOKEN != '' && hashFiles('public/index.html') != '' }}
+        if: ${{ github.event_name != 'pull_request' && env.CLOUDFLARE_API_TOKEN != '' && hashFiles('public/index.html') != '' }}
         run: pnpm exec wrangler deploy
