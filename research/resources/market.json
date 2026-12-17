@@ -14,11 +14,11 @@
   "review": "abstract only",
   "review_note": "Read the abstract on the AEA page. The PDF refused the download (403). Scores provisional. One key point comes from search results only, as marked.",
   "credibility": 92,
-  "relevancy": 90,
+  "relevancy": 80,
   "impact": 82,
   "evidence": {
    "credibility": "Peer-reviewed survey, Journal of Economic Perspectives 15(4):69-85; one author is a Nobel laureate.",
-   "relevancy": "Directly addresses demand and supply estimation: why a line through price-quantity pairs is not a demand curve, and what an instrument must do.",
+   "relevancy": "Directly addresses demand and supply estimation: why a line through price-quantity pairs is not a demand curve, and what an instrument must do. Calibrated across areas (2026-12-17): relevancy 90 to 80, method background; a beginner reads a textbook first.",
    "impact": "1,717 citations (Crossref)"
   },
   "license": "all rights reserved (AEA); the page marks the PDF as complimentary",
@@ -886,11 +886,11 @@
   "review": "public page only",
   "review_note": "Public listing only (IDEAS/RePEc, Wikipedia via WebSearch). Full text is paywalled at OUP/JSTOR. Content not used.",
   "credibility": 95,
-  "relevancy": 90,
+  "relevancy": 78,
   "impact": 80,
   "evidence": {
    "credibility": "Peer-reviewed, Quarterly Journal of Economics 41(2):212-235.",
-   "relevancy": "The founding statement of the identification problem that demand and supply estimation faces.",
+   "relevancy": "The founding statement of the identification problem that demand and supply estimation faces. Calibrated across areas (2026-12-17): relevancy 90 to 78, a classic on demand curves; a beginner reads a textbook first.",
    "impact": "Field-defining classic; citation count not checked."
   },
   "license": "all rights reserved (publisher); Inference: a 1927 US publication is likely public domain in the US since 2023, not verified",

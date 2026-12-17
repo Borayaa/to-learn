@@ -70,23 +70,23 @@ A practice score is often the share of right answers. Dimas got 7 of 10 right, s
 
 Each question has parts: the {{stem}} (the question), the {{answer key}} and the {{distractor|distractors}}. Distractors are wrong choices that look right to a student with a typical mistake. The share of students who answer a question right is its plain difficulty.
 
-{{Item response theory}} goes one step further. It puts students and questions on one scale. Each question has a difficulty b. Each student has an ability θ (theta). The chance of a right answer follows an S-shaped curve:
+{{Item response theory}} goes one step further. It models students who each answer some of a group of test questions [@learning-stan-irt]. It puts students and questions on one scale. Each question has a difficulty b. Each student has an ability θ (theta) [@learning-catsim]. The chance of a right answer follows an S-shaped curve. In the two-parameter form it is [@learning-catsim]:
 
 P(right) = 1 / (1 + e^(−a(θ − b)))
 
-The number a is the {{discrimination}}: how sharply the question separates weaker from stronger students. This reading did not open a textbook on item response theory. Treat this formula as a simple model to think with, not as a cited result.
+The number a is the {{discrimination}}: how sharply the question separates weaker from stronger students [@learning-catsim]. Richer models add a chance to guess right. With a = 1 for every question, the model is the Rasch model [@learning-catsim]. Our sources are the documentation of two open tools, a statistics package and a test simulator, not a textbook.
 
-**Worked example.** Take a = 1.5. An easy question has b = −1.5. A hard one has b = 1.5. Dimas has ability θ = 1. For the easy question, a(θ − b) = 1.5 × 2.5 = 3.75, so P = 1 / (1 + e^(−3.75)) = 0.98. For the hard question, a(θ − b) = 1.5 × (−0.5) = −0.75, so P = 1 / (1 + e^(0.75)) = 0.32. The easy question tells us almost nothing about Dimas: nearly every student at his level gets it right. The hard question tells us more.
+**Worked example.** Take a = 1.5. An easy question has b = −1.5. A hard one has b = 1.5. Dimas has ability θ = 1. For the easy question, a(θ − b) = 1.5 × 2.5 = 3.75, so P = 1 / (1 + e^(−3.75)) = 0.98. For the hard question, a(θ − b) = 1.5 × (−0.5) = −0.75, so P = 1 / (1 + e^(0.75)) = 0.32. The easy question tells us almost nothing about Dimas: nearly every student at his level gets it right. The hard question tells us more. In general, a question is most informative when its difficulty is close to the ability of the student [@learning-catsim].
 
 :::widget item
 
-Item response theory gives each question a weight from the answers of many students. Our small practice bank has no such data at the start. Inference: show the plain share of right answers for each section, and call it a practice score. Do not call it the score of the national exam, and do not predict an official result from it. Later, with thousands of answers, the difficulty of each question can be measured. Then the app can choose the next question near the level of each student.
+Item response theory gives each question a weight from the answers of many students. Our small practice bank has no such data at the start. The weights are hard to learn. The Stan guide reports that its results depended clearly on the prior assumptions, even with 400 students and 100 questions [@learning-stan-irt]. Inference: show the plain share of right answers for each section, and call it a practice score. Do not call it the score of the national exam, and do not predict an official result from it. Later, with thousands of answers, the difficulty of each question can be measured. Then the app can choose the next question near the level of each student. This is {{computerized adaptive testing}}. It updates the estimate of ability after each answer and stops at a fixed number of questions or a small enough error [@learning-catsim].
 
 ## Leaderboards
 
 A {{leaderboard}} ranks students by points. It is the most visible part of many learning apps. It is also risky.
 
-The review of gamification found that competition combined with collaboration worked best for behaviour [@learning-sailer-homner-2020]. The authors also warn that competition is a problem between learners of very different skill, because the weaker learners cannot win [@learning-sailer-homner-2020]. A mapping study found 87 papers that report unwanted effects of game elements in education. Badges, leaderboards, competitions and points were the elements most often linked to such effects [@learning-leaderboard-negative]. That study is a map of reports, not a test of effect sizes. The evidence is thin, but it points one way.
+The review of gamification found that competition combined with collaboration worked best for behaviour [@learning-sailer-homner-2020]. The authors also warn that competition is a problem between learners of very different skill, because the weaker learners cannot win [@learning-sailer-homner-2020]. A mapping study found 87 papers that report unwanted effects of game elements in education, its abstract says. Badges, leaderboards, competitions and points were the elements most often linked to such effects [@learning-leaderboard-negative]. We read only the abstract, and the study is a map of reports, not a test of effect sizes. The evidence is thin, but it points one way.
 
 Inference: show each student a small window, such as the top three and the five students around them. Let students hide from the list. Show a chosen nickname, never a full name or a school. Prefer team goals and "beat your own best" over one public ranking of all children.
 
@@ -112,7 +112,7 @@ Inference for the app of Dimas:
 
 Writing good questions is slow. A {{language model}} can draft them. Is the draft good?
 
-One study compared 651 questions drafted by GPT-4 with 449 questions written by people. The questions covered 246 learning goals of six university Python courses. The drafted questions had clear language, one correct choice and good distractors [@learning-llm-mcq]. That is one study, read as an abstract, about university programming. It says nothing yet about mathematics for grade 9 in Indonesian.
+One study compared 651 questions drafted by GPT-4 with 449 questions written by people. The questions covered 246 learning goals of six university Python courses. Its abstract says that the drafted questions had clear language, one correct choice and good distractors [@learning-llm-mcq]. We read only that abstract, and the study is about university programming. It says nothing yet about mathematics for grade 9 in Indonesian.
 
 AI can also harm learning when students use it. Take a high school in Turkey. Some students practised with a plain AI chat. On a later exam without AI, they scored 17 percent lower than students who had only books [@learnhow-bastani-2025-ai-guardrails]. A guarded tutor that gave only hints avoided this harm [@learnhow-bastani-2025-ai-guardrails]. The lesson for drafting is related: a draft that nobody checks teaches nobody.
 

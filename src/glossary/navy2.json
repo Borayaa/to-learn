@@ -48,5 +48,7 @@
   "real wage": "A wage after the effect of rising prices is removed, so that years can be compared.",
   "inflation": "The rise of the general price level, usually in percent per year.",
   "GDP": "Gross domestic product: the value of all goods and services that a country produces in a year.",
-  "PISA": "An international test of 15-year-old pupils in reading, mathematics and science, run by the OECD every few years."
+  "PISA": "An international test of 15-year-old pupils in reading, mathematics and science, run by the OECD every few years.",
+  "percentile": "The value below which a given share of a group falls. A manager at the 90th percentile is better than 90 of 100 managers.",
+  "algorithmic management": "Control of workers by software: ratings, rankings and automatic rules decide who gets work and on which terms."
 }

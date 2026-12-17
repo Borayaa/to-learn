@@ -41,69 +41,82 @@
    "pages_note": "This is one selected page of a larger work."
   },
   {
-   "resource_id": "server-cf-d1-pricing",
-   "file": "sources/server-cf-d1-pricing/pricing.mdx",
-   "title": "D1 Pricing",
-   "source_url": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/d1/platform/pricing.mdx",
-   "license": "CC BY 4.0",
-   "license_url": "https://github.com/cloudflare/cloudflare-docs/blob/production/LICENSE",
-   "attribution": "© Cloudflare, Inc. Cloudflare Docs.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "server-cf-d1-pricing",
-   "file": "sources/server-cf-d1-pricing/d1-pricing-partial.mdx",
-   "title": "D1 billing metrics table (partial)",
-   "source_url": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/partials/workers/d1-pricing.mdx",
-   "license": "CC BY 4.0",
-   "license_url": "https://github.com/cloudflare/cloudflare-docs/blob/production/LICENSE",
-   "attribution": "© Cloudflare, Inc. Cloudflare Docs.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "server-cf-d1-pricing",
-   "file": "sources/server-cf-d1-pricing/faq-pricing-partial.mdx",
-   "title": "D1 pricing FAQ (partial)",
-   "source_url": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/partials/d1/faq-pricing.mdx",
-   "license": "CC BY 4.0",
-   "license_url": "https://github.com/cloudflare/cloudflare-docs/blob/production/LICENSE",
-   "attribution": "© Cloudflare, Inc. Cloudflare Docs.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "server-owasp-password-storage",
-   "file": "sources/server-owasp-password-storage/Password_Storage_Cheat_Sheet.md",
-   "title": "Password Storage Cheat Sheet",
-   "source_url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Password_Storage_Cheat_Sheet.md",
+   "resource_id": "server-owasp-top10-2025",
+   "file": "sources/server-owasp-top10-2025/0x00_2025-Introduction.md",
+   "title": "OWASP Top 10:2025, Introduction",
+   "source_url": "https://raw.githubusercontent.com/OWASP/Top10/master/2025/docs/en/0x00_2025-Introduction.md",
    "license": "CC BY-SA 4.0",
-   "license_url": "https://github.com/OWASP/CheatSheetSeries/blob/master/LICENSE.md",
-   "attribution": "© OWASP Foundation and Cheat Sheets Series contributors. This copy keeps the license CC BY-SA 4.0.",
-   "pages_note": "This is one selected page of a larger work."
+   "license_url": "https://github.com/OWASP/Top10/blob/master/LICENSE",
+   "attribution": "OWASP Foundation and the OWASP Top 10 contributors. OWASP Top 10:2025.",
+   "pages_note": "Five selected pages of the 2025 list. Pictures and their size marks are as in the Markdown file."
   },
   {
-   "resource_id": "server-cf-d1-use-indexes",
-   "file": "sources/server-cf-d1-use-indexes/use-indexes.mdx",
-   "title": "Use indexes",
-   "source_url": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/d1/best-practices/use-indexes.mdx",
-   "license": "CC BY 4.0",
-   "license_url": "https://github.com/cloudflare/cloudflare-docs/blob/production/LICENSE",
-   "attribution": "© Cloudflare, Inc. Cloudflare Docs.",
-   "pages_note": "This is one selected page of a larger work."
+   "resource_id": "server-owasp-top10-2025",
+   "file": "sources/server-owasp-top10-2025/A01_2025-Broken_Access_Control.md",
+   "title": "OWASP Top 10:2025, A01:2025 Broken Access Control",
+   "source_url": "https://raw.githubusercontent.com/OWASP/Top10/master/2025/docs/en/A01_2025-Broken_Access_Control.md",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://github.com/OWASP/Top10/blob/master/LICENSE",
+   "attribution": "OWASP Foundation and the OWASP Top 10 contributors. OWASP Top 10:2025.",
+   "pages_note": "Five selected pages of the 2025 list. Pictures and their size marks are as in the Markdown file."
   },
   {
-   "resource_id": "server-cf-how-workers-works",
-   "file": "sources/server-cf-how-workers-works/how-workers-works.mdx",
-   "title": "How Workers works",
-   "source_url": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers/reference/how-workers-works.mdx",
-   "license": "CC BY 4.0",
-   "license_url": "https://github.com/cloudflare/cloudflare-docs/blob/production/LICENSE",
-   "attribution": "© Cloudflare, Inc. Cloudflare Docs.",
-   "pages_note": "This is one selected page of a larger work."
+   "resource_id": "server-owasp-top10-2025",
+   "file": "sources/server-owasp-top10-2025/A07_2025-Authentication_Failures.md",
+   "title": "OWASP Top 10:2025, A07:2025 Authentication Failures",
+   "source_url": "https://raw.githubusercontent.com/OWASP/Top10/master/2025/docs/en/A07_2025-Authentication_Failures.md",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://github.com/OWASP/Top10/blob/master/LICENSE",
+   "attribution": "OWASP Foundation and the OWASP Top 10 contributors. OWASP Top 10:2025.",
+   "pages_note": "Five selected pages of the 2025 list. Pictures and their size marks are as in the Markdown file."
+  },
+  {
+   "resource_id": "server-owasp-top10-2025",
+   "file": "sources/server-owasp-top10-2025/A05_2025-Injection.md",
+   "title": "OWASP Top 10:2025, A05:2025 Injection",
+   "source_url": "https://raw.githubusercontent.com/OWASP/Top10/master/2025/docs/en/A05_2025-Injection.md",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://github.com/OWASP/Top10/blob/master/LICENSE",
+   "attribution": "OWASP Foundation and the OWASP Top 10 contributors. OWASP Top 10:2025.",
+   "pages_note": "Five selected pages of the 2025 list. Pictures and their size marks are as in the Markdown file."
+  },
+  {
+   "resource_id": "server-owasp-top10-2025",
+   "file": "sources/server-owasp-top10-2025/A02_2025-Security_Misconfiguration.md",
+   "title": "OWASP Top 10:2025, A02:2025 Security Misconfiguration",
+   "source_url": "https://raw.githubusercontent.com/OWASP/Top10/master/2025/docs/en/A02_2025-Security_Misconfiguration.md",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://github.com/OWASP/Top10/blob/master/LICENSE",
+   "attribution": "OWASP Foundation and the OWASP Top 10 contributors. OWASP Top 10:2025.",
+   "pages_note": "Five selected pages of the 2025 list. Pictures and their size marks are as in the Markdown file."
   }
  ],
- "order": [],
+ "order": [
+  {
+   "heading": "Hono: routes for a Worker API",
+   "why": "A small framework for the API on Workers, with validation and token checks.",
+   "chapter": "15-server",
+   "blocks": [
+    "server-hono-docs:index:*",
+    "server-hono-docs:cloudflare-workers:*",
+    "server-hono-docs:validation:*",
+    "server-hono-docs:jwt:*"
+   ]
+  },
+  {
+   "heading": "The main risks of a web API",
+   "why": "Once the API runs, check it against the best-known list of risks: first who may see what, then sign-in, injection and settings.",
+   "chapter": "15-server",
+   "blocks": [
+    "server-owasp-top10-2025:0x00_2025-Introduction:*",
+    "server-owasp-top10-2025:A01_2025-Broken_Access_Control:*",
+    "server-owasp-top10-2025:A07_2025-Authentication_Failures:*",
+    "server-owasp-top10-2025:A05_2025-Injection:*",
+    "server-owasp-top10-2025:A02_2025-Security_Misconfiguration:*"
+   ]
+  }
+ ],
  "linkOnly": {
-  "server-rfc7519-jwt": "The sandbox could not open the RFC text (ietf.org and rfc-editor.org). No quote could be checked.",
-  "server-sqlite-query-planner": "The page is in the public domain, but the sandbox could not open sqlite.org. No text could be copied by script."
+  "server-cf-workers-get-started": "Official Cloudflare guide to start, deploy and write a Worker safely; the license (CC BY 4.0) permits a copy, but the sandbox could open only the rendered page, whose source files use MDX components that do not render as text. Quote: \"Workers reuse isolates across requests. A variable set during one request is still present during the next.\""
  }
 }

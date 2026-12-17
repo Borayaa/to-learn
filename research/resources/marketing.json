@@ -331,11 +331,11 @@
   "review": "full",
   "review_note": "Read the whole page, last updated 14 December 2026. It replaces the old record, which still described developer tokens.",
   "credibility": 97,
-  "relevancy": 94,
+  "relevancy": 90,
   "impact": 78,
   "evidence": {
    "credibility": "Official documentation of the platform.",
-   "relevancy": "Tells what access we must ask for before any automation can touch a live ad account.",
+   "relevancy": "Tells what access we must ask for before any automation can touch a live ad account. Calibrated across areas (2026-12-17): relevancy 94 to 90, decides if automation on the ad platform is permitted at all.",
    "impact": "Needed by every user of the Google Ads API; number of users not checked"
   },
   "license": "CC BY 4.0 (text), Apache 2.0 (code samples)",
@@ -371,11 +371,11 @@
   "review": "main parts",
   "review_note": "Read raw: README.rst, LICENSE, examples/basic_operations/add_campaigns.py, add_ad_groups.py, examples/advanced_operations/add_performance_max_campaign.py and add_responsive_search_ad_full.py (all from https://raw.githubusercontent.com/googleads/google-ads-python/main/). PyPI JSON: package google-ads version 35.2.0, Apache license. The GitHub API was not reachable, so stars were not checked. googleads/google-ads-node returned 404; the npm package 'google-ads-api' (26.1.0, MIT) belongs to Opteo, not Google.",
   "credibility": 95,
-  "relevancy": 95,
+  "relevancy": 84,
   "impact": 80,
   "evidence": {
    "credibility": "Official SDK of the platform maker; examples are maintained against API v24.",
-   "relevancy": "Directly shows the Google Ads object levels, budget resource and PMax structure that marketing automation needs.",
+   "relevancy": "Directly shows the Google Ads object levels, budget resource and PMax structure that marketing automation needs. Calibrated across areas (2026-12-17): relevancy 95 to 84, a client library, useful only after API access exists.",
    "impact": "Official client of a platform used by millions of advertisers; star count not checked."
   },
   "license": "Apache-2.0",
@@ -888,11 +888,11 @@
   "review": "full",
   "review_note": "Read the whole page on 16 December 2026 (its examples use version 27.0).",
   "credibility": 96,
-  "relevancy": 92,
+  "relevancy": 88,
   "impact": 70,
   "evidence": {
    "credibility": "Official documentation of the platform.",
-   "relevancy": "Tells which permission and tier our software needs.",
+   "relevancy": "Tells which permission and tier our software needs. Calibrated across areas (2026-12-17): relevancy 92 to 88, the gate for automation on the second ad platform.",
    "impact": "Needed by every Marketing API app; number not checked"
   },
   "license": "not stated on the page",
@@ -927,11 +927,11 @@
   "review": "main parts",
   "review_note": "Read raw: facebook-python-business-sdk README.md, LICENSE, facebook_business/apiconfig.py, adobjects/campaign.py and adobjects/adset.py; facebook-nodejs-business-sdk README.md and LICENSE (from https://raw.githubusercontent.com/facebook/.../main/). npm package facebook-nodejs-business-sdk metadata read. Stars not checked (GitHub API blocked).",
   "credibility": 95,
-  "relevancy": 93,
+  "relevancy": 84,
   "impact": 75,
   "evidence": {
    "credibility": "Official SDK of the platform maker, generated from the API.",
-   "relevancy": "Names the exact Meta levels and the budget, status and special-category fields that marketing automation needs.",
+   "relevancy": "Names the exact Meta levels and the budget, status and special-category fields that marketing automation needs. Calibrated across areas (2026-12-17): relevancy 93 to 84, a client library, useful only after API access exists.",
    "impact": "Official SDK for the Marketing API; star count not checked."
   },
   "license": "Meta platform license (custom; use only with Facebook web services and APIs; not an OSI license)",

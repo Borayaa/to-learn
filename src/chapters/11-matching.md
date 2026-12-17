@@ -103,11 +103,11 @@ The score is only as good as the ability index. What predicts good teaching? Her
 
 Teachers differ a lot. Take New York City. Students of a teacher in the top quarter learned more in one year than students of a teacher in the bottom quarter. The gap in mathematics was 33 percent of a standard deviation [@bidding-kane-rockoff-staiger-2008]. A {{standard deviation}} here is a unit for the spread of test results.
 
-But papers explain little of that difference. In the same study, the gaps between teachers with different kinds of certificates were only 1 to 3 percent of a standard deviation [@bidding-kane-rockoff-staiger-2008]. Hanushek and Rivkin conclude that observed teacher characteristics do not represent teacher quality [@bidding-hanushek-rivkin-2010]. Indonesia gives a direct test. A national policy doubled the base pay of certified teachers. Student learning did not improve, and the study rules out effects as small as 0.05 standard deviations [@bidding-de-ree-2018-double-for-nothing]. That study is about pay, not about how teachers were chosen, but it shows that a certificate alone did not mark better teaching.
+But papers explain little of that difference. In the same study, the gaps between teachers with different kinds of certificates were only 1 to 3 percent of a standard deviation [@bidding-kane-rockoff-staiger-2008]. The authors put it simply: certification status matters little for student learning [@bidding-kane-rockoff-staiger-2008]. Indonesia gives a direct test. A national policy doubled the base pay of certified teachers. In a randomised test across 360 schools, student learning did not improve, and the study rules out effects as small as 0.05 standard deviations [@bidding-de-ree-2018-double-for-nothing]. That study is about pay, not about how teachers were chosen, but it shows that a certificate alone did not mark better teaching.
 
 Some signals do help. In North Carolina, experience, test scores and a regular licence each had a positive effect, larger in mathematics than in reading [@bidding-clotfelter-ladd-vigdor-2007]. Early experience matters most: students of third-year teachers scored 6 percent of a standard deviation higher in mathematics than students of first-year teachers [@bidding-kane-rockoff-staiger-2008].
 
-Tutoring itself works. A review of randomised studies found a pooled effect of 0.37 standard deviations. That moves a middle student from rank 50 to nearly rank 66 of 100 [@learnhow-jpal-tutoring-review]. Tutors who were teachers or trained staff did better than volunteers and parents [@learnhow-jpal-tutoring-review].
+Tutoring itself works. A review of 96 randomised studies found a pooled effect of 0.37 standard deviations [@bidding-nickow-2020-tutoring]. That moves a middle student from rank 50 to nearly rank 66 of 100 [@learnhow-jpal-tutoring-review]. Who tutors matters. Teachers reached 0.50 and trained school staff 0.40. Volunteers reached only 0.21 and parents 0.23 [@bidding-nickow-2020-tutoring].
 
 How strong is this evidence? The New York and North Carolina results are large studies with school data. The Indonesian result is a randomised experiment. All of them are about school teachers, not private home tutors. No study in this reading measures home tutors in Indonesia.
 
@@ -115,7 +115,7 @@ Inference: give certificates and university names a small weight. Give the most 
 
 ## Offer a choice of two
 
-Should the family see one tutor, two, or ten? A famous study from the year 2000 put out 6 or 24 jams for shoppers to taste. It is often cited as proof that more options stop people from choosing [@operations-chernev-2015-overload]. Later reviews disagree about how general this is. A review of 50 experiments with 5,036 people found a mean effect of {{choice overload}} of virtually zero, with large differences between studies [@bidding-scheibehenne-2010-choice-overload]. A later review of 99 observations from 7,202 people found a significant effect, but only under certain conditions. Examples are a complex set of options, a hard task and unclear wishes [@operations-chernev-2015-overload].
+Should the family see one tutor, two, or ten? A famous study from the year 2000 put out 6 or 24 jams for shoppers to taste. It is often cited as proof that more options stop people from choosing [@operations-chernev-2015-overload]. Later reviews disagree about how general this is. A review of 50 experiments found a mean effect of {{choice overload}} of virtually zero, its abstract says. We read only that abstract [@bidding-scheibehenne-2010-choice-overload]. A later review of 99 observations from 7,202 people found a significant effect, but only under certain conditions. Examples are a complex set of options, a hard task and unclear wishes [@operations-chernev-2015-overload].
 
 Inference: offer two tutors. Do it for clarity and for a fair spread of students among tutors, not because science proved that two is best. For a tired parent on a phone, two clear cards with fee, distance and record are easy to compare. Two also limits {{congestion}}: each tutor gets fewer requests to answer.
 
@@ -129,7 +129,7 @@ Inference: a minimum fee protects tutors and the quality of the market. It can a
 
 ## Few tutors at the start
 
-At the start, the market is thin. A thin market fails in its own way. In ride-hailing, when free drivers are too few, the app sends them to far customers. Long pick-up trips take cars off the road and lower driver pay. Then even fewer drivers come [@bidding-castillo-wild-goose-chase]. The authors call it a wild goose chase.
+At the start, the market is thin. A thin market fails in its own way. A study of ride-hailing describes this; we read only its abstract [@bidding-castillo-wild-goose-chase]. When free drivers are too few, the app sends them to far customers. Long pick-up trips take cars off the road, and fewer drivers come. The authors call it a wild goose chase.
 
 The same can happen to tutors. Few tutors means long rides. Long rides mean tired tutors who quit. Inference: start in a small area, and grow when each area has enough tutors for two offers. Thickness first, then size.
 

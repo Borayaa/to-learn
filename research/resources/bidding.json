@@ -97,11 +97,11 @@
     "review": "public page only",
     "review_note": "WebSearch only; RAND Journal of Economics 24(4): 668-680, behind JSTOR. Saw the abstract on IDEAS/RePEc and quotes in Asker and Cantillon. Content not used beyond the abstract.",
     "credibility": 92,
-    "relevancy": 90,
+    "relevancy": 80,
     "impact": 75,
     "evidence": {
       "credibility": "Peer-reviewed, RAND Journal of Economics.",
-      "relevancy": "The founding model of a scoring auction with price and quality, the same shape as score = w x ability + (1-w) x price value.",
+      "relevancy": "The founding model of a scoring auction with price and quality, the same shape as score = w x ability + (1-w) x price value. Calibrated across areas (2026-12-17): relevancy 90 to 80, theory of scoring auctions; background, not first.",
       "impact": "Standard reference for scoring auctions; citation count not checked."
     },
     "license": "all rights reserved",
@@ -628,11 +628,11 @@
     "review": "main parts",
     "review_note": "Read raw from a sparse clone (commit 72d30dd) and raw URLs: https://raw.githubusercontent.com/GIScience/openrouteservice/main/docs/run-instance/configuration/engine/profiles/index.md, .../docs/run-instance/configuration/endpoints/isochrones.md, .../docs/api-reference/endpoints/isochrones/index.md, .../docs/technical-details/tag-filtering.md, LICENSE. Searched all current docs for 'motorcycle' and 'scooter'.",
     "credibility": 95,
-    "relevancy": 90,
+    "relevancy": 85,
     "impact": 78,
     "evidence": {
       "credibility": "The maker's own documentation in the source repository.",
-      "relevancy": "Checks whether OpenRouteService has a motorcycle profile for 30-minute travel areas.",
+      "relevancy": "Checks whether OpenRouteService has a motorcycle profile for 30-minute travel areas. Calibrated across areas (2026-12-17): relevancy 90 to 85, one of two routing engines for travel areas; not first.",
       "impact": "Widely used open routing service with a public API; stars not checked."
     },
     "license": "GPL-3.0",
@@ -1056,11 +1056,11 @@
     "review": "main parts",
     "review_note": "Read raw: https://raw.githubusercontent.com/valhalla/valhalla/master/docs/docs/api/isochrone.md (inputs, outputs), .../docs/docs/api/route/api-reference.md (costing models, motor_scooter and motorcycle options), .../docs/docs/contributing/architecture/thor/isochrones.md, .../scripts/valhalla_build_config (isochrone limits), and COPYING.",
     "credibility": 95,
-    "relevancy": 95,
+    "relevancy": 86,
     "impact": 80,
     "evidence": {
       "credibility": "The maker's own documentation in the source repository.",
-      "relevancy": "Answers the routing question directly: isochrone endpoint, motorcycle and motor_scooter costing.",
+      "relevancy": "Answers the routing question directly: isochrone endpoint, motorcycle and motor_scooter costing. Calibrated across areas (2026-12-17): relevancy 95 to 86, one of two routing engines for travel areas; not first.",
       "impact": "Major open routing engine (Mapzen origin); stars not checked (GitHub API blocked)."
     },
     "license": "MIT",

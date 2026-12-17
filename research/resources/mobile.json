@@ -50,11 +50,11 @@
     "review": "main parts",
     "review_note": "Downloaded https://developer.android.com/topic/architecture (326 kB HTML, too large to save) and read the extracted text: principles, UI layer, data layer, optional domain layer, dependency management.",
     "credibility": 95,
-    "relevancy": 90,
+    "relevancy": 86,
     "impact": 88,
     "evidence": {
       "credibility": "Official architecture guidance.",
-      "relevancy": "The app follows this layering (feature modules with ViewModels, core data modules).",
+      "relevancy": "The app follows this layering (feature modules with ViewModels, core data modules). Calibrated across areas (2026-12-17): relevancy 90 to 86, architecture comes after the first working screens.",
       "impact": "The reference architecture for Android since 2017; numbers not checked."
     },
     "license": "CC BY 2.5 (text); Apache-2.0 (code samples)",
@@ -143,11 +143,11 @@
     "review": "main parts",
     "review_note": "Downloaded https://developer.android.com/topic/architecture/data-layer/offline-first (397 kB HTML, too large to save) and read the extracted text: data model, reads, writes and queues, pull and push synchronization, conflict resolution, WorkManager.",
     "credibility": 95,
-    "relevancy": 93,
+    "relevancy": 85,
     "impact": 80,
     "evidence": {
       "credibility": "Official architecture guidance.",
-      "relevancy": "An exam app must keep answers offline and send them later, and games should work offline. This page gives the pattern.",
+      "relevancy": "An exam app must keep answers offline and send them later, and games should work offline. This page gives the pattern. Calibrated across areas (2026-12-17): relevancy 93 to 85, an advanced pattern, not a first read.",
       "impact": "Official pattern, newer and less cited than the main guide; numbers not checked."
     },
     "license": "CC BY 2.5 (text); Apache-2.0 (code samples)",
@@ -276,11 +276,11 @@
     "review": "main parts",
     "review_note": "Downloaded https://developer.android.com/develop/ui/compose/mental-model (396 kB HTML, too large to save) and read the extracted text: declarative paradigm, recomposition, the rules for composables.",
     "credibility": 95,
-    "relevancy": 90,
+    "relevancy": 86,
     "impact": 88,
     "evidence": {
       "credibility": "Official Jetpack Compose documentation.",
-      "relevancy": "Every screen of a modern Android app is Compose; the mental model comes first.",
+      "relevancy": "Every screen of a modern Android app is Compose; the mental model comes first. Calibrated across areas (2026-12-17): relevancy 90 to 86, a concept page; the state page and the course teach the core.",
       "impact": "Compose is the recommended Android UI toolkit; numbers not checked."
     },
     "license": "CC BY 2.5 (text); Apache-2.0 (code samples)",
@@ -311,11 +311,11 @@
     "review": "main parts",
     "review_note": "Downloaded https://developer.android.com/develop/ui/compose/state (444 kB HTML, too large to save) and read the extracted text: remember, rememberSaveable, other state types, state hoisting, unidirectional data flow.",
     "credibility": 95,
-    "relevancy": 92,
+    "relevancy": 90,
     "impact": 88,
     "evidence": {
       "credibility": "Official Jetpack Compose documentation.",
-      "relevancy": "State, hoisting and collectAsStateWithLifecycle are used in every screen, for example a confirm dialog for a tutor offer.",
+      "relevancy": "State, hoisting and collectAsStateWithLifecycle are used in every screen, for example a confirm dialog for a tutor offer. Calibrated across areas (2026-12-17): relevancy 92 to 90, state is the core idea of every Compose screen.",
       "impact": "Core Compose concept page; numbers not checked."
     },
     "license": "CC BY 2.5 (text); Apache-2.0 (code samples)",
@@ -518,11 +518,11 @@
     "review": "full",
     "review_note": "Read the three full sources from the master branch: getting_started/introduction/introduction_to_godot.rst, getting_started/step_by_step/nodes_and_scenes.rst and scripting_first_script.rst at https://raw.githubusercontent.com/godotengine/godot-docs/master/. docs.godotengine.org is blocked. Master may be ahead of the stable release.",
     "credibility": 95,
-    "relevancy": 88,
+    "relevancy": 84,
     "impact": 88,
     "evidence": {
       "credibility": "Official engine documentation.",
-      "relevancy": "A learning app with games can be built in Godot; scenes and nodes are its building blocks.",
+      "relevancy": "A learning app with games can be built in Godot; scenes and nodes are its building blocks. Calibrated across areas (2026-12-17): relevancy 88 to 84, only for game parts of the learning app.",
       "impact": "Godot is the most used open-source game engine; numbers not checked."
     },
     "license": "CC BY 3.0",
@@ -690,11 +690,11 @@
     "review": "full",
     "review_note": "Read the full source https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/master/docs/topics/coroutines-basics.md (26 kB) and the guide index coroutines-guide.md.",
     "credibility": 95,
-    "relevancy": 90,
+    "relevancy": 86,
     "impact": 88,
     "evidence": {
       "credibility": "Official guide by the library maker.",
-      "relevancy": "Every network and database call in the app is a suspend function in a coroutine; version 1.9.0 in libs.versions.toml.",
+      "relevancy": "Every network and database call in the app is a suspend function in a coroutine; version 1.9.0 in libs.versions.toml. Calibrated across areas (2026-12-17): relevancy 90 to 86, needed after the language basics.",
       "impact": "Standard concurrency library for Kotlin and Android; numbers not checked."
     },
     "license": "Apache-2.0",
@@ -819,11 +819,11 @@
     "review": "full",
     "review_note": "Read the full source https://raw.githubusercontent.com/JetBrains/kotlin-web-site/master/docs/topics/null-safety.md (17 kB).",
     "credibility": 95,
-    "relevancy": 88,
+    "relevancy": 85,
     "impact": 90,
     "evidence": {
       "credibility": "Official language documentation.",
-      "relevancy": "Nullable types appear in every API model of the app (optional server fields); a beginner must master this first.",
+      "relevancy": "Nullable types appear in every API model of the app (optional server fields); a beginner must master this first. Calibrated across areas (2026-12-17): relevancy 88 to 85, the Kotlin tour and the course already teach the core of it.",
       "impact": "Null safety is a defining feature of Kotlin; numbers not checked."
     },
     "license": "Apache-2.0",
@@ -913,11 +913,11 @@
     "review": "main parts",
     "review_note": "Read raw https://raw.githubusercontent.com/ktorio/ktor-documentation/main/topics/client-create-and-configure.md, client-serialization.md and client-requests.md. ktor.io itself is blocked here.",
     "credibility": 95,
-    "relevancy": 90,
+    "relevancy": 85,
     "impact": 75,
     "evidence": {
       "credibility": "Official documentation by the library maker.",
-      "relevancy": "The app calls the Worker API with Ktor 3.0.3 and tests with ktor-client-mock (libs.versions.toml).",
+      "relevancy": "The app calls the Worker API with Ktor 3.0.3 and tests with ktor-client-mock (libs.versions.toml). Calibrated across areas (2026-12-17): relevancy 90 to 85, one HTTP client library; learned after the basics.",
       "impact": "Widely used Kotlin HTTP library, smaller than OkHttp/Retrofit; stars not checked."
     },
     "license": "Apache-2.0",
@@ -1049,11 +1049,11 @@
     "review": "main parts",
     "review_note": "Read the raw LaTeX source https://raw.githubusercontent.com/OpenIntroStat/openintro-statistics/master/ch_regr_simple_linear/TeX/ch_regr_simple_linear.tex (78 kB): residuals, least squares criterion, conditions, the formulas for b1 and b0, extrapolation, R-squared. openintro.org is blocked.",
     "credibility": 85,
-    "relevancy": 90,
+    "relevancy": 84,
     "impact": 80,
     "evidence": {
       "credibility": "Peer-used open textbook from academic authors.",
-      "relevancy": "Gives the exact least-squares formulas and conditions that a straight-line market model and its checks need.",
+      "relevancy": "Gives the exact least-squares formulas and conditions that a straight-line market model and its checks need. Calibrated across areas (2026-12-17): relevancy 90 to 84, a regression chapter: background for the market model, not first.",
       "impact": "Widely adopted free intro statistics text; adoption numbers not checked."
     },
     "license": "CC BY-SA 3.0",
@@ -1287,11 +1287,11 @@
     "review": "main parts",
     "review_note": "Read the raw README https://raw.githubusercontent.com/takahirom/roborazzi/main/README.md (95 kB): why, setup, Gradle tasks, RoborazziRule, comparison with Paparazzi.",
     "credibility": 85,
-    "relevancy": 92,
+    "relevancy": 78,
     "impact": 65,
     "evidence": {
       "credibility": "The maker's own documentation; a single maintainer project with many contributors.",
-      "relevancy": "The app's screenshot tests use Roborazzi 1.46.1 pinned to AGP 8.7.3 (libs.versions.toml comment).",
+      "relevancy": "The app's screenshot tests use Roborazzi 1.46.1 pinned to AGP 8.7.3 (libs.versions.toml comment). Calibrated across areas (2026-12-17): relevancy 92 to 78, screenshot tests are a late, optional step.",
       "impact": "Known in the Android niche (used in the DroidKaigi app); stars not checked."
     },
     "license": "Apache-2.0",

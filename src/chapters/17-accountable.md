@@ -54,6 +54,12 @@ Start simple, too. The advice for agent systems is to find the simplest solution
 
 **Speed.** In a randomized trial of early 2025, 16 experienced developers did 246 real tasks. With AI tools, they took 19 % longer. They had expected to be 24 % faster, and afterwards they still believed they had been 20 % faster [@accountable-metr-rct-2025]. Later data from the same group points the other way. Returning developers needed about 18 % less time, but the interval is wide, from −38 % to +9 %. The authors call this weak evidence [@accountable-metr-rct-2025]. The lesson that survives both results: the feeling of speed is not a measure.
 
+Other trials found gains on other work. In one, developers wrote a small web server in JavaScript. The group with an AI assistant finished 55.8 % faster [@accountable-peng-copilot-2023]. That was one short, well-defined task. Three field trials at large companies covered 4,867 developers. Completed tasks rose by 26.08 %, with a standard error of 10.3 % [@accountable-cui-three-experiments-2025]. Less experienced developers gained more [@accountable-cui-three-experiments-2025]. So the effect depends on the task and the person. Expect moderate gains on routine work, and possible losses for experts in a large code base.
+
+**Learning.** Speed can cost skill. In a trial, developers learned a new Python library with or without AI help, then took a quiz. The AI group averaged 50 %, the hand-coding group 67 % [@accountable-ai-skill-formation-2026]. The AI group was only about two minutes faster, and that difference was not significant [@accountable-ai-skill-formation-2026]. Inference: when you learn a new part of the system, ask the agent to explain, then write the code yourself.
+
+**Teams.** The DORA survey of software teams links 25 % more use of AI with 7.5 % better documentation and 3.1 % faster review. It also went with 1.5 % less delivery throughput and 7.2 % less stability [@accountable-dora-2024-2025]. Its 2025 report calls AI an amplifier of existing strengths and weaknesses [@accountable-dora-2024-2025]. These are survey links, not causes.
+
 **Safety.** In one study, a code assistant of 2021 wrote 1,689 programs for 89 risky tasks. About 40 % had a security hole [@accountable-pearce-asleep-2022]. A user study had 47 people. The group with an assistant gave insecure answers more often in four of five tasks. It also believed more often that its code was safe [@accountable-perry-insecure-ai-2023]. Both studies used old models. Newer models can be better, but nobody has shown that a check is no longer needed.
 
 ## Review: a person reads exact content
@@ -81,6 +87,8 @@ Now the cost of the review. The changed function has 30 lines. At 300 lines an h
 The agent also added a package for dates. An {{open-source package}} is code that others wrote and published for anyone to use. Most packages are useful. Some are traps.
 
 **Malicious packages.** One study looked at 174 malicious packages from real attacks. 61 % copied the name of a known package with a small change. 56 % started their harm during installation [@accountable-ohm-backstabber-2020]. A malicious package stayed online for 209 days on average before a public report [@accountable-ohm-backstabber-2020]. The trick with the name is called {{typosquatting}}.
+
+**Invented names.** A code model sometimes names a package that does not exist. An attacker can then publish harmful code under that name. One study generated 576,000 code samples with 16 models [@accountable-package-hallucinations-2025]. At least 5.2 % of the packages from commercial models were invented. For open-source models it was 21.7 % [@accountable-package-hallucinations-2025]. So check that each package an agent names exists, who keeps it and how old it is.
 
 **Stars are cheap.** A study of GitHub data from 2019 to 2024 found about six million suspected fake stars. Sellers offer them in batches [@accountable-he-fake-stars]. Only the abstract of that study was read here, but the warning is simple: stars are a weak signal alone.
 
@@ -115,7 +123,7 @@ Months later, somebody asks: why does the fee ignore the discount? A {{decision 
 
 ## The evidence and how strong it is
 
-The evidence here is mixed in strength. The trial on speed is randomized, which is strong design, but it is small, and its later data disagree with the first result [@accountable-metr-rct-2025]. The studies on security used models from 2021 and 2022 [@accountable-pearce-asleep-2022] [@accountable-perry-insecure-ai-2023]. The review studies are large and peer-reviewed, but they describe big companies [@accountable-sadowski-google-review-2018] [@accountable-bacchelli-bird-2013]. The study of malicious packages covers 2015 to 2019 [@accountable-ohm-backstabber-2020]. The tools and standards, such as Scorecard, OSV, SPDX and SLSA, are well documented. But no study shows how much each one lowers the risk for a small team. The guide for coding agents is the advice of a vendor [@accountable-claude-code-best-practices].
+The evidence here is mixed in strength. The trials on speed are randomized, which is strong design. But they disagree, because the tasks and the people differ [@accountable-metr-rct-2025] [@accountable-cui-three-experiments-2025]. The DORA numbers are survey links [@accountable-dora-2024-2025]. The studies on security used models from 2021 and 2022 [@accountable-pearce-asleep-2022] [@accountable-perry-insecure-ai-2023]. The review studies are large and peer-reviewed, but they describe big companies [@accountable-sadowski-google-review-2018] [@accountable-bacchelli-bird-2013]. The study of malicious packages covers 2015 to 2019 [@accountable-ohm-backstabber-2020]. The tools and standards, such as Scorecard, OSV, SPDX and SLSA, are well documented. But no study shows how much each one lowers the risk for a small team. The guide for coding agents is the advice of a vendor [@accountable-claude-code-best-practices].
 
 ## Our conclusions
 

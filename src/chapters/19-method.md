@@ -63,6 +63,29 @@ Each record also says how deeply we read it: in full, the main parts, only the a
 
 The rule for this reading: at least 85 % of the accessible resources must be read in full or in their main parts. The check script of the site counts this on each build. At the time of writing, about 96 % of the accessible resources were read in full or in their main parts.
 
+## The numbers of this reading
+
+On 17 December 2026 the table in tab 1 held 730 resources. The counts below come from the build of that day. Tab 1 always shows the current counts.
+
+| Kind | Resources |
+| --- | --- |
+| Accessible | 539 |
+| Paid | 103 |
+| Blocked | 73 |
+| Needs a person | 15 |
+
+Of the 539 accessible resources, 517 were read in full or in their main parts. That is 96 %. The other 22 were read only in their abstract or public page. A citation of one of them has a dashed line.
+
+The resources cover 18 areas. The largest areas are the web (56), the server (52), economics (49), and management and leadership (49). Next come operations and supply chain (48), law (45) and marketing (45). Each area has five to seven paid resources. Law has the most resources that need a person (8), because several government sites do not permit AI tools. Economics has the most blocked resources (9), because the statistics agency and several journals refused our requests.
+
+Only 22 resources reached an overall score of 90 or more. Nineteen of them are accessible. Twelve of these have a license that permits a copy, so tab 2 shows their texts. The other seven at 90 or more show as a link.
+
+### One scale for all areas
+
+Nine research agents scored their areas first. Each agent used the same written scale, but they did not see the scores of the others. Then one agent looked at all 730 scores in one table. It found that the documentation of software tools had higher scores than strong sources on management or learning. It lowered 53 scores and raised 5, each with a reason in the record. After this step, 22 resources were at 90 or more, not 45.
+
+Inference: a fair table needs a second look across all areas. An expert in one subject tends to think that this subject is the most important one. The 19 chapters together have about 48,000 words, 49 interactive parts and 107 practice questions.
+
 ## Word for word: tabs 2 and 3
 
 The person who asked for the reading wanted the best open texts word for word, without a change. Tab 2 shows the texts of accessible resources with an overall score of 90 or more. It shows a full text only when its license permits a copy. Examples are a Creative Commons license, the MIT or Apache license, and the public domain. Indonesian laws are not protected by copyright, so their texts can be copied too.

@@ -423,11 +423,11 @@
     "review": "full",
     "review_note": "Read raw from github/docs main/content: about-protected-branches.md, about-code-owners.md, about-commit-signature-verification.md, about-rulesets.md, available-rules-for-rulesets.md; LICENSE (CC BY 4.0) and LICENSE-CODE (MIT).",
     "credibility": 95,
-    "relevancy": 92,
+    "relevancy": 90,
     "impact": 90,
     "evidence": {
       "credibility": "The maker's own documentation of the controls.",
-      "relevancy": "Gives the exact platform features that can carry a review ledger that only one person can change and a stale approval that is dismissed when the diff changes.",
+      "relevancy": "Gives the exact platform features that can carry a review ledger that only one person can change and a stale approval that is dismissed when the diff changes. Calibrated across areas (2026-12-17): relevancy 92 to 90, the settings that enforce human review.",
       "impact": "Used by millions of repositories on GitHub."
     },
     "license": "CC BY 4.0 (docs content); MIT (code)",
@@ -828,11 +828,11 @@
     "review": "main parts",
     "review_note": "Read raw: ossf/scorecard main/docs/checks.md (Branch-Protection, Code-Review, Contributors, License, Maintained, Pinned-Dependencies, Vulnerabilities in full; others by heading), main/README.md (aggregate score, REST API), LICENSE.",
     "credibility": 92,
-    "relevancy": 93,
+    "relevancy": 85,
     "impact": 85,
     "evidence": {
       "credibility": "Maker's own documentation of an OpenSSF tool; the check text is generated from checks.yaml.",
-      "relevancy": "Gives ready, measurable signals to accept an open-source part (maintained, pinned, license, vulnerabilities, code review) beyond GitHub stars.",
+      "relevancy": "Gives ready, measurable signals to accept an open-source part (maintained, pinned, license, vulnerabilities, code review) beyond GitHub stars. Calibrated across areas (2026-12-17): relevancy 93 to 85, a check of open-source parts; learned after code review.",
       "impact": "Runs over many open-source projects and feeds a public BigQuery set and REST API; exact counts not checked."
     },
     "license": "Apache-2.0 (code); REST API data CDLA-Permissive-2.0",
@@ -882,11 +882,11 @@
     "review": "main parts",
     "review_note": "Read raw: ossf/osv-schema main/docs/schema.md (Purpose, Format overview, id prefixes incl. GHSA, severity, affected ranges, Evaluation pseudocode, the GitHub npm example), LICENSE.",
     "credibility": 92,
-    "relevancy": 88,
+    "relevancy": 84,
     "impact": 85,
     "evidence": {
       "credibility": "Official schema of an OpenSSF project; GitHub, PyPI, Go and others export in this format (list in the schema).",
-      "relevancy": "A rule of 'no open high-severity advisory' needs data; OSV gives the data and the exact algorithm to decide if a pinned version is affected.",
+      "relevancy": "A rule of 'no open high-severity advisory' needs data; OSV gives the data and the exact algorithm to decide if a pinned version is affected. Calibrated across areas (2026-12-17): relevancy 88 to 84, a data format behind tools; the tools come first.",
       "impact": "Used by osv.dev, OSV-Scanner and Scorecard Vulnerabilities check; counts not checked."
     },
     "license": "Apache-2.0",
@@ -1098,11 +1098,11 @@
     "review": "main parts",
     "review_note": "Read raw from github.com/slsa-framework/slsa release branches: releases/v1.2/spec/build-track-basics.md (full), releases/v1.2/spec/source-requirements.md (level table, definitions, two-party review), releases/v1.1/spec/provenance.md (purpose and model), main/README.md, main/LICENSE.md. The slsa.dev site itself was not opened (blocked).",
     "credibility": 95,
-    "relevancy": 88,
+    "relevancy": 82,
     "impact": 85,
     "evidence": {
       "credibility": "Official specification of an OpenSSF project, maintained in the open with a steering committee.",
-      "relevancy": "Source L4 'two-party review' and 'final revision approved' map directly to a review that a person records and that new content voids; provenance maps to pinning.",
+      "relevancy": "Source L4 'two-party review' and 'final revision approved' map directly to a review that a person records and that new content voids; provenance maps to pinning. Calibrated across areas (2026-12-17): relevancy 88 to 82, a supply-chain standard for later, larger teams.",
       "impact": "Industry standard for supply-chain levels; star and adoption counts not checked."
     },
     "license": "Community Specification License 1.0 (pre-existing parts Apache-2.0)",
@@ -1202,11 +1202,11 @@
     "review": "main parts",
     "review_note": "Read raw: spdx/license-list-data json/licenses.json (list version 4103e93, release 2026-11-25, 745 entries; checked the OSI/FSF flags of MIT, Apache-2.0, BSD-2/3-Clause, ISC, MPL-2.0, 0BSD, GPL-3.0-only, AGPL-3.0-only), its README.md; spdx/spdx-spec development/v3.0.1 docs/annexes/spdx-license-expressions.md (full), README.md, LICENSE. licenses.json (342 kB) is above the 150 kB limit and was not saved.",
     "credibility": 95,
-    "relevancy": 90,
+    "relevancy": 84,
     "impact": 92,
     "evidence": {
       "credibility": "Official standard (SPDX is ISO/IEC 5962:2021 per general knowledge; not re-checked) with the canonical license id list.",
-      "relevancy": "An allow-list of licenses needs exact SPDX ids (MIT, Apache-2.0, BSD-3-Clause, ISC, MPL-2.0); the expression grammar decides how a check reads 'MIT OR GPL-3.0'.",
+      "relevancy": "An allow-list of licenses needs exact SPDX ids (MIT, Apache-2.0, BSD-3-Clause, ISC, MPL-2.0); the expression grammar decides how a check reads 'MIT OR GPL-3.0'. Calibrated across areas (2026-12-17): relevancy 90 to 84, a reference to look up a license, not a first read.",
       "impact": "Used by GitHub, package registries and SBOM tools as the license id vocabulary; counts not checked."
     },
     "license": "Spec: Community Specification License 1.0, older parts CC-BY-3.0; license-list-data license file not found in repo",

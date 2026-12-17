@@ -1009,11 +1009,11 @@
   "review": "search results only",
   "review_note": "Not reachable from the research sandbox (network closed) on 2026-12-17; author copies sit on university hosts outside GitHub. Scores provisional, based on public information (bibliographic data, course notes seen earlier in search results).",
   "credibility": 95,
-  "relevancy": 88,
+  "relevancy": 80,
   "impact": 92,
   "evidence": {
    "credibility": "Peer-reviewed, Communications of the ACM 15(12):1053-1058; reprinted as an ACM classic (1996).",
-   "relevancy": "A component is defined by its interface; Parnas gives the rule for where to cut modules.",
+   "relevancy": "A component is defined by its interface; Parnas gives the rule for where to cut modules. Calibrated across areas (2026-12-17): relevancy 88 to 80, a classic on modules; background, not first.",
    "impact": "First publication of 'information hiding'; called seminal in course notes; citation count not checked."
   },
   "license": "all rights reserved (ACM)",

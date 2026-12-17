@@ -883,11 +883,11 @@
   "review": "main parts",
   "review_note": "Read the abstract, the introduction, the parts on the overall evaluation criterion, sample size (formula 2) and A/A tests, and section 6 (lessons learned: analysis, trust and execution). Not read: section 5 on architectures in detail.",
   "credibility": 90,
-  "relevancy": 90,
+  "relevancy": 93,
   "impact": 85,
   "evidence": {
    "credibility": "Peer-reviewed (Data Mining and Knowledge Discovery), by the leading practitioners of online experiments.",
-   "relevancy": "The practical guide for A/B tests of pages, messages and prices.",
+   "relevancy": "The practical guide for A/B tests of pages, messages and prices. Calibrated across areas (2026-12-17): relevancy 90 to 93, the first guide to read before any A/B test of pages, messages or prices.",
    "impact": "widely cited in industry and research (count not checked here)"
   },
   "license": "author copy (license not checked)",

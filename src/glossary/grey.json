@@ -47,5 +47,6 @@
   "incrementality": "The number of conversions that would not exist without the ads.",
   "holdout": "A group, chosen at random, that sees no ads, so that it shows what happens without them.",
   "geo experiment": "A test in which ads run in some regions and not in others, to measure what the ads cause.",
-  "marketing mix model": "A statistical model that estimates the effect of each marketing channel from totals over time."
+  "marketing mix model": "A statistical model that estimates the effect of each marketing channel from totals over time.",
+  "computerized adaptive testing": "A test on a computer that estimates ability after each answer and picks the next question to fit that estimate."
 }

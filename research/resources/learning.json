@@ -263,11 +263,11 @@
     "review": "main parts",
     "review_note": "Read raw from the master branch: https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/export/exporting_for_android.rst, tutorials/export/exporting_for_web.rst, tutorials/editor/command_line_tutorial.rst, classes/class_json.rst, tutorials/platform/android/android_plugin.rst, LICENSE.txt. Also fetched gdscript_basics.rst, saving_games.rst, resources.rst and runtime_file_loading_and_saving.rst but only skimmed them. Master branch = the newest (development) docs, not a fixed stable release.",
     "credibility": 95,
-    "relevancy": 95,
+    "relevancy": 86,
     "impact": 90,
     "evidence": {
       "credibility": "Maker's own documentation, maintained in godotengine/godot-docs.",
-      "relevancy": "Official reference of a game engine for a learning app; answers how to export Android/Web, run headless tests, parse JSON game definitions and write an Android plugin.",
+      "relevancy": "Official reference of a game engine for a learning app; answers how to export Android/Web, run headless tests, parse JSON game definitions and write an Android plugin. Calibrated across areas (2026-12-17): relevancy 95 to 86, only for game parts of the learning app; not a daily tool of most work.",
       "impact": "Godot is a major open-source engine; docs used by a very large community (star count not checked: GitHub API was blocked)."
     },
     "license": "CC BY 3.0 (docs text); code samples under the engine's MIT license per the docs repo",
@@ -332,11 +332,11 @@
     "review": "full",
     "review_note": "Read the whole README raw: https://raw.githubusercontent.com/doceazedo/godot_wry/main/README.md (fetched 2026-12-16) and the LICENSE file. Stars and last release not checked: the GitHub API was blocked for this repository.",
     "credibility": 90,
-    "relevancy": 92,
+    "relevancy": 80,
     "impact": 55,
     "evidence": {
       "credibility": "The maker's own README.",
-      "relevancy": "Directly answers whether a web exam can run inside a Godot app on Android.",
+      "relevancy": "Directly answers whether a web exam can run inside a Godot app on Android. Calibrated across areas (2026-12-17): relevancy 92 to 80, one optional extension.",
       "impact": "Niche plugin in the Godot Asset Library (asset 3426); stars not checked."
     },
     "license": "MIT (extension); WRY itself Apache-2.0/MIT",
@@ -881,11 +881,11 @@
     "review": "main parts",
     "review_note": "Read the abstract and the method and all results of both experiments, in the PDF on the lab page at Purdue University.",
     "credibility": 90,
-    "relevancy": 89,
+    "relevancy": 90,
     "impact": 92,
     "evidence": {
       "credibility": "Peer-reviewed (Psychological Science), two experiments; students and short texts only.",
-      "relevancy": "Shows with clear numbers that a test beats one more reading after a week.",
+      "relevancy": "Shows with clear numbers that a test beats one more reading after a week. Calibrated across areas (2026-12-17): relevancy 89 to 90, the testing effect is the core principle behind practice and exam simulations in the learning app.",
       "impact": "Field-defining paper on retrieval practice (citation count not checked)."
     },
     "license": "All rights reserved",

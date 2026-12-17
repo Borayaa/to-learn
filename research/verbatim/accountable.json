@@ -1,6 +1,46 @@
 {
  "sources": [
   {
+   "resource_id": "skills-google-eng-practices",
+   "file": "sources/skills-google-eng-practices/standard.md",
+   "title": "The Standard of Code Review",
+   "source_url": "https://raw.githubusercontent.com/google/eng-practices/master/review/reviewer/standard.md",
+   "license": "CC BY 3.0",
+   "license_url": "https://github.com/google/eng-practices/blob/master/LICENSE",
+   "attribution": "© Google LLC. Google Engineering Practices Documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "skills-google-eng-practices",
+   "file": "sources/skills-google-eng-practices/looking-for.md",
+   "title": "What to look for in a code review",
+   "source_url": "https://raw.githubusercontent.com/google/eng-practices/master/review/reviewer/looking-for.md",
+   "license": "CC BY 3.0",
+   "license_url": "https://github.com/google/eng-practices/blob/master/LICENSE",
+   "attribution": "© Google LLC. Google Engineering Practices Documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "skills-google-eng-practices",
+   "file": "sources/skills-google-eng-practices/comments.md",
+   "title": "How to write code review comments",
+   "source_url": "https://raw.githubusercontent.com/google/eng-practices/master/review/reviewer/comments.md",
+   "license": "CC BY 3.0",
+   "license_url": "https://github.com/google/eng-practices/blob/master/LICENSE",
+   "attribution": "© Google LLC. Google Engineering Practices Documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "skills-google-eng-practices",
+   "file": "sources/skills-google-eng-practices/small-cls.md",
+   "title": "Small CLs",
+   "source_url": "https://raw.githubusercontent.com/google/eng-practices/master/review/developer/small-cls.md",
+   "license": "CC BY 3.0",
+   "license_url": "https://github.com/google/eng-practices/blob/master/LICENSE",
+   "attribution": "© Google LLC. Google Engineering Practices Documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
    "resource_id": "accountable-github-review-controls",
    "file": "sources/accountable-github-review-controls/about-protected-branches.md",
    "title": "About protected branches",
@@ -49,40 +89,60 @@
    "license_url": "https://github.com/github/docs/blob/main/LICENSE",
    "attribution": "© GitHub, Inc. GitHub Docs.",
    "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "accountable-spdx-licenses",
-   "file": "sources/accountable-spdx-licenses/spdx-license-expressions.md",
-   "title": "SPDX license expressions (Normative annex)",
-   "source_url": "https://raw.githubusercontent.com/spdx/spdx-spec/development/v3.0.1/docs/annexes/spdx-license-expressions.md",
-   "license": "Community Specification License 1.0",
-   "license_url": "https://github.com/spdx/spdx-spec/blob/main/LICENSE",
-   "attribution": "© SPDX contributors, The Linux Foundation. SPDX specification, annex on license expressions.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "accountable-ossf-scorecard",
-   "file": "sources/accountable-ossf-scorecard/checks.md",
-   "title": "Scorecard check documentation",
-   "source_url": "https://raw.githubusercontent.com/ossf/scorecard/main/docs/checks.md",
-   "license": "Apache-2.0",
-   "license_url": "https://github.com/ossf/scorecard/blob/main/LICENSE",
-   "attribution": "© OpenSSF Scorecard authors. Scorecard documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "accountable-ossf-scorecard",
-   "file": "sources/accountable-ossf-scorecard/README.md",
-   "title": "Scorecard README (aggregate score, API)",
-   "source_url": "https://raw.githubusercontent.com/ossf/scorecard/main/README.md",
-   "license": "Apache-2.0",
-   "license_url": "https://github.com/ossf/scorecard/blob/main/LICENSE",
-   "attribution": "© OpenSSF Scorecard authors. Scorecard documentation.",
-   "pages_note": "This is one selected page of a larger work."
   }
  ],
- "order": [],
- "linkOnly": {
-  "accountable-zheng-llm-judge-2023": "The paper was not opened (arxiv.org is blocked) and its license was not read. Only the abstract was seen."
- }
+ "order": [
+  {
+   "heading": "Make each change small",
+   "why": "Small changes are easier to review, by people and by graders. Start here before you write or ask an agent for code.",
+   "chapter": "17-accountable",
+   "blocks": [
+    "skills-google-eng-practices:small-cls:0-9"
+   ]
+  },
+  {
+   "heading": "The standard a reviewer applies",
+   "why": "One clear rule: approve a change when it improves the overall health of the code, even if it is not perfect.",
+   "chapter": "17-accountable",
+   "blocks": [
+    "skills-google-eng-practices:standard:0-3"
+   ]
+  },
+  {
+   "heading": "What to look for in a review",
+   "why": "A checklist from design to documentation; a human reviewer of agent code can use it directly.",
+   "chapter": "17-accountable",
+   "blocks": [
+    "skills-google-eng-practices:looking-for:0-13"
+   ]
+  },
+  {
+   "heading": "How to write review comments",
+   "why": "Kind, explained and labelled comments help the author, whether the author is a person or an agent.",
+   "chapter": "17-accountable",
+   "blocks": [
+    "skills-google-eng-practices:comments:0-6"
+   ]
+  },
+  {
+   "heading": "Protect the main branch",
+   "why": "Branch protection and rulesets make review and checks mandatory, for people and for agents.",
+   "chapter": "17-accountable",
+   "blocks": [
+    "accountable-github-review-controls:about-protected-branches:*",
+    "accountable-github-review-controls:about-rulesets:*",
+    "accountable-github-review-controls:available-rules-for-rulesets:*"
+   ]
+  },
+  {
+   "heading": "Who must approve, and proof of who wrote it",
+   "why": "Code owners name the required reviewer; signed commits show who made a change.",
+   "chapter": "17-accountable",
+   "blocks": [
+    "accountable-github-review-controls:about-code-owners:*",
+    "accountable-github-review-controls:about-commit-signature-verification:*"
+   ]
+  }
+ ],
+ "linkOnly": {}
 }

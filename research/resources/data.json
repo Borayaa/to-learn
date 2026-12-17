@@ -330,11 +330,11 @@
   "review": "main parts",
   "review_note": "Read: mean and median monthly earnings 1996 to 2024, and the 2024 values by sector, occupation, education level and area. Also the list of earnings indicators. The developer page of ILOSTAT refused the download, so the data terms were not read. No split by province was seen.",
   "credibility": 94,
-  "relevancy": 92,
+  "relevancy": 84,
   "impact": 84,
   "evidence": {
    "credibility": "Official international statistics, calculated by the ILO from the national labour force survey.",
-   "relevancy": "Earnings for an hour of work in education are the outside option of a tutor.",
+   "relevancy": "Earnings for an hour of work in education are the outside option of a tutor. Calibrated across areas (2026-12-17): relevancy 92 to 84, a data source for wage levels; background for the market model.",
    "impact": "not checked"
   },
   "license": "not checked",
@@ -781,11 +781,11 @@
   "review": "main parts",
   "review_note": "Read: all values for Indonesia from 2000 to 2026 of 17 indicators (pupils, teachers, pupils per teacher, education spending) with the footnotes around each jump, and the version page (release of December 8, 2026). The data terms were not read.",
   "credibility": 95,
-  "relevancy": 91,
+  "relevancy": 82,
   "impact": 85,
   "evidence": {
    "credibility": "Official United Nations statistics; most values come from the country itself.",
-   "relevancy": "Gives the size of the market by school level up to 2026, without an account.",
+   "relevancy": "Gives the size of the market by school level up to 2026, without an account. Calibrated across areas (2026-12-17): relevancy 91 to 82, a data source for education indicators; background.",
    "impact": "not checked"
   },
   "license": "not checked",

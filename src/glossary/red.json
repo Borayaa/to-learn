@@ -52,5 +52,6 @@
   "randomized experiment": "An experiment in which chance decides who gets which version, so a difference can show a cause.",
   "a/b test": "A randomized experiment with two versions of a page, a message or a price.",
   "confounder": "A variable that is linked to both the cause that you study and the result, so it can create a false link.",
-  "control chart": "A chart of one number over time with a centre line and two limits. A point outside the limits is unusual."
+  "control chart": "A chart of one number over time with a centre line and two limits. A point outside the limits is unusual.",
+  "overall evaluation criterion": "The one number that decides whether a test version wins, chosen before the test starts."
 }

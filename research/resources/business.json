@@ -973,11 +973,11 @@
   "review": "main parts",
   "review_note": "Read the abstract, the introduction with its examples and the summary of results (cache/txt/business-rochet-tirole-2003/0-paper.txt, author copy).",
   "credibility": 95,
-  "relevancy": 80,
+  "relevancy": 90,
   "impact": 95,
   "evidence": {
    "credibility": "Foundational paper by a later Nobel laureate, Journal of the European Economic Association.",
-   "relevancy": "A tutoring marketplace is two-sided: who pays and how much decides whether both sides join.",
+   "relevancy": "A tutoring marketplace is two-sided: who pays and how much decides whether both sides join. Calibrated across areas (2026-12-17): relevancy 80 to 90, the founding paper on who pays on a two-sided platform: the fee question of the marketplace.",
    "impact": "Many thousands of citations; one of the most cited papers on platforms (exact count not checked)."
   },
   "key_points": [

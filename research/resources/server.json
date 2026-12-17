@@ -123,11 +123,11 @@
     "review": "main parts",
     "review_note": "Read the prepare() and batch() sections raw: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/d1/worker-api/d1-database.mdx.",
     "credibility": 95,
-    "relevancy": 90,
+    "relevancy": 88,
     "impact": 75,
     "evidence": {
       "credibility": "Official Cloudflare documentation.",
-      "relevancy": "Recording a family's choice of tutor must be one batch; this page states the batch is one SQLite transaction.",
+      "relevancy": "Recording a family's choice of tutor must be one batch; this page states the batch is one SQLite transaction. Calibrated across areas (2026-12-17): relevancy 90 to 88, the API page is used daily, but the get-started guide comes first.",
       "impact": "Reference for all D1 users."
     },
     "license": "CC BY 4.0",
@@ -169,11 +169,11 @@
     "review": "full",
     "review_note": "Read raw the page and both partials it renders: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/d1/platform/pricing.mdx, https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/partials/workers/d1-pricing.mdx, https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/partials/d1/faq-pricing.mdx.",
     "credibility": 95,
-    "relevancy": 95,
+    "relevancy": 86,
     "impact": 80,
     "evidence": {
       "credibility": "Official price page of the vendor.",
-      "relevancy": "Directly explains that D1 bills rows read; every query design depends on it.",
+      "relevancy": "Directly explains that D1 bills rows read; every query design depends on it. Calibrated across areas (2026-12-17): relevancy 95 to 86, a price page to check once, not a text to learn first.",
       "impact": "Used by every D1 customer; numbers not checked."
     },
     "license": "CC BY 4.0",
@@ -229,11 +229,11 @@
     "review": "full",
     "review_note": "Read the whole page raw: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/d1/best-practices/use-indexes.mdx.",
     "credibility": 95,
-    "relevancy": 95,
+    "relevancy": 86,
     "impact": 75,
     "evidence": {
       "credibility": "Official Cloudflare documentation.",
-      "relevancy": "Teaches the exact index rules (correlated subquery, multi-column order, EXPLAIN QUERY PLAN) that keep D1 cheap.",
+      "relevancy": "Teaches the exact index rules (correlated subquery, multi-column order, EXPLAIN QUERY PLAN) that keep D1 cheap. Calibrated across areas (2026-12-17): relevancy 95 to 86, one technique for speed and cost; learned after the D1 basics.",
       "impact": "Niche to D1 users but follows standard SQLite behaviour."
     },
     "license": "CC BY 4.0",
@@ -315,11 +315,11 @@
     "review": "full",
     "review_note": "Read the whole page raw: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers/reference/how-workers-works.mdx (two embedded partials not opened).",
     "credibility": 95,
-    "relevancy": 90,
+    "relevancy": 88,
     "impact": 85,
     "evidence": {
       "credibility": "Official Cloudflare documentation of the runtime.",
-      "relevancy": "A Worker runs on this model every day; explains why global state is unsafe (matters for exam clocks and two families picking one tutor).",
+      "relevancy": "A Worker runs on this model every day; explains why global state is unsafe (matters for exam clocks and two families picking one tutor). Calibrated across areas (2026-12-17): relevancy 90 to 88, a concept page that follows the get-started guide.",
       "impact": "Workers is a major serverless platform; adoption numbers not checked."
     },
     "license": "CC BY 4.0",
@@ -398,11 +398,11 @@
     "review": "full",
     "review_note": "Read the whole page raw: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers/platform/storage-options.mdx (the products table is a partial, not opened).",
     "credibility": 95,
-    "relevancy": 90,
+    "relevancy": 86,
     "impact": 80,
     "evidence": {
       "credibility": "Official Cloudflare documentation.",
-      "relevancy": "A Cloudflare app may use D1, KV, object storage, Durable Objects and Queues; this page says which one fits which job.",
+      "relevancy": "A Cloudflare app may use D1, KV, object storage, Durable Objects and Queues; this page says which one fits which job. Calibrated across areas (2026-12-17): relevancy 90 to 86, a one-time product choice, not a daily reference.",
       "impact": "Widely read decision page; numbers not checked."
     },
     "license": "CC BY 4.0",
@@ -446,11 +446,11 @@
     "review": "main parts",
     "review_note": "Read the limits table, CPU time and memory sections raw: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers/platform/limits.mdx. Skimmed the rest.",
     "credibility": 95,
-    "relevancy": 88,
+    "relevancy": 85,
     "impact": 80,
     "evidence": {
       "credibility": "Official Cloudflare documentation.",
-      "relevancy": "Hard numbers for the paid plan: CPU, memory (the argon2 memory cost must fit), subrequests.",
+      "relevancy": "Hard numbers for the paid plan: CPU, memory (the argon2 memory cost must fit), subrequests. Calibrated across areas (2026-12-17): relevancy 88 to 85, a reference to check when a limit is near.",
       "impact": "Reference page for all Workers users; numbers not checked."
     },
     "license": "CC BY 4.0",
@@ -783,11 +783,11 @@
     "review": "full",
     "review_note": "docs.midtrans.com is blocked. Read raw README.md, integrate-midtrans-payments/SKILL.md (part), references/snap-checkout.md, references/midtrans-runtime-patterns.md, references/operations-and-go-live.md (all at https://raw.githubusercontent.com/veritrans/midtrans-agent-skills/main/...). Did not run any script.",
     "credibility": 90,
-    "relevancy": 98,
+    "relevancy": 90,
     "impact": 60,
     "evidence": {
       "credibility": "Official repository of PT Midtrans (copyright line in LICENSE), written against docs.midtrans.com.",
-      "relevancy": "Exact Snap flow, webhook signature and status mapping for card and bank payments in Indonesia.",
+      "relevancy": "Exact Snap flow, webhook signature and status mapping for card and bank payments in Indonesia. Calibrated across areas (2026-12-17): relevancy 98 to 90, direct help for payments, but a vendor helper text, not the official reference.",
       "impact": "17 GitHub stars; new (2026); Midtrans itself is a major Indonesian gateway."
     },
     "license": "BSD-3-Clause",
@@ -959,11 +959,11 @@
     "review": "full",
     "review_note": "Read the whole cheat sheet raw: https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Password_Storage_Cheat_Sheet.md.",
     "credibility": 88,
-    "relevancy": 95,
+    "relevancy": 84,
     "impact": 90,
     "evidence": {
       "credibility": "OWASP community standard, edited and widely cited.",
-      "relevancy": "Gives the argon2id baseline (m=19456, t=2, p=1) and pepper advice that password code on a Worker can use directly.",
+      "relevancy": "Gives the argon2id baseline (m=19456, t=2, p=1) and pepper advice that password code on a Worker can use directly. Calibrated across areas (2026-12-17): relevancy 95 to 84, one narrow security topic; the OWASP Top 10 is the first read.",
       "impact": "Cheat sheet repo has 34,485 GitHub stars; cited across the industry."
     },
     "license": "CC BY-SA 4.0",
@@ -1079,11 +1079,11 @@
     "review": "main parts",
     "review_note": "Read raw https://raw.githubusercontent.com/OWASP/Top10/master/2025/docs/en/0x00_2025-Introduction.md and A01_2025-Broken_Access_Control.md, plus README.md.",
     "credibility": 92,
-    "relevancy": 85,
+    "relevancy": 88,
     "impact": 98,
     "evidence": {
       "credibility": "Official OWASP project, data from contributed application tests.",
-      "relevancy": "A map of the risks for a Worker API; A01 (broken access control) matches the rule that families never see the tutor fee.",
+      "relevancy": "A map of the risks for a Worker API; A01 (broken access control) matches the rule that families never see the tutor fee. Calibrated across areas (2026-12-17): relevancy 85 to 88, the first security list that a builder of a web API should read.",
       "impact": "The best-known web security awareness list; repo 6,742 stars."
     },
     "license": "CC BY-SA 4.0",
@@ -1359,11 +1359,11 @@
     "review": "main parts",
     "review_note": "Read the overview and sections 1.1, 1.2 and the start of 1.3 of \"Query Planning\", and the start of section 1 of \"EXPLAIN QUERY PLAN\" (https://sqlite.org/eqp.html). The parts on sorting and on many columns were not read.",
     "credibility": 98,
-    "relevancy": 90,
+    "relevancy": 82,
     "impact": 95,
     "evidence": {
       "credibility": "The documentation of the makers of SQLite.",
-      "relevancy": "Explains with one small table why a query reads all rows or only one. A database that bills each row read makes this daily knowledge.",
+      "relevancy": "Explains with one small table why a query reads all rows or only one. A database that bills each row read makes this daily knowledge. Calibrated across areas (2026-12-17): relevancy 90 to 82, query tuning matters after the first tables exist; not a first read.",
       "impact": "37.5% of the people in the Stack Overflow survey 2025 used SQLite in the last year"
     },
     "license": "public domain (stated for code and documentation on the copyright page)",
@@ -1511,11 +1511,11 @@
     "review": "main parts",
     "review_note": "Read raw https://raw.githubusercontent.com/open-circle/valibot/main/website/src/routes/guides/(get-started)/introduction/index.mdx and the LICENSE.md.",
     "credibility": 90,
-    "relevancy": 90,
+    "relevancy": 84,
     "impact": 75,
     "evidence": {
       "credibility": "Official docs by the author of the library.",
-      "relevancy": "Validates every request body with small schemas that the server and the browser can share.",
+      "relevancy": "Validates every request body with small schemas that the server and the browser can share. Calibrated across areas (2026-12-17): relevancy 90 to 84, one validation library among several.",
       "impact": "open-circle/valibot has 9,170 GitHub stars (search API)."
     },
     "license": "MIT",

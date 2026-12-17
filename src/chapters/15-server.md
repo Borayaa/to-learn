@@ -102,6 +102,10 @@ The notification is a request from the gateway to your server, also called a {{w
 
 The guide also gives the rules for the states. "settlement" means paid. "deny", "cancel", "expire" and "failure" mean failed. The handler must be idempotent and answer quickly with a 2xx code. A late "pending" must not overwrite "paid" [@server-midtrans-agent-skills].
 
+The official documentation of the gateway adds the details [@server-midtrans-docs]. It may in rare cases send several notifications for the same event, so the handler must be idempotent. It waits up to 15 seconds for an answer, and your server should answer within 5 [@server-midtrans-docs]. If the answer is an error, it tries again. After a 500 it retries once, after a 503 four times, after most other errors five times [@server-midtrans-docs]. The retries spread over several hours. A 2xx answer stops the retries.
+
+The address must be reachable from the public internet. The gateway cannot send to localhost, to a password-protected address or to an address behind a VPN [@server-midtrans-docs]. So test the notification path on a real test server, with the sandbox keys, not only on your laptop.
+
 :::widget payment
 
 Choose "Twice" with all rules off: the books count the hour two times, and Rina gets two messages. Turn on "handle each notification once". Then choose "Late" and "Fake", and find the rule that each case needs.

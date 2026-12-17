@@ -111,7 +111,19 @@ When mostly supply moves, the dots trace the demand line. When mostly demand mov
 
 The usual answer is an {{instrument}}: something that moves the price only through one side. It must change the treatment, and it may change the result only through that treatment [@market-facure-iv]. The first condition can be tested. The second can only be argued [@market-facure-iv]. One study of Vietnam used the price of tutoring in this way [@market-dang-rogers-2008].
 
+The classic example is a fish market in New York. Kathryn Graddy recorded the price and quantity of whiting on 111 days [@market-imbens-2014]. Stormy weather at sea cut the catch, so it moved supply. It did not change what buyers wanted [@market-imbens-2014]. On stormy days, the log of quantity fell by 0.36 and the log of price rose by 0.34 [@market-imbens-2014]. The demand slope is then −0.36 ÷ 0.34 = −1.08, with a standard error of 0.46 [@market-imbens-2014]. So a 1 % higher price went with about 1 % fewer fish sold. The weather identified demand. Nothing in these data moved demand alone, so the supply line stays unknown [@market-imbens-2014].
+
 Inference: with few data, change one thing on purpose and write it down. For example, offer two prices to similar families in two similar areas, with a clear rule and no hidden trick. Then compare.
+
+## Two sides, one price
+
+A tutoring marketplace sells to two groups at once: families and tutors. It is a {{two-sided market}}. Rochet and Tirole give a precise test. A market is two-sided when the number of deals depends on the split of the total price between the sides. The level alone does not decide it [@economy-rochet-tirole-2006].
+
+Take our hour. The platform keeps Rp 35.000: Sari pays Rp 100.000 and Rina gets Rp 65.000. It could instead charge Sari Rp 90.000 and pay Rina Rp 55.000. The platform still keeps Rp 35.000. But fewer tutors may accept, and more families may book. If the number of lessons changes, the split matters, and the market is two-sided.
+
+The paper notes that platforms often make little money on one side, or even use it as a loss leader. They recover their costs on the other side [@economy-rochet-tirole-2006]. This is a theory paper by two leading economists. It tells you what to test, not which split is right.
+
+Inference: when you change a fee, ask which side reacts more. Change the split in one area first and count the lessons, not only the margin.
 
 ## How large is the market?
 
@@ -183,14 +195,14 @@ Inference: the whole economy grows, but the group that can easily pay for privat
 8. You give one market size and hide the four guesses inside it.
 
 :::quiz
-Q: Rina can earn Rp 65.000 near by or Rp 80.000 far away. What else must she count?
-A: The opportunity cost: fuel, parking and the value of her time on the road. The higher fee can give the lower net benefit.
 Q: Demand is Qd = 300 − 2P and supply is Qs = P, with P in thousand rupiah. What happens at Rp 120.000?
 A: Families want 60 meetings and tutors offer 120. There is a surplus of 60 offered meetings.
+Q: The platform keeps the same Rp 35.000 but moves Rp 10.000 from the tutor fee to a lower family price. Why can the number of lessons change?
+A: In a two-sided market the split of the price between the sides matters, not only its level. Fewer tutors may accept and more families may book.
 Q: The price rises 10 % and the hours fall 20 %. What is the elasticity, and does income rise?
 A: The elasticity is 2. Demand is elastic, so income falls.
-Q: Why is a line through monthly prices and sales usually not the demand line?
-A: In each month both demand and supply moved. Each dot is the crossing of a different pair of lines.
+Q: Why is a line through monthly prices and sales usually not the demand line, and how did stormy weather help at the fish market?
+A: Each month both lines moved, so each dot is a different crossing. Storms moved only supply, so the price changes they caused traced the demand line.
 Q: A fee stays at Rp 65.000 for a year with 3.01 % inflation. What does it buy?
 A: What about Rp 63.101 bought a year before. Its real value fell.
 Q: Why can one equal price for all tutors push the best tutors out?

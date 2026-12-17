@@ -145,6 +145,16 @@ A related problem is the choice of who goes where. The assignment problem gives 
 
 Inference: when one tutor teaches several families in a day, check the order with a table of travel times. When the firm matches a tutor, prefer families that sit close together on the tutor's day. Travel time is unpaid time for the tutor, and long trips make tutors leave.
 
+## When the tutor says no
+
+In a marketplace both sides choose, so a tutor can refuse a request. On Airbnb, hosts refused 42 % of booking inquiries up to 2014 [@operations-fradkin-airbnb]. A refusal lowered the chance that the guest booked at all by 43 % to 70 % [@operations-fradkin-airbnb]. Most refusals came from calendars that were out of date and from hosts who screened guests [@operations-fradkin-airbnb]. In the model of the study, search that tracked real availability cut refusals by 59 % [@operations-fradkin-airbnb].
+
+A freelance platform found a related problem. Employers often invited workers who had no time left [@operations-horton-seller-capacity]. So the platform let workers signal free capacity. Those who did got more invitations, refused fewer, asked a lower price and were hired more often [@operations-horton-seller-capacity]. Both are strong studies of large platforms.
+
+A classic queue model adds a cheap trick. Each customer looks at d servers chosen at random and joins the shortest queue. Two choices instead of one give an exponential gain in waiting time. Three are only a constant factor better than two [@operations-mitzenmacher-two-choices]. This is mathematics checked by simulation.
+
+Inference: ask tutors to keep free hours current each week. Lower the rank of a tutor who is full. Offer each request to two free tutors, not one at random.
+
 ## Checklists for routine steps
 
 Some errors are slips: a step is forgotten because of hurry or tiredness. Others are mistakes in judgment, caused by a lack of skill [@operations-ahrq-checklists]. A {{checklist}} reduces slips, not mistakes [@operations-ahrq-checklists]. It also needs agreement on the right steps and leaders who support it, or people stop using it [@operations-ahrq-checklists].
@@ -157,6 +167,7 @@ Inference: use a short checklist for each first lesson and each change of tutor.
 - The Beer Game results come from many classes of students and managers [@operations-mit-beer-game]. It is a game, not a field study, but the same pattern appears in real chains.
 - The safety stock formula is a standard tool from an article for practitioners [@operations-king-safety-stock].
 - The matching example is a claim of a firm on its own page [@operations-uber-matching].
+- The refusal and capacity results come from data of large platforms [@operations-fradkin-airbnb] [@operations-horton-seller-capacity].
 - We found no source on the operations of home tutoring firms, or on standby tutors. All tutoring numbers here are invented examples.
 
 ## Common mistakes
@@ -168,6 +179,7 @@ Inference: use a short checklist for each first lesson and each change of tutor.
 5. You set the reserve as a fixed 10 % or 20 % without data [@operations-king-safety-stock].
 6. You send a tutor to homes in the order in which the families booked.
 7. You use a checklist for a problem of skill.
+8. You show tutors whose calendars are full, and families collect refusals.
 
 :::quiz
 Q: 18 chats arrive in an hour, each takes 5 minutes, and two people answer. What is the utilization?

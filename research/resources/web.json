@@ -17,11 +17,11 @@
     "review": "main parts",
     "review_note": "Read raw from github.com/withastro/docs (main): src/content/docs/en/concepts/why-astro.mdx, concepts/islands.mdx, basics/project-structure.mdx, basics/astro-components.mdx; github.com/withastro/starlight (main): docs/src/content/docs/getting-started.mdx; both LICENSE files (MIT).",
     "credibility": 92,
-    "relevancy": 88,
+    "relevancy": 84,
     "impact": 85,
     "evidence": {
       "credibility": "Official docs of the framework.",
-      "relevancy": "A public website and its developer docs can be built with Astro (Starlight for docs); a web exam page could live there too.",
+      "relevancy": "A public website and its developer docs can be built with Astro (Starlight for docs); a web exam page could live there too. Calibrated across areas (2026-12-17): relevancy 88 to 84, only for the public pages; React comes first.",
       "impact": "Popular content-site framework (State of JS rankings, search only)."
     },
     "license": "MIT (docs repo and Starlight)",
@@ -346,11 +346,11 @@
     "review": "main parts",
     "review_note": "Read raw from github.com/javascript-tutorial/en.javascript.info (master): 1-js/01-getting-started/1-intro, 02-first-steps/04-variables, 15-function-basics, 11-async/02-promise-basics, 08-async-await (article.md) and LICENSE.md. Files not kept (overall score below 88).",
     "credibility": 75,
-    "relevancy": 80,
+    "relevancy": 86,
     "impact": 85,
     "evidence": {
       "credibility": "Known expert author, edited by a large community; not an official standards body.",
-      "relevancy": "Teaches promises and async/await that every data call of the SPA uses.",
+      "relevancy": "JavaScript is the language of the browser and of the Worker; this is a complete free tutorial from zero.",
       "impact": "Widely recommended free JS tutorial; translated into many languages (count not checked)."
     },
     "license": "CC BY-NC 4.0 based (NonCommercial); the author asks commercial users to contact him",
@@ -412,11 +412,11 @@
     "review": "main parts",
     "review_note": "Read raw from github.com/maplibre/maplibre-gl-js (main): docs/index.md, docs/guides/large-data.md, developer-guides/life-of-a-tile.md; LICENSE.txt (BSD-3-Clause).",
     "credibility": 92,
-    "relevancy": 90,
+    "relevancy": 84,
     "impact": 80,
     "evidence": {
       "credibility": "Official docs of the open-source project.",
-      "relevancy": "A map of tutors and students in a staff web app can use MapLibre; travel-time areas are drawn as map layers.",
+      "relevancy": "A map of tutors and students in a staff web app can use MapLibre; travel-time areas are drawn as map layers. Calibrated across areas (2026-12-17): relevancy 90 to 84, needed only for the map part of the matching tool.",
       "impact": "Main open fork of Mapbox GL JS, used widely in open mapping (numbers not checked)."
     },
     "license": "BSD-3-Clause",
@@ -760,11 +760,11 @@
     "review": "main parts",
     "review_note": "Read raw from github.com/microsoft/playwright (main): docs/src/best-practices-js.md (full headings and main parts), intro-js.md, writing-tests-js.md, locators.md, actionability.md; LICENSE (Apache-2.0).",
     "credibility": 95,
-    "relevancy": 92,
+    "relevancy": 85,
     "impact": 88,
     "evidence": {
       "credibility": "Official docs of the maker.",
-      "relevancy": "The standard tool for end-to-end tests of a web app; it can test an exam page that goes offline (context.setOffline).",
+      "relevancy": "The standard tool for end-to-end tests of a web app; it can test an exam page that goes offline (context.setOffline). Calibrated across areas (2026-12-17): relevancy 92 to 85, end-to-end tests matter after a working app exists; not a first read.",
       "impact": "Major E2E tool across the industry (numbers not checked)."
     },
     "license": "Apache-2.0",
@@ -861,11 +861,11 @@
     "review": "main parts",
     "review_note": "Read raw from github.com/pnpm/pnpm.io (main): docs/motivation.md, workspaces.md, catalogs.md, symlinked-node-modules-structure.md; LICENSE (MIT).",
     "credibility": 92,
-    "relevancy": 88,
+    "relevancy": 84,
     "impact": 85,
     "evidence": {
       "credibility": "Official docs.",
-      "relevancy": "A pnpm workspace with a frozen lockfile keeps every install exact; catalog: versions pin one version for all packages.",
+      "relevancy": "A pnpm workspace with a frozen lockfile keeps every install exact; catalog: versions pin one version for all packages. Calibrated across areas (2026-12-17): relevancy 88 to 84, a package manager that mostly works without study.",
       "impact": "Widely used package manager (State of JS ranks it, search only; numbers not checked)."
     },
     "license": "MIT",
@@ -921,12 +921,12 @@
     ],
     "review": "main parts",
     "review_note": "Read raw from github.com/progit/progit2 (main): book/01-introduction/sections/what-is-git.asc, 02-git-basics/sections/recording-changes.asc, 03-git-branching/sections/nutshell.asc, basic-branching-and-merging.asc; LICENSE.asc. Files not kept (overall below 88).",
-    "credibility": 85,
-    "relevancy": 80,
+    "credibility": 90,
+    "relevancy": 88,
     "impact": 92,
     "evidence": {
-      "credibility": "Book by known Git experts, published by Apress and hosted on git-scm.com.",
-      "relevancy": "Every code change goes through Git; a review that is void when content changes mirrors Git content hashes.",
+      "credibility": "The official Git book on git-scm.com, by GitHub staff, published by Apress, CC BY-NC-SA 3.0.",
+      "relevancy": "Official reference of git, a daily tool; every change goes through it, and a review that a new commit voids mirrors Git content hashes.",
       "impact": "The standard free Git book, translated into many languages (number not checked)."
     },
     "license": "CC BY-NC-SA 3.0 Unported",
@@ -990,11 +990,11 @@
     "review": "main parts",
     "review_note": "Read raw from github.com/react-hook-form/documentation (master): src/content/get-started.mdx, src/content/faqs.mdx; LICENSE (MIT).",
     "credibility": 90,
-    "relevancy": 88,
+    "relevancy": 82,
     "impact": 88,
     "evidence": {
       "credibility": "Official docs of the library author.",
-      "relevancy": "A common form library; a lesson editor with many questions is a large form.",
+      "relevancy": "A common form library; a lesson editor with many questions is a large form. Calibrated across areas (2026-12-17): relevancy 88 to 82, one form library among several; not first.",
       "impact": "One of the most used React form libraries; npm package since 2019 (download count not reachable)."
     },
     "license": "MIT",
@@ -1197,11 +1197,11 @@
     "review": "main parts",
     "review_note": "Read raw (not saved) from github.com/tailwindlabs/tailwindcss.com (main): src/docs/styling-with-utility-classes.mdx (headings and overview), src/docs/theme.mdx (overview); README license section.",
     "credibility": 95,
-    "relevancy": 90,
+    "relevancy": 85,
     "impact": 92,
     "evidence": {
       "credibility": "Official docs of the maker.",
-      "relevancy": "A React staff app can style every component with Tailwind 4 utilities; themes use @theme variables.",
+      "relevancy": "A React staff app can style every component with Tailwind 4 utilities; themes use @theme variables. Calibrated across areas (2026-12-17): relevancy 90 to 85, a styling tool; the CSS basics come first.",
       "impact": "Leading CSS framework in State of CSS surveys (number not checked)."
     },
     "license": "all rights reserved (README: not an open-source license; source available for education only)",
@@ -1268,11 +1268,11 @@
     "review": "main parts",
     "review_note": "Read raw from github.com/TanStack/query (main): docs/framework/react/overview.md, guides/important-defaults.md, query-keys.md, caching.md, query-invalidation.md, network-mode.md; LICENSE (MIT).",
     "credibility": 92,
-    "relevancy": 95,
+    "relevancy": 88,
     "impact": 88,
     "evidence": {
       "credibility": "Official docs of the library maintainers.",
-      "relevancy": "Every server read of a React app can go through useQuery; network modes answer offline behaviour of an exam page.",
+      "relevancy": "Every server read of a React app can go through useQuery; network modes answer offline behaviour of an exam page. Calibrated across areas (2026-12-17): relevancy 95 to 88, a data library that a beginner meets after the basics of React and HTTP, not first.",
       "impact": "Press reports (heise, The Register, search only) call TanStack Query the leading React data library in State of React 2025."
     },
     "license": "MIT",
@@ -1343,11 +1343,11 @@
     "review": "main parts",
     "review_note": "Read raw from github.com/TanStack/router (main): docs/router/overview.md, routing/routing-concepts.md, routing/file-based-routing.md, guide/search-params.md, guide/data-loading.md, guide/type-safety.md; LICENSE (MIT). Read headings and the search-params rationale closely.",
     "credibility": 92,
-    "relevancy": 92,
+    "relevancy": 85,
     "impact": 75,
     "evidence": {
       "credibility": "Official docs of the maintainers.",
-      "relevancy": "Typed routes and URL filters for a staff web app; each new screen adds a route.",
+      "relevancy": "Typed routes and URL filters for a staff web app; each new screen adds a route. Calibrated across areas (2026-12-17): relevancy 92 to 85, a routing library learned after React itself.",
       "impact": "Growing adoption (press reports on State of React 2025, search only); smaller than React Router (numbers not checked)."
     },
     "license": "MIT",
@@ -1573,11 +1573,11 @@
     "review": "main parts",
     "review_note": "Read raw from github.com/vitejs/vite (main): docs/guide/why.md (full), index.md, features.md (headings); LICENSE (MIT).",
     "credibility": 95,
-    "relevancy": 88,
+    "relevancy": 84,
     "impact": 92,
     "evidence": {
       "credibility": "Official docs.",
-      "relevancy": "The repo builds and tests through Vite+ (`vp`), which wraps Vite; every `web:build` uses it.",
+      "relevancy": "The repo builds and tests through Vite+ (`vp`), which wraps Vite; every `web:build` uses it. Calibrated across areas (2026-12-17): relevancy 88 to 84, a build tool that mostly works without study.",
       "impact": "State of JS 2025 press coverage (search only): Vite near or above webpack in use, 98% positive opinion."
     },
     "license": "MIT",
@@ -1629,11 +1629,11 @@
     "review": "main parts",
     "review_note": "Read raw from github.com/vitest-dev/vitest (main): docs/guide/why.md (full), index.md, learn/writing-tests.md, learn/mock-functions.md, mocking.md (headings and main parts); LICENSE (MIT).",
     "credibility": 95,
-    "relevancy": 92,
+    "relevancy": 85,
     "impact": 85,
     "evidence": {
       "credibility": "Official docs.",
-      "relevancy": "Each requirement needs a test; Worker, pure-logic and React tests can all run in Vitest.",
+      "relevancy": "Each requirement needs a test; Worker, pure-logic and React tests can all run in Vitest. Calibrated across areas (2026-12-17): relevancy 92 to 85, a test runner; a beginner learns it after the language and the framework.",
       "impact": "State of React 2025 (search only): Vitest 60% vs Jest 62%; State of JS 2025: largest awareness gain, +14 points."
     },
     "license": "MIT",

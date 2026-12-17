@@ -382,11 +382,11 @@
   "review": "main parts",
   "review_note": "Read the charging rules, the free windows, the free monthly amount and the changes of 1 October 2026. The volume tiers, webhooks and country lists were not read. The rupiah rate card was not reached.",
   "credibility": 97,
-  "relevancy": 90,
+  "relevancy": 88,
   "impact": 80,
   "evidence": {
    "credibility": "The official price page of the platform.",
-   "relevancy": "Replies to families cost money again since 1 October 2026.",
+   "relevancy": "Replies to families cost money again since 1 October 2026. Calibrated across areas (2026-12-17): relevancy 90 to 88, a price page to check, not a text to learn first.",
    "impact": "Applies to every business on the WhatsApp API; user number not checked"
   },
   "license": "not stated on the page",

@@ -1,0 +1,7 @@
+{
+ "sources": [],
+ "order": [],
+ "linkOnly": {
+  "statistics-kohavi-2009": "The practical guide to A/B tests on the web by the people who ran them at scale: one evaluation criterion, sample size, A/A tests. Read it before any test of a page, a message or a price. The license of the author copy was not checked, so no copy. Quote: \"An A/A test can be used to (i) collect data and assess its variability for power calculations, and (ii) test the experimentation system\""
+ }
+}

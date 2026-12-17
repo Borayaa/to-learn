@@ -95,6 +95,8 @@ Inference: show the refund rule on the payment screen, in one sentence, with a w
 
 Rina could be an {{employee}} of the company or an {{independent partner}} (in Indonesian often called "mitra"). The label in the contract does not decide this. The labour law defines an employment relationship by an agreement with three elements: work, wage and order (Article 1, number 15) [@law-uu-13-2003-manpower].
 
+The old civil code, KUHPerdata, still governs contracts in general. A contract is valid with four conditions: agreement, capacity, a definite subject and a lawful cause (Article 1320) [@law-kuhperdata]. A lawful contract binds its parties like a law, and they must carry it out in good faith (Article 1338) [@law-kuhperdata]. The code also separates a contract for certain services from an employment contract (Articles 1601 to 1601b) [@law-kuhperdata]. So a partner agreement is a service contract. But the way you run it must match its words.
+
 The word "order" is the key. If the company sets Rina's hours, tells her how to teach, and punishes her for refusing a lesson, the relationship looks like employment. If Rina chooses her hours, her students and her method, and can refuse a request, it looks like a partnership.
 
 Employment brings duties. The law sets working time at 40 hours a week (Article 77) [@law-uu-13-2003-manpower]. An employer may not pay less than the minimum wage (Article 88E) [@law-uu-13-2003-manpower]. Micro and small businesses are exempt from that minimum. Their wages follow an agreement, with a floor based on average consumption (Article 90B) [@law-uu-13-2003-manpower].
@@ -102,6 +104,8 @@ Employment brings duties. The law sets working time at 40 hours a week (Article 
 ### How strong is this answer?
 
 The definition is clear. Its use for platform work is not. This reading found no court decision about tutors on an Indonesian platform. Treat the line between partner and employee as a risk to manage, not as a settled fact.
+
+The rules may also move. In June 2026 the International Labour Conference adopted Convention No. 193 on decent work in the platform economy [@law-ilo-platform-work]. It is the first international labour standard on platform work [@law-ilo-platform-work]. A convention binds a country only after it ratifies it. We did not check whether Indonesia has ratified it, and we did not read the text of the convention itself.
 
 Inference: if you want partners, act like it. Let tutors set their hours and areas and refuse requests without penalty. Pay for each lesson, not a monthly salary. Write quality rules about the child's safety and the lesson, not about how many hours a tutor must be online.
 

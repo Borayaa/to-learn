@@ -68,6 +68,10 @@ A {{biased}} sample differs from the population in a systematic way. Ratings are
 
 **Worked example (invented).** Half of all families are satisfied. Satisfied families answer a survey in 6 % of cases, the others in 3 %. Among the answers, the satisfied share is 0.5 × 0.06 / (0.5 × 0.06 + 0.5 × 0.03) = 0.03 / 0.045 = 67 %. The survey is 17 points too high. One million invitations do not repair this. They only make the wrong answer look more precise.
 
+A real case shows the size of this trap. In May 2021, two very large online surveys estimated how many adults in the United States had a first vaccine dose. One had about 250,000 answers a week [@statistics-bradley-2021]. Both were too high, by 17 and by 14 percentage points [@statistics-bradley-2021]. Their huge samples gave tiny margins of error around wrong numbers [@statistics-bradley-2021].
+
+A small panel of about 1,000 answers a week worked hard against selection bias. Its estimates were reliable [@statistics-bradley-2021]. The authors computed that the largest survey was, in April 2021, worth a random sample of less than 10 people [@statistics-bradley-2021]. This is a strong study with an official benchmark. The authors call it the big data paradox: more data shrinks the error bars but magnifies the bias.
+
 Inference: ask 100 randomly chosen families by chat, and follow up with those who do not answer. This tells more than an open form with 1,000 replies.
 
 ## How sure are we? Rank tutors with few ratings
@@ -116,6 +120,10 @@ How many families do you need? A rule of thumb is n = 16 σ² / δ² [@statistic
 **Worked example.** Now 20 % of requests become a package. You want to see a rise of 5 points. Then n = 16 × 0.2 × 0.8 / 0.05² = 2.56 / 0.0025 = 1,024 families in each group, so 2,048 in total. With 75 requests a week, the test lasts about 28 weeks. For a rise of 10 points, you need only 256 in each group.
 
 Now the trap. You look at the result every day and stop at the first significant day. Then the 5 % promise breaks. One article gives an example in which the false winners rise to 26.1 % [@statistics-evanmiller-abtest]. Trials that stopped early exaggerated their effects by 29 % on average [@statistics-done-wrong].
+
+Large online firms learned the same rules the hard way. A guide from Microsoft experimenters gives the same formula, n = 16 σ² / δ² [@statistics-kohavi-2009]. In their example, a 5 % change in revenue needs over 409,000 users [@statistics-kohavi-2009]. They advise one {{overall evaluation criterion}}, chosen before the test [@statistics-kohavi-2009]. They also advise an A/A test: both groups get the same version. With a 5 % limit, about 5 % of such tests should look significant [@statistics-kohavi-2009]. If more do, the test system is broken.
+
+Their main point is cultural. Listen to the customers through experiments, not to the highest paid person's opinion [@statistics-kohavi-2009].
 
 :::widget abtest
 
@@ -177,7 +185,7 @@ A: The mean is Rp 112.500 and the median is Rp 77.500. The median shows the usua
 Q: Rina has 2 good ratings of 2. Another tutor has 100 of 101. Who comes first with the Wilson lower limit, and why?
 A: The other tutor (95 % against 34 %). Two ratings say little, so Rina's range is very wide.
 Q: Satisfied families answer a survey twice as often as others. Do more invitations fix the result?
-A: No. The bias stays. More answers only make the wrong number look more precise.
+A: No. The bias stays. More answers only make the wrong number look more precise. Two vaccine surveys with up to 250,000 answers a week were 14 and 17 points too high.
 Q: Why should you not stop an A/B test on the first significant day?
 A: Each look is another chance for a false winner. The real rate of false alarms becomes much higher than 5 %.
 Q: Tutored pupils score higher. Name a confounder and how to deal with it.

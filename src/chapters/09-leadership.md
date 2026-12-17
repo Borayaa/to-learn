@@ -83,6 +83,14 @@ Collaboration is not consensus. The DRI may decide against the majority and does
 
 A short written decision names what, when and why, who was consulted, which options there were, and the decision with its reason [@skills-gitlab-leadership-decisions]. This takes five minutes. Six months later, it tells a new team member why the fee table looks as it does.
 
+### Two kinds of decision
+
+Not every decision needs the same care. Jeff Bezos, the founder of Amazon, splits decisions into two types [@management-bezos-2016-letter]. Many decisions are reversible: he calls them two-way doors. A light process is enough for them [@management-bezos-2016-letter]. A decision that you cannot undo deserves a slow and careful process.
+
+He adds a rule of thumb. Most decisions should be made with about 70% of the information that you wish you had. If you wait for 90%, you are probably slow [@management-bezos-2016-letter]. When people cannot agree, he asks them to "disagree and commit": say the doubt, then support the decision fully [@management-bezos-2016-letter].
+
+This is the opinion of one chief executive, based on practice, not a study. But it fits the levels of freedom below. A two-way door can go to the person closest to the family.
+
 ### Write it down, and write it simply
 
 A small team works across times too: tutors teach in the afternoon, and the office works in the morning. {{Asynchronous communication}} moves work forward without people present at the same time [@skills-gitlab-communication]. It leaves a record. But a real disagreement or a change of strategy still needs a short live talk [@skills-gitlab-communication].
@@ -112,6 +120,14 @@ These numbers are invented. A discount of Rp 25.000 for a late lesson happens ab
 If each case waits for the founder, Sari and 29 other families wait for perhaps two hours. Suppose one family in ten cancels its package of Rp 800.000 because of the wait. That is 3 families, so 3 × Rp 800.000 = Rp 2.400.000 of lost income. Freedom with a limit costs less than control.
 
 So set a written limit: "You may give up to Rp 25.000 or 20 free minutes for a late start. Tell me in the daily report." That is level 4.
+
+### When the app is the boss
+
+A marketplace leads tutors also through its software. Ratings, rankings and automatic rules decide who gets the next family. Researchers call this {{algorithmic management}}. Wood and colleagues studied online gig workers in Southeast Asia and Africa: 107 interviews and a survey of 679 workers [@management-wood-2019-gig].
+
+Such control gave workers flexibility, autonomy and varied tasks [@management-wood-2019-gig]. The same control could also bring low pay, isolation, irregular hours, overwork and lack of sleep [@management-wood-2019-gig]. In the survey, 54% said that they lost sleep at night [@management-wood-2019-gig]. Reputation on the platform was the main source of a worker's bargaining power [@management-wood-2019-gig].
+
+This is a solid mixed-method study of remote online work, not of home tutoring. Inference: tell tutors which numbers the matching uses. Let a person, not only a rule, decide before a tutor loses work.
 
 ## Leading when part of the work is done by AI agents
 
@@ -146,6 +162,14 @@ A review belongs to the exact text that the reviewer saw. If one character chang
 A study followed 5,172 customer support agents who got an AI assistant at different times [@management-brynjolfsson-genai-at-work]. Issues resolved per hour rose by 15% on average. Less experienced agents gained most. The most skilled agents gained little speed and lost a little quality [@management-brynjolfsson-genai-at-work]. This is strong evidence from one large firm and one kind of work: chat support, close to the work of a tutoring chat team.
 
 Inference: an AI assistant can help a new member of the chat team reach a good level faster. Give it to new people with a review of their first replies, not as a replacement for training.
+
+### Human plus AI is not always better
+
+Many people assume that a person who checks an AI always gets the best of both. A review of 106 experiments tested this [@management-vaccaro-2024]. On average, the pair of a human and an AI did worse than the better of the two alone (g = −0.23) [@management-vaccaro-2024]. Here g is an effect size, like d in the previous chapter.
+
+The pair did beat the human alone, with g = 0.64 [@management-vaccaro-2024]. The losses came in decision tasks, where people chose between fixed options (g = −0.27). In tasks that create content, such as drafts, the pair gained a little (g = 0.19), but this small gain was not statistically clear [@management-vaccaro-2024]. One more pattern: when the human alone was better than the AI, the pair gained. When the AI alone was better, the pair lost [@management-vaccaro-2024].
+
+This is a careful, preregistered review, but the experiments are mostly short laboratory tasks. Inference: let an agent draft replies, and let a person decide. For a narrow decision where the agent is clearly better, a person who overrides it at will can make results worse. There, check a sample of its decisions instead.
 
 ### Measure, do not trust the feeling
 
@@ -200,6 +224,8 @@ Q: Why does an AI agent get less freedom than an experienced person on the same 
 A: An agent cannot be accountable. The person who delegated stays responsible, so a person checks each result, and the agent never takes a step that cannot be undone alone.
 Q: In the METR experiment of early 2025, what did the developers believe, and what did the clock show?
 A: They believed that AI made them about 20% faster. The tasks with AI took 19% longer. METR now calls this result out of date, but the gap between feeling and measure remains a lesson.
+Q: A review of 106 experiments compared a human plus an AI with each alone. What did it find on average, and where did the pair gain?
+A: On average the pair did worse than the better of the two alone (g = −0.23). It lost on decision tasks. On tasks that create content it gained a little, and these gains were clearly better than the losses on decisions.
 Q: Why should you ask an agent for small changes?
 A: Small changes are reviewed faster and more thoroughly and are easier to undo. About 100 changed lines is usually reasonable for a review, and 1,000 is usually too large.
 :::

@@ -91,66 +91,6 @@
    "pages_note": "This is one selected page of a larger work."
   },
   {
-   "resource_id": "web-tanstack-query",
-   "file": "sources/web-tanstack-query/overview.md",
-   "title": "Overview",
-   "source_url": "https://raw.githubusercontent.com/TanStack/query/main/docs/framework/react/overview.md",
-   "license": "MIT",
-   "license_url": "https://github.com/TanStack/query/blob/main/LICENSE",
-   "attribution": "© Tanner Linsley and TanStack Query contributors. TanStack Query documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "web-tanstack-query",
-   "file": "sources/web-tanstack-query/important-defaults.md",
-   "title": "Important Defaults",
-   "source_url": "https://raw.githubusercontent.com/TanStack/query/main/docs/framework/react/guides/important-defaults.md",
-   "license": "MIT",
-   "license_url": "https://github.com/TanStack/query/blob/main/LICENSE",
-   "attribution": "© Tanner Linsley and TanStack Query contributors. TanStack Query documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "web-tanstack-query",
-   "file": "sources/web-tanstack-query/query-keys.md",
-   "title": "Query Keys",
-   "source_url": "https://raw.githubusercontent.com/TanStack/query/main/docs/framework/react/guides/query-keys.md",
-   "license": "MIT",
-   "license_url": "https://github.com/TanStack/query/blob/main/LICENSE",
-   "attribution": "© Tanner Linsley and TanStack Query contributors. TanStack Query documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "web-tanstack-query",
-   "file": "sources/web-tanstack-query/caching.md",
-   "title": "Caching Examples",
-   "source_url": "https://raw.githubusercontent.com/TanStack/query/main/docs/framework/react/guides/caching.md",
-   "license": "MIT",
-   "license_url": "https://github.com/TanStack/query/blob/main/LICENSE",
-   "attribution": "© Tanner Linsley and TanStack Query contributors. TanStack Query documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "web-tanstack-query",
-   "file": "sources/web-tanstack-query/query-invalidation.md",
-   "title": "Query Invalidation",
-   "source_url": "https://raw.githubusercontent.com/TanStack/query/main/docs/framework/react/guides/query-invalidation.md",
-   "license": "MIT",
-   "license_url": "https://github.com/TanStack/query/blob/main/LICENSE",
-   "attribution": "© Tanner Linsley and TanStack Query contributors. TanStack Query documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "web-tanstack-query",
-   "file": "sources/web-tanstack-query/network-mode.md",
-   "title": "Network Mode",
-   "source_url": "https://raw.githubusercontent.com/TanStack/query/main/docs/framework/react/guides/network-mode.md",
-   "license": "MIT",
-   "license_url": "https://github.com/TanStack/query/blob/main/LICENSE",
-   "attribution": "© Tanner Linsley and TanStack Query contributors. TanStack Query documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
    "resource_id": "web-mdn-getting-started",
    "file": "sources/web-mdn-getting-started/how_the_web_works.md",
    "title": "How the web works",
@@ -201,56 +141,6 @@
    "pages_note": "This is one selected page of a larger work."
   },
   {
-   "resource_id": "web-playwright",
-   "file": "sources/web-playwright/best-practices-js.md",
-   "title": "Best Practices",
-   "source_url": "https://raw.githubusercontent.com/microsoft/playwright/main/docs/src/best-practices-js.md",
-   "license": "Apache-2.0",
-   "license_url": "https://github.com/microsoft/playwright/blob/main/LICENSE",
-   "attribution": "© Microsoft Corporation. Playwright documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "web-playwright",
-   "file": "sources/web-playwright/intro-js.md",
-   "title": "Installation",
-   "source_url": "https://raw.githubusercontent.com/microsoft/playwright/main/docs/src/intro-js.md",
-   "license": "Apache-2.0",
-   "license_url": "https://github.com/microsoft/playwright/blob/main/LICENSE",
-   "attribution": "© Microsoft Corporation. Playwright documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "web-playwright",
-   "file": "sources/web-playwright/writing-tests-js.md",
-   "title": "Writing tests",
-   "source_url": "https://raw.githubusercontent.com/microsoft/playwright/main/docs/src/writing-tests-js.md",
-   "license": "Apache-2.0",
-   "license_url": "https://github.com/microsoft/playwright/blob/main/LICENSE",
-   "attribution": "© Microsoft Corporation. Playwright documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "web-playwright",
-   "file": "sources/web-playwright/locators.md",
-   "title": "Locators",
-   "source_url": "https://raw.githubusercontent.com/microsoft/playwright/main/docs/src/locators.md",
-   "license": "Apache-2.0",
-   "license_url": "https://github.com/microsoft/playwright/blob/main/LICENSE",
-   "attribution": "© Microsoft Corporation. Playwright documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "web-playwright",
-   "file": "sources/web-playwright/actionability.md",
-   "title": "Auto-waiting",
-   "source_url": "https://raw.githubusercontent.com/microsoft/playwright/main/docs/src/actionability.md",
-   "license": "Apache-2.0",
-   "license_url": "https://github.com/microsoft/playwright/blob/main/LICENSE",
-   "attribution": "© Microsoft Corporation. Playwright documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
    "resource_id": "web-mdn-http-fetch",
    "file": "sources/web-mdn-http-fetch/http_overview.md",
    "title": "Overview of HTTP",
@@ -289,90 +179,62 @@
    "license_url": "https://github.com/mdn/content/blob/main/LICENSE.md",
    "attribution": "© Mozilla Contributors. MDN Web Docs. This copy keeps the license CC BY-SA 2.5.",
    "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "web-vitest",
-   "file": "sources/web-vitest/why.md",
-   "title": "Why Vitest",
-   "source_url": "https://raw.githubusercontent.com/vitest-dev/vitest/main/docs/guide/why.md",
-   "license": "MIT",
-   "license_url": "https://github.com/vitest-dev/vitest/blob/main/LICENSE",
-   "attribution": "© Vitest contributors. Vitest documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "web-vitest",
-   "file": "sources/web-vitest/index.md",
-   "title": "Getting Started",
-   "source_url": "https://raw.githubusercontent.com/vitest-dev/vitest/main/docs/guide/index.md",
-   "license": "MIT",
-   "license_url": "https://github.com/vitest-dev/vitest/blob/main/LICENSE",
-   "attribution": "© Vitest contributors. Vitest documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "web-vitest",
-   "file": "sources/web-vitest/writing-tests.md",
-   "title": "Writing Tests",
-   "source_url": "https://raw.githubusercontent.com/vitest-dev/vitest/main/docs/guide/learn/writing-tests.md",
-   "license": "MIT",
-   "license_url": "https://github.com/vitest-dev/vitest/blob/main/LICENSE",
-   "attribution": "© Vitest contributors. Vitest documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "web-vitest",
-   "file": "sources/web-vitest/mock-functions.md",
-   "title": "Mock Functions",
-   "source_url": "https://raw.githubusercontent.com/vitest-dev/vitest/main/docs/guide/learn/mock-functions.md",
-   "license": "MIT",
-   "license_url": "https://github.com/vitest-dev/vitest/blob/main/LICENSE",
-   "attribution": "© Vitest contributors. Vitest documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "web-vitest",
-   "file": "sources/web-vitest/mocking.md",
-   "title": "Mocking",
-   "source_url": "https://raw.githubusercontent.com/vitest-dev/vitest/main/docs/guide/mocking.md",
-   "license": "MIT",
-   "license_url": "https://github.com/vitest-dev/vitest/blob/main/LICENSE",
-   "attribution": "© Vitest contributors. Vitest documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "web-vite",
-   "file": "sources/web-vite/why.md",
-   "title": "Why Vite",
-   "source_url": "https://raw.githubusercontent.com/vitejs/vite/main/docs/guide/why.md",
-   "license": "MIT",
-   "license_url": "https://github.com/vitejs/vite/blob/main/LICENSE",
-   "attribution": "© VoidZero Inc. and Vite contributors. Vite documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "web-vite",
-   "file": "sources/web-vite/index.md",
-   "title": "Getting Started",
-   "source_url": "https://raw.githubusercontent.com/vitejs/vite/main/docs/guide/index.md",
-   "license": "MIT",
-   "license_url": "https://github.com/vitejs/vite/blob/main/LICENSE",
-   "attribution": "© VoidZero Inc. and Vite contributors. Vite documentation.",
-   "pages_note": "This is one selected page of a larger work."
-  },
-  {
-   "resource_id": "web-vite",
-   "file": "sources/web-vite/features.md",
-   "title": "Features",
-   "source_url": "https://raw.githubusercontent.com/vitejs/vite/main/docs/guide/features.md",
-   "license": "MIT",
-   "license_url": "https://github.com/vitejs/vite/blob/main/LICENSE",
-   "attribution": "© VoidZero Inc. and Vite contributors. Vite documentation.",
-   "pages_note": "This is one selected page of a larger work."
   }
  ],
- "order": [],
- "linkOnly": {
-  "web-tailwind-docs": "Copyright: the documentation is not open source (its README says so). No text is copied. Read it at the link."
- }
+ "order": [
+  {
+   "heading": "How the web works",
+   "why": "Start here if you never built a page: what a browser, a server and a request are.",
+   "chapter": "14-web",
+   "blocks": [
+    "web-mdn-getting-started:how_the_web_works:*"
+   ]
+  },
+  {
+   "heading": "Your first page: content, style and behaviour",
+   "why": "HTML gives the content, CSS the look, JavaScript the behaviour; these three pages build one small site.",
+   "chapter": "14-web",
+   "blocks": [
+    "web-mdn-getting-started:creating_the_content:*",
+    "web-mdn-getting-started:styling_the_content:*",
+    "web-mdn-getting-started:adding_interactivity:*",
+    "web-mdn-getting-started:what_is_javascript:*"
+   ]
+  },
+  {
+   "heading": "HTTP and fetch: how a page talks to the server",
+   "why": "Every booking, payment and exam answer travels as an HTTP request; learn the messages, fetch, and what to do when the network drops.",
+   "chapter": "14-web",
+   "blocks": [
+    "web-mdn-http-fetch:http_overview:*",
+    "web-mdn-http-fetch:network_requests:*",
+    "web-mdn-http-fetch:using_fetch:*",
+    "web-mdn-http-fetch:offline_and_background_operation:*"
+   ]
+  },
+  {
+   "heading": "TypeScript: types that catch mistakes early",
+   "why": "The whole stack is written in TypeScript; these handbook pages explain types, everyday types and narrowing.",
+   "chapter": "14-web",
+   "blocks": [
+    "web-ts-handbook:The_Handbook:*",
+    "web-ts-handbook:Basics:*",
+    "web-ts-handbook:Everyday_Types:*",
+    "web-ts-handbook:Narrowing:*"
+   ]
+  },
+  {
+   "heading": "React: screens as components",
+   "why": "Staff screens are React components; learn components, state, and when effects are needed and when they are not.",
+   "chapter": "14-web",
+   "blocks": [
+    "web-react-learn:your-first-component:*",
+    "web-react-learn:thinking-in-react:*",
+    "web-react-learn:state-a-components-memory:*",
+    "web-react-learn:synchronizing-with-effects:*",
+    "web-react-learn:you-might-not-need-an-effect:*"
+   ]
+  }
+ ],
+ "linkOnly": {}
 }

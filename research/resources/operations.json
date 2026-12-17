@@ -1086,11 +1086,11 @@
   "review": "main parts",
   "review_note": "Read the popular information text (2,479 words) in full: the Gale-Shapley algorithm, the market for new doctors, and the design of school choice. The advanced text did not convert (104 words).",
   "credibility": 95,
-  "relevancy": 88,
+  "relevancy": 90,
   "impact": 62,
   "evidence": {
    "credibility": "Official background of the 2012 prize in economic sciences.",
-   "relevancy": "The shortest clear explanation of stable matching that I found.",
+   "relevancy": "The shortest clear explanation of stable matching that I found. Calibrated across areas (2026-12-17): relevancy 88 to 90, explains stable matching, the core of the matching project.",
    "impact": "Not checked."
   },
   "license": "not stated in the parts I read",

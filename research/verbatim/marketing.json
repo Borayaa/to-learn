@@ -1,63 +1,7 @@
 {
- "sources": [
-  {
-   "resource_id": "marketing-google-ads-access-levels",
-   "file": "sources/marketing-google-ads-access-levels/access-levels.html",
-   "title": "Access levels and permissible use (Google Ads API)",
-   "source_url": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "Google for Developers, Google Ads API documentation. Content licensed under CC BY 4.0; code samples under Apache 2.0.",
-   "selector": ".devsite-article-body",
-   "pages_note": "One page of the Google Ads API documentation."
-  },
-  {
-   "resource_id": "marketing-google-ads-python",
-   "file": "sources/marketing-google-ads-python/add_campaigns.py.txt",
-   "title": "Example: create a CampaignBudget and a paused Campaign (saved unchanged, .txt added to the name)",
-   "source_url": "https://raw.githubusercontent.com/googleads/google-ads-python/main/examples/basic_operations/add_campaigns.py",
-   "license": "Apache-2.0",
-   "license_url": "https://github.com/googleads/google-ads-python/blob/main/LICENSE",
-   "attribution": "© Google LLC. Google Ads API client library for Python.",
-   "pages_note": "One code example of a larger library; shown unedited."
-  },
-  {
-   "resource_id": "marketing-google-ads-python",
-   "file": "sources/marketing-google-ads-python/add_ad_groups.py.txt",
-   "title": "Example: create an AdGroup (saved unchanged, .txt added to the name)",
-   "source_url": "https://raw.githubusercontent.com/googleads/google-ads-python/main/examples/basic_operations/add_ad_groups.py",
-   "license": "Apache-2.0",
-   "license_url": "https://github.com/googleads/google-ads-python/blob/main/LICENSE",
-   "attribution": "© Google LLC. Google Ads API client library for Python.",
-   "pages_note": "One code example of a larger library; shown unedited."
-  }
- ],
- "order": [
-  {
-   "heading": "Before you automate ads: who may use the API",
-   "why": "An ad tool needs API access first. This page explains the access levels, the limits and what use is allowed.",
-   "chapter": "13-ads",
-   "blocks": [
-    "marketing-google-ads-access-levels:access-levels:0-1",
-    "marketing-google-ads-access-levels:access-levels:2-3",
-    "marketing-google-ads-access-levels:access-levels:4-6",
-    "marketing-google-ads-access-levels:access-levels:7",
-    "marketing-google-ads-access-levels:access-levels:8",
-    "marketing-google-ads-access-levels:access-levels:9"
-   ]
-  },
-  {
-   "heading": "What a campaign and an ad group look like in code",
-   "why": "Two short official examples show the objects that a marketing tool creates: a campaign with a budget, then ad groups inside it.",
-   "chapter": "13-ads",
-   "blocks": [
-    "marketing-google-ads-python:add_campaigns.py:0",
-    "marketing-google-ads-python:add_ad_groups.py:0"
-   ]
-  }
- ],
+ "sources": [],
+ "order": [],
  "linkOnly": {
-  "marketing-meta-business-sdk": "Copyright: the SDK has a custom Meta license, which is not an open license. No text is copied.",
   "marketing-google-minors-protections": "Google's own policy for ads to people under 18; any ad that may reach students must follow it. Quote: \"These protections include disabling ads personalization and restricting sensitive ad content and categories for users above the digital age of consent and under 18 years old\""
  }
 }

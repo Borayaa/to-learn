@@ -59,6 +59,16 @@ Now raise the tutor fee from Rp 65.000 to Rp 70.000, which is 8 % more. The marg
 
 Inference: before you change a price or a fee, put the new numbers into this calculation. Write the new break-even point into the message that announces the change, so that the whole team sees it.
 
+### One family over its lifetime
+
+One hour is the smallest unit. A family is the next one. {{customer lifetime value|lifetime value}} (LTV) is the margin that one customer brings over the whole relation. The {{customer acquisition cost}} (CAC) is what you spend to win one new customer. A business model fails when CAC is larger than LTV [@business-skok-unit-economics].
+
+A software investor gives two rules of thumb for subscription firms. LTV should be at least about 3 times CAC. And you should earn back CAC in less than 12 months, or growth needs too much capital [@business-skok-unit-economics]. These are rules from practice, not results of a study.
+
+Worked example, invented. Sari buys 8 hours a month, so the margin is 8 × Rp 30.000 = Rp 240.000 a month. Say that 10 % of families stop each month. The average family then stays 1 ÷ 0.10 = 10 months. LTV = 10 × Rp 240.000 = Rp 2.400.000. By the rule of 3, CAC should stay below Rp 800.000. That CAC comes back in 800.000 ÷ 240.000 = 3.3 months.
+
+Now say that 20 % stop each month. The family stays 5 months, and LTV halves to Rp 1.200.000. Another investor warns of exactly this: small errors in the rate of loss change the result a lot [@business-gurley-ltv]. He adds that customers bought with ads usually leave sooner than customers who come by themselves [@business-gurley-ltv]. So compute LTV for each channel apart, and do not use one average to justify large ad spending.
+
 ## Profit is not cash
 
 {{cash flow}} is the money that really comes into the bank account and goes out of it. Profit belongs to a period. Cash belongs to a day. The two can differ a lot.
@@ -130,6 +140,10 @@ A ride-hailing firm in Southeast Asia measures this with a map cut into small ce
 
 :::widget density
 
+Is there real evidence for density? A study of TaskRabbit, a marketplace for home tasks in many United States cities, is the closest we found [@business-cullen-farronato-2021]. First, supply was very elastic. When demand doubled, sellers did almost twice as many tasks, and prices hardly rose [@business-cullen-farronato-2021]. Second, it found no network effect in matching. Doubling both buyers and sellers only doubled the matches [@business-cullen-farronato-2021].
+
+So size alone did not make the market better. What did? Cities where buyers and sellers lived close together, and where the tasks were similar, matched better and grew faster [@business-cullen-farronato-2021]. This is a strong study with a large data set, but it shows links across cities, not a randomized test. Home tasks are also shorter and simpler than a term of tutoring.
+
 Inference: start in one area and fill it before you open the next one. An ad that brings families from a town without tutors costs money twice. It costs the ad, and it costs the trust of a family that you must refuse.
 
 ## How strong is the evidence?
@@ -137,7 +151,8 @@ Inference: start in one area and fill it before you open the next one. An ad tha
 - The cost formulas are definitions from textbooks [@economy-core-econ] [@market-openstax-costs]. They are tools, not findings.
 - The facts on habits and on firm deaths come from large surveys in developing countries [@business-mckenzie-woodruff-practices-2017] [@business-mckenzie-paffhausen-death-2019]. They show links, not causes.
 - The training and decision results come from randomized trials [@business-mckenzie-training-2021] [@business-camuffo-scientific-2024]. They show causes, but with wide ranges.
-- The marketplace advice of the investor is an opinion with examples [@business-gurley-marketplaces] [@business-gurley-rake]. The leakage paper is mainly a model with cases [@business-hagiu-wright-leakage-2024].
+- The marketplace advice of the investors is opinion with examples [@business-gurley-marketplaces] [@business-gurley-rake] [@business-skok-unit-economics].
+- The TaskRabbit study uses real market data across cities [@business-cullen-farronato-2021]. It is the best evidence here that local density, not size, drives matching. The leakage paper is mainly a model with cases [@business-hagiu-wright-leakage-2024].
 - We found no study of a tutoring marketplace in Indonesia. All tutoring numbers in this chapter are invented examples.
 
 ## Common mistakes
@@ -159,6 +174,8 @@ Q: A family paid Rp 800.000 before the first lesson. Is all of it profit?
 A: No. It is a prepayment. The firm still owes the lessons, and most of the money will go to the tutor and to costs.
 Q: Why is the same group of 60 tutors worth more in one town than in ten?
 A: A request needs a tutor nearby. In one town each request can choose from 60 tutors, in ten towns from about 6, so far fewer requests find a fitting tutor.
+Q: Margin is Rp 240.000 a month for each family and 10 % of families stop each month. What is LTV, and what CAC does the rule of 3 allow?
+A: The family stays 1 ÷ 0.10 = 10 months, so LTV = Rp 2.400.000. The rule of 3 allows a CAC up to about Rp 800.000.
 Q: What is leakage, and what does the research advise first?
 A: Leakage means that a family and a tutor meet on the platform and then deal outside it. The first advice is to give benefits beyond the first meeting, such as safe payment.
 :::
