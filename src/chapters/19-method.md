@@ -20,11 +20,11 @@ The first line is a fact that she saw. The second line is a guess, and she says 
 
 Software agents made this reading. They are instances of a large language model, Claude, made by Anthropic. One agent planned the work. Other agents read sources, wrote records, wrote the chapters and built the interactive parts. A person asked for the reading and set its rules. Nobody checked each sentence by hand. Keep that in mind when you read.
 
-The work had two stages. In the first stage, on 16 December 2026, agents on a laptop opened web pages and PDF files and saved a copy of each one. In the second stage, on 17 December 2026, agents in a closed cloud computer read those copies, read more open texts from GitHub, wrote the chapters and built the site. The cloud computer could reach almost no web sites. That is the main reason why some resources are "blocked" in tab 1.
+The work had two stages. In the first stage, on 16 December 2026, agents on a laptop opened web pages and PDF files and saved a copy of each one. In the second stage, on 17 December 2026, agents in a closed cloud computer read those copies. They also read more open texts from GitHub, wrote the chapters and built the site. The cloud computer could reach almost no web sites. That is the main reason why some resources are "blocked" in tab 1.
 
 ## A record for each resource
 
-Each book, paper, web page, course, data set or law that we looked at has a {{resource record}}. A record holds the title, the authors, the year, the link, the access kind, how much of it we read, three scores, the evidence for each score, the license, the main points and short exact quotes. Tab 1 shows all records.
+Each book, paper, web page, course, data set or law that we looked at has a {{resource record}}. A record holds the title, the authors, the year, the link and the access kind. It also says how much of it we read. It has three scores, the evidence for each score, the license, the main points and short exact quotes. Tab 1 shows all records.
 
 ### Three scores and one overall score
 
@@ -65,7 +65,7 @@ The rule for this reading: at least 85 % of the accessible resources must be rea
 
 ## Word for word: tabs 2 and 3
 
-The person who asked for the reading wanted the best open texts word for word, without a change. Tab 2 shows the texts of accessible resources with an overall score of 90 or more. It shows a full text only when its license permits a copy, for example a Creative Commons license, the MIT or Apache license, or the public domain. Indonesian laws are not protected by copyright, so their texts can be copied too.
+The person who asked for the reading wanted the best open texts word for word, without a change. Tab 2 shows the texts of accessible resources with an overall score of 90 or more. It shows a full text only when its license permits a copy. Examples are a Creative Commons license, the MIT or Apache license, and the public domain. Indonesian laws are not protected by copyright, so their texts can be copied too.
 
 A script copied each text and saved it unchanged in the folder "sources". For a web page, the script converts the main part of the page to Markdown. It keeps the same words in the same order and drops menus, buttons and scripts. A second script proves three things on each build:
 
