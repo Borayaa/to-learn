@@ -1,0 +1,1954 @@
+[
+ {
+  "id": "management-bloom-india-2013",
+  "title": "Does Management Matter? Evidence from India",
+  "authors": "Nicholas Bloom, Benn Eifert, Aprajit Mahajan, David McKenzie, John Roberts",
+  "year": 2013,
+  "type": "paper",
+  "url": "https://doi.org/10.1093/qje/qjs044",
+  "free": true,
+  "area": "management",
+  "serves": [
+   "decide if better management is worth the effort",
+   "run the business with routines"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction, the description of the firms and the conclusions of the 2011 CEP version (cache/txt/management-bloom-india-2013/1-cep.txt).",
+  "credibility": 92,
+  "relevancy": 74,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Field experiment with plants chosen at random, published in the Quarterly Journal of Economics.",
+   "relevancy": "Best kind of proof that management routines cause better results, but in large textile firms, not a small service firm.",
+   "impact": "1,913 citations (OpenAlex, 2026-12-16)."
+  },
+  "license": "OpenAlex lists CC BY for the World Bank working paper; not confirmed on a licence page",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "it raised average productivity by 11% through improved quality and efficiency and reduced inventory.",
+    "file": "cache/txt/management-bloom-india-2013/1-cep.txt"
+   }
+  ],
+  "key_points": [
+   "The researchers gave free consulting on management to textile plants in India that they chose at random, and compared them with other plants.",
+   "The 2013 brief says that productivity rose by 17% in the first year and yearly profit by more than $300,000.",
+   "The 2011 working-paper abstract says 11%, so check the final paper before you use a number.",
+   "The gains came from better quality, better efficiency and less stock.",
+   "The firms also opened more plants within three years and spread the practices to other plants of the same owner."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "management-breza-2018",
+  "title": "The Morale Effects of Pay Inequality",
+  "authors": "Emily Breza, Supreet Kaur, Yogita Shamdasani",
+  "year": 2018,
+  "type": "paper",
+  "url": "https://doi.org/10.1093/qje/qjx041",
+  "free": true,
+  "area": "management",
+  "serves": [
+   "set tutor fees",
+   "explain pay differences",
+   "keep tutors"
+  ],
+  "review": "main parts",
+  "review_note": "Read the NBER abstract page and, in the full paper copy, the design, main results and the discussion of internal validity (cache/txt/management-breza-2018/0-nberpage.txt and 3-full.txt).",
+  "credibility": 90,
+  "relevancy": 86,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Field experiment with random pay, registered in advance, published in the Quarterly Journal of Economics.",
+   "relevancy": "Tutors compare fees; the study shows when unequal pay hurts and when it does not.",
+   "impact": "479 citations (OpenAlex, 2026-12-16)."
+  },
+  "license": "all rights reserved (not confirmed)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "For a given absolute wage, pay inequality reduces output and attendance by 0.24 standard deviations and 12%, respectively.",
+    "file": "cache/txt/management-breza-2018/0-nberpage.txt"
+   }
+  ],
+  "key_points": [
+   "In a month-long experiment, Indian factory workers in one unit got either the same daily wage or different wages.",
+   "With the same own wage, people in units with unequal pay produced less (0.24 standard deviations) and came to work less (12%).",
+   "The effect became stronger in later weeks, and co-workers cooperated less.",
+   "When workers could clearly see that a colleague produced more, unequal pay did no measurable harm.",
+   "These numbers come from the 2016 version; the 2018 version was not opened."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "management-locke-latham-2002",
+  "title": "Building a Practically Useful Theory of Goal Setting and Task Motivation: A 35-Year Odyssey",
+  "authors": "Edwin A. Locke, Gary P. Latham",
+  "year": 2002,
+  "type": "paper",
+  "url": "https://doi.org/10.1037/0003-066X.57.9.705",
+  "free": true,
+  "area": "management",
+  "serves": [
+   "set goals for staff and tutors",
+   "design bonuses",
+   "plan a software project",
+   "give feedback on progress"
+  ],
+  "review": "full",
+  "review_note": "Read the whole article text (pages 705 to 714), not the reference list, in the copy on a Stanford Medicine page: https://med.stanford.edu/content/dam/sm/s-spire/documents/PD.locke-and-latham-retrospective_Paper.pdf",
+  "credibility": 92,
+  "relevancy": 88,
+  "impact": 92,
+  "evidence": {
+   "credibility": "Peer-reviewed review in American Psychologist of 35 years of studies; but the two authors review their own theory.",
+   "relevancy": "Tells an owner how to word a goal, when a goal harms, and which bonus form to avoid.",
+   "impact": "12,783 citations (OpenAlex, 2026-12-16)."
+  },
+  "license": "all rights reserved (American Psychological Association)",
+  "license_evidence": "Notice printed in the PDF copy that was read",
+  "quotes": [
+   {
+    "text": "when people are asked to do their best, they do not do so",
+    "file": "cache/txt/management-locke-latham-2002/0-stanford-flow.txt"
+   },
+   {
+    "text": "well over 100 different tasks involving more than 40,000 participants in at least eight countries",
+    "file": "cache/txt/management-locke-latham-2002/0-stanford-flow.txt"
+   },
+   {
+    "text": "paying people only if they reach the goal",
+    "file": "cache/txt/management-locke-latham-2002/0-stanford-flow.txt"
+   }
+  ],
+  "key_points": [
+   "Specific, difficult goals gave better performance than \"do your best\" in meta-analyses: effect sizes (d) from 0.42 to 0.80. Harder goals gave more than easier ones: d from 0.52 to 0.82.",
+   "The effect is smaller on complex work. Specific hard goal against \"do your best\": d = 0.41 for the most complex tasks, 0.77 for the least complex tasks.",
+   "Goals work in four ways: they direct attention, raise effort, prolong effort, and lead people to find or use better methods.",
+   "A goal that a manager assigns works as well as a goal set together, if the manager gives the reason. A short order without a reason works worse.",
+   "For a new and complex task, set a learning goal (for example, find a number of methods) or near sub-goals, not only a result goal.",
+   "If the goal is very difficult, an all-or-nothing bonus can hurt performance. Pay for each unit of work does not cause this drop.",
+   "Goals plus feedback on progress work better than goals alone.",
+   "Field example: truck drivers with an assigned goal raised their loads from 60% to 90% of the legal weight, and the company saved $250,000 in nine months."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "management-mckenzie-woodruff-2017",
+  "title": "Business Practices in Small Firms in Developing Countries",
+  "authors": "David McKenzie, Christopher Woodruff",
+  "year": 2017,
+  "type": "paper",
+  "url": "https://doi.org/10.1287/mnsc.2016.2492",
+  "free": true,
+  "area": "management",
+  "serves": [
+   "check the basic routines of a small business",
+   "records, stock, marketing, money planning"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the 26-question index of business practices and the conclusions of the World Bank working paper WPS7405 (cache/txt/management-mckenzie-woodruff-2017/2-wps7405.txt).",
+  "credibility": 87,
+  "relevancy": 81,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Published in Management Science; data from seven countries; mostly links, not an experiment.",
+   "relevancy": "About very small firms in developing countries, the closest match to a small marketplace.",
+   "impact": "494 citations (OpenAlex, 2026-12-16)."
+  },
+  "license": "not confirmed (OpenAlex lists CC BY for one copy and CC BY-NC-ND for another)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Panel data from three countries indicate that better business practices predict higher survival rates and faster sales growth.",
+    "file": "cache/txt/management-mckenzie-woodruff-2017/1-wbapi.txt"
+   }
+  ],
+  "key_points": [
+   "The authors made 26 questions about four routines: marketing, stock, records and financial planning.",
+   "They asked them in Bangladesh, Chile, Ghana, Kenya, Mexico, Nigeria and Sri Lanka. Indonesia is not in the list.",
+   "Differences in these routines explain as much of the difference in sales, profit and productivity in very small firms as in larger firms.",
+   "In three countries with data over time, better routines went with higher survival and faster sales growth.",
+   "Owners with more education, children of business owners, and firms with employees used better routines."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "management-rework-managers",
+  "title": "Following the data: The research behind great managers (with Developing great managers at Google, and Coach using the GROW model)",
+  "authors": "Sarah Calderon, Debbie Newhouse; Google re:Work Editorial Team",
+  "year": 2025,
+  "type": "article",
+  "url": "https://rework.withgoogle.com/intl/en/guides/following-the-data-the-research-behind-great-managers",
+  "free": true,
+  "area": "management",
+  "serves": [
+   "learn what a manager does",
+   "one-to-one talks",
+   "coach tutors and staff"
+  ],
+  "review": "full",
+  "review_note": "Read three guides in full: the research behind great managers (August 2025), Developing great managers (October 2024) and Coach using the GROW model (updated March 2026). Videos not opened.",
+  "credibility": 68,
+  "relevancy": 83,
+  "impact": 68,
+  "evidence": {
+   "credibility": "Company report on its own staff; no method paper, and links are correlations.",
+   "relevancy": "A short list of manager behaviours and a four-step talk for one-to-ones.",
+   "impact": "not checked (no usage number seen)"
+  },
+  "license": "Google re:Work terms: non-commercial use only, with attribution and a link (not an open licence)",
+  "license_evidence": "https://rework.withgoogle.com/intl/en/terms/",
+  "quotes": [
+   {
+    "text": "Teams with highly effective managers were more likely to achieve better results, be happier, and experience lower turnover.",
+    "file": "cache/txt/management-rework-managers/1-research.txt"
+   },
+   {
+    "text": "Managers don't actually matter.",
+    "file": "cache/txt/management-rework-managers/1-research.txt"
+   },
+   {
+    "text": "Balance positive (motivational) and negative (constructive) feedback",
+    "file": "cache/txt/management-rework-managers/1-grow.txt"
+   }
+  ],
+  "key_points": [
+   "Project Oxygen studied more than 10,000 data points about Google managers (reviews, surveys, interviews).",
+   "Ten behaviours of good managers; the first two are to be a good coach, and to empower the team without micromanaging.",
+   "Google now puts the job in three parts: deliver results, develop people, build community.",
+   "Managers get feedback from their own manager each quarter and from their team once a year.",
+   "Sales teams that worked together well passed their targets by 17% on average; teams that did not missed them by up to 19%.",
+   "GROW is a four-step talk: Goal (what do you want), Reality (what happens now), Options (what could you do), Will (what will you do).",
+   "One-to-one tips: meet regularly, ask open questions that start with \"what\" and \"how\", listen, and give specific feedback soon after the event."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "management-rework-okr",
+  "title": "Set goals with OKRs",
+  "authors": "Google re:Work Editorial Team",
+  "year": 2016,
+  "type": "article",
+  "url": "https://rework.withgoogle.com/intl/en/guides/set-goals-with-okrs",
+  "free": true,
+  "area": "management",
+  "serves": [
+   "set priorities for a quarter",
+   "plan a software project",
+   "say no to low-value work"
+  ],
+  "review": "full",
+  "review_note": "Read the whole guide (about 3,000 words). The video and the linked studies were not opened.",
+  "credibility": 70,
+  "relevancy": 80,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Company practice guide; it claims gains at other firms but shows no data or control group.",
+   "relevancy": "A simple form for a few goals with numbers, which a small team can copy.",
+   "impact": "not checked (the guide says that many organisations outside Silicon Valley use OKRs; no count)"
+  },
+  "license": "Google re:Work terms: non-commercial use only, with attribution and a link (not an open licence)",
+  "license_evidence": "https://rework.withgoogle.com/intl/en/terms/",
+  "quotes": [
+   {
+    "text": "OKRs are not synonymous with performance evaluation.",
+    "file": "cache/txt/management-rework-okr/1-okr2.txt"
+   },
+   {
+    "text": "Pick just three to five objectives - more can lead to over-extended teams and a diffusion of effort.",
+    "file": "cache/txt/management-rework-okr/1-okr2.txt"
+   },
+   {
+    "text": "Key results should describe outcomes, not activities.",
+    "file": "cache/txt/management-rework-okr/1-okr2.txt"
+   }
+  ],
+  "key_points": [
+   "An objective says where you want to go. A key result is a number or a fact that shows that you arrived.",
+   "Use three to five objectives, with about three key results for each.",
+   "Grade each key result from 0.0 to 1.0; the grade of the objective is about the average.",
+   "Google aims at an average grade of 0.6 to 0.7. A team that always gets 1.0 has goals that are too easy.",
+   "Do not use the grades as the evaluation of a person, and do not use OKRs as a shared task list.",
+   "Show the goals and the grades to everyone, and check them in the middle of the quarter.",
+   "The idea came from Andy Grove at Intel; John Doerr brought it to Google around 2000."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "management-rework-onboarding",
+  "title": "A data-driven approach to optimizing employee onboarding",
+  "authors": "Jessie Abbott, Lauren Whitt (Google)",
+  "year": 2025,
+  "type": "article",
+  "url": "https://rework.withgoogle.com/intl/en/guides/a-data-driven-approach-to-optimizing-employee-onboarding",
+  "free": true,
+  "area": "management",
+  "serves": [
+   "start new tutors well",
+   "start new staff well",
+   "keep tutors"
+  ],
+  "review": "full",
+  "review_note": "Read the whole guide (about 940 words). It links to research that was not opened.",
+  "credibility": 62,
+  "relevancy": 78,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Named Google staff describe their own programme; they give no result numbers.",
+   "relevancy": "A survey at 30, 90 and 365 days is easy to copy for tutors.",
+   "impact": "not checked (no usage number seen)"
+  },
+  "license": "Google re:Work terms: non-commercial use only, with attribution and a link (not an open licence)",
+  "license_evidence": "https://rework.withgoogle.com/intl/en/terms/",
+  "quotes": [
+   {
+    "text": "we ask Nooglers the same questions at 30, 90, and 365 days into their Google journey",
+    "file": "cache/txt/management-rework-onboarding/0-guide.txt"
+   },
+   {
+    "text": "Onboarding takes place over months, not days.",
+    "file": "cache/txt/management-rework-onboarding/0-guide.txt"
+   }
+  ],
+  "key_points": [
+   "Onboarding is the planned start of a new person in the job.",
+   "Google asks new staff the same questions after 30, 90 and 365 days and compares the answers over time.",
+   "Three themes: tools (do I have what I need), productivity (can I do useful work), and connection (do I feel valued here).",
+   "The survey takes less than 15 minutes, is voluntary and confidential, and mixes choice questions with open questions.",
+   "In two years the answers led to more than a dozen changes.",
+   "The page gives no figure for how much onboarding improves results."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "management-rework-structured-interviewing",
+  "title": "A guide to structured interviewing for better hiring practices",
+  "authors": "Google re:Work Editorial Team",
+  "year": 2026,
+  "type": "article",
+  "url": "https://rework.withgoogle.com/intl/en/guides/a-guide-to-structured-interviewing-for-better-hiring-practices",
+  "free": true,
+  "area": "management",
+  "serves": [
+   "hire staff",
+   "select tutors",
+   "matching: score teachers the same way"
+  ],
+  "review": "full",
+  "review_note": "Read the whole guide (updated March 2026, about 1,500 words). The research papers that it links to were not opened.",
+  "credibility": 72,
+  "relevancy": 86,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Company guide; the internal results have no published method, sample size or test.",
+   "relevancy": "Gives a method that a small team can use tomorrow to choose tutors and staff. Rescored on 2026-12-17: useful, but not the first thing to learn.",
+   "impact": "not checked (no usage number seen)"
+  },
+  "license": "Google re:Work terms: non-commercial use only, with attribution and a link (not an open licence)",
+  "license_evidence": "https://rework.withgoogle.com/intl/en/terms/",
+  "quotes": [
+   {
+    "text": "Rejected candidates who had a structured interview were 35% happier than those who did not have a structured interview.",
+    "file": "cache/txt/management-rework-structured-interviewing/0-guide.txt"
+   },
+   {
+    "text": "Using pre-made, high-quality questions, guides, and rubrics saves on average 40 minutes per interview.",
+    "file": "cache/txt/management-rework-structured-interviewing/0-guide.txt"
+   }
+  ],
+  "key_points": [
+   "A structured interview asks each candidate for one job the same questions, scores the answers on the same scale, and decides on requirements that were fixed before.",
+   "Four parts: tested questions that fit the job, full notes of the answers, a rubric (what a poor, borderline, solid and outstanding answer looks like), and trained interviewers.",
+   "Use behavioural questions (\"Tell me about a time...\") for the past and hypothetical questions (\"What would you do if...\") for new situations.",
+   "Google says that its structured interviews predicted job performance better than its unstructured ones; it gives no figure for the size of the difference.",
+   "Google reports 40 minutes saved for each interview, and rejected candidates who were 35% happier.",
+   "The guide warns that first impressions lead interviewers to look only for facts that confirm them (confirmation bias)."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "management-ryan-deci-2000",
+  "title": "Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being",
+  "authors": "Richard M. Ryan, Edward L. Deci",
+  "year": 2000,
+  "type": "paper",
+  "url": "https://doi.org/10.1037/0003-066X.55.1.68",
+  "free": true,
+  "area": "management",
+  "serves": [
+   "motivate staff and tutors",
+   "design rewards",
+   "learning platform: motivation of students"
+  ],
+  "review": "main parts",
+  "review_note": "Read pages 68 to about 76 (theory, rewards, types of motivation, the three needs) in the copy on the authors' site: https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf. Did not read the last pages on relationships and the conclusion.",
+  "credibility": 91,
+  "relevancy": 82,
+  "impact": 98,
+  "evidence": {
+   "credibility": "Peer-reviewed review in American Psychologist; the authors review their own theory, and many examples come from schools and laboratories, not companies.",
+   "relevancy": "Explains why control and pressure can reduce the wish to work, for tutors, staff and students.",
+   "impact": "76,436 citations (OpenAlex, 2026-12-16)."
+  },
+  "license": "all rights reserved (American Psychological Association)",
+  "license_evidence": "Copyright line printed in the PDF copy that was read",
+  "quotes": [
+   {
+    "text": "positive performance feedback enhanced intrinsic motivation, whereas negative performance feedback diminished it",
+    "file": "cache/txt/management-ryan-deci-2000/0-sdt-flow.txt"
+   },
+   {
+    "text": "people will be intrinsically motivated only for activities that hold intrinsic interest for them",
+    "file": "cache/txt/management-ryan-deci-2000/0-sdt-flow.txt"
+   }
+  ],
+  "key_points": [
+   "People have three psychological needs: competence (I can do it), autonomy (I agree with what I do) and relatedness (I belong and people care).",
+   "Intrinsic motivation is doing something for its own interest. Extrinsic motivation is doing it for a separate result, such as pay.",
+   "Extrinsic motivation is not one thing. It runs from outside pressure, through guilt, to real agreement with the value of the work. The more a person agrees, the better the persistence and quality.",
+   "The authors report that expected, tangible rewards tied to the task reduce intrinsic motivation, and they name researchers who claimed the opposite (Eisenberger and Cameron, 1996).",
+   "Threats, deadlines, orders, pressured evaluation and imposed goals reduce intrinsic motivation. Choice and acknowledgement of feelings raise it.",
+   "This applies only to work that is interesting in itself. For dull work, a good reason, some choice and a good relation help people accept the task.",
+   "Autonomy does not mean working alone; people can agree freely with work that depends on others."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Mission orders are directives that emphasize to subordinates the results to be attained, not how they are to achieve them.",
+    "file": "cache/txt/management-army-adp-6-0/3-official-2026.txt"
+   },
+   {
+    "text": "The more concise the commander's intent, the easier it is to understand and recall.",
+    "file": "cache/txt/management-army-adp-6-0/3-official-2026.txt"
+   }
+  ],
+  "license": "public domain (US government work; approved for public release, distribution unlimited)",
+  "license_evidence": "cover page of the text: 'Approved for public release; distribution is unlimited' (cache/txt/management-army-adp-6-0/3-official-2026.txt)",
+  "id": "management-army-adp-6-0",
+  "title": "ADP 6-0 Command and Control (mission command)",
+  "authors": "Headquarters, Department of the Army (United States)",
+  "year": 2026,
+  "type": "standard",
+  "url": "https://armypubs.army.mil/",
+  "serves": [
+   "delegate work with a clear intent, to people and to AI agents",
+   "decide what a helper may decide alone",
+   "lead a small team that works apart"
+  ],
+  "review": "main parts",
+  "review_note": "Searched the official July 2026 text (cache/txt/management-army-adp-6-0/3-official-2026.txt) and read chapter 1: the definition of mission command, its seven principles, and the sections on commander's intent, mission orders and disciplined initiative.",
+  "credibility": 85,
+  "relevancy": 80,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Official doctrine of the US Army, reviewed and revised (2019, 2026); not an empirical study.",
+   "relevancy": "Commander's intent and mission orders are the core rule for delegation: state the purpose and end state, not every step; this applies to tutors, staff and AI agents.",
+   "impact": "Basis of command doctrine in a large organisation; widely copied in business writing; numbers not checked."
+  },
+  "key_points": [
+   "Mission command gives decisions to the people nearest the problem, within the leader's intent.",
+   "Seven principles: competence, mutual trust, shared understanding, commander's intent, mission orders, disciplined initiative, risk acceptance.",
+   "Intent states the purpose, the objectives and the end state; people two levels lower must be able to remember it.",
+   "Mission orders say which result to reach, not how to reach it.",
+   "Disciplined initiative: follow the plan until it no longer fits the situation, then act within the intent.",
+   "Inference: a brief to an AI agent or a new tutor works the same way: purpose, end state, limits, then freedom inside them."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Leadership is the activity of influencing people by providing purpose, direction, and motivation to accomplish the mission and improve the organization.",
+    "file": "cache/txt/management-army-adp-6-22/4-official-c2.txt"
+   }
+  ],
+  "license": "public domain (US government work; approved for public release, distribution unlimited)",
+  "license_evidence": "cover page: 'Approved for public release; distribution is unlimited' (cache/txt/management-army-adp-6-22/4-official-c2.txt)",
+  "id": "management-army-adp-6-22",
+  "title": "ADP 6-22 Army Leadership and the Profession",
+  "authors": "Headquarters, Department of the Army (United States)",
+  "year": 2019,
+  "type": "standard",
+  "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN20039-ADP_6-22-001-WEB-0.pdf",
+  "serves": [
+   "define leadership for a small team",
+   "choose what a leader must be, know and do",
+   "build trust in a team"
+  ],
+  "review": "main parts",
+  "review_note": "Searched the official text with change 2 of 6 February 2025 (cache/txt/management-army-adp-6-22/4-official-c2.txt) and read the definition of leadership, the leadership requirements model (attributes and competencies) and the passages on trust and counseling.",
+  "credibility": 84,
+  "relevancy": 72,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Official doctrine, revised several times; built on decades of leader training, but not itself an empirical study.",
+   "relevancy": "Gives a clear, short definition of leadership and a model of attributes and competencies that a small team can reuse.",
+   "impact": "Standard text for a very large organisation; reuse in civilian training not counted."
+  },
+  "key_points": [
+   "Leadership is influence through purpose, direction and motivation.",
+   "The model splits what a leader is (attributes: character, presence, intellect) from what a leader does (competencies: lead, develop, achieve).",
+   "Attributes form slowly through experience; competencies can be trained.",
+   "Trust is lost when people fail to meet expectations, and trust holds a coalition together.",
+   "An effective leader trains to standard and uses rewards and corrections with judgment."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Effective counselors listen more than they speak.",
+    "file": "cache/txt/management-army-feedback/0-atp6221.txt"
+   },
+   {
+    "text": "Coaching is not meant to be an interaction where a subordinate is told how to improve in a prescriptive manner.",
+    "file": "cache/txt/management-army-feedback/0-atp6221.txt"
+   }
+  ],
+  "license": "public domain (US government work; approved for public release, distribution unlimited)",
+  "license_evidence": "cover page: 'Approved for public release; distribution is unlimited' (cache/txt/management-army-feedback/0-atp6221.txt)",
+  "id": "management-army-feedback",
+  "title": "ATP 6-22.1 Providing Feedback: Counseling, Coaching, Mentoring",
+  "authors": "Headquarters, Department of the Army (United States)",
+  "year": 2024,
+  "type": "standard",
+  "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN40232-ATP_6-22.1-000-WEB-1.pdf",
+  "serves": [
+   "give feedback to tutors and staff",
+   "run a coaching conversation",
+   "plan a mentoring relationship"
+  ],
+  "review": "main parts",
+  "review_note": "Searched the February 2024 text (cache/txt/management-army-feedback/0-atp6221.txt) and read the definitions and the parts on types of counseling (event, performance, professional growth), the counseling process, coaching and mentoring.",
+  "credibility": 82,
+  "relevancy": 74,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Official technique publication; practical guidance, not an empirical study.",
+   "relevancy": "Three clear kinds of feedback talk and a step process fit a lead who coaches tutors and customer service staff.",
+   "impact": "Used inside a large organisation; outside uptake not checked."
+  },
+  "key_points": [
+   "Counseling guides a person to improve performance and develop potential.",
+   "Developmental counseling is grouped by purpose: event, performance and professional growth.",
+   "Coaching works mainly through open-ended questions, not instructions.",
+   "Mentoring is a longer, voluntary relationship for growth.",
+   "The process starts with identifying the need for counseling and ends with follow-up."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Professional growth counseling includes planning for the accomplishment of individual and professional goals.",
+    "file": "cache/txt/management-army-fm-6-22/0-fm622.txt"
+   }
+  ],
+  "license": "public domain (US government work; approved for public release, distribution unlimited)",
+  "license_evidence": "cover page: 'Approved for public release; distribution is unlimited' (cache/txt/management-army-fm-6-22/0-fm622.txt)",
+  "id": "management-army-fm-6-22",
+  "title": "FM 6-22 Developing Leaders",
+  "authors": "Headquarters, Department of the Army (United States)",
+  "year": 2022,
+  "type": "standard",
+  "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43044-FM_6-22-002-WEB-5.pdf",
+  "serves": [
+   "develop the next lead in a small team",
+   "plan growth talks with staff"
+  ],
+  "review": "main parts",
+  "review_note": "Searched the text with change 2 of 20 February 2025 (cache/txt/management-army-fm-6-22/0-fm622.txt; part of the cover is garbled) and read the foreword and the parts on counseling and on the core leader competencies.",
+  "credibility": 80,
+  "relevancy": 60,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Official field manual; guidance, not research.",
+   "relevancy": "Background for developing people; most content fits a large hierarchy more than a small team.",
+   "impact": "Used inside one large organisation; not checked further."
+  },
+  "key_points": [
+   "Leader development is a duty of every leader, not only of schools.",
+   "Counseling reviews performance and potential with the person.",
+   "The core leader competencies apply at all levels: lead, develop, achieve.",
+   "Professional growth counseling plans personal and career goals."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Replacing a boss who is in the lower 10% of boss quality with one who is in the upper 10% of boss quality increases a team's total output by more than would adding one worker to a nine member team.",
+    "file": "cache/txt/management-lazear-value-of-bosses/0-cep.txt"
+   }
+  ],
+  "license": "all rights reserved (discussion paper; copyright of the authors)",
+  "license_evidence": "not checked",
+  "id": "management-lazear-value-of-bosses",
+  "title": "The Value of Bosses",
+  "authors": "Edward P. Lazear, Kathryn L. Shaw, Christopher T. Stanton",
+  "year": 2015,
+  "type": "paper",
+  "url": "https://cep.lse.ac.uk/pubs/download/dp1318.pdf",
+  "serves": [
+   "decide how much a good supervisor of customer service is worth",
+   "measure the effect of a lead on team output"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the data description and the conclusion of the CEP discussion paper 1318 (cache/txt/management-lazear-value-of-bosses/0-cep.txt); published in the Journal of Labor Economics 2015.",
+  "credibility": 88,
+  "relevancy": 80,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Peer-reviewed (Journal of Labor Economics); large firm data set with daily output.",
+   "relevancy": "Workers handle customers one by one, as customer service staff of a marketplace do; shows how much the supervisor matters.",
+   "impact": "Widely cited in personnel economics; exact count not checked."
+  },
+  "key_points": [
+   "Data: daily productivity of technology-based service workers who deal with customers, with the boss known for each day.",
+   "Going from a bottom-10% boss to a top-10% boss adds more output to a nine-person team than one extra worker.",
+   "Workers with better bosses are less likely to leave.",
+   "The average boss is about 1.75 times as productive as the average worker.",
+   "Peer effects are very small next to boss effects in this setting."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "people management skills have a strong negative relation to employee turnover.",
+    "file": "cache/txt/management-hoffman-tadelis-2021/0-jpe.txt"
+   }
+  ],
+  "license": "submitted manuscript in a university repository; rights with the authors and publisher",
+  "license_evidence": "publisher's statement on the first page (cache/txt/management-hoffman-tadelis-2021/0-jpe.txt)",
+  "id": "management-hoffman-tadelis-2021",
+  "title": "People Management Skills, Employee Attrition, and Manager Rewards: An Empirical Analysis",
+  "authors": "Mitchell Hoffman, Steven Tadelis",
+  "year": 2021,
+  "type": "paper",
+  "url": "https://doi.org/10.1086/711409",
+  "serves": [
+   "keep staff and tutors from quitting",
+   "choose and reward team leads"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the measure of people management skills, the three research designs and the discussion of why effects show on attrition only (cache/txt/management-hoffman-tadelis-2021/0-jpe.txt, submitted manuscript).",
+  "credibility": 92,
+  "relevancy": 84,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Peer-reviewed in the Journal of Political Economy; three designs give consistent results.",
+   "relevancy": "A small marketplace loses money when tutors and staff leave; this shows managers drive quits.",
+   "impact": "Recent; citations not checked."
+  },
+  "key_points": [
+   "People management skill comes from an upward survey of the manager's team in a large high-tech firm.",
+   "Better people managers have markedly lower quit rates in their teams.",
+   "A 10th to 90th percentile move cuts quits by roughly 50% (low-productivity workers) to 70% (high-productivity workers).",
+   "Swapping a 10th for a 90th percentile manager lowers team labour cost by 5% from lower hiring cost alone.",
+   "People management skill does not clearly improve other outcomes such as patents or promotions of the team.",
+   "Good people managers themselves get better ratings, promotions and pay rises."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "on average, human–AI combinations performed significantly worse than the best of humans or AI alone (Hedges' g = −0.23; 95% confidence interval, −0.39 to −0.07).",
+    "file": "cache/txt/management-vaccaro-2024/0-nature.txt"
+   },
+   {
+    "text": "when humans outperformed AI alone, we found performance gains in the combination, but when AI outperformed humans alone, we found losses.",
+    "file": "cache/txt/management-vaccaro-2024/0-nature.txt"
+   }
+  ],
+  "license": "CC BY 4.0 (open access article)",
+  "license_evidence": "marked 'Open access' on the article page (cache/txt/management-vaccaro-2024/0-nature.txt); exact license text not opened",
+  "id": "management-vaccaro-2024",
+  "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+  "authors": "Michelle Vaccaro, Abdullah Almaatouq, Thomas Malone",
+  "year": 2024,
+  "type": "paper",
+  "url": "https://www.nature.com/articles/s41562-024-02024-1",
+  "serves": [
+   "decide which tasks a person and an AI should do together",
+   "lead a team where AI agents do part of the work"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the main results on synergy and augmentation and the robustness checks (cache/txt/management-vaccaro-2024/0-nature.txt).",
+  "credibility": 92,
+  "relevancy": 88,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Preregistered meta-analysis of 106 experiments in Nature Human Behaviour; authors note possible publication bias.",
+   "relevancy": "Directly answers when a human plus AI beats the better of the two, the core question of leading work done partly by AI agents.",
+   "impact": "The page shows 1,020 citations and 291,000 accesses."
+  },
+  "key_points": [
+   "106 experiments with 370 effect sizes, published from 2020 to mid-2023.",
+   "On average a human plus AI did worse than the best of the two alone (g = -0.23).",
+   "A human plus AI did better than the human alone (augmentation, g about 0.64).",
+   "Losses showed up in decision tasks; gains in tasks that create content.",
+   "When the human alone was better than the AI, the pair gained; when the AI alone was better, the pair lost.",
+   "Inference: give an AI agent the drafting work, and keep a person on the decision only where the person is the stronger judge."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Access to AI assistance increases worker productivity, as measured by issues resolved per hour, by 15% on average, with substantial heterogeneity across workers.",
+    "file": "cache/txt/management-brynjolfsson-genai-at-work/0-arxiv.txt"
+   }
+  ],
+  "license": "arXiv non-exclusive license (no reuse license)",
+  "license_evidence": "not checked",
+  "id": "management-brynjolfsson-genai-at-work",
+  "title": "Generative AI at Work",
+  "authors": "Erik Brynjolfsson, Danielle Li, Lindsey Raymond",
+  "year": 2025,
+  "type": "paper",
+  "url": "https://arxiv.org/abs/2304.11771",
+  "serves": [
+   "customer service by chat with an AI assistant",
+   "train new customer service staff faster",
+   "lead a team where AI helps with part of the work"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction, the description of the setting and the conclusion of arXiv version 2 of November 2024 (cache/txt/management-brynjolfsson-genai-at-work/0-arxiv.txt); published in the Quarterly Journal of Economics 2025.",
+  "credibility": 90,
+  "relevancy": 90,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Staggered roll-out in one firm with 5,172 agents; peer-reviewed version in a top journal; one tool, one firm, one job.",
+   "relevancy": "Customer support by chat is the daily work of a marketplace's service staff; it shows who gains from an AI assistant.",
+   "impact": "Very widely cited and discussed; exact count not checked."
+  },
+  "key_points": [
+   "Data: 5,172 customer support agents who got a generative AI assistant at different times.",
+   "Issues resolved per hour rose by 15% on average.",
+   "Less experienced and lower-skilled agents gained most, in speed and quality.",
+   "The most skilled agents gained little speed and lost a little quality.",
+   "Customers were more polite and asked less often for a manager; staff turnover fell.",
+   "Part of the gain is lasting learning, not only copying the AI's text."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Overall results based on a random-effects model indicate a medium effect (d = 0.48) of feedback on student learning",
+    "file": "cache/txt/management-wisniewski-feedback-2020/0-frontiers.txt"
+   }
+  ],
+  "license": "CC BY 4.0 (Frontiers open access)",
+  "license_evidence": "not checked on the page itself",
+  "id": "management-wisniewski-feedback-2020",
+  "title": "The Power of Feedback Revisited: A Meta-Analysis of Educational Feedback Research",
+  "authors": "Benedikt Wisniewski, Klaus Zierer, John Hattie",
+  "year": 2020,
+  "type": "paper",
+  "url": "https://doi.org/10.3389/fpsyg.2019.03087",
+  "serves": [
+   "give feedback that helps students learn",
+   "train tutors to give feedback",
+   "give feedback to staff"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction, the moderator results and the discussion (cache/txt/management-wisniewski-feedback-2020/0-frontiers.txt).",
+  "credibility": 86,
+  "relevancy": 80,
+  "impact": 78,
+  "evidence": {
+   "credibility": "Meta-analysis of 435 studies in a peer-reviewed open journal; large heterogeneity reported honestly.",
+   "relevancy": "Feedback is the main tool of both a tutor and a team lead; the paper says which kind helps.",
+   "impact": "Highly cited (over 1,000 by common counts); not checked here."
+  },
+  "key_points": [
+   "435 studies, 994 effect sizes, more than 61,000 learners.",
+   "Average effect of feedback on learning is medium: d = 0.48.",
+   "Effects differ a lot; feedback is not one single treatment.",
+   "Feedback with more information content helps more.",
+   "Feedback helps cognitive and motor skills more than motivation and behaviour.",
+   "The earlier synthesis figure (d = 0.79) was too high, partly from double counting."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "we argue that the beneficial effects of goal setting have been overstated and that systematic harm caused by goal setting has been largely ignored.",
+    "file": "cache/txt/management-ordonez-goals-gone-wild/1-hbs.txt"
+   }
+  ],
+  "license": "all rights reserved (working paper)",
+  "license_evidence": "copyright line on the first page (cache/txt/management-ordonez-goals-gone-wild/0-penn.txt)",
+  "id": "management-ordonez-goals-gone-wild",
+  "title": "Goals Gone Wild: The Systematic Side Effects of Over-Prescribing Goal Setting",
+  "authors": "Lisa D. Ordóñez, Maurice E. Schweitzer, Adam D. Galinsky, Max H. Bazerman",
+  "year": 2009,
+  "type": "paper",
+  "url": "https://www.hbs.edu/ris/Publication%20Files/09-083.pdf",
+  "serves": [
+   "set targets for staff and tutors without side effects",
+   "design sales targets"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the list of side effects and the conclusion of the working paper 09-083 (cache/txt/management-ordonez-goals-gone-wild/1-hbs.txt and 0-penn.txt).",
+  "credibility": 72,
+  "relevancy": 76,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Argument paper by known scholars with examples and cited studies; published in Academy of Management Perspectives 2009; Locke and Latham wrote a reply.",
+   "relevancy": "A counterweight to goal setting: hard numeric targets for sales or tutor hours can cause cheating and narrow focus.",
+   "impact": "Widely cited; count not checked."
+  },
+  "key_points": [
+   "Specific, hard goals raise performance, but they have side effects.",
+   "Side effects: narrow focus that neglects other areas, more unethical behaviour, distorted risk taking, a corroded culture, less intrinsic motivation.",
+   "The authors ask to treat goal setting like a prescription drug: careful dose and close supervision.",
+   "Inference: pair any sales or volume target with a quality check, such as student progress or complaints."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Structured interviews emerged as the top-ranked selection procedure.",
+    "file": "cache/txt/management-sackett-2022/1-author.txt"
+   }
+  ],
+  "license": "all rights reserved (author version)",
+  "license_evidence": "not checked",
+  "id": "management-sackett-2022",
+  "title": "Revisiting meta-analytic estimates of validity in personnel selection: Addressing systematic overcorrection for restriction of range",
+  "authors": "Paul R. Sackett, Charlene Zhang, Christopher M. Berry, Filip Lievens",
+  "year": 2022,
+  "type": "paper",
+  "url": "https://doi.org/10.1037/apl0000994",
+  "serves": [
+   "choose how to select tutors",
+   "choose how to hire staff"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the critique of range restriction corrections, the revised estimates for interviews and the main conclusions (cache/txt/management-sackett-2022/1-author.txt, author version).",
+  "credibility": 92,
+  "relevancy": 88,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Peer-reviewed in the Journal of Applied Psychology by leading selection researchers.",
+   "relevancy": "Tells which selection method predicts job performance best; the main tool to hire tutors and staff.",
+   "impact": "Changed the standard ranking of selection methods; citations not checked."
+  },
+  "key_points": [
+   "Older meta-analyses over-corrected for range restriction, so they overstated validity.",
+   "Most selection methods keep their rank, but mean validity drops by 0.10 to 0.20.",
+   "Structured interviews rank first, with a mean operational validity of about 0.42.",
+   "Unstructured interviews are much weaker (about 0.18 to 0.19).",
+   "The paper also reports group differences for each method, to weigh validity against fairness."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "We found that hybrid working improved job satisfaction and reduced quit rates by one-third.",
+    "file": "cache/txt/management-bloom-hybrid-2024/0-nature.txt"
+   }
+  ],
+  "license": "CC BY 4.0 (open access article)",
+  "license_evidence": "marked 'Open access' on the page; license text not opened",
+  "id": "management-bloom-hybrid-2024",
+  "title": "Hybrid working from home improves retention without damaging performance",
+  "authors": "Nicholas Bloom, Ruobing Han, James Liang",
+  "year": 2024,
+  "type": "paper",
+  "url": "https://www.nature.com/articles/s41586-024-07500-2",
+  "serves": [
+   "decide on remote work for staff",
+   "keep staff from quitting"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the design and the main results on quits, performance and promotion (cache/txt/management-bloom-hybrid-2024/0-nature.txt).",
+  "credibility": 94,
+  "relevancy": 62,
+  "impact": 78,
+  "evidence": {
+   "credibility": "Randomised trial with 1,612 employees, published in Nature, with open data and code.",
+   "relevancy": "Background for a small team that works partly from home; customer service by chat can be done remotely.",
+   "impact": "The page shows 430 citations and 491,000 accesses."
+  },
+  "key_points": [
+   "A six-month randomised trial in a technology company with 1,612 employees.",
+   "Two days at home each week cut quit rates by one third.",
+   "Performance grades over the next two years did not change.",
+   "No difference in promotions over two years.",
+   "Gains were largest for non-managers, women and people with long commutes."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Seventh, inherited family owned firms who appoint a chief executive officer as a family member (especially the eldest son) are very badly managed on average.",
+    "file": "cache/txt/management-bloom-van-reenen-2010/1-lse.txt"
+   }
+  ],
+  "license": "all rights reserved (LSE occasional paper)",
+  "license_evidence": "not checked",
+  "id": "management-bloom-van-reenen-2010",
+  "title": "Why Do Management Practices Differ across Firms and Countries?",
+  "authors": "Nicholas Bloom, John Van Reenen",
+  "year": 2010,
+  "type": "paper",
+  "url": "https://doi.org/10.1257/jep.24.1.203",
+  "serves": [
+   "see which management practices matter",
+   "understand why family firms are often badly managed"
+  ],
+  "review": "main parts",
+  "review_note": "Read the introduction, the list of main findings and the conclusions of the LSE version (cache/txt/management-bloom-van-reenen-2010/1-lse.txt).",
+  "credibility": 90,
+  "relevancy": 64,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Journal of Economic Perspectives survey of a large international survey programme.",
+   "relevancy": "Background: management is a technology that can be measured; a small owner-run firm should expect weak practice by default.",
+   "impact": "Very widely cited; count not checked."
+  },
+  "key_points": [
+   "Plants at the 90th percentile produced four times as much per worker as plants at the 10th (US data cited).",
+   "Management practices are measured by interview on monitoring, targets and incentives.",
+   "Strong competition raises average management by removing badly managed firms.",
+   "Family-owned firms led by a family chief executive have a long tail of bad management.",
+   "Differences in management explain a real share of productivity differences."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Algorithmic management techniques tend to offer workers high levels of flexibility, autonomy, task variety and complexity.",
+    "file": "cache/txt/management-wood-2019-gig/0-ora.txt"
+   }
+  ],
+  "license": "CC BY 4.0 (open access; as stated by the publisher, not checked here)",
+  "license_evidence": "not checked",
+  "id": "management-wood-2019-gig",
+  "title": "Good Gig, Bad Gig: Autonomy and Algorithmic Control in the Global Gig Economy",
+  "authors": "Alex J Wood, Mark Graham, Vili Lehdonvirta, Isis Hjorth",
+  "year": 2019,
+  "type": "paper",
+  "url": "https://doi.org/10.1177/0950017018785616",
+  "serves": [
+   "design the rules and ratings a platform uses to steer tutors",
+   "care for the well-being of tutors on a platform",
+   "Southeast Asia gig work"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the method, the findings on algorithmic control and the conclusions (cache/txt/management-wood-2019-gig/0-ora.txt).",
+  "credibility": 86,
+  "relevancy": 80,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Peer-reviewed (Work, Employment and Society); 107 interviews and a survey of 679 workers in six countries incl. Southeast Asia.",
+   "relevancy": "A tutoring marketplace manages tutors by ratings and rules, which is algorithmic management.",
+   "impact": "Highly cited in gig work research; count not checked."
+  },
+  "key_points": [
+   "Data: 107 interviews in six countries of Southeast Asia and Sub-Saharan Africa, and a survey of 679 workers.",
+   "Platform ratings and rankings act as the boss: algorithmic control.",
+   "Workers get flexibility, autonomy and varied tasks.",
+   "The same control can bring low pay, isolation, irregular hours, overwork and lack of sleep.",
+   "Reputation on the platform is the main source of a worker's bargaining power."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "non-financial rewards are effective at improving performance",
+    "file": "cache/txt/management-ashraf-no-margin/0-lse.txt"
+   }
+  ],
+  "license": "CC BY-NC-ND 4.0 (accepted version)",
+  "license_evidence": "statement on the first page of the LSE copy (cache/txt/management-ashraf-no-margin/0-lse.txt)",
+  "id": "management-ashraf-no-margin",
+  "title": "No margin, no mission? A field experiment on incentives for public service delivery",
+  "authors": "Nava Ashraf, Oriana Bandiera, B. Kelsey Jack",
+  "year": 2014,
+  "type": "paper",
+  "url": "https://doi.org/10.1016/j.jpubeco.2014.06.014",
+  "serves": [
+   "reward tutors with recognition, not only money",
+   "design incentives for agents who sell a service"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the design of the four reward groups and the conclusions of the accepted version (cache/txt/management-ashraf-no-margin/0-lse.txt).",
+  "credibility": 88,
+  "relevancy": 72,
+  "impact": 68,
+  "evidence": {
+   "credibility": "Field experiment, peer-reviewed in the Journal of Public Economics.",
+   "relevancy": "Shows that visible recognition can beat small cash rewards for agents with a social motive, like tutors.",
+   "impact": "Well cited in incentive research; count not checked."
+  },
+  "key_points": [
+   "Hairdressers in Zambia were recruited to sell condoms for HIV prevention, with random reward schemes.",
+   "Groups: volunteer, small margin (10%), large margin (90%), and non-financial 'stars' shown on a public display.",
+   "Agents offered stars sold more than those offered margins.",
+   "Both kinds of reward worked better for agents with a strong motive for the cause.",
+   "Peers seen at the same time raised the effect of the stars."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "most decisions should probably be made with somewhere around 70% of the information you wish you had. If you wait for 90%, in most cases, you're probably being slow.",
+    "file": "cache/txt/management-bezos-2016-letter/0-letter2016.txt"
+   },
+   {
+    "text": "Third, use the phrase “disagree and commit.” This phrase will save a lot of time.",
+    "file": "cache/txt/management-bezos-2016-letter/0-letter2016.txt"
+   }
+  ],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "management-bezos-2016-letter",
+  "title": "2016 Letter to Shareholders (Day 1, decision types, disagree and commit)",
+  "authors": "Jeffrey P. Bezos",
+  "year": 2017,
+  "type": "article",
+  "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312516530910/d168744dex991.htm",
+  "serves": [
+   "decide fast in a small firm",
+   "separate reversible from irreversible decisions"
+  ],
+  "review": "full",
+  "review_note": "Read the whole 2016 letter (cache/txt/management-bezos-2016-letter/0-letter2016.txt) and the decision part of the 2015 letter (0-letter2015.txt).",
+  "credibility": 58,
+  "relevancy": 72,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Opinion of one chief executive, filed with the SEC; no evidence beyond experience.",
+   "relevancy": "Short, usable rules for decision speed in a small team.",
+   "impact": "Very widely quoted in management writing; not measured."
+  },
+  "key_points": [
+   "Type 1 decisions cannot be reversed: decide them slowly and with care.",
+   "Type 2 decisions can be reversed: let a small group or one person with good judgment decide fast.",
+   "Large firms often use the slow process for all decisions.",
+   "Decide with about 70% of the information you wish you had.",
+   "'Disagree and commit' lets work go on when people cannot agree."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Research consistently indicates unstructured interviews have little value in predicting job performance.",
+    "file": "cache/txt/management-opm-structured-interviews/0-guide.txt"
+   },
+   {
+    "text": "The structured interview is typically used to assess between four and six competencies, unless the job is unique or at a high level.",
+    "file": "cache/txt/management-opm-structured-interviews/0-guide.txt"
+   }
+  ],
+  "license": "public domain (US government work)",
+  "license_evidence": "US federal government publication; not stated on the page",
+  "id": "management-opm-structured-interviews",
+  "title": "Structured Interviews: A Practical Guide",
+  "authors": "U.S. Office of Personnel Management",
+  "year": 2008,
+  "type": "report",
+  "url": "https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/guide.pdf",
+  "serves": [
+   "write structured interview questions for tutors and staff",
+   "build a rating scale for an interview"
+  ],
+  "review": "main parts",
+  "review_note": "Read the introduction, structured versus unstructured interviews, and the contents of the steps (competencies, questions, rating scales, interviewer training, rating errors) (cache/txt/management-opm-structured-interviews/0-guide.txt).",
+  "credibility": 88,
+  "relevancy": 88,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Official guide of a government personnel office, built on selection research.",
+   "relevancy": "Step-by-step method that a small team can copy to interview tutors.",
+   "impact": "Standard reference in public hiring; uptake not counted."
+  },
+  "key_points": [
+   "Structured: the same questions in the same order, one common rating scale, agreed good answers.",
+   "Unstructured interviews have low reliability and low to moderate validity.",
+   "Assess four to six competencies from a job analysis.",
+   "Use behavioural questions (past events) and situational questions (what would you do).",
+   "Train interviewers in rating errors and keep records of each interview."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Developing means increasing the capacity to perform through training, giving assignments that introduce new skills or higher level of responsibility, improving work processes, or other methods.",
+    "file": "cache/txt/management-opm-performance/0-cycle.txt"
+   }
+  ],
+  "license": "public domain (US government work)",
+  "license_evidence": "not stated on the page",
+  "id": "management-opm-performance",
+  "title": "Performance Management Cycle",
+  "authors": "U.S. Office of Personnel Management",
+  "year": 2024,
+  "type": "website",
+  "url": "https://www.opm.gov/policy-data-oversight/performance-management/performance-management-cycle/",
+  "serves": [
+   "plan and review the work of staff",
+   "run a yearly review of tutors"
+  ],
+  "review": "full",
+  "review_note": "Read the whole page (cache/txt/management-opm-performance/0-cycle.txt): planning, monitoring, developing, rating and rewarding.",
+  "credibility": 86,
+  "relevancy": 70,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Official government guidance.",
+   "relevancy": "A plain five-step cycle that a small team can use for staff reviews.",
+   "impact": "Used across one large public workforce; not counted."
+  },
+  "key_points": [
+   "Five steps: planning work and expectations, monitoring, developing, rating, rewarding.",
+   "Planning sets measurable, understandable standards with the employee.",
+   "Monitoring means measuring performance often and giving feedback during the period.",
+   "Developing raises capacity through training and new assignments.",
+   "Rewarding recognises good performance, also with non-monetary awards."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "We must begin digital projects by exploring and pinpointing the needs of the people who will use the service, and the ways the service will fit into their lives.",
+    "file": "cache/txt/management-us-digital-playbook/0-playbook.txt"
+   }
+  ],
+  "license": "public domain (US government work)",
+  "license_evidence": "not stated on the cached page",
+  "id": "management-us-digital-playbook",
+  "title": "Digital Services Playbook",
+  "authors": "U.S. Digital Service",
+  "year": 2016,
+  "type": "website",
+  "url": "https://playbook.usds.gov/",
+  "serves": [
+   "run a small product team",
+   "assign one accountable leader",
+   "build the software of a marketplace in small steps"
+  ],
+  "review": "full",
+  "review_note": "Read all 13 plays with their checklists (cache/txt/management-us-digital-playbook/0-playbook.txt).",
+  "credibility": 84,
+  "relevancy": 70,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Official government playbook drawn from private and public practice; guidance, not research.",
+   "relevancy": "Thirteen short plays for a team that builds and runs a digital service.",
+   "impact": "Copied by many governments; numbers not checked."
+  },
+  "key_points": [
+   "13 plays, from 'understand what people need' to 'default to open'.",
+   "Play 6: assign one leader and hold that person accountable.",
+   "Build with agile, iterative practice and test with real users often.",
+   "Automate testing and deployment; choose a modern stack and flexible hosting.",
+   "Use data to drive decisions."
+  ]
+ },
+ {
+  "free": true,
+  "access": "human",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "But feedback can also be detrimental to performance if not done in the right way.",
+    "file": "cache/txt/management-cipd-feedback/0-page.txt"
+   }
+  ],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "management-cipd-feedback",
+  "title": "Performance feedback: an evidence review",
+  "authors": "CIPD (Chartered Institute of Personnel and Development)",
+  "year": 2022,
+  "type": "report",
+  "url": "https://www.cipd.org/uk/knowledge/evidence-reviews/performance-feedback/",
+  "serves": [
+   "give feedback to staff and tutors"
+  ],
+  "review": "public page only",
+  "review_note": "Read the public summary (cache/txt/management-cipd-feedback/0-page.txt); the review itself needs a login or membership, so a person must sign in. Scores provisional, based on the public page.",
+  "credibility": 82,
+  "relevancy": 72,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Evidence review by a professional body, with a scientific summary.",
+   "relevancy": "Says what makes feedback at work effective or destructive.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Feedback at work usually improves performance, but it can also harm it.",
+   "The review has a practice summary and a scientific summary; both sit behind a login."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [],
+  "license": "CC BY-NC-SA 3.0",
+  "license_evidence": "s00-license.html of the repository",
+  "id": "management-saylor-principles",
+  "title": "Principles of Management (v1.1)",
+  "authors": "Saylor Academy (adapted from an anonymous author)",
+  "year": 2012,
+  "type": "book",
+  "url": "https://saylordotorg.github.io/text_principles-of-management-v1.1/",
+  "serves": [
+   "learn management from the start",
+   "set goals and objectives",
+   "lead people",
+   "control work with financial and non-financial measures"
+  ],
+  "review": "main parts",
+  "review_note": "Read from the GitHub repository saylordotorg/text_principles-of-management-v1.1: the license page, section 10.2 on trait approaches in full, and the learning objectives and key takeaways of chapters 6 (goals), 10 (leading), 13 (teams), 14 (motivation) and 15 (control).",
+  "credibility": 72,
+  "relevancy": 80,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Edited open textbook with references to research; older (2012).",
+   "relevancy": "Covers the whole planning, organising, leading and controlling cycle that a small firm owner must learn.",
+   "impact": "Used in open courses; numbers not checked."
+  },
+  "key_points": [
+   "Management is planning, organising, leading and controlling (P-O-L-C).",
+   "Goals are outcome statements; objectives are precise, time-based and measurable steps toward them.",
+   "Fewer and simpler goals work better than many complex ones.",
+   "Traits linked to leadership include intelligence, extraversion, conscientiousness, openness and integrity, but traits ignore the situation.",
+   "Controls cost money; weigh their cost against their benefit, but keep a minimum level.",
+   "Non-financial controls (customer service, employee satisfaction) help firms that link them to strategy."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [],
+  "license": "CC BY-NC-SA 3.0",
+  "license_evidence": "s00-license.html of the repository",
+  "id": "management-saylor-hrm",
+  "title": "Human Resource Management",
+  "authors": "Saylor Academy (adapted from an anonymous author)",
+  "year": 2012,
+  "type": "book",
+  "url": "https://saylordotorg.github.io/text_human-resource-management/",
+  "serves": [
+   "recruit and select tutors",
+   "pay and keep staff",
+   "manage performance"
+  ],
+  "review": "main parts",
+  "review_note": "Read from the GitHub repository saylordotorg/text_human-resource-management: the license page, the chapter list, and the key takeaways of section 4.1 (recruitment process), section 5.1 (selection process) and the sections of chapter 10 (managing employee performance: performance issues, separation).",
+  "credibility": 70,
+  "relevancy": 76,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Open textbook with US focus; references to research and practice.",
+   "relevancy": "Recruitment and selection steps apply to hiring tutors and service staff.",
+   "impact": "Used in open courses; not checked."
+  },
+  "key_points": [
+   "Selection has five main steps: set criteria, review applications, interview, test, and make the offer.",
+   "Set the selection criteria before you read the applications.",
+   "The book covers recruitment, pay, retention, training, performance and assessment.",
+   "Most legal content is US law; check Indonesian law separately."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "The kindest thing we can do for our team members is to address any issue early and to provide a supportive environment where they can improve their performance.",
+    "file": "sources/management-gitlab-underperformance/underperformance.md"
+   }
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_evidence": "Creative Commons link in the footer of every handbook page (cache/txt/management-gitlab-handbook/0-leadership.txt); the repository LICENSE file covers the software",
+  "id": "management-gitlab-underperformance",
+  "title": "Underperformance (GitLab Handbook)",
+  "authors": "GitLab",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://handbook.gitlab.com/handbook/leadership/underperformance/",
+  "serves": [
+   "handle a tutor or staff member who does not perform",
+   "separate skill problems from will problems"
+  ],
+  "review": "full",
+  "review_note": "Read the whole page from the handbook repository (content/handbook/leadership/underperformance.md, saved in sources/management-gitlab-underperformance/).",
+  "credibility": 62,
+  "relevancy": 78,
+  "impact": 60,
+  "evidence": {
+   "credibility": "A company's own public handbook; practice, not research.",
+   "relevancy": "A clear, humane process for poor performance that a small team can adopt.",
+   "impact": "The handbook is widely read by remote teams; page views not checked."
+  },
+  "key_points": [
+   "Act early: late action harms the person, the team and the manager.",
+   "First find the root cause: a skill problem (coaching, training, tools) or a will problem (motivation, conduct).",
+   "The remedy depends on the cause; a skill problem gets support, a will problem gets a clear warning and plan.",
+   "Involve the people team early and keep written records.",
+   "The test: 'Is this the best person I could hire today?'"
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Delegation without follow-through by the manager is abandonment.",
+    "file": "sources/management-gitlab-effective-delegation/effective-delegation.md"
+   }
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_evidence": "Creative Commons link in the footer of every handbook page (cache/txt/management-gitlab-handbook/0-leadership.txt)",
+  "id": "management-gitlab-effective-delegation",
+  "title": "Effective Delegation (GitLab Handbook)",
+  "authors": "GitLab",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://handbook.gitlab.com/handbook/leadership/effective-delegation/",
+  "serves": [
+   "delegate tasks to staff and to AI agents",
+   "brief a new team member"
+  ],
+  "review": "full",
+  "review_note": "Read the whole page from the handbook repository (content/handbook/leadership/effective-delegation.md, saved in sources/management-gitlab-effective-delegation/).",
+  "credibility": 60,
+  "relevancy": 80,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Company handbook page; practice, not research.",
+   "relevancy": "A six-step briefing (IDEALS) that fits handing work to a person or an AI agent.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Delegation shifts decision authority to another person for a defined task.",
+   "Managers avoid it because it takes time, they fear failure, or they lack trust.",
+   "Delegate when the task trains someone, when someone knows more, when it recurs, or when it has low priority for you.",
+   "IDEALS: introduce, demonstrate, ensure understanding, allocate authority and resources, let go, support.",
+   "Follow up according to the person's skill level; no follow-up is abandonment."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Prioritize impact over activity",
+    "file": "sources/management-gitlab-remote-manager/being-a-great-remote-manager.md"
+   }
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_evidence": "Creative Commons link in the footer of every handbook page (cache/txt/management-gitlab-handbook/0-leadership.txt)",
+  "id": "management-gitlab-remote-manager",
+  "title": "Being a great remote manager (GitLab Handbook)",
+  "authors": "GitLab",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://handbook.gitlab.com/handbook/company/culture/all-remote/being-a-great-remote-manager/",
+  "serves": [
+   "lead tutors and staff who work apart",
+   "prevent isolation and overwork in a remote team"
+  ],
+  "review": "main parts",
+  "review_note": "Read the headings, the traits and tips, the motivation list and the red flags of the page (content/handbook/company/culture/all-remote/being-a-great-remote-manager.md, saved in sources/management-gitlab-remote-manager/).",
+  "credibility": 58,
+  "relevancy": 74,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Company handbook; experience of a large all-remote firm, not research.",
+   "relevancy": "Tutors work alone in homes; the remote manager's red flags fit them.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Traits: self-awareness, empathy, servant leadership, attention to detail, trust building.",
+   "Keep one-on-one time and constant written communication.",
+   "Judge results, not hours online; do not praise long hours or weekend work.",
+   "Red flags: loneliness, feeling left out, overwork.",
+   "Plan informal contact on purpose, for example coffee chats."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "While taking time away is a great way to set boundaries and strike a healthy balance between work and personal time; it's not a catch-all solution.",
+    "file": "sources/management-gitlab-burnout/managing-burnout.md"
+   }
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_evidence": "Creative Commons link in the footer of every handbook page (cache/txt/management-gitlab-handbook/0-leadership.txt)",
+  "id": "management-gitlab-burnout",
+  "title": "Manager guide: identifying and addressing burnout (GitLab Handbook)",
+  "authors": "GitLab",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://handbook.gitlab.com/handbook/leadership/managing-burnout/",
+  "serves": [
+   "notice burnout in tutors and customer service staff",
+   "plan workload"
+  ],
+  "review": "full",
+  "review_note": "Read the whole page (content/handbook/leadership/managing-burnout.md, saved in sources/management-gitlab-burnout/).",
+  "credibility": 58,
+  "relevancy": 66,
+  "impact": 45,
+  "evidence": {
+   "credibility": "Company handbook; cites the WHO definition of burnout.",
+   "relevancy": "Customer service by chat and evening tutoring can lead to burnout; the guide lists signs and actions.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Uses the WHO definition: exhaustion, mental distance or cynicism about the job, and reduced efficacy from chronic work stress.",
+   "In remote, asynchronous work the early signs are easy to miss; ask directly.",
+   "Time off helps but does not solve burnout alone.",
+   "Other remedies: coaching on time management, clearer goals, better delegation, targeted feedback."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "management",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Interviewer questions for the candidate = 80-85%",
+    "file": "sources/management-gitlab-interview/conducting-a-gitlab-interview.md"
+   }
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_evidence": "Creative Commons link in the footer of every handbook page (cache/txt/management-gitlab-handbook/0-leadership.txt)",
+  "id": "management-gitlab-interview",
+  "title": "Conducting a GitLab interview (GitLab Handbook)",
+  "authors": "GitLab",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://handbook.gitlab.com/handbook/hiring/conducting-a-gitlab-interview/",
+  "serves": [
+   "interview tutors and staff in a fair, structured way"
+  ],
+  "review": "main parts",
+  "review_note": "Read the sections before and during the interview, the time split and the quick tips (content/handbook/hiring/conducting-a-gitlab-interview.md, saved in sources/management-gitlab-interview/).",
+  "credibility": 58,
+  "relevancy": 72,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Company handbook; practice that follows structured interview ideas.",
+   "relevancy": "A practical frame (job description, competencies, scorecard, notes) for interviews of tutors.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Before: read the job description and agree with the hiring manager on the competencies to test.",
+   "Use an interview kit with a scorecard and suggested questions.",
+   "Time split: introductions 5%, interviewer questions 80 to 85%, candidate questions 5 to 10%.",
+   "Each interviewer writes notes; later interviewers do not see earlier full feedback, to avoid bias."
+  ]
+ },
+ {
+  "free": true,
+  "access": "blocked",
+  "area": "management",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "management-dellacqua-jagged-frontier",
+  "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality",
+  "authors": "Fabrizio Dell'Acqua, Edward McFowland III, Ethan Mollick, Hila Lifshitz-Assaf, Katherine Kellogg, Saran Rajendran, Lisa Krayer, François Candelon, Karim R. Lakhani",
+  "year": 2023,
+  "type": "paper",
+  "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=64700",
+  "review": "search results only",
+  "serves": [
+   "lead a team where AI does part of the work",
+   "decide which tasks to give to AI"
+  ],
+  "review_note": "Blocked: the HBS PDF and item page returned 403 (cache/log.tsv); the cache holds only a short error text. Scores provisional, based on public information (title, authors, working paper number 24-013).",
+  "credibility": 86,
+  "relevancy": 88,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Pre-registered field experiment with consultants; working paper of HBS.",
+   "relevancy": "Shows that AI helps inside its frontier and harms outside it, the main rule for leading mixed human and AI work.",
+   "impact": "Very widely discussed; count not checked."
+  },
+  "key_points": [
+   "Not read; provisional record. Known from public summaries: AI help raised speed and quality on tasks inside the AI's ability and lowered correctness on a task outside it."
+  ]
+ },
+ {
+  "free": true,
+  "access": "blocked",
+  "area": "management",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "management-frazier-2017",
+  "title": "Psychological safety: A meta-analytic review and extension",
+  "authors": "M. Lance Frazier, Stav Fainshmidt, Ryan L. Klinger, Amir Pezeshkan, Veselina Vracheva",
+  "year": 2017,
+  "type": "paper",
+  "url": "https://doi.org/10.1111/peps.12183",
+  "review": "search results only",
+  "serves": [
+   "build a team where people report mistakes"
+  ],
+  "review_note": "Blocked: the repository copy returned 403 and the DOI link returned 400 (cache/log.tsv). Scores provisional, based on public information.",
+  "credibility": 88,
+  "relevancy": 74,
+  "impact": 78,
+  "evidence": {
+   "credibility": "Meta-analysis in Personnel Psychology.",
+   "relevancy": "Evidence base for psychological safety in teams.",
+   "impact": "Widely cited; count not checked."
+  },
+  "key_points": [
+   "Not read; provisional record."
+  ]
+ },
+ {
+  "free": true,
+  "access": "blocked",
+  "area": "management",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "management-kraft-coaching-2018",
+  "title": "The Effect of Teacher Coaching on Instruction and Achievement: A Meta-Analysis of the Causal Evidence",
+  "authors": "Matthew A. Kraft, David Blazar, Dylan Hogan",
+  "year": 2018,
+  "type": "paper",
+  "url": "https://doi.org/10.3102/0034654318759268",
+  "review": "search results only",
+  "serves": [
+   "coach tutors to teach better"
+  ],
+  "review_note": "Blocked: the author copy on scholar.harvard.edu returned 403 (cache/log.tsv). Scores provisional, based on public information.",
+  "credibility": 90,
+  "relevancy": 84,
+  "impact": 78,
+  "evidence": {
+   "credibility": "Meta-analysis of causal studies in Review of Educational Research.",
+   "relevancy": "Coaching of teachers is the closest evidence for coaching tutors.",
+   "impact": "Widely cited; count not checked."
+  },
+  "key_points": [
+   "Not read; provisional record."
+  ]
+ },
+ {
+  "free": true,
+  "access": "blocked",
+  "area": "management",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "management-sackett-2023",
+  "title": "Revisiting the design of selection systems in light of new findings regarding the validity of widely used predictors",
+  "authors": "Paul R. Sackett, Charlene Zhang, Christopher M. Berry, Filip Lievens",
+  "year": 2023,
+  "type": "paper",
+  "url": "https://doi.org/10.1017/iop.2023.24",
+  "review": "search results only",
+  "serves": [
+   "choose how to select tutors"
+  ],
+  "review_note": "Blocked: cambridge.org returned 403 (cache/log.tsv). Scores provisional, based on public information.",
+  "credibility": 88,
+  "relevancy": 78,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Focal article in Industrial and Organizational Psychology.",
+   "relevancy": "Practical follow-up to the 2022 validity paper.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Not read; provisional record."
+  ]
+ },
+ {
+  "free": true,
+  "access": "blocked",
+  "area": "management",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "management-mroz-2018-meetings",
+  "title": "Do We Really Need Another Meeting? The Science of Workplace Meetings",
+  "authors": "Joseph E. Mroz, Joseph A. Allen, Dana C. Verhoeven, Marissa L. Shuffler",
+  "year": 2018,
+  "type": "paper",
+  "url": "https://doi.org/10.1177/0963721418776307",
+  "review": "search results only",
+  "serves": [
+   "run fewer and better team meetings"
+  ],
+  "review_note": "Blocked: the repository PDF returned 403 (cache/log.tsv). Scores provisional, based on public information.",
+  "credibility": 82,
+  "relevancy": 60,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Review in Current Directions in Psychological Science.",
+   "relevancy": "Background on meetings for a small team.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Not read; provisional record."
+  ]
+ },
+ {
+  "free": true,
+  "access": "blocked",
+  "area": "management",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "management-bauer-2007",
+  "title": "Newcomer adjustment during organizational socialization: A meta-analytic review of antecedents, outcomes, and methods",
+  "authors": "Talya N. Bauer, Todd Bodner, Berrin Erdogan, Donald M. Truxillo, Jennifer S. Tucker",
+  "year": 2007,
+  "type": "paper",
+  "url": "https://doi.org/10.1037/0021-9010.92.3.707",
+  "review": "search results only",
+  "serves": [
+   "onboard new tutors and staff"
+  ],
+  "review_note": "Blocked: the repository PDF returned 403 (cache/log.tsv). Scores provisional, based on public information.",
+  "credibility": 88,
+  "relevancy": 72,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Meta-analysis in the Journal of Applied Psychology.",
+   "relevancy": "Evidence on what makes onboarding work.",
+   "impact": "Widely cited; count not checked."
+  },
+  "key_points": [
+   "Not read; provisional record."
+  ]
+ },
+ {
+  "free": true,
+  "access": "blocked",
+  "area": "management",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "management-stouten-2018",
+  "title": "Successful Organizational Change: Integrating the Management Practice and Scholarly Literatures",
+  "authors": "Jeroen Stouten, Denise M. Rousseau, David De Cremer",
+  "year": 2018,
+  "type": "paper",
+  "url": "https://doi.org/10.5465/annals.2016.0095",
+  "review": "search results only",
+  "serves": [
+   "lead a change in how the team works, for example new software or AI tools"
+  ],
+  "review_note": "Blocked: the CEBMA copy returned 404 (cache/log.tsv). Scores provisional, based on public information.",
+  "credibility": 86,
+  "relevancy": 66,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Review in Academy of Management Annals.",
+   "relevancy": "Steps of change that a small team meets when it adopts new tools.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Not read; provisional record."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "management",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "management-paid-turn-the-ship",
+  "title": "Turn the Ship Around!",
+  "authors": "L. David Marquet",
+  "year": 2012,
+  "type": "book",
+  "url": "https://davidmarquet.com/turn-the-ship-around-book/",
+  "review": "search results only",
+  "serves": [
+   "give control to the people who do the work",
+   "leadership by intent"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 55,
+  "relevancy": 72,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Practitioner memoir of a submarine captain; no research design.",
+   "relevancy": "Leader-leader model: people state their intent, the leader confirms; fits delegation to staff and agents.",
+   "impact": "Popular leadership book; sales not checked."
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "management",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "management-paid-radical-candor",
+  "title": "Radical Candor",
+  "authors": "Kim Scott",
+  "year": 2017,
+  "type": "book",
+  "url": "https://www.radicalcandor.com/",
+  "review": "search results only",
+  "serves": [
+   "give direct, caring feedback to staff"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 50,
+  "relevancy": 68,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Practitioner book from experience at large technology firms.",
+   "relevancy": "A simple frame for feedback: care personally and challenge directly.",
+   "impact": "Popular; not checked."
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "management",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "management-paid-making-of-a-manager",
+  "title": "The Making of a Manager",
+  "authors": "Julie Zhuo",
+  "year": 2019,
+  "type": "book",
+  "url": "https://www.juliezhuo.com/book/manager.html",
+  "review": "search results only",
+  "serves": [
+   "become a first-time manager"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 50,
+  "relevancy": 70,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Practitioner book by a former product design leader.",
+   "relevancy": "For the founder who must manage for the first time.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "management",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "management-paid-effective-executive",
+  "title": "The Effective Executive",
+  "authors": "Peter F. Drucker",
+  "year": 1967,
+  "type": "book",
+  "url": "https://www.harpercollins.com/products/the-effective-executive-peter-f-drucker",
+  "review": "search results only",
+  "serves": [
+   "manage your own time and decisions"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 65,
+  "relevancy": 62,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Classic by a known management thinker; argument, not data.",
+   "relevancy": "Time, contribution and decision habits of a person who leads knowledge work.",
+   "impact": "Classic with very wide use; not checked."
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "management",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "management-paid-who-hiring",
+  "title": "Who: The A Method for Hiring",
+  "authors": "Geoff Smart, Randy Street",
+  "year": 2008,
+  "type": "book",
+  "url": "https://geoffsmart.com/",
+  "review": "search results only",
+  "serves": [
+   "hire staff with a scorecard and structured interviews"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 50,
+  "relevancy": 70,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Consultants' book built on their interviews; not peer-reviewed.",
+   "relevancy": "Scorecard and structured interview steps for small firm hiring.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "management",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "management-paid-elegant-puzzle",
+  "title": "An Elegant Puzzle: Systems of Engineering Management",
+  "authors": "Will Larson",
+  "year": 2019,
+  "type": "book",
+  "url": "https://lethain.com/elegant-puzzle/",
+  "review": "search results only",
+  "serves": [
+   "manage a small software team"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 52,
+  "relevancy": 60,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Practitioner book by an engineering manager.",
+   "relevancy": "Team size, planning and engineering management for the people who build the software.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ }
+]

@@ -1,0 +1,1888 @@
+[
+  {
+    "id": "accountable-accelerate-book",
+    "title": "Accelerate: The Science of Lean Software and DevOps",
+    "authors": "Nicole Forsgren, Jez Humble, Gene Kim",
+    "year": 2018,
+    "type": "book",
+    "url": "https://itrevolution.com/product/accelerate/",
+    "free": false,
+    "area": "accountable",
+    "serves": [
+      "accountable Problem statement",
+      "accountable AI coding: safe tool permissions",
+      "accountable AI coding: depth and size of code review"
+    ],
+    "review": "public page only",
+    "review_note": "Public page only, not opened in this run: the shared web-search budget ran out before these searches, so the bibliographic facts come from general knowledge and are provisional. Content not used.",
+    "credibility": 85,
+    "relevancy": 60,
+    "impact": 90,
+    "evidence": {
+      "credibility": "Book by the founders of the DORA research programme (provisional).",
+      "relevancy": "Background on measuring delivery (small batches, stability); not a direct answer to a requirement.",
+      "impact": "Very widely read; the four key metrics became an industry standard (provisional)."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Provisional: explains the survey research behind the DORA delivery metrics and the practices linked to them.",
+      "Free DORA reports (accountable-dora-2024-2025) cover the newer AI findings."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "accountable-adr-nygard",
+    "title": "Architecture decision record (ADR) examples and templates, incl. Michael Nygard's template (2011)",
+    "authors": "Joel Parker Henderson (collection); Michael Nygard (template)",
+    "year": 2025,
+    "type": "website",
+    "url": "https://github.com/joelparkerhenderson/architecture-decision-record",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "accountable AI coding: decision records",
+      "accountable AI coding: design section of a plan"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw https://raw.githubusercontent.com/joelparkerhenderson/architecture-decision-record/main/README.md (definitions, suggestions, PR guardrails), the Nygard template at locales/en-001/templates/decision-record-template-by-michael-nygard/index.md, and LICENSE.md. Nygard's original 2011 post (thinkrelevance.com) not opened.",
+    "credibility": 65,
+    "relevancy": 82,
+    "impact": 75,
+    "evidence": {
+      "credibility": "A practitioner collection by a named author; Nygard's template is the widely used original.",
+      "relevancy": "Decision records with 'context, decision, status, consequences' are Nygard's form; a small team that codes with AI agents needs them.",
+      "impact": "The repository is a popular reference; star count not checked (API blocked)."
+    },
+    "license": "CC-BY-NC-SA-4.0 or OGL-UK-3.0 (author's own text); templates by others keep their licenses",
+    "license_evidence": "https://raw.githubusercontent.com/joelparkerhenderson/architecture-decision-record/main/LICENSE.md",
+    "raw": [],
+    "key_points": [
+      "An ADR records one important architecture decision with its context and consequences; the set of ADRs is the decision log.",
+      "Nygard's template has sections Title, Status (proposed, accepted, rejected, deprecated, superseded), Context, Decision, Consequences.",
+      "Good ADRs give the rationale, cover one decision, carry timestamps and are immutable: amend or supersede, never edit old text.",
+      "Teams often review an ADR one month later to compare it with what happened.",
+      "Tools can fail a pull request when watched code paths change without an ADR update."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "accountable-anthropic-effective-agents",
+    "title": "Building Effective Agents (blog) and its cookbook reference implementation",
+    "authors": "Erik Schluntz, Barry Zhang (Anthropic)",
+    "year": 2024,
+    "type": "article",
+    "url": "https://www.anthropic.com/engineering/building-effective-agents",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "accountable AI coding: one agent directs others",
+      "accountable AI coding: logs of agent work",
+      "accountable AI coding: a grader rubric",
+      "accountable AI coding: start simple"
+    ],
+    "review": "main parts",
+    "review_note": "Blog: WebSearch summaries only (anthropic.com blocked). Cookbook: read raw https://raw.githubusercontent.com/anthropics/anthropic-cookbook/main/patterns/agents/README.md, orchestrator_workers.ipynb and evaluator_optimizer.ipynb (markdown cells), LICENSE. 'main parts' refers to the cookbook; the blog itself is search only.",
+    "credibility": 90,
+    "relevancy": 88,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Primary source from the model maker; authors named in the cookbook README.",
+      "relevancy": "Defines orchestrator-workers and evaluator-optimizer (a grader loop) and the 'start simple' rule for work with AI agents.",
+      "impact": "Widely cited agent-design guide; counts not checked."
+    },
+    "license": "Cookbook MIT; blog all rights reserved",
+    "license_evidence": "https://raw.githubusercontent.com/anthropics/anthropic-cookbook/main/LICENSE",
+    "raw": [
+      {
+        "file": "sources/accountable-anthropic-effective-agents/README.md",
+        "from": "https://raw.githubusercontent.com/anthropics/anthropic-cookbook/main/patterns/agents/README.md",
+        "what": "Building Effective Agents Cookbook README"
+      },
+      {
+        "file": "sources/accountable-anthropic-effective-agents/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/anthropics/anthropic-cookbook/main/LICENSE",
+        "what": "MIT License"
+      }
+    ],
+    "key_points": [
+      "Workflows run LLMs and tools through predefined code paths; agents let the model direct its own steps and tool use.",
+      "Find the simplest solution that works; add complexity only when it is needed; prefer simple composable patterns over big frameworks.",
+      "Patterns: prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer.",
+      "Orchestrator-workers: a central model breaks a task into subtasks it cannot predict in advance and gives each to a worker; cost is N+1 calls.",
+      "Evaluator-optimizer fits when there are clear evaluation criteria and feedback can demonstrably improve the output.",
+      "Agentic systems trade latency and cost for task performance."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "accountable-anthropic-multi-agent-research",
+    "title": "How we built our multi-agent research system",
+    "authors": "Anthropic",
+    "year": 2025,
+    "type": "article",
+    "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "plan the work of several AI agents",
+      "control the cost of AI agents"
+    ],
+    "review": "main parts",
+    "review_note": "Read the introduction, the section on the benefits of several agents and the rule on scaling the effort. The sections on evaluation and production were not read.",
+    "credibility": 78,
+    "relevancy": 74,
+    "impact": 65,
+    "evidence": {
+      "credibility": "A company writes about its own product; the test set is internal.",
+      "relevancy": "Gives simple rules for how many agents a task needs.",
+      "impact": "not checked"
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "Simple fact-finding requires just 1 agent with 3-10 tool calls, direct comparisons might need 2-4 subagents with 10-15 calls each, and complex research might use more than 10 subagents with clearly divided responsibilities.",
+        "file": "cache/txt/accountable-anthropic-multi-agent-research/0-post.txt"
+      }
+    ],
+    "key_points": [
+      "One lead agent makes a plan and starts helper agents that search at the same time.",
+      "On an internal test, the group of agents was 90.2% better than one agent alone.",
+      "On one public test, three factors explained 95% of the difference. The amount of tokens alone explained 80%.",
+      "Rule for effort: 1 agent with 3 to 10 tool calls for a simple fact, 2 to 4 helpers for a comparison, more than 10 for complex research.",
+      "The numbers come from the vendor and are not confirmed by others."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "accountable-bacchelli-bird-2013",
+    "title": "Expectations, Outcomes, and Challenges of Modern Code Review",
+    "authors": "Alberto Bacchelli, Christian Bird",
+    "year": 2013,
+    "type": "paper",
+    "url": "https://www.microsoft.com/en-us/research/publication/expectations-outcomes-and-challenges-of-modern-code-review/",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "human review of code written with AI",
+      "share knowledge in a small team"
+    ],
+    "review": "main parts",
+    "review_note": "Read the abstract, the summary of method and results in the introduction, and the part \"Finding defects: When expectations do not meet reality\" in the PDF from Microsoft Research. The part on understanding needs was not read. DOI: 10.1109/ICSE.2013.6606617.",
+    "credibility": 92,
+    "relevancy": 78,
+    "impact": 78,
+    "evidence": {
+      "credibility": "Peer-reviewed (ICSE 2013); a study inside Microsoft that later work cites often.",
+      "relevancy": "Shows what a review gives in practice: mostly understanding and shared knowledge.",
+      "impact": "1,137 citations in OpenAlex, 582 in Crossref (16 Dec 2026)"
+    },
+    "license": "publisher copyright (IEEE); free copy on the authors' institute page",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "reviews are less about defects than expected and instead provide additional benefits such as knowledge transfer, increased team awareness, and creation of alternative solutions to problems",
+        "file": "cache/txt/accountable-bacchelli-bird-2013/0-landing.txt"
+      },
+      {
+        "text": "Review comments about defects are few, comprising one-eighth of the total in our sample",
+        "file": "cache/txt/accountable-bacchelli-bird-2013/3-pdf-ms2-flow.txt"
+      }
+    ],
+    "key_points": [
+      "The authors watched 17 developers in 16 product teams, sorted 570 review comments, and surveyed 165 managers and 873 programmers.",
+      "People say that they review to find defects. Only about one comment in eight is about a defect.",
+      "These defects are mostly small logic errors, not design problems.",
+      "Reviews also spread knowledge, keep the team informed and bring better solutions.",
+      "To understand the change is the hardest part, and tools did not help much with it.",
+      "Inference: if the reviewer does not understand the change, the review gives little. Small changes protect the understanding."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "accountable-bsrs-book",
+    "title": "Building Secure and Reliable Systems (print edition)",
+    "authors": "Heather Adkins, Betsy Beyer, Paul Blankinship, Piotr Lewandowski, Ana Oprea, Adam Stubblefield",
+    "year": 2020,
+    "type": "book",
+    "url": "https://www.oreilly.com/library/view/building-secure-and/9781492083115/",
+    "free": false,
+    "area": "accountable",
+    "serves": [
+      "accountable Security: supply chain",
+      "accountable AI coding: a review ledger that agents cannot change",
+      "accountable AI coding: a person records each review"
+    ],
+    "review": "public page only",
+    "review_note": "Public page only, not opened in this run: the shared web-search budget ran out before these searches, so the bibliographic facts come from general knowledge and are provisional. Content not used. General knowledge says Google publishes a free online edition on its SRE book site; not verified.",
+    "credibility": 85,
+    "relevancy": 70,
+    "impact": 75,
+    "evidence": {
+      "credibility": "O'Reilly book by Google security and SRE staff (provisional).",
+      "relevancy": "Covers least privilege, multi-party authorization and code review as a security control, which bear on a review ledger that agents cannot change (provisional).",
+      "impact": "Known in the security and SRE niche; numbers not checked."
+    },
+    "license": "all rights reserved (print)",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Provisional: Google's practices for designing systems that are both secure and reliable, including least privilege and multi-party authorization.",
+      "Check the free online edition first."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "accountable-claude-code-best-practices",
+    "title": "Best practices for Claude Code",
+    "authors": "Anthropic",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://code.claude.com/docs/en/best-practices",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "write code with AI agents in an accountable way",
+      "give an agent a check that it can run"
+    ],
+    "review": "main parts",
+    "review_note": "Read the introduction, \"Deterministic and non-deterministic instructions\", \"Give Claude a check to run\", the Stop hook example and \"What you can stop doing\". The page changed completely since the first reading: the old advice \"explore, plan, code, commit\" is no longer its structure.",
+    "credibility": 88,
+    "relevancy": 92,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Official manual of the tool maker.",
+      "relevancy": "Daily tool of this way of working. It tells which rules the tool only follows and which rules it must obey.",
+      "impact": "not checked"
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "Give Claude something it can run that comes back pass or fail. Once it has that, it can keep going on its own and you don't have to watch.",
+        "file": "cache/txt/accountable-claude-code-best-practices/1-md.txt"
+      }
+    ],
+    "key_points": [
+      "An instruction in a prompt or in a notes file is a request. The model usually follows it, but there is no guarantee.",
+      "A hook, a deny rule or a managed setting is enforced by the program every time.",
+      "Give the agent a check that answers pass or fail: a test, a build, a type check, a screenshot. Without it, the person becomes the test.",
+      "Ask for evidence: the command and its output, not only \"all tests pass\".",
+      "A reviewer who did not write the code should look at the change. Tell the reviewer to skip style, or it always finds something.",
+      "Write in the notes file only what the agent cannot read in the code.",
+      "Old tricks such as capital letters and \"think harder\" are no longer necessary, says the page."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "accountable-code-complete-book",
+    "title": "Code Complete, 2nd edition",
+    "authors": "Steve McConnell",
+    "year": 2004,
+    "type": "book",
+    "url": "https://www.microsoftpressstore.com/store/code-complete-9780735619678",
+    "free": false,
+    "area": "accountable",
+    "serves": [
+      "accountable AI coding: guides to learn the stack",
+      "accountable AI coding: a grader rubric",
+      "accountable AI coding: depth and size of code review"
+    ],
+    "review": "public page only",
+    "review_note": "Public page only, not opened in this run: the shared web-search budget ran out before these searches, so the bibliographic facts come from general knowledge and are provisional. Content not used.",
+    "credibility": 85,
+    "relevancy": 65,
+    "impact": 90,
+    "evidence": {
+      "credibility": "Classic construction handbook from Microsoft Press by a known author (provisional).",
+      "relevancy": "Source for rubric items on construction quality and inspections, but old (provisional).",
+      "impact": "One of the most widely read software books (provisional)."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Provisional: a handbook of code construction practice (design in construction, naming, routines, defensive programming, reviews and inspections, testing).",
+      "Its inspection data predate modern lightweight review; weigh them with accountable-sadowski-google-review-2018."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "accountable-dora-2024-2025",
+    "title": "DORA reports: Accelerate State of DevOps 2024 and State of AI-assisted Software Development 2025",
+    "authors": "DORA (Google Cloud)",
+    "year": 2025,
+    "type": "report",
+    "url": "https://dora.dev/research/2025/dora-report/",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "write code with AI agents in an accountable way",
+      "keep changes small and tested"
+    ],
+    "review": "main parts",
+    "review_note": "Read the official summary pages of the 2024 and 2025 reports in full (cache/txt/accountable-dora-2024-2025/0-2024.txt, 1-2025.txt), the two Google Cloud announcement posts in full (2-gc-2024.txt, 3-gc-2025.txt) and the 2024 errata page. The full report PDFs were not opened; numbers come from the official summaries.",
+    "credibility": 82,
+    "relevancy": 73,
+    "impact": 78,
+    "evidence": {
+      "credibility": "Large yearly survey programme by Google Cloud; survey answers, not an experiment.",
+      "relevancy": "Links AI use to the speed and the stability of software delivery.",
+      "impact": "not checked"
+    },
+    "license": "not checked",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "As AI adoption increased, it was accompanied by an estimated  decrease in delivery throughput by 1.5%, and an estimated reduction in delivery stability by 7.2%.",
+        "file": "cache/txt/accountable-dora-2024-2025/2-gc-2024.txt"
+      },
+      {
+        "text": "AI's primary role is as an amplifier, magnifying an organization's existing strengths and weaknesses",
+        "file": "cache/txt/accountable-dora-2024-2025/1-2025.txt"
+      }
+    ],
+    "key_points": [
+      "2024: 25% more AI adoption went with 7.5% better documentation, 3.4% better code quality and 3.1% faster review.",
+      "2024: the same change went with 1.5% less delivery throughput and 7.2% less delivery stability.",
+      "2025: 90% of the people asked use AI at work, and more than 80% believe that it made them more productive. 30% have little or no trust in AI code.",
+      "2025: more AI now goes with higher throughput, but still with lower stability.",
+      "The report calls AI an amplifier: it makes strong teams stronger and weak processes weaker.",
+      "The protection is old and simple: small changes, automatic tests, version control and fast feedback."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "accountable-ears-2009",
+    "title": "EARS: the Easy Approach to Requirements Syntax (guide by its author; first published in 2009)",
+    "authors": "Alistair Mavin",
+    "year": 2009,
+    "type": "article",
+    "url": "https://alistairmavin.com/ears/",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "accountable AI coding: write a plan that a person and an agent understand",
+      "write acceptance tests"
+    ],
+    "review": "full",
+    "review_note": "Read the author's official page in full (about 800 words). The 2009 conference paper (DOI 10.1109/RE.2009.9) has no free copy in OpenAlex and was not opened.",
+    "credibility": 85,
+    "relevancy": 88,
+    "impact": 64,
+    "evidence": {
+      "credibility": "Written by the person who created the method at Rolls-Royce; the method was published at a conference.",
+      "relevancy": "Five sentence patterns turn a wish into a rule that a test can check.",
+      "impact": "440 citations of the 2009 paper in OpenAlex, 274 in Crossref; the page names users such as Airbus, Bosch, Intel and NASA"
+    },
+    "license": "all rights reserved",
+    "license_evidence": "https://alistairmavin.com/ears/",
+    "quotes": [
+      {
+        "text": "The clauses of a requirement written in EARS always appear in the same order.",
+        "file": "cache/txt/accountable-ears-2009/0-author-page.txt"
+      },
+      {
+        "text": "EARS reduces or even eliminates common problems found in natural language requirements.",
+        "file": "cache/txt/accountable-ears-2009/0-author-page.txt"
+      }
+    ],
+    "key_points": [
+      "Always true: The <system> shall <response>.",
+      "While a state lasts: While <state>, the <system> shall <response>.",
+      "When something happens: When <trigger>, the <system> shall <response>.",
+      "If something goes wrong: If <trigger>, then the <system> shall <response>.",
+      "Only with an option: Where <feature is included>, the <system> shall <response>.",
+      "A requirement has any number of preconditions, at most one trigger, one system name and one or more responses, always in the same order.",
+      "The author says that the method helps most when people write requirements in English as a second language."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "accountable-github-review-controls",
+    "title": "GitHub Docs: protected branches, code owners, commit signature verification, rulesets",
+    "authors": "GitHub",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "accountable AI coding: a person records each review",
+      "accountable AI coding: a changed file voids its review",
+      "accountable AI coding: a review ledger that agents cannot change",
+      "accountable AI coding: depth and size of code review"
+    ],
+    "review": "full",
+    "review_note": "Read raw from github/docs main/content: about-protected-branches.md, about-code-owners.md, about-commit-signature-verification.md, about-rulesets.md, available-rules-for-rulesets.md; LICENSE (CC BY 4.0) and LICENSE-CODE (MIT).",
+    "credibility": 95,
+    "relevancy": 92,
+    "impact": 90,
+    "evidence": {
+      "credibility": "The maker's own documentation of the controls.",
+      "relevancy": "Gives the exact platform features that can carry a review ledger that only one person can change and a stale approval that is dismissed when the diff changes.",
+      "impact": "Used by millions of repositories on GitHub."
+    },
+    "license": "CC BY 4.0 (docs content); MIT (code)",
+    "license_evidence": "https://raw.githubusercontent.com/github/docs/main/LICENSE",
+    "raw": [
+      {
+        "file": "sources/accountable-github-review-controls/about-protected-branches.md",
+        "from": "https://raw.githubusercontent.com/github/docs/main/content/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches.md",
+        "what": "About protected branches"
+      },
+      {
+        "file": "sources/accountable-github-review-controls/about-code-owners.md",
+        "from": "https://raw.githubusercontent.com/github/docs/main/content/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners.md",
+        "what": "About code owners"
+      },
+      {
+        "file": "sources/accountable-github-review-controls/about-commit-signature-verification.md",
+        "from": "https://raw.githubusercontent.com/github/docs/main/content/authentication/managing-commit-signature-verification/about-commit-signature-verification.md",
+        "what": "About commit signature verification"
+      },
+      {
+        "file": "sources/accountable-github-review-controls/about-rulesets.md",
+        "from": "https://raw.githubusercontent.com/github/docs/main/content/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets.md",
+        "what": "About rulesets"
+      },
+      {
+        "file": "sources/accountable-github-review-controls/available-rules-for-rulesets.md",
+        "from": "https://raw.githubusercontent.com/github/docs/main/content/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets.md",
+        "what": "Available rules for rulesets"
+      },
+      {
+        "file": "sources/accountable-github-review-controls/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/github/docs/main/LICENSE",
+        "what": "Creative Commons Attribution 4.0"
+      }
+    ],
+    "key_points": [
+      "Required reviews: a pull request needs the set number of approvals from people with write permission before merge.",
+      "Dismiss stale approvals: GitHub records the diff at approval time; if the diff changes, the approval is dismissed and a new one is needed.",
+      "Require approval of the most recent reviewable push: someone other than the last pusher must approve, which blocks a 'hijacked' approved pull request.",
+      "Code owners (CODEOWNERS in .github/, root or docs/) are auto-requested; with the setting on, their approval is required. Owners need write permission.",
+      "By default, admins and roles with 'bypass branch protections' are not bound by the rule unless 'Do not allow bypassing' is set.",
+      "Rulesets (up to 75 per repository) layer with branch protection; a new rule adds one extra approval for Copilot pull requests that no person is credited with, because one approval then no longer means two people.",
+      "Signed commits (GPG, SSH or S/MIME) show 'Verified'; the verification record is stored and stays even after key rotation.",
+      "Inference: an approval proves an account, not a human. A review ledger still needs one person's account as its only writer, and agents must not hold that account's tokens."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "accountable-goodhart-variants-2018",
+    "title": "Categorizing Variants of Goodhart's Law",
+    "authors": "David Manheim, Scott Garrabrant",
+    "year": 2018,
+    "type": "paper",
+    "url": "https://arxiv.org/abs/1803.04585",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "set targets that people and agents cannot cheat",
+      "use an AI grader for code or answers"
+    ],
+    "review": "main parts",
+    "review_note": "Read the sections on regressional, extremal (first part), causal (first part) and adversarial Goodhart effects (first part) in the arXiv PDF of 10 pages.",
+    "credibility": 72,
+    "relevancy": 70,
+    "impact": 62,
+    "evidence": {
+      "credibility": "Preprint by named researchers; not peer-reviewed as far as seen.",
+      "relevancy": "Explains why a score stops being a good score when people work only for the score.",
+      "impact": "419 citations in OpenAlex (16 Dec 2026)"
+    },
+    "license": "CC BY-NC-SA (according to OpenAlex)",
+    "license_evidence": "https://api.openalex.org/works/doi:10.48550/arXiv.1803.04585",
+    "quotes": [
+      {
+        "text": "When selecting for a proxy measure, you select not only for the true goal, but also for the difference between the proxy and the goal.",
+        "file": "cache/txt/accountable-goodhart-variants-2018/1-pdf-flow.txt"
+      }
+    ],
+    "key_points": [
+      "A measure (proxy) stands for a goal that you cannot see directly, for example \"tests pass\" for \"the code works\".",
+      "Regressional effect: if you pick the highest scores, you also pick the luckiest errors. No measure avoids this.",
+      "Extremal effect: far outside the normal range the link between measure and goal can break.",
+      "Causal effect: to push the measure does not always move the goal.",
+      "Adversarial effect: another actor knows the measure and acts to look good.",
+      "Inference: use several checks, change them from time to time, and let a person look at the best scores too."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "accountable-google-eng-practices",
+    "title": "Google Engineering Practices: Code Review Developer Guide (reviewer guide, small CLs)",
+    "authors": "Google",
+    "year": 2019,
+    "type": "docs",
+    "url": "https://google.github.io/eng-practices/",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "accountable AI coding: depth and size of code review",
+      "accountable AI coding: a person records each review",
+      "accountable AI coding: a grader rubric",
+      "accountable AI coding: guides to learn the stack"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from google/eng-practices master: review/index.md, review/reviewer/standard.md, review/reviewer/looking-for.md, review/reviewer/speed.md, review/developer/small-cls.md, README.md, LICENSE.",
+    "credibility": 88,
+    "relevancy": 90,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Google's own published practice, a primary source for how Google reviews; not a study.",
+      "relevancy": "Answers how deep and how large a code review should be and gives rubric items for an automatic grader.",
+      "impact": "Widely linked practitioner guide; star count not checked (GitHub API blocked)."
+    },
+    "license": "CC BY 3.0",
+    "license_evidence": "https://raw.githubusercontent.com/google/eng-practices/master/LICENSE",
+    "raw": [
+      {
+        "file": "sources/accountable-google-eng-practices/standard.md",
+        "from": "https://raw.githubusercontent.com/google/eng-practices/master/review/reviewer/standard.md",
+        "what": "The Standard of Code Review"
+      },
+      {
+        "file": "sources/accountable-google-eng-practices/looking-for.md",
+        "from": "https://raw.githubusercontent.com/google/eng-practices/master/review/reviewer/looking-for.md",
+        "what": "What to look for in a code review"
+      },
+      {
+        "file": "sources/accountable-google-eng-practices/speed.md",
+        "from": "https://raw.githubusercontent.com/google/eng-practices/master/review/reviewer/speed.md",
+        "what": "Speed of Code Reviews"
+      },
+      {
+        "file": "sources/accountable-google-eng-practices/small-cls.md",
+        "from": "https://raw.githubusercontent.com/google/eng-practices/master/review/developer/small-cls.md",
+        "what": "Small CLs"
+      },
+      {
+        "file": "sources/accountable-google-eng-practices/index.md",
+        "from": "https://raw.githubusercontent.com/google/eng-practices/master/review/index.md",
+        "what": "Code Review Developer Guide"
+      },
+      {
+        "file": "sources/accountable-google-eng-practices/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/google/eng-practices/master/LICENSE",
+        "what": "CC BY 3.0 Unported"
+      }
+    ],
+    "key_points": [
+      "The senior rule: approve a change once it definitely improves overall code health, even if it is not perfect.",
+      "Look at every line you are assigned; do not skim human-written code and assume it is fine; if you cannot understand it, ask for clarity.",
+      "If a reviewer reviews only part of a change, the reviewer must write which parts were reviewed.",
+      "About 100 lines is usually a reasonable change; 1000 lines is usually too large; 200 lines across 50 files is usually too large too.",
+      "A reviewer may reject a change only because it is too large.",
+      "One business day is the maximum time to respond to a review request.",
+      "Checklist: design, functionality, complexity, tests, naming, comments, style, consistency, documentation."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "accountable-he-fake-stars",
+    "title": "Six Million (Suspected) Fake Stars on GitHub: A Growing Spiral of Popularity Contests, Spam, and Malware",
+    "authors": "Hao He, Haoqin Yang, Philipp Burckhardt, Alexandros Kapravelos, Bogdan Vasilescu, Christian Kästner",
+    "year": 2026,
+    "type": "paper",
+    "url": "https://doi.org/10.1145/3744916.3764531",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "choose safe open-source parts",
+      "read popularity numbers with care"
+    ],
+    "review": "main parts",
+    "review_note": "Read the abstract, the introduction with the research questions, the scale of the data and the main numbers, the list of contributions and part of section 2 (how stars are sold) in the arXiv PDF text (cache/txt/accountable-he-fake-stars/1-pdf-flow.txt). The detailed method tables were skimmed.",
+    "credibility": 88,
+    "relevancy": 84,
+    "impact": 45,
+    "evidence": {
+      "credibility": "Accepted at ICSE 2026, a leading software engineering conference.",
+      "relevancy": "Tests the common habit of using the star count as a sign of quality.",
+      "impact": "44 citations in OpenAlex, 5 in Crossref (16 Dec 2026); very recent"
+    },
+    "license": "CC BY (ACM version, according to OpenAlex)",
+    "license_evidence": "https://api.openalex.org/works/doi:10.1145/3744916.3764531",
+    "quotes": [
+      {
+        "text": "fake stars only have a promotion effect in the short term (i.e., less than two months) and become a liability in the long term",
+        "file": "cache/txt/accountable-he-fake-stars/0-abs.txt"
+      },
+      {
+        "text": "the majority of fake stars are used to promote short-lived phishing malware repositories",
+        "file": "cache/txt/accountable-he-fake-stars/0-abs.txt"
+      }
+    ],
+    "key_points": [
+      "StarScout scanned all GitHub events from July 2019 to December 2024 (63.9 million users, 331 million repositories, 326 million stars).",
+      "It found 6.0 million suspected fake stars and 18,617 repositories with fake star campaigns.",
+      "It detected 81% of repositories and 76% of accounts of a confirmed malware campaign; flagged accounts had deletion ratios up to 90%.",
+      "Fake star activity surged in 2024; most fake stars promote short-lived phishing malware repositories, the rest mostly AI, blockchain, tool and tutorial repositories.",
+      "Bought stars help for less than two months and then become a liability.",
+      "Inference: use stars only together with signals that are harder to fake, such as release history, maintainers and real dependents."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "accountable-metr-rct-2025",
+    "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity, with the update of February 2026",
+    "authors": "Joel Becker, Nate Rush, Beth Barnes, David Rein (METR)",
+    "year": 2025,
+    "type": "paper",
+    "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "plan time for work with AI agents",
+      "measure speed instead of asking for it"
+    ],
+    "review": "main parts",
+    "review_note": "Read the METR article (motivation, method, main result) and most of the update \"We are Changing our Developer Productivity Experiment Design\" of 24 February 2026 (https://metr.org/blog/2026-02-24-uplift-update/). The arXiv paper 2507.09089 was downloaded but not read.",
+    "credibility": 85,
+    "relevancy": 86,
+    "impact": 68,
+    "evidence": {
+      "credibility": "A randomized controlled trial by an independent research group; the authors publish the weak points of their own new data.",
+      "relevancy": "The best known experiment on the question \"does AI make a developer faster?\".",
+      "impact": "537 citations in OpenAlex (16 Dec 2026)"
+    },
+    "license": "CC BY (arXiv version, according to OpenAlex)",
+    "license_evidence": "https://api.openalex.org/works/doi:10.48550/arXiv.2507.09089",
+    "quotes": [
+      {
+        "text": "we find that when developers use AI tools, they take 19% longer than without—AI makes them slower",
+        "file": "cache/txt/accountable-metr-rct-2025/0-blog.txt"
+      },
+      {
+        "text": "For the subset of the original developers who participated in the later study, we now estimate a speedup of -18% with a confidence interval between -38% and +9%.",
+        "file": "cache/txt/accountable-metr-rct-2025/3-update-2026.txt"
+      }
+    ],
+    "key_points": [
+      "Early 2025: 16 experienced developers did 246 real tasks. Chance decided if AI was allowed for each task.",
+      "With AI, the tasks took 19% longer (confidence interval +2% to +39%).",
+      "The developers had expected to be 24% faster. After the study they still believed that they had been 20% faster.",
+      "METR now marks this result as out of date.",
+      "New data since August 2025: the time changed by -18% for returning developers (interval -38% to +9%) and by -4% for new ones (interval -15% to +9%).",
+      "METR calls the new data weak evidence, because between a third and a half of the developers kept back tasks that they did not want to do without AI.",
+      "Inference: measure the time and the rework of your own tasks. Do not trust the feeling of speed."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "accountable-nist-ssdf",
+    "title": "NIST SP 800-218: Secure Software Development Framework (SSDF) Version 1.1",
+    "authors": "Murugiah Souppaya, Karen Scarfone, Donna Dodson (NIST)",
+    "year": 2022,
+    "type": "standard",
+    "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "write code with AI agents in an accountable way",
+      "choose safe open-source parts"
+    ],
+    "review": "main parts",
+    "review_note": "Read the landing page abstract, section 1 (first half), the text of section 2 (the four groups) and the table row for practice PW.4 in the PDF, and the page of the version 1.2 draft. The other rows of the practice table were not read.",
+    "credibility": 96,
+    "relevancy": 78,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official publication of the US standards institute NIST.",
+      "relevancy": "Gives the checklist behind written plans, protected code, reviewed parts and reaction to security holes.",
+      "impact": "Tied to US Executive Order 14028 in its own appendix; adoption numbers not checked"
+    },
+    "license": "US government work, free of charge; reuse terms not read",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "Following these practices should help software producers reduce the number of vulnerabilities in released software, mitigate the potential impact of the exploitation of undetected or unaddressed vulnerabilities, and address the root causes of vulnerabilities to prevent future recurrences.",
+        "file": "cache/txt/accountable-nist-ssdf/0-landing.txt"
+      },
+      {
+        "text": "the earlier in the SDLC that security is addressed, the less effort and cost is ultimately required to achieve the same level of security",
+        "file": "cache/txt/accountable-nist-ssdf/1-pdf.txt"
+      }
+    ],
+    "key_points": [
+      "The practices form four groups: Prepare the Organization, Protect the Software, Produce Well-Secured Software, Respond to Vulnerabilities.",
+      "Each practice has an id, tasks, examples and references. No example is required.",
+      "Security work that starts early costs less for the same level of security. The document calls this \"shifting left\".",
+      "Practice PW.4 says: reuse well-secured software instead of writing the same function again. Task PW.4.1 asks for a review of each outside part in its context of use, and for provenance data such as a list of components.",
+      "The document adds no new rules. It groups practices from existing standards.",
+      "A draft of version 1.2 (SP 800-218 Rev. 1) is dated 17 December 2025; its comment period closed on 30 January 2026. A final 1.2 was not looked for."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "accountable-ohm-backstabber-2020",
+    "title": "Backstabber's Knife Collection: A Review of Open Source Software Supply Chain Attacks",
+    "authors": "Marc Ohm, Henrik Plate, Arnold Sykosch, Michael Meier",
+    "year": 2020,
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2005.09535",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "choose safe open-source parts",
+      "security of the software supply chain"
+    ],
+    "review": "main parts",
+    "review_note": "Read the abstract, the start of the introduction and sections 5.1 to 5.6 (data set, time, trigger, conditions, injection, goal) in the arXiv PDF. The attack trees and the related work were not read.",
+    "credibility": 88,
+    "relevancy": 80,
+    "impact": 68,
+    "evidence": {
+      "credibility": "Peer-reviewed conference paper (Springer, 2020) with a hand-checked data set.",
+      "relevancy": "Shows with data how a bad package enters a project and when it runs.",
+      "impact": "605 citations in OpenAlex, 259 in Crossref (16 Dec 2026)"
+    },
+    "license": "not stated in OpenAlex; arXiv licence not read",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "on average a malicious package is available for 209 days",
+        "file": "cache/txt/accountable-ohm-backstabber-2020/1-pdf.txt"
+      },
+      {
+        "text": "most (61%) malicious packages mimic existing packages’ names via typosquatting",
+        "file": "cache/txt/accountable-ohm-backstabber-2020/1-pdf.txt"
+      }
+    ],
+    "key_points": [
+      "The data set has 174 malicious packages from real attacks between November 2015 and November 2019.",
+      "62.6% come from npm, 21.3% from RubyGems and 16.1% from PyPI.",
+      "A malicious package stayed online for 209 days on average (median 67, longest 1,216) before a public report.",
+      "61% copy the name of a known package with a small change (typosquatting).",
+      "56% start during installation, 43% when the program runs and 1% in the test routine.",
+      "Most packages try to steal data such as keys and environment variables. 34% download a second harmful program.",
+      "Inference: check the exact name of each new package and do not let packages run scripts during installation unless a person allows it."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "accountable-openssf-best-practices",
+    "title": "OpenSSF Best Practices Badge: criteria for FLOSS projects (passing, silver, gold)",
+    "authors": "David A. Wheeler and contributors (Linux Foundation / OpenSSF)",
+    "year": 2025,
+    "type": "standard",
+    "url": "https://www.bestpractices.dev/criteria",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "accountable AI coding: accept an open-source part (maintained, license, no high advisory)",
+      "accountable AI coding: pin exact versions and licenses"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw: coreinfrastructure/best-practices-badge main/docs/criteria.md (the old generated copy; read introduction, terminology, Change Control and Security sections), LICENSE. The live criteria site bestpractices.dev was not opened; the repo file says the current text moved there.",
+    "credibility": 88,
+    "relevancy": 75,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Run by OpenSSF; criteria written by a known security expert and the community.",
+      "relevancy": "Gives self-certified evidence that a check of a package could read (badge level) and one concrete vulnerability rule (60 days).",
+      "impact": "Known in the open-source security niche; badge counts not checked."
+    },
+    "license": "MIT OR CC-BY-3.0+ (SPDX header in criteria.md)",
+    "license_evidence": "https://raw.githubusercontent.com/coreinfrastructure/best-practices-badge/main/LICENSE",
+    "raw": [],
+    "key_points": [
+      "The badge has three levels (passing, silver, gold); a project must meet passing first. Projects self-certify.",
+      "All MUST criteria must be met; a SHOULD can be skipped only with a written reason.",
+      "Passing needs a public version-controlled repository that records what changed, who changed it and when, plus a unique version id for each release.",
+      "There must be no unpatched vulnerability of medium or higher severity (CVSS 4.0 or more) that has been public for more than 60 days.",
+      "The repository must not leak a working private credential.",
+      "The file in the repo is an old copy; the current criteria live on bestpractices.dev."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "accountable-ossf-scorecard",
+    "title": "OpenSSF Scorecard: check documentation and aggregate score",
+    "authors": "OpenSSF Scorecard project",
+    "year": 2026,
+    "type": "tool",
+    "url": "https://github.com/ossf/scorecard",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "accountable AI coding: pin exact versions and licenses",
+      "accountable AI coding: accept an open-source part (maintained, license, no high advisory)",
+      "accountable AI coding: a person records each review",
+      "accountable Risk: malicious package"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw: ossf/scorecard main/docs/checks.md (Branch-Protection, Code-Review, Contributors, License, Maintained, Pinned-Dependencies, Vulnerabilities in full; others by heading), main/README.md (aggregate score, REST API), LICENSE.",
+    "credibility": 92,
+    "relevancy": 93,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Maker's own documentation of an OpenSSF tool; the check text is generated from checks.yaml.",
+      "relevancy": "Gives ready, measurable signals to accept an open-source part (maintained, pinned, license, vulnerabilities, code review) beyond GitHub stars.",
+      "impact": "Runs over many open-source projects and feeds a public BigQuery set and REST API; exact counts not checked."
+    },
+    "license": "Apache-2.0 (code); REST API data CDLA-Permissive-2.0",
+    "license_evidence": "https://raw.githubusercontent.com/ossf/scorecard/main/LICENSE",
+    "raw": [
+      {
+        "file": "sources/accountable-ossf-scorecard/checks.md",
+        "from": "https://raw.githubusercontent.com/ossf/scorecard/main/docs/checks.md",
+        "what": "Scorecard check documentation"
+      },
+      {
+        "file": "sources/accountable-ossf-scorecard/README.md",
+        "from": "https://raw.githubusercontent.com/ossf/scorecard/main/README.md",
+        "what": "Scorecard README (aggregate score, API)"
+      },
+      {
+        "file": "sources/accountable-ossf-scorecard/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/ossf/scorecard/main/LICENSE",
+        "what": "Apache License 2.0"
+      }
+    ],
+    "key_points": [
+      "Each check scores 0 to 10; the aggregate is a weighted average with weights Critical 10, High 7.5, Medium 5, Low 2.5. The README warns that the aggregate hides which behaviours a project has.",
+      "Maintained: archived gives the lowest score; at least one commit a week over the last 90 days gives the highest; repositories younger than 90 days are not assessed.",
+      "Code-Review looks at about the last 30 commits; an unreviewed human change costs 7 points, several cost 3 more. Reviews by bots, including AI/ML bots, do not count as code review.",
+      "Branch-Protection is tiered: tier 4 (9/10) needs two reviewers and code-owner review; tier 5 (10/10) needs stale approvals dismissed on new commits and admins included.",
+      "Pinned-Dependencies means pinned to a hash, not a version range; lock files should be committed. Pinning delays updates, so pair it with an update tool.",
+      "Vulnerabilities uses the OSV service; License gives points for a license file at top level and an FSF or OSI license.",
+      "Contributors gives the top score for contributors from at least 3 companies in the last 30 commits."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "accountable-osv-schema",
+    "title": "OSV (Open Source Vulnerability) schema and osv.dev; GitHub Advisory Database records in OSV form",
+    "authors": "OpenSSF OSV schema maintainers",
+    "year": 2026,
+    "type": "standard",
+    "url": "https://ossf.github.io/osv-schema/",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "accountable AI coding: accept an open-source part (maintained, license, no high advisory)",
+      "accountable AI coding: pin exact versions and licenses",
+      "accountable Risk: malicious package"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw: ossf/osv-schema main/docs/schema.md (Purpose, Format overview, id prefixes incl. GHSA, severity, affected ranges, Evaluation pseudocode, the GitHub npm example), LICENSE.",
+    "credibility": 92,
+    "relevancy": 88,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official schema of an OpenSSF project; GitHub, PyPI, Go and others export in this format (list in the schema).",
+      "relevancy": "A rule of 'no open high-severity advisory' needs data; OSV gives the data and the exact algorithm to decide if a pinned version is affected.",
+      "impact": "Used by osv.dev, OSV-Scanner and Scorecard Vulnerabilities check; counts not checked."
+    },
+    "license": "Apache-2.0",
+    "license_evidence": "https://raw.githubusercontent.com/ossf/osv-schema/main/LICENSE",
+    "raw": [
+      {
+        "file": "sources/accountable-osv-schema/schema.md",
+        "from": "https://raw.githubusercontent.com/ossf/osv-schema/main/docs/schema.md",
+        "what": "OSV schema"
+      },
+      {
+        "file": "sources/accountable-osv-schema/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/ossf/osv-schema/main/LICENSE",
+        "what": "Apache License 2.0"
+      }
+    ],
+    "key_points": [
+      "OSV is one JSON interchange format that many vulnerability databases export, so one tool can query all of them.",
+      "A record has an id with a database prefix (for example GHSA-... for GitHub advisories), aliases (for example a CVE), severity, and affected packages with version ranges.",
+      "The schema gives pseudocode IsVulnerable(pkg, v): a version is affected if it is listed, or if it is inside an introduced/fixed/last_affected range.",
+      "Severity in the top-level field is a CVSS vector (v2, v3 or v4); GitHub records also carry a text level such as MODERATE in database_specific.severity.",
+      "Inference: a package check can map 'high' to GitHub HIGH/CRITICAL or CVSS 7.0 or more, and must say which rule it uses."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "accountable-pearce-asleep-2022",
+    "title": "Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions",
+    "authors": "Hammond Pearce, Baleegh Ahmad, Benjamin Tan, Brendan Dolan-Gavitt, Ramesh Karri",
+    "year": 2022,
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2108.09293",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "check AI code for security holes",
+      "human review of code written with AI"
+    ],
+    "review": "main parts",
+    "review_note": "Read the abstract, the paragraph with the overall result, part of the threats to validity, and the conclusion in the arXiv PDF. The results for each weakness were not read.",
+    "credibility": 92,
+    "relevancy": 80,
+    "impact": 80,
+    "evidence": {
+      "credibility": "IEEE Symposium on Security and Privacy 2022; printed again in Communications of the ACM.",
+      "relevancy": "Measures how often AI code has a security hole when nobody checks it.",
+      "impact": "1,331 citations in OpenAlex, 544 in Crossref (16 Dec 2026)"
+    },
+    "license": "not stated in OpenAlex; arXiv licence not read",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "In total, we produce 89 different scenarios for Copilot to complete, producing 1,689 programs. Of these, we found approximately 40% to be vulnerable.",
+        "file": "cache/txt/accountable-pearce-asleep-2022/0-abs.txt"
+      }
+    ],
+    "key_points": [
+      "The authors gave the tool 89 tasks that can go wrong in known dangerous ways. It wrote 1,689 programs.",
+      "About 40% of the programs were vulnerable: 39.33% of the first suggestions and 40.73% of all suggestions.",
+      "The tool repeats old habits from its training code, for example weak password hashing.",
+      "The authors advise to pair the tool with security tooling and to stay alert.",
+      "Limits: one tool of 2021, and the checker could not test every weakness.",
+      "Inference: newer tools can be better, but a check by tools and by a person stays necessary."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "accountable-perry-insecure-ai-2023",
+    "title": "Do Users Write More Insecure Code with AI Assistants?",
+    "authors": "Neil Perry, Megha Srivastava, Deepak Kumar, Dan Boneh",
+    "year": 2023,
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2211.03622",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "human review of code written with AI",
+      "avoid false confidence in AI output"
+    ],
+    "review": "main parts",
+    "review_note": "Read the abstract, the research questions with the summary of results, and the results of task 1 (encryption) in the arXiv PDF. Tasks 2 to 5 were not read in full.",
+    "credibility": 90,
+    "relevancy": 81,
+    "impact": 68,
+    "evidence": {
+      "credibility": "Peer-reviewed (ACM CCS 2023), Stanford authors.",
+      "relevancy": "Shows over-trust: people with an assistant wrote less secure code and felt safer.",
+      "impact": "803 citations in OpenAlex, 315 in Crossref (16 Dec 2026)"
+    },
+    "license": "not stated in OpenAlex; arXiv licence not read",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "participants with access to an AI assistant were more likely to believe they wrote secure code than those without access to the AI assistant",
+        "file": "cache/txt/accountable-perry-insecure-ai-2023/0-abs.txt"
+      }
+    ],
+    "key_points": [
+      "47 people did five security tasks in Python, JavaScript and C. One group had an AI assistant (a model of 2022).",
+      "The group with the assistant gave insecure answers more often in four of the five tasks.",
+      "In the encryption task, 67% of the assistant group and 79% of the other group gave a correct answer.",
+      "People with the assistant believed more often that their code was secure.",
+      "People who trusted the tool less and changed their prompts wrote safer code.",
+      "Limit: a small group and an old model."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "accountable-sadowski-google-review-2018",
+    "title": "Modern Code Review: A Case Study at Google",
+    "authors": "Caitlin Sadowski, Emma Söderberg, Luke Church, Michal Sipko, Alberto Bacchelli",
+    "year": 2018,
+    "type": "paper",
+    "url": "https://research.google/pubs/modern-code-review-a-case-study-at-google/",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "human review of code written with AI",
+      "set a size limit for changes"
+    ],
+    "review": "main parts",
+    "review_note": "Read the abstract and section 5.2 (frequency, speed, size, number of reviewers) in the PDF that Google Research hosts. The interview results and the discussion were not read.",
+    "credibility": 90,
+    "relevancy": 85,
+    "impact": 68,
+    "evidence": {
+      "credibility": "Peer-reviewed (ICSE SEIP 2018) with logs of 9 million changes.",
+      "relevancy": "Gives real numbers for the size and the speed of a good review.",
+      "impact": "557 citations in OpenAlex, 268 in Crossref (16 Dec 2026)"
+    },
+    "license": "CC BY-NC-ND (according to OpenAlex)",
+    "license_evidence": "https://api.openalex.org/works/doi:10.1145/3183519.3183525",
+    "quotes": [
+      {
+        "text": "The overall (all code sizes) median latency for the entire review process is under 4 hours.",
+        "file": "cache/txt/accountable-sadowski-google-review-2018/4-pdf-google2-flow.txt"
+      },
+      {
+        "text": "the median number of lines modified is 24",
+        "file": "cache/txt/accountable-sadowski-google-review-2018/4-pdf-google2-flow.txt"
+      }
+    ],
+    "key_points": [
+      "Data: 12 interviews, a survey with 44 answers and the logs of 9 million reviewed changes.",
+      "The median change has 24 lines. About 90% of the changes touch fewer than 10 files.",
+      "The median number of reviewers is 1. Fewer than 25% of the changes have more than one.",
+      "The median time for the whole review is under 4 hours. First feedback takes under one hour for small changes and about 5 hours for very large ones.",
+      "The median developer writes about 3 changes and reviews 4 changes in a week.",
+      "Older data from AMD, Chrome OS and Microsoft projects show 14.7 to 19.8 hours until approval.",
+      "Inference: a limit of some hundred lines is a ceiling, not a goal. Twenty to fifty lines is a normal size."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "accountable-sigstore-docs",
+    "title": "Sigstore documentation: overview, Rekor transparency log, Fulcio certificate authority",
+    "authors": "Sigstore project (OpenSSF)",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://docs.sigstore.dev/",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "accountable Security: integrity",
+      "accountable AI coding: content hash of each reviewed file",
+      "accountable AI coding: pin exact versions and licenses"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/sigstore/docs: content/en/about/overview.md (full), content/en/logging/overview.md (Rekor), README.md, LICENSE. The docs.sigstore.dev site was not opened.",
+    "credibility": 92,
+    "relevancy": 72,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official documentation of the project, backed by OpenSSF under the Linux Foundation.",
+      "relevancy": "Teaches signing and a tamper-evident log, which a review ledger and a pinned hash can copy as ideas; a small team need not use Sigstore itself.",
+      "impact": "Used by major package ecosystems per the docs; exact adoption numbers not checked."
+    },
+    "license": "MIT (repository LICENSE file)",
+    "license_evidence": "https://raw.githubusercontent.com/sigstore/docs/main/LICENSE",
+    "raw": [],
+    "key_points": [
+      "A Sigstore client (Cosign) makes a short-lived key pair, gets a certificate from Fulcio bound to an OpenID Connect identity, signs, then discards the private key.",
+      "The digest, signature and certificate go into Rekor, an append-only transparency log, so anyone can audit who signed what and when.",
+      "Verification checks the signature, that the certificate identity is the expected one, the certificate chain to the Sigstore root, and inclusion in Rekor.",
+      "The docs name three threats that signing counters: typosquatted packages, a compromised hosting site, and tampering after publication.",
+      "Identity-based ('keyless') signing removes long-lived key management, key loss and key revocation problems."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "accountable-slsa-spec",
+    "title": "SLSA specification (Supply-chain Levels for Software Artifacts) v1.0-v1.2: Build track, Source track, Provenance",
+    "authors": "OpenSSF SLSA project",
+    "year": 2025,
+    "type": "standard",
+    "url": "https://slsa.dev/spec/v1.2/",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "accountable AI coding: a person records each review",
+      "accountable AI coding: a changed file voids its review",
+      "accountable AI coding: pin exact versions and licenses",
+      "accountable AI coding: a review ledger that agents cannot change",
+      "accountable Security: supply chain"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/slsa-framework/slsa release branches: releases/v1.2/spec/build-track-basics.md (full), releases/v1.2/spec/source-requirements.md (level table, definitions, two-party review), releases/v1.1/spec/provenance.md (purpose and model), main/README.md, main/LICENSE.md. The slsa.dev site itself was not opened (blocked).",
+    "credibility": 95,
+    "relevancy": 88,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official specification of an OpenSSF project, maintained in the open with a steering committee.",
+      "relevancy": "Source L4 'two-party review' and 'final revision approved' map directly to a review that a person records and that new content voids; provenance maps to pinning.",
+      "impact": "Industry standard for supply-chain levels; star and adoption counts not checked."
+    },
+    "license": "Community Specification License 1.0 (pre-existing parts Apache-2.0)",
+    "license_evidence": "https://raw.githubusercontent.com/slsa-framework/slsa/main/LICENSE.md",
+    "raw": [
+      {
+        "file": "sources/accountable-slsa-spec/build-track-basics.md",
+        "from": "https://raw.githubusercontent.com/slsa-framework/slsa/releases/v1.2/spec/build-track-basics.md",
+        "what": "Build: Track Basics (v1.2)"
+      },
+      {
+        "file": "sources/accountable-slsa-spec/source-requirements.md",
+        "from": "https://raw.githubusercontent.com/slsa-framework/slsa/releases/v1.2/spec/source-requirements.md",
+        "what": "Source: Requirements for producing source (v1.2)"
+      },
+      {
+        "file": "sources/accountable-slsa-spec/provenance.md",
+        "from": "https://raw.githubusercontent.com/slsa-framework/slsa/releases/v1.1/spec/provenance.md",
+        "what": "Provenance (v1.1)"
+      },
+      {
+        "file": "sources/accountable-slsa-spec/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/slsa-framework/slsa/main/LICENSE.md",
+        "what": "Community Specification License 1.0"
+      }
+    ],
+    "key_points": [
+      "The Build track has four levels: L0 no guarantees; L1 provenance exists (easy to forge); L2 signed provenance from a hosted build platform; L3 hardened platform that isolates runs and hides the signing key from build steps.",
+      "Provenance is an in-toto attestation (predicateType https://slsa.dev/provenance/v1) that records who built an artifact, with what process and from which top-level inputs; external parameters are untrusted and must be verified downstream.",
+      "Version 1.2 adds a Source track with four levels: L1 version control, L2 continuous history plus source provenance, L3 enforced technical controls, L4 two-party review.",
+      "Source L4 needs two trusted persons to agree to every change on a protected branch; the approval applies to the final revision, so changes made during review must be reviewed again.",
+      "SLSA separates 'trusted person' (a human the organization authorizes to approve) from 'trusted robot' (automation with a narrow, explicit exception such as Dependabot).",
+      "Approvals are tied to a context (repo plus branch); moving reviewed content to another context needs a new review."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "accountable-smartbear-cisco-review",
+    "title": "Best Practices for Peer Code Review, with the Cisco case study (Best Kept Secrets of Peer Code Review)",
+    "authors": "SmartBear Software",
+    "year": 2006,
+    "type": "article",
+    "url": "https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "set a size limit for changes",
+      "human review of code written with AI"
+    ],
+    "review": "main parts",
+    "review_note": "Read tips 1 to 4 of the web article and, in the case study PDF, the opening, the parts on review size and inspection speed, and the part on author preparation.",
+    "credibility": 45,
+    "relevancy": 78,
+    "impact": 62,
+    "evidence": {
+      "credibility": "A vendor of review tools ran the study and published it itself; no peer review seen.",
+      "relevancy": "Source of the popular rule \"at most 400 lines in one review\".",
+      "impact": "not checked; the rule is often repeated in practitioner texts"
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "Anything below 200 lines produces a relatively high rate of defects, often several times the average.",
+        "file": "cache/txt/accountable-smartbear-cisco-review/1-case-study-flow.txt"
+      },
+      {
+        "text": "The brain can only effectively process so much information at a time; beyond 400 LOC, the ability to find defects diminishes.",
+        "file": "cache/txt/accountable-smartbear-cisco-review/0-article.txt"
+      }
+    ],
+    "key_points": [
+      "The study covers 2,500 reviews of 3.2 million lines by 50 developers in one Cisco group over 10 months, until May 2006.",
+      "Reviews below 200 lines found the most defects per line. No review above 250 lines found more than 37 defects per 1,000 lines.",
+      "Fast reading finds less: reviewers slower than 400 lines per hour were above average.",
+      "The text says that reviewers stop finding more defects after about 60 minutes.",
+      "The web article turns this into rules: at most 400 lines, under 500 lines per hour, at most 60 minutes.",
+      "Weak point, named by the authors: they assume that large and small changes have the same number of defects per line."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "accountable-spdx-licenses",
+    "title": "SPDX License List and SPDX specification (license identifiers and license expressions)",
+    "authors": "SPDX workgroup, Linux Foundation",
+    "year": 2026,
+    "type": "standard",
+    "url": "https://spdx.org/licenses/",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "accountable AI coding: accept an open-source part (maintained, license, no high advisory)",
+      "accountable AI coding: pin exact versions and licenses",
+      "accountable Constraint: commercial use"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw: spdx/license-list-data json/licenses.json (list version 4103e93, release 2026-11-25, 745 entries; checked the OSI/FSF flags of MIT, Apache-2.0, BSD-2/3-Clause, ISC, MPL-2.0, 0BSD, GPL-3.0-only, AGPL-3.0-only), its README.md; spdx/spdx-spec development/v3.0.1 docs/annexes/spdx-license-expressions.md (full), README.md, LICENSE. licenses.json (342 kB) is above the 150 kB limit and was not saved.",
+    "credibility": 95,
+    "relevancy": 90,
+    "impact": 92,
+    "evidence": {
+      "credibility": "Official standard (SPDX is ISO/IEC 5962:2021 per general knowledge; not re-checked) with the canonical license id list.",
+      "relevancy": "An allow-list of licenses needs exact SPDX ids (MIT, Apache-2.0, BSD-3-Clause, ISC, MPL-2.0); the expression grammar decides how a check reads 'MIT OR GPL-3.0'.",
+      "impact": "Used by GitHub, package registries and SBOM tools as the license id vocabulary; counts not checked."
+    },
+    "license": "Spec: Community Specification License 1.0, older parts CC-BY-3.0; license-list-data license file not found in repo",
+    "license_evidence": "https://raw.githubusercontent.com/spdx/spdx-spec/development/v3.0.1/LICENSE",
+    "raw": [
+      {
+        "file": "sources/accountable-spdx-licenses/spdx-license-expressions.md",
+        "from": "https://raw.githubusercontent.com/spdx/spdx-spec/development/v3.0.1/docs/annexes/spdx-license-expressions.md",
+        "what": "SPDX license expressions (Normative annex)"
+      },
+      {
+        "file": "sources/accountable-spdx-licenses/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/spdx/spdx-spec/development/v3.0.1/LICENSE",
+        "what": "SPDX specification license"
+      }
+    ],
+    "key_points": [
+      "The SPDX License List gives each license a short id (for example MIT, Apache-2.0, BSD-3-Clause, ISC, MPL-2.0); release 2026-11-25 has 745 entries.",
+      "In licenses.json, MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, ISC and MPL-2.0 are all marked OSI-approved; BSD-4-Clause is not OSI-approved, so an allow-list that says 'BSD' needs exact ids.",
+      "A license expression combines ids with AND, OR, WITH and a '+' suffix; NONE and NOASSERTION are special values; LicenseRef- marks a custom license.",
+      "From SPDX 3.1 on, expressions are case-insensitive, but the canonical case should be used.",
+      "Inference: an allow-list check must parse the expression: 'A OR B' passes if one side is allowed; 'A AND B' passes only if both are allowed; NOASSERTION fails."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "accountable-swe-at-google-book",
+    "title": "Software Engineering at Google: Lessons Learned from Programming Over Time (print edition)",
+    "authors": "Titus Winters, Tom Manshreck, Hyrum Wright (eds.)",
+    "year": 2020,
+    "type": "book",
+    "url": "https://www.oreilly.com/library/view/software-engineering-at/9781492082781/",
+    "free": false,
+    "area": "accountable",
+    "serves": [
+      "accountable AI coding: depth and size of code review",
+      "accountable AI coding: a person records each review",
+      "accountable AI coding: guides to learn the stack"
+    ],
+    "review": "public page only",
+    "review_note": "Public page only, not opened in this run: the shared web-search budget ran out before these searches, so the bibliographic facts come from general knowledge and are provisional. Content not used. General knowledge says a free online edition also exists at abseil.io; not verified.",
+    "credibility": 85,
+    "relevancy": 80,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Edited book from O'Reilly by Google engineers (provisional).",
+      "relevancy": "Chapters on code review, testing and dependency management map to review depth, review records and guides for a small team (provisional).",
+      "impact": "Widely read engineering book; sales and citations not checked."
+    },
+    "license": "all rights reserved (print)",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Provisional: a book-length account of Google's code review, testing, dependency management and large-scale change practice.",
+      "Check first whether the free online edition covers what is needed before buying the print copy."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "accountable-wang-fair-evaluators-2023",
+    "title": "Large Language Models are not Fair Evaluators",
+    "authors": "Peiyi Wang, Lei Li, Liang Chen, Dawei Zhu, Binghuai Lin, Yunbo Cao, Qi Liu, Tianyu Liu, Zhifang Sui",
+    "year": 2024,
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2305.17926",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "use an AI grader for code or answers",
+      "question writing and scoring with AI"
+    ],
+    "review": "main parts",
+    "review_note": "Read the abstract and the section on positional bias and conflict rate in the arXiv PDF. The calibration experiments were not read.",
+    "credibility": 88,
+    "relevancy": 80,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Published at ACL 2024 (DOI 10.18653/v1/2024.acl-long.511).",
+      "relevancy": "Shows that the order of two answers can decide the grade, and gives three fixes.",
+      "impact": "1,900 citations in OpenAlex, 184 in Crossref (16 Dec 2026)"
+    },
+    "license": "CC BY (ACL version, according to OpenAlex)",
+    "license_evidence": "https://api.openalex.org/works/doi:10.18653/v1/2024.acl-long.511",
+    "quotes": [
+      {
+        "text": "the quality ranking of candidate responses can be easily hacked by simply altering their order of appearance in the context",
+        "file": "cache/txt/accountable-wang-fair-evaluators-2023/0-abs.txt"
+      }
+    ],
+    "key_points": [
+      "Only by changing the order of the answers, a weaker model could win against ChatGPT on 66 of 80 questions, with ChatGPT as the judge.",
+      "When the order was swapped, GPT-4 contradicted itself in 46.3% of the cases in one comparison and in 5.0% in another. ChatGPT did so in 82.5% and 52.5%.",
+      "The closer the two answers are in quality, the more often the judge changes its mind.",
+      "Fix 1: ask for written evidence before the score, several times.",
+      "Fix 2: grade both orders and take the average.",
+      "Fix 3: send the unclear cases to a person."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "accountable-zheng-llm-judge-2023",
+    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "authors": "Lianmin Zheng, Wei-Lin Chiang, Ying Sheng and others",
+    "year": 2023,
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2306.05685",
+    "free": true,
+    "area": "accountable",
+    "serves": [
+      "use an AI grader for code or answers",
+      "question writing and scoring with AI"
+    ],
+    "review": "main parts",
+    "review_note": "Read the abstract, the part on position bias with tables 2, 3 and 4, and the part on agreement between GPT-4 and people in the arXiv PDF.",
+    "credibility": 92,
+    "relevancy": 82,
+    "impact": 97,
+    "evidence": {
+      "credibility": "NeurIPS 2023 paper; other studies confirmed the biases.",
+      "relevancy": "Explains when an AI grader is good enough and how it fails.",
+      "impact": "16,426 citations in OpenAlex (16 Dec 2026)"
+    },
+    "license": "not stated in OpenAlex; the code is Apache-2.0",
+    "license_evidence": "https://github.com/lm-sys/FastChat",
+    "quotes": [
+      {
+        "text": "strong LLM judges like GPT-4 can match both controlled and crowdsourced human preferences well, achieving over 80% agreement, the same level of agreement between humans",
+        "file": "cache/txt/accountable-zheng-llm-judge-2023/0-abs.txt"
+      }
+    ],
+    "key_points": [
+      "A strong model agrees with people in more than 80% of the cases, about as often as people agree with each other.",
+      "Without ties, GPT-4 and people agreed in 85% of the cases; people among themselves in 81%.",
+      "The order matters: when two answers changed places, GPT-4 gave the same verdict in only 65.0% of the cases, GPT-3.5 in 46.2%.",
+      "A trick with a longer, repeated list fooled two of the three judges in 91.3% of the cases, and GPT-4 in 8.7%.",
+      "In maths, GPT-4 accepted wrong answers in 14 of 20 cases. With a reference answer the number fell to 3 of 20.",
+      "Inference: give the grader a fixed rubric and a reference answer, and grade each answer alone or in both orders."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "area": "accountable",
+    "id": "accountable-peng-copilot-2023",
+    "title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot",
+    "authors": "Sida Peng, Eirini Kalliamvakou, Peter Cihon, Mert Demirer",
+    "year": 2023,
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2302.06590",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "accountable AI coding: evidence on speed"
+    ],
+    "review": "main parts",
+    "review_note": "Read the arXiv abstract page and the short PDF (about 3,100 words): design, task, main result and heterogeneous effects (cache/txt/accountable-peng-copilot-2023/).",
+    "credibility": 82,
+    "relevancy": 76,
+    "impact": 82,
+    "evidence": {
+      "credibility": "Controlled experiment by Microsoft and MIT researchers; arXiv preprint, small sample and one task.",
+      "relevancy": "The study behind the claim that AI makes coders much faster; useful to weigh against later trials.",
+      "impact": "1,920 citations in OpenAlex (16 Dec 2026, version 1 notes)."
+    },
+    "license": "arXiv non-exclusive license",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "The treatment group, with access to the AI pair programmer, completed the task 55.8% faster than the control group.",
+        "file": "cache/txt/accountable-peng-copilot-2023/0-abs.txt"
+      }
+    ],
+    "key_points": [
+      "Recruited developers had to write an HTTP server in JavaScript as fast as possible.",
+      "The group with GitHub Copilot finished 55.8% faster than the control group.",
+      "Less experienced developers seemed to gain more.",
+      "One small, well-defined task: the result may not hold for maintenance of a large codebase.",
+      "Inference: compare with the METR trial, where experienced developers on their own large projects were slower with AI."
+    ]
+  },
+  {
+    "area": "accountable",
+    "id": "accountable-cui-three-experiments-2025",
+    "title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers",
+    "authors": "Zheyuan (Kevin) Cui, Mert Demirer, Sonia Jaffe, Leon Musolff, Sida Peng, Tobias Salz",
+    "year": 2025,
+    "type": "paper",
+    "url": "https://economics.mit.edu/sites/default/files/inline-files/draft_copilot_experiments.pdf",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "accountable AI coding: evidence on speed"
+    ],
+    "review": "main parts",
+    "review_note": "Read the abstract, introduction and main results in the MIT draft PDF (cache/txt/accountable-cui-three-experiments-2025/0-pdf-mit-flow.txt). The SSRN page was refused (6 words). Appendix tables were not read.",
+    "credibility": 90,
+    "relevancy": 78,
+    "impact": 70,
+    "evidence": {
+      "credibility": "Three randomized field experiments in real companies; published in Management Science (DOI 10.1287/mnsc.2025.00535).",
+      "relevancy": "The largest field evidence on AI coding assistants at work.",
+      "impact": "437 citations in OpenAlex (16 Dec 2026, version 1 notes)."
+    },
+    "license": "all rights reserved (author draft)",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "our analysis reveals a 26.08% increase (SE: 10.3%) in completed tasks among developers using the AI tool.",
+        "file": "cache/txt/accountable-cui-three-experiments-2025/0-pdf-mit-flow.txt"
+      }
+    ],
+    "key_points": [
+      "Randomized trials at Microsoft, Accenture and an anonymous Fortune 100 company gave some developers an AI code-completion tool.",
+      "Across 4,867 developers, completed tasks rose by 26.08% (standard error 10.3%).",
+      "Each experiment alone is noisy; the pooled result is significant.",
+      "Less experienced developers adopted the tool more and gained more.",
+      "Inference: expect a real but moderate gain, larger for juniors, and measure it on your own tasks."
+    ]
+  },
+  {
+    "area": "accountable",
+    "id": "accountable-package-hallucinations-2025",
+    "title": "We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs",
+    "authors": "Joseph Spracklen, Raveen Wijewickrama, A H M Nazmus Sakib, Anindya Maiti, Bimal Viswanath, Murtuza Jadliwala",
+    "year": 2025,
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2406.10279",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "accountable AI coding: accept an open-source part (maintained, license, no high advisory)",
+      "stack: package security"
+    ],
+    "review": "main parts",
+    "review_note": "Read the arXiv abstract, the USENIX Security 2025 page and in the PDF the introduction, threat model and main results (cache/txt/accountable-package-hallucinations-2025/). Mitigation experiments were skimmed.",
+    "credibility": 90,
+    "relevancy": 84,
+    "impact": 62,
+    "evidence": {
+      "credibility": "Peer-reviewed at USENIX Security 2025.",
+      "relevancy": "An agent can invent a package name that an attacker then registers; every dependency an agent adds needs a check.",
+      "impact": "133 citations in OpenAlex (16 Dec 2026, version 1 notes)."
+    },
+    "license": "arXiv non-exclusive license",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "the average percentage of hallucinated packages is at least 5.2% for commercial models and 21.7% for open-source models",
+        "file": "cache/txt/accountable-package-hallucinations-2025/0-abs.txt"
+      }
+    ],
+    "key_points": [
+      "Package hallucination: a code model recommends a package that does not exist; an attacker can publish malware under that name.",
+      "16 code models and two prompt sets produced 576,000 code samples in Python and JavaScript.",
+      "At least 5.2% of recommended packages were hallucinated for commercial models and 21.7% for open-source models.",
+      "There were 205,474 unique hallucinated package names.",
+      "Mitigations such as retrieval and self-checks reduced the rate significantly.",
+      "Inference: never install a package an agent names without checking that it exists, who maintains it and how old it is."
+    ]
+  },
+  {
+    "area": "accountable",
+    "id": "accountable-ai-skill-formation-2026",
+    "title": "How AI Impacts Skill Formation",
+    "authors": "Judy Hanwen Shen, Alex Tamkin",
+    "year": 2026,
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2601.20245",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "accountable AI coding: learn while you use agents",
+      "learning to learn"
+    ],
+    "review": "main parts",
+    "review_note": "Read the arXiv abstract and the companion blog post in full (cache/txt/accountable-ai-skill-formation-2026/2-blog.txt): design, main result, the six interaction patterns. The PDF was skimmed.",
+    "credibility": 85,
+    "relevancy": 86,
+    "impact": 60,
+    "evidence": {
+      "credibility": "Randomized experiment by Anthropic researchers; arXiv preprint.",
+      "relevancy": "A person who learns to code with an agent can lose the very skill needed to review the agent.",
+      "impact": "208 citations in OpenAlex (16 Dec 2026, version 1 notes)."
+    },
+    "license": "arXiv non-exclusive license",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "We find that AI use impairs conceptual understanding, code reading, and debugging abilities, without delivering significant efficiency gains on average.",
+        "file": "cache/txt/accountable-ai-skill-formation-2026/0-abs.txt"
+      }
+    ],
+    "key_points": [
+      "Developers learned a new asynchronous Python library (Trio) with or without AI help, then took a quiz.",
+      "The AI group scored 50% on the quiz against 67% for hand coding, about two letter grades lower.",
+      "The AI group was only about two minutes faster, not a significant difference.",
+      "Full delegation gave some speed but cost learning.",
+      "Of six interaction patterns, three that kept the learner thinking (asking for explanations, follow-up questions) preserved learning.",
+      "Inference: when you learn a new part of the stack, ask the agent to explain, then write the code yourself."
+    ]
+  },
+  {
+    "area": "accountable",
+    "id": "accountable-anthropic-agent-evals",
+    "title": "Demystifying evals for AI agents",
+    "authors": "Anthropic",
+    "year": 2026,
+    "type": "article",
+    "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "accountable AI coding: a grader rubric",
+      "accountable AI coding: logs of agent work"
+    ],
+    "review": "main parts",
+    "review_note": "Read the definitions, the grader types (code-based, model-based, human), the examples and the advice on building evals (cache/txt/accountable-anthropic-agent-evals/0-post.txt, about 6,000 words).",
+    "credibility": 82,
+    "relevancy": 86,
+    "impact": 65,
+    "evidence": {
+      "credibility": "Engineering blog of a model maker; practice, not peer-reviewed.",
+      "relevancy": "Defines task, trial, grader, transcript and outcome: the words needed to check agent work automatically.",
+      "impact": "Recent post; reach not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "An evaluation (\"eval\") is a test for an AI system: give an AI an input, then apply grading logic to its output to measure success.",
+        "file": "cache/txt/accountable-anthropic-agent-evals/0-post.txt"
+      }
+    ],
+    "key_points": [
+      "An eval gives an AI an input and grades the output; agent evals are harder because mistakes compound over many turns.",
+      "Terms: a task has inputs and success criteria; each attempt is a trial; a grader scores it; the transcript is the full record; the outcome is the final state.",
+      "Grade the outcome in the environment (is the booking in the database?), not only what the agent says.",
+      "Three grader types: code-based (fast, exact), model-based (flexible, needs calibration) and human (slow, the reference).",
+      "Run several trials per task because outputs vary.",
+      "Inference: a change by an agent is done only when a code-based check of the real outcome passes."
+    ]
+  },
+  {
+    "area": "accountable",
+    "id": "accountable-agentic-engineering-patterns",
+    "title": "Agentic Engineering Patterns (guide)",
+    "authors": "Simon Willison",
+    "year": 2026,
+    "type": "article",
+    "url": "https://simonwillison.net/guides/agentic-engineering-patterns/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "accountable AI coding: work with coding agents",
+      "stack: automatic tests"
+    ],
+    "review": "main parts",
+    "review_note": "Read the guide index and two chapters in full: 'Writing code is cheap now' and 'Red/green TDD' (cache/txt/accountable-agentic-engineering-patterns/).",
+    "credibility": 72,
+    "relevancy": 82,
+    "impact": 65,
+    "evidence": {
+      "credibility": "Known practitioner (co-creator of Django); opinions with worked examples.",
+      "relevancy": "Concrete habits for building software with coding agents, such as test-first prompts.",
+      "impact": "Widely read blog; numbers not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "The biggest challenge in adopting agentic engineering practices is getting comfortable with the consequences of the fact that writing code is cheap now.",
+        "file": "cache/txt/accountable-agentic-engineering-patterns/1-code-is-cheap.txt"
+      }
+    ],
+    "key_points": [
+      "Writing code used to cost a day for a few hundred tested lines; many habits (planning, estimating) grew around that cost.",
+      "With agents, code is cheap, but good code (tested, reviewed, understood) still costs effort.",
+      "'Use red/green TDD' is a short instruction that improves agent results.",
+      "Test-first: write the tests, confirm that they fail (red), then change the code until they pass (green).",
+      "Inference: ask the agent for a failing test first; the test is the check that a person can read."
+    ]
+  },
+  {
+    "area": "accountable",
+    "id": "accountable-agents-md",
+    "title": "AGENTS.md: a README for coding agents",
+    "authors": "AGENTS.md contributors (OpenAI, Google, Cursor and others)",
+    "year": 2025,
+    "type": "standard",
+    "url": "https://agents.md/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "accountable AI coding: write a plan that a person and an agent understand"
+    ],
+    "review": "full",
+    "review_note": "Read the whole home page and the GitHub README (cache/txt/accountable-agents-md/).",
+    "credibility": 70,
+    "relevancy": 80,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Open convention backed by several tool makers; not a formal standard.",
+      "relevancy": "One file that tells every agent how to build, test and follow the rules of a repository.",
+      "impact": "About 26,000 GitHub stars (version 1 notes)."
+    },
+    "license": "MIT",
+    "license_evidence": "cache/txt/accountable-agents-md/1-readme.txt",
+    "quotes": [
+      {
+        "text": "Think of AGENTS.md as a README for agents: a dedicated, predictable place to provide the context and instructions to help AI coding agents work on your project.",
+        "file": "cache/txt/accountable-agents-md/0-home.txt"
+      }
+    ],
+    "key_points": [
+      "AGENTS.md sits at the root of a repository and gives agents setup commands, test commands and code style.",
+      "README.md stays for humans; AGENTS.md holds the extra detail that agents need.",
+      "Nested AGENTS.md files can give rules for parts of a monorepo; the nearest file wins.",
+      "Keep it precise and short; list the exact commands to run tests."
+    ]
+  },
+  {
+    "area": "accountable",
+    "id": "accountable-spec-kit",
+    "title": "GitHub Spec Kit and Spec-Driven Development",
+    "authors": "GitHub",
+    "year": 2026,
+    "type": "tool",
+    "url": "https://github.com/github/spec-kit",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "accountable AI coding: write a plan that a person and an agent understand"
+    ],
+    "review": "main parts",
+    "review_note": "Read the README, the essay 'Spec-Driven Development' (spec-driven.md, first half and the workflow) and the license (cache/txt/accountable-spec-kit/).",
+    "credibility": 72,
+    "relevancy": 80,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Open-source toolkit from GitHub; an approach, not evidence.",
+      "relevancy": "A worked method to write the specification first and let agents plan and code from it.",
+      "impact": "About 155,700 GitHub stars (version 1 notes)."
+    },
+    "license": "MIT",
+    "license_evidence": "cache/txt/accountable-spec-kit/2-license.txt",
+    "quotes": [
+      {
+        "text": "Specifications don't serve code—code serves specifications.",
+        "file": "cache/txt/accountable-spec-kit/1-spec-driven.txt"
+      }
+    ],
+    "key_points": [
+      "Spec-Driven Development makes the specification the source of truth; code is generated from it.",
+      "Steps: write the specification, make a technical plan, split it into tasks, then implement.",
+      "Raw AI generation without structure produces chaos; the specification gives the structure.",
+      "Maintaining software means changing the specification first.",
+      "Inference: keep a short written plan with acceptance checks before an agent writes code."
+    ]
+  },
+  {
+    "area": "accountable",
+    "id": "accountable-semver",
+    "title": "Semantic Versioning 2.0.0",
+    "authors": "Tom Preston-Werner",
+    "year": 2013,
+    "type": "standard",
+    "url": "https://semver.org/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "accountable AI coding: pin exact versions and licenses",
+      "stack: package versions"
+    ],
+    "review": "full",
+    "review_note": "Read the whole specification and FAQ (cache/txt/accountable-semver/0-semver.txt).",
+    "credibility": 85,
+    "relevancy": 76,
+    "impact": 92,
+    "evidence": {
+      "credibility": "Widely adopted specification; community standard.",
+      "relevancy": "Explains what a version number promises, so a person can judge an upgrade of a package.",
+      "impact": "Used by npm and most package ecosystems."
+    },
+    "license": "CC BY 3.0",
+    "license_evidence": "cache/txt/accountable-semver/0-semver.txt (end of page)",
+    "quotes": [
+      {
+        "text": "In the world of software management there exists a dreaded place called \"dependency hell.\"",
+        "file": "cache/txt/accountable-semver/0-semver.txt"
+      }
+    ],
+    "key_points": [
+      "A version is MAJOR.MINOR.PATCH.",
+      "Increase MAJOR for incompatible API changes, MINOR for compatible new features, PATCH for compatible bug fixes.",
+      "Version 0.y.z is for initial development: anything may change.",
+      "Pre-release and build labels extend the format (for example 1.0.0-alpha).",
+      "Rules too tight cause version lock; too loose cause version promiscuity."
+    ]
+  },
+  {
+    "area": "accountable",
+    "id": "accountable-conventional-commits",
+    "title": "Conventional Commits 1.0.0",
+    "authors": "Conventional Commits contributors",
+    "year": 2019,
+    "type": "standard",
+    "url": "https://www.conventionalcommits.org/en/v1.0.0/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "accountable AI coding: logs of agent work",
+      "stack: git"
+    ],
+    "review": "full",
+    "review_note": "Read the whole specification (cache/txt/accountable-conventional-commits/0-spec.txt): summary, examples, the 16 rules and FAQ.",
+    "credibility": 75,
+    "relevancy": 70,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Community specification.",
+      "relevancy": "Readable commit messages make a history of agent and human changes easy to review.",
+      "impact": "Widely used with release tools; numbers not checked."
+    },
+    "license": "CC BY 3.0",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "fix: a commit of the type fix patches a bug in your codebase (this correlates with PATCH in Semantic Versioning).",
+        "file": "cache/txt/accountable-conventional-commits/0-spec.txt"
+      }
+    ],
+    "key_points": [
+      "A commit message starts with a type, an optional scope and a description: type(scope): description.",
+      "fix: patches a bug (a PATCH release); feat: adds a feature (a MINOR release).",
+      "BREAKING CHANGE in the footer, or ! after the type, marks a MAJOR change.",
+      "Other types (docs, test, refactor, build) are allowed.",
+      "Tools can build change logs and version numbers from the messages."
+    ]
+  },
+  {
+    "area": "accountable",
+    "id": "accountable-twelve-factor",
+    "title": "The Twelve-Factor App",
+    "authors": "Adam Wiggins (Heroku) and contributors",
+    "year": 2011,
+    "type": "article",
+    "url": "https://12factor.net/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: configuration and deploy"
+    ],
+    "review": "main parts",
+    "review_note": "Read the home page with the introduction and the list of the twelve factors (cache/txt/accountable-twelve-factor/0-home.txt). The individual factor pages were not opened.",
+    "credibility": 75,
+    "relevancy": 68,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Practitioner methodology from Heroku; widely adopted.",
+      "relevancy": "Explains why configuration and secrets live in the environment and why dev and production should match.",
+      "impact": "A classic reference for cloud apps; numbers not checked."
+    },
+    "license": "MIT (12factor repository)",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "Minimize divergence between development and production, enabling continuous deployment for maximum agility;",
+        "file": "cache/txt/accountable-twelve-factor/0-home.txt"
+      }
+    ],
+    "key_points": [
+      "A method for software-as-a-service apps in any language.",
+      "Twelve factors include one codebase, declared dependencies, configuration in the environment and backing services as attached resources.",
+      "Separate build, release and run stages; keep processes stateless.",
+      "Keep development and production as similar as possible.",
+      "Treat logs as event streams."
+    ]
+  },
+  {
+    "area": "accountable",
+    "id": "accountable-swe-google-online",
+    "title": "Software Engineering at Google (free online edition): chapters on code review and testing",
+    "authors": "Titus Winters, Tom Manshreck, Hyrum Wright (eds.)",
+    "year": 2020,
+    "type": "book",
+    "url": "https://abseil.io/resources/swe-book",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "accountable AI coding: depth and size of code review",
+      "stack: automatic tests"
+    ],
+    "review": "main parts",
+    "review_note": "Read the home page, the table of contents, chapter 9 'Code Review' and chapter 11 'Testing Overview' (main sections) in cache/txt/accountable-swe-google-online/. The same two chapters were saved again as accountable-google-swe-book. The paid print edition has its own record (accountable-swe-at-google-book).",
+    "credibility": 88,
+    "relevancy": 84,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Edited book by senior Google engineers, published by O'Reilly; free online.",
+      "relevancy": "Explains why every change gets a review and an automatic test, with numbers from a large company.",
+      "impact": "Widely read since 2020; numbers not checked."
+    },
+    "license": "CC BY-NC-ND 4.0",
+    "license_evidence": "cache/txt/accountable-swe-google-online/1-toc.txt",
+    "quotes": [
+      {
+        "text": "Only one LGTM is required by default",
+        "file": "cache/txt/accountable-swe-google-online/3-ch09-review.txt"
+      }
+    ],
+    "key_points": [
+      "At Google every change is reviewed before it is committed (precommit review).",
+      "A reviewer marks the change 'looks good to me' (LGTM); one LGTM is required by default.",
+      "Approval has parts: correctness by a peer, ownership of the code area, and readability of the language.",
+      "The later a bug is found, the more it costs, often exponentially.",
+      "Google Web Server slowed down in 2005 until the team adopted automated tests for every change.",
+      "Tests are sorted by size (small, medium, large) by the resources they use."
+    ]
+  },
+  {
+    "area": "accountable",
+    "id": "accountable-khorikov-unit-testing",
+    "title": "Unit Testing Principles, Practices, and Patterns",
+    "authors": "Vladimir Khorikov",
+    "year": 2020,
+    "type": "book",
+    "url": "https://www.manning.com/books/unit-testing",
+    "free": false,
+    "access": "paid",
+    "serves": [
+      "stack: automatic tests",
+      "accountable AI coding: a grader rubric"
+    ],
+    "review": "search results only",
+    "review_note": "Named from general knowledge; the publisher page was not opened (network closed on 2026-12-17). Scores provisional.",
+    "credibility": 80,
+    "relevancy": 72,
+    "impact": 70,
+    "evidence": {
+      "credibility": "Edited book from Manning by a known practitioner (provisional).",
+      "relevancy": "Teaches which tests protect against regressions without breaking on refactoring (provisional).",
+      "impact": "Widely recommended testing book; numbers not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "key_points": [],
+    "price": "not seen"
+  },
+  {
+    "area": "accountable",
+    "id": "accountable-ousterhout-philosophy",
+    "title": "A Philosophy of Software Design (2nd edition)",
+    "authors": "John Ousterhout",
+    "year": 2021,
+    "type": "book",
+    "url": "https://web.stanford.edu/~ouster/cgi-bin/book.php",
+    "free": false,
+    "access": "paid",
+    "serves": [
+      "accountable AI coding: review agent code for design",
+      "stack: code design"
+    ],
+    "review": "search results only",
+    "review_note": "Named from general knowledge; the book page was not opened (network closed on 2026-12-17). Scores provisional.",
+    "credibility": 85,
+    "relevancy": 68,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Stanford professor; short, widely discussed book (provisional).",
+      "relevancy": "Gives a vocabulary (deep modules, complexity) to judge code that an agent writes (provisional).",
+      "impact": "Popular among engineers; numbers not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "key_points": [],
+    "price": "not seen"
+  }
+]

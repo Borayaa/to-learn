@@ -1,0 +1,1431 @@
+[
+ {
+  "id": "statistics-asa-pvalue-2016",
+  "title": "ASA Statement on Statistical Significance and P-Values: the press release with the six principles",
+  "authors": "American Statistical Association (statement edited by Ronald Wasserstein and Nicole Lazar)",
+  "year": 2016,
+  "type": "standard",
+  "url": "https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf",
+  "free": true,
+  "area": "statistics",
+  "serves": [
+   "read research and dashboards correctly",
+   "A/B tests: do not decide on a p-value alone"
+  ],
+  "review": "full",
+  "review_note": "The association’s press release of March 7, 2016 was read in full; it lists the six principles. The full statement in The American Statistician (doi 10.1080/00031305.2016.1154108) was not opened.",
+  "credibility": 95,
+  "relevancy": 74,
+  "impact": 86,
+  "evidence": {
+   "credibility": "Official statement of the professional association of statisticians.",
+   "relevancy": "Says directly that business decisions should not rest only on a p-value threshold.",
+   "impact": "The full statement has 5,915 citations in Crossref (seen 2026-12-16)."
+  },
+  "license": "not stated on the page",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "P-values can indicate how incompatible the data are with a specified statistical model.",
+    "file": "cache/txt/statistics-asa-pvalue-2016/0-statement.txt"
+   },
+   {
+    "text": "Proper inference requires full reporting and transparency.",
+    "file": "cache/txt/statistics-asa-pvalue-2016/0-statement.txt"
+   }
+  ],
+  "key_points": [
+   "A p-value shows how badly the data fit a stated model.",
+   "It is not the probability that the hypothesis is true, and not the probability that chance alone made the data.",
+   "Scientific conclusions and business or policy decisions should not depend only on whether a p-value passes a threshold.",
+   "A p-value does not measure the size or the importance of an effect.",
+   "The statement also asks for full reporting, and names intervals, Bayesian methods and other tools to use beside or instead of p-values."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "statistics-bradley-2021",
+  "title": "Unrepresentative big surveys significantly overestimated US vaccine uptake",
+  "authors": "Valerie C. Bradley, Shiro Kuriwaki, Michael Isakov, Dino Sejdinovic, Xiao-Li Meng, Seth Flaxman",
+  "year": 2021,
+  "type": "paper",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8653636/",
+  "free": true,
+  "area": "statistics",
+  "serves": [
+   "customer surveys: who answers matters more than how many",
+   "read big data with care"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction, Table 1 (survey designs), the passage on the bias-adjusted effective sample size and the discussion in full. Not read: the full error decomposition and the methods section.",
+  "credibility": 94,
+  "relevancy": 78,
+  "impact": 58,
+  "evidence": {
+   "credibility": "Peer-reviewed paper in Nature that compares three surveys with an official count.",
+   "relevancy": "Shows with real numbers why a large but unrepresentative sample misleads.",
+   "impact": "217 citations in Crossref (seen 2026-12-16)."
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Increasing data size shrinks confidence intervals but magnifies the effect of survey bias",
+    "file": "cache/txt/statistics-bradley-2021/0-pmc.txt"
+   },
+   {
+    "text": "We show how a survey of 250,000 respondents can produce an estimate of the population mean that is no more accurate than an estimate from a simple random sample of size 10.",
+    "file": "cache/txt/statistics-bradley-2021/0-pmc.txt"
+   },
+   {
+    "text": "Increasing data size shrinks confidence intervals but magnifies the effect of survey bias",
+    "file": "cache/txt/statistics-bradley-2021/0-pmc.txt"
+   }
+  ],
+  "key_points": [
+   "Two very large online surveys (Delphi-Facebook, about 250,000 answers a week; Census Household Pulse, about 75,000 every two weeks) overestimated US first-dose vaccine uptake in May 2021 by 17 and 14 percentage points.",
+   "Their huge samples gave tiny margins of error around wrong numbers: the Big Data Paradox.",
+   "A small panel (Axios-Ipsos, about 1,000 answers a week) that worked hard against selection bias was close to the official benchmark.",
+   "With its data defect, Delphi-Facebook had a bias-adjusted effective sample size of less than 10 in April 2021.",
+   "Lesson of the authors: spend on data quality before data quantity."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "statistics-done-wrong",
+  "title": "Statistics Done Wrong: The woefully complete guide (web version)",
+  "authors": "Alex Reinhart",
+  "year": 2013,
+  "type": "book",
+  "url": "https://www.statisticsdonewrong.com/",
+  "free": true,
+  "area": "statistics",
+  "serves": [
+   "avoid common mistakes in reports",
+   "matching: small numbers give extreme scores",
+   "A/B tests: power and early stopping"
+  ],
+  "review": "main parts",
+  "review_note": "Read in full: contents page, introduction, \"An introduction to data analysis\", \"Statistical power and underpowered statistics\", \"Stopping rules and regression to the mean\". Read the first half of \"The p value and the base rate fallacy\". The other chapters were not read. The year is the last update named on the site.",
+  "credibility": 76,
+  "relevancy": 84,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Named author who cites the literature; the print edition was praised by Science News (quoted on the site). One figure in the text does not match our own calculation (see key points).",
+   "relevancy": "Explains in plain words the mistakes a small team makes with few data points.",
+   "impact": "The site lists editions in German, Korean, Italian, Chinese and Japanese; number of readers not checked."
+  },
+  "license": "CC BY 3.0 (one cartoon inside is CC BY-NC 2.5)",
+  "license_evidence": "https://www.statisticsdonewrong.com/introduction.html",
+  "quotes": [
+   {
+    "text": "Statistical significance does not mean your result has any practical significance.",
+    "file": "cache/txt/statistics-done-wrong/2-data-analysis.txt"
+   },
+   {
+    "text": "Smaller schools have more widely varying average test scores, entirely because they have fewer students.",
+    "file": "cache/txt/statistics-done-wrong/5-regression.txt"
+   },
+   {
+    "text": "A p value is calculated under the assumption that the medication does not work and tells us the probability of obtaining the data we did, or data more extreme than it.",
+    "file": "cache/txt/statistics-done-wrong/4-p-value.txt"
+   }
+  ],
+  "key_points": [
+   "Example: 100 ideas, 10 really work, power 0.8, threshold 0.05. About 8 real and 5 false results look good, so only about 62 % of the \"winners\" are real.",
+   "Power is the chance that a study finds an effect of a given size. The text says 10 coin flips give a 20 % chance to catch a coin that shows heads 60 % of the time; our exact calculation for a two-sided 5 % test gives about 5 %.",
+   "The smallest groups have both the best and the worst averages, because few data points swing more.",
+   "In reviews, trials that were stopped early overstated the effect by 29 % on average.",
+   "\"Not significant\" does not mean \"no difference\": small studies of right turns on red missed a real rise in accidents."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "statistics-evanmiller-abtest",
+  "title": "How Not To Run an A/B Test (with the sample size calculator)",
+  "authors": "Evan Miller",
+  "year": 2010,
+  "type": "article",
+  "url": "https://www.evanmiller.org/how-not-to-run-an-ab-test.html",
+  "free": true,
+  "area": "statistics",
+  "serves": [
+   "A/B tests of pages, prices and messages",
+   "marketing: decide how long an ad test must run"
+  ],
+  "review": "full",
+  "review_note": "The article was read in full. The calculator page (https://www.evanmiller.org/ab-testing/sample-size.html) was opened and only its input fields were seen.",
+  "credibility": 66,
+  "relevancy": 90,
+  "impact": 64,
+  "evidence": {
+   "credibility": "Named practitioner; explains the argument step by step and cites the medical statistics papers behind it.",
+   "relevancy": "Gives a sample size rule and the cost of stopping a test early, both needed before any experiment with few customers.",
+   "impact": "not checked"
+  },
+  "license": "not stated on the page",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "the best way to avoid repeated significance testing errors is to not test significance repeatedly",
+    "file": "cache/txt/statistics-evanmiller-abtest/0-abtest.txt"
+   },
+   {
+    "text": "Repeated significance testing always increases the rate of false positives",
+    "file": "cache/txt/statistics-evanmiller-abtest/0-abtest.txt"
+   }
+  ],
+  "key_points": [
+   "If you test after every observation and stop at the first significant result (up to 150 observations), a change that does nothing looks like a winner 26.1 % of the time, not 5 %. Our own simulation with a slightly different rule gave about 32 %.",
+   "With 10 early looks you need a reported significance of 1.0 % to have a real one of 5 %; with one early look, 2.9 %.",
+   "Rule of thumb for the sample size: n = 16 x variance / (smallest effect you want to find) squared. For a yes/no result the variance is p x (1 - p).",
+   "Fix the sample size before the test starts. Looking is harmless only if you do not stop early.",
+   "Sequential and Bayesian designs are the correct ways to stop early."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "statistics-evanmiller-ratings",
+  "title": "How Not To Sort By Average Rating; and Ranking Items With Star Ratings",
+  "authors": "Evan Miller",
+  "year": 2014,
+  "type": "article",
+  "url": "https://www.evanmiller.org/how-not-to-sort-by-average-rating.html",
+  "free": true,
+  "area": "statistics",
+  "serves": [
+   "matching: score tutors who have few ratings",
+   "matching: order a list of tutors fairly",
+   "decide when to show an average star rating"
+  ],
+  "review": "main parts",
+  "review_note": "The 2009 article was read in full. The 2014 article on star ratings (https://www.evanmiller.org/ranking-items-with-star-ratings.html) was read up to the sample size table; its discussion section was not read.",
+  "credibility": 68,
+  "relevancy": 95,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Named practitioner who shows the derivation; the yes/no formula is the Wilson interval that the NIST handbook also gives.",
+   "relevancy": "Gives the exact formula for project 2: how to rank tutors when one has 2 ratings and another has 100.",
+   "impact": "The author says the method is used at places like Reddit, Yelp and Digg; not checked elsewhere. Wilson (1927), the method behind it, has 5,493 citations in Crossref."
+  },
+  "license": "not stated on the pages read",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "We need to balance the proportion of positive ratings with the uncertainty of a small number of observations.",
+    "file": "cache/txt/statistics-evanmiller-ratings/0-ratings.txt"
+   },
+   {
+    "text": "an item with a single perfect rating probably should not sit atop a list of top-rated items",
+    "file": "cache/txt/statistics-evanmiller-ratings/1-star-ratings.txt"
+   }
+  ],
+  "key_points": [
+   "Sorting by (positive minus negative) is wrong: 600 of 1,000 positive (60 %) would lose to 5,500 of 10,000 (55 %).",
+   "Sorting by the plain average is wrong: 2 of 2 positive would beat 100 of 101 positive.",
+   "For yes/no ratings, sort by the lower end of the Wilson confidence interval. The article gives the formula in Ruby, SQL and Excel.",
+   "For star ratings, add one imaginary rating at each star level, take the average, and subtract a margin that shrinks as ratings arrive.",
+   "To show an average to the nearest half star with 90 % credibility, the article calculates about 81 ratings when opinions are spread evenly, at most about 31 when all agree, and about 168 when they are polarized.",
+   "People who saw something and did not rate it also carry information."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "statistics-greenland-2016",
+  "title": "Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations",
+  "authors": "Sander Greenland, Stephen J. Senn, Kenneth J. Rothman, John B. Carlin, Charles Poole, Steven N. Goodman, Douglas G. Altman",
+  "year": 2016,
+  "type": "paper",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/",
+  "free": true,
+  "area": "statistics",
+  "serves": [
+   "read research correctly",
+   "check how a report words its results"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the list of 25 misinterpretations (the opening lines of each), and the conclusions with the seven guidelines in full. Not read: the long explanations of each misinterpretation and the section on power.",
+  "credibility": 93,
+  "relevancy": 70,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Peer-reviewed paper in the European Journal of Epidemiology by well-known methodologists.",
+   "relevancy": "A checklist of wrong sentences about p-values; useful when the team reads a study.",
+   "impact": "2,823 citations in Crossref (seen 2026-12-16)."
+  },
+  "license": "CC BY 4.0",
+  "license_evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/",
+  "quotes": [
+   {
+    "text": "A key problem is that there are no interpretations of these concepts that are at once simple, intuitive, correct, and foolproof.",
+    "file": "cache/txt/statistics-greenland-2016/0-pmc.txt"
+   },
+   {
+    "text": "It is simply false to claim that statistically nonsignificant results support a test hypothesis",
+    "file": "cache/txt/statistics-greenland-2016/0-pmc.txt"
+   }
+  ],
+  "key_points": [
+   "The paper lists 25 common misinterpretations of P values, confidence intervals and power.",
+   "A non-significant result does not support the null hypothesis; the same data may fit other hypotheses even better.",
+   "Report effect sizes, confidence limits and exact P values, not only above or below 0.05.",
+   "Significance tests and intervals alone cannot give the probability that an effect is present.",
+   "Reports should describe the full chain of choices that led to the numbers shown, because selection by P value distorts them.",
+   "The authors single out the split into significant and nonsignificant as an especially harmful practice."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "statistics-ims-2e",
+  "title": "Introduction to Modern Statistics (2nd edition)",
+  "authors": "Mine Çetinkaya-Rundel, Johanna Hardin (OpenIntro)",
+  "year": 2024,
+  "type": "book",
+  "url": "https://openintro-ims.netlify.app/",
+  "free": true,
+  "area": "statistics",
+  "serves": [
+   "first statistics book for the whole team",
+   "set prices: mean, median and spread of fees",
+   "matching: know why ratings are a biased sample",
+   "A/B tests: why random assignment matters"
+  ],
+  "review": "main parts",
+  "review_note": "Read: home page; chapter 1 (first 15,500 of 62,000 characters: case study, data tables, types of variables); chapter 2 (sections 2.1 to 2.1.5 start, 2.2 start); chapter 5 (mean, variance and standard deviation, start of robust statistics); chapter 7 section 7.2.4 (extrapolation); chapter 12 section 12.3 (confidence intervals). Chapter 11 was downloaded and not read.",
+  "credibility": 86,
+  "relevancy": 91,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Open textbook by two named statistics educators; a derivative of OpenIntro Statistics 4th edition; version dated March 31, 2026.",
+   "relevancy": "Teaches data types, averages, spread, sampling bias, confounding and intervals from zero, with no formula before the idea.",
+   "impact": "not checked"
+  },
+  "license": "CC BY-SA 3.0 (as stated on the home page)",
+  "license_evidence": "https://openintro-ims.netlify.app/",
+  "quotes": [
+   {
+    "text": "These ratings are based only on those people who go out of their way to provide a rating.",
+    "file": "cache/txt/statistics-ims-2e/2-ch02-data-design.txt"
+   },
+   {
+    "text": "Because it is associated with both variables, it prevents the study from concluding that the explanatory variable caused the response variable.",
+    "file": "cache/txt/statistics-ims-2e/2-ch02-data-design.txt"
+   },
+   {
+    "text": "The standard deviation represents the typical deviation of observations from the mean.",
+    "file": "cache/txt/statistics-ims-2e/3-ch05-explore-numerical.txt"
+   },
+   {
+    "text": "A plausible range of values for the population parameter is called a confidence interval.",
+    "file": "cache/txt/statistics-ims-2e/4-ch12-bootstrapping.txt"
+   },
+   {
+    "text": "If we extrapolate, we are making an unreliable bet that the approximate linear relationship will be valid in places where it has not been analyzed.",
+    "file": "cache/txt/statistics-ims-2e/7-ch07-slr.txt"
+   }
+  ],
+  "key_points": [
+   "A table has one row for each case and one column for each variable. Variables are numerical (discrete or continuous) or categorical (ordinal or nominal).",
+   "In the loan example, one extreme value changes the mean (11.6 to 11.7 or 11.3) and the standard deviation (5.05 to 5.68 or 4.61), but the median stays at 9.93 and the IQR at 5.75.",
+   "Often about 68 % of the values are within one standard deviation of the mean and about 95 % within two; the book says these are not strict rules.",
+   "Random selection reduces bias, but a low response rate (the example is 30 %) can still make a survey unrepresentative. Online ratings come only from people who choose to rate.",
+   "A confounding variable is related to both the suspected cause and the result; random assignment in an experiment evens such variables out.",
+   "A straight-line model for student aid predicts minus 18,800 dollars of aid for a family with an income of 1 million dollars: do not use a line outside the range of its data."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "statistics-lakens-inferences",
+  "title": "Improving Your Statistical Inferences",
+  "authors": "Daniël Lakens, Eindhoven University of Technology",
+  "year": 2022,
+  "type": "book",
+  "url": "https://lakens.github.io/statistical_inferences/",
+  "free": true,
+  "area": "statistics",
+  "serves": [
+   "choose a sample size before a test",
+   "learn to stop a test early in the correct way"
+  ],
+  "review": "main parts",
+  "review_note": "Read the preface page and, in chapter 1 (p-values), sections 1.6 and 1.7 on reporting and misconceptions; in chapter 8 (sample size justification) sections 8.1 and 8.6; in chapter 10 (sequential analysis) the introduction and sections 10.1 and 10.2 (Pocock correction); and the section list of chapter 7 (confidence intervals). Not read: the other sections and the exercises.",
+  "credibility": 86,
+  "relevancy": 79,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Open textbook by a named university researcher, built from his own papers. Provisional score: only the public home page was read.",
+   "relevancy": "Has chapters on sample size and on sequential tests, which a team with few customers needs. Provisional score: only the public home page was read.",
+   "impact": "The related paper \"Sample Size Justification\" has 1,775 citations in Crossref (seen 2026-12-16)."
+  },
+  "license": "CC BY-NC-SA (version not stated)",
+  "license_evidence": "https://lakens.github.io/statistical_inferences/",
+  "quotes": [
+   {
+    "text": "This open educational resource contains information to improve statistical inferences, design better experiments, and report scientific research more transparently.",
+    "file": "cache/txt/statistics-lakens-inferences/0-home.txt"
+   },
+   {
+    "text": "researchers should always report exact p-values",
+    "file": "cache/txt/statistics-lakens-inferences/1-ch01.txt"
+   }
+  ],
+  "key_points": [
+   "A p-value is the probability of the observed data, or more extreme data, if the null hypothesis is true.",
+   "Report exact p-values; after a non-significant result you cannot claim that there is no effect, so add an equivalence test.",
+   "Six ways to justify a sample size: measure the whole population, resource limits, a-priori power analysis, planning for precision, heuristics, or no justification.",
+   "Optional stopping (looking again and again with an unadjusted 5 percent alpha) inflates false positives; sequential analysis controls them.",
+   "With a Pocock correction and two looks, the cumulative alpha spent is 0.0294 at the first look and 0.05 at the second.",
+   "Free online book with lecture videos and code in R."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "statistics-mit-18-05",
+  "title": "18.05 Introduction to Probability and Statistics (Spring 2022)",
+  "authors": "Jeremy Orloff, Jennifer French Kamrin (MIT OpenCourseWare)",
+  "year": 2022,
+  "type": "course",
+  "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+  "free": true,
+  "area": "statistics",
+  "serves": [
+   "a full university course with answers"
+  ],
+  "review": "public page only",
+  "review_note": "Only the course home page was read; the cached class 1 reading holds no text. ocw.mit.edu was not reachable from the research sandbox (network closed) on 2026-12-17. Scores provisional, based on public information.",
+  "credibility": 92,
+  "relevancy": 75,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Course of a leading university with named teachers. Provisional score: only the public home page was read.",
+   "relevancy": "Complete, but needs more mathematics than the other resources. Provisional score: only the public home page was read.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "This course provides an elementary introduction to probability and statistics with applications.",
+    "file": "cache/txt/statistics-mit-18-05/0-home.txt"
+   }
+  ],
+  "key_points": [
+   "Topics: counting, random variables, distributions, Bayesian inference, hypothesis tests, confidence intervals and linear regression.",
+   "The site offers readings, problem sets with solutions, exams with solutions, R tutorials and applets."
+  ],
+  "raw": [],
+  "access": "blocked"
+ },
+ {
+  "id": "statistics-mixtape",
+  "title": "Causal Inference: The Remix (online second edition of The Mixtape)",
+  "authors": "Scott Cunningham",
+  "year": null,
+  "type": "book",
+  "url": "https://mixtape.scunning.com/",
+  "free": true,
+  "area": "statistics",
+  "serves": [
+   "learn cause and effect methods with code"
+  ],
+  "review": "public page only",
+  "review_note": "Only the home page was read; chapter 7 (instrumental variables) was read under the record market-mixtape-iv. The other chapters were not downloaded, and the site was not reachable from the research sandbox (network closed) on 2026-12-17. The GitHub repository of the book holds only data files. Scores provisional.",
+  "credibility": 85,
+  "relevancy": 70,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Known textbook by a named economist. Provisional score: only the public home page was read.",
+   "relevancy": "Deeper than a small team needs at first. Provisional score: only the public home page was read.",
+   "impact": "not checked"
+  },
+  "license": "free to read online; no open license seen on the home page",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Causal inference encompasses the tools that allow social scientists to determine what causes what.",
+    "file": "cache/txt/statistics-mixtape/0-home.txt"
+   }
+  ],
+  "key_points": [
+   "Covers the tools that show what causes what, with code in R, Stata and Python.",
+   "The first edition stays online at https://mixtape-1ed.netlify.app/."
+  ],
+  "raw": [],
+  "access": "blocked"
+ },
+ {
+  "id": "statistics-moderndive",
+  "title": "Statistical Inference via Data Science: A ModernDive into R and the Tidyverse (2nd edition)",
+  "authors": "Chester Ismay, Albert Y. Kim, Arturo Valdivia",
+  "year": 2026,
+  "type": "book",
+  "url": "https://moderndive.com/v2/",
+  "free": true,
+  "area": "statistics",
+  "serves": [
+   "learn sampling and intervals with code in R"
+  ],
+  "review": "main parts",
+  "review_note": "Read in chapter 7 (sampling) sections 7.1, 7.3.4 (standard error) and 7.3.5 (summary); in chapter 8 section 8.1.5 (interpreting confidence intervals); in chapter 9 section 9.5 (interpreting hypothesis tests, types of errors). Not read: the R code walk-throughs and the bootstrap sections in detail.",
+  "credibility": 84,
+  "relevancy": 74,
+  "impact": 64,
+  "evidence": {
+   "credibility": "Three named authors; open source code. Provisional score: only the public home page was read.",
+   "relevancy": "Teaches inference through data work; the team writes TypeScript, not R. Provisional score: only the public home page was read.",
+   "impact": "not checked"
+  },
+  "license": "CC BY-NC-SA 4.0",
+  "license_evidence": "https://moderndive.com/v2/",
+  "quotes": [
+   {
+    "text": "An open-source and fully-reproducible electronic textbook for teaching statistical inference using tidyverse data science tools.",
+    "file": "cache/txt/statistics-moderndive/0-home.txt"
+   },
+   {
+    "text": "the standard error of \\(\\overline X\\) is equal to the standard deviation of the population (the bowl) divided by the square root of the sample size",
+    "file": "cache/txt/statistics-moderndive/1-ch07-sampling.txt"
+   }
+  ],
+  "key_points": [
+   "Sampling activity: a bowl of 2,400 red and white balls; samples of 25, 50 and 100 give sample proportions that vary less as n grows.",
+   "Standard error of a proportion: SE = sqrt(p(1-p)/n); with p = 0.375 and n = 100, SE = 0.0484.",
+   "The mean of all sample proportions equals the population proportion, and their distribution is close to normal for large enough samples.",
+   "A 95 percent confidence interval refers to the method: about 95 of 100 intervals built this way contain the true value; in the book's figure 5 of 100 miss it.",
+   "Failing to reject the null hypothesis is not accepting it, like a verdict of 'not guilty' is not 'innocent'.",
+   "Type I error: rejecting a true null; Type II error: failing to reject a false null."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "statistics-nist-handbook",
+  "title": "NIST/SEMATECH e-Handbook of Statistical Methods",
+  "authors": "National Institute of Standards and Technology; SEMATECH",
+  "year": null,
+  "type": "website",
+  "url": "https://www.itl.nist.gov/div898/handbook/",
+  "free": true,
+  "area": "statistics",
+  "serves": [
+   "operations: control chart of weekly matches",
+   "matching: official form of the Wilson interval",
+   "sample size for a share"
+  ],
+  "review": "main parts",
+  "review_note": "Read: 1.1.1 What is EDA, 6.1.2 process control techniques, 6.3.1 What are control charts, 7.2.4.1 confidence intervals for a proportion (each nearly in full), 7.2.4.2 sample sizes (full), and the download page. Pages 1.3.5.1 and 1.3.5.2 were downloaded and not read. The year was not found on these pages.",
+  "credibility": 95,
+  "relevancy": 83,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Handbook of the United States national standards institute, with references to the original papers.",
+   "relevancy": "Free reference for three daily questions: is this week unusual, how sure is this share, how many cases do we need.",
+   "impact": "not checked"
+  },
+  "license": "not checked (work of a United States government institute)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "The underlying concept of statistical process control is based on a comparison of what is happening today with what happened previously.",
+    "file": "cache/txt/statistics-nist-handbook/4-pmc12.txt"
+   },
+   {
+    "text": "Another advantage is that the lower limit cannot be negative.",
+    "file": "cache/txt/statistics-nist-handbook/6-prc241-proportion-ci.txt"
+   },
+   {
+    "text": "These control limits are chosen so that almost all of the data points will fall within these limits as long as the process remains in-control.",
+    "file": "cache/txt/statistics-nist-handbook/5-pmc31-control-charts.txt"
+   }
+  ],
+  "key_points": [
+   "A control chart has a centre line at the normal average and an upper and a lower limit, usually three standard deviations away.",
+   "For a normal distribution, about 0.0027 (0.27 %) of the points fall outside three standard deviations by chance.",
+   "The Wilson interval works for nearly all sample sizes and its lower limit cannot be below zero, unlike the simple formula.",
+   "Worked example: 13 % defective in a sample of 200 gives a one-sided 95 % lower limit of 0.09577.",
+   "To detect a rise from 10 % to 20 % with a 5 % false alarm rate and a 10 % miss rate, a one-sided test needs about 102 cases, or 112 with a correction."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "statistics-onlinestatbook",
+  "title": "Online Statistics Education: An Interactive Multimedia Course of Study",
+  "authors": "David M. Lane (project leader), Rice University, with the University of Houston Clear Lake and Tufts University",
+  "year": null,
+  "type": "course",
+  "url": "https://onlinestatbook.com/2/index.html",
+  "free": true,
+  "area": "statistics",
+  "serves": [
+   "learn statistics with free simulations",
+   "people: understand why a star tutor scores lower next time",
+   "reuse text and figures freely"
+  ],
+  "review": "main parts",
+  "review_note": "Read: the contents page; \"Measures of Central Tendency\" (nearly in full); \"Inferential Statistics\" (about half); \"Regression Toward the Mean\" (about two thirds). The pages on comparing averages, confidence intervals and causation were downloaded and not read. The year was not found.",
+  "credibility": 84,
+  "relevancy": 85,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Developed by Rice University with two other universities and part-funded by the National Science Foundation.",
+   "relevancy": "Covers the whole first course, with simulations that a beginner can play with.",
+   "impact": "not checked"
+  },
+  "license": "Public domain (stated on the contents page)",
+  "license_evidence": "https://onlinestatbook.com/2/index.html",
+  "quotes": [
+   {
+    "text": "This work is in the public domain.",
+    "file": "cache/txt/statistics-onlinestatbook/0-home.txt"
+   },
+   {
+    "text": "The essence of the regression-toward-the-mean phenomenon is that people with high scores tend to be above average in skill and in luck and that only the skill portion is relevant to future performance.",
+    "file": "cache/txt/statistics-onlinestatbook/4-regression-to-mean.txt"
+   }
+  ],
+  "key_points": [
+   "The mean is the sum divided by the count; the median is the middle value; the mode is the most frequent value.",
+   "A sample of volunteers or of the front row of a class does not represent the whole group.",
+   "In simple random sampling each member has the same chance, and one choice does not change another.",
+   "A result that is partly skill and partly luck is usually followed by one closer to the average.",
+   "Flight instructors thought praise made pilots worse and shouting made them better; regression toward the mean explains both."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "statistics-seeing-theory",
+  "title": "Seeing Theory: A visual introduction to probability and statistics",
+  "authors": "Daniel Kunin and team, Brown University",
+  "year": null,
+  "type": "website",
+  "url": "https://seeing-theory.brown.edu/",
+  "free": true,
+  "area": "statistics",
+  "serves": [
+   "learn probability with pictures",
+   "ideas for interactive visuals"
+  ],
+  "review": "main parts",
+  "review_note": "Read the home page, chapter 1 (basic probability: chance events, expectation, variance), chapter 4 (frequentist inference) and chapter 6 (regression analysis) pages, and the README of the source code. The pages are short texts around interactive pictures.",
+  "credibility": 78,
+  "relevancy": 76,
+  "impact": 74,
+  "evidence": {
+   "credibility": "Made at Brown University by an undergraduate with a team. Provisional score: only the public home page was read.",
+   "relevancy": "Interactive pictures for chance, samples, intervals and regression. Provisional score: only the public home page was read.",
+   "impact": "not checked"
+  },
+  "license": "MIT (source code, as stated in the GitHub repository; not checked again)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "The goal of this website is to make statistics more accessible through interactive visualizations",
+    "file": "cache/txt/statistics-seeing-theory/0-home.txt"
+   },
+   {
+    "text": "Consider the probabilistic experiment of rolling a fair die and watch as the running sample mean converges to the expectation of 3.5.",
+    "file": "cache/txt/statistics-seeing-theory/2-ch1.txt"
+   }
+  ],
+  "key_points": [
+   "Interactive visual introduction to probability and statistics in six chapters, from Brown University.",
+   "As the number of coin flips grows, the share of heads gets closer to the true probability.",
+   "The expectation is the long-run average of many independent draws; a fair die converges to 3.5.",
+   "The site won awards (2018 Webby for education) and is no longer maintained since 2019.",
+   "A model for interactive parts of a reading: one control, one picture, one sentence."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "statistics-the-effect",
+  "title": "The Effect: An Introduction to Research Design and Causality",
+  "authors": "Nick Huntington-Klein",
+  "year": 2025,
+  "type": "book",
+  "url": "https://theeffectbook.net/",
+  "free": true,
+  "area": "statistics",
+  "serves": [
+   "marketing: find out if an action caused a result",
+   "market model: demand from few data points"
+  ],
+  "review": "main parts",
+  "review_note": "Read the table of contents and chapters 3 to 6 in their main parts: describing variables, describing relationships (conditional means, controlling for a variable), identification (data generating process, 'Where's your variation?' with the avocado price example) and causal diagrams. Not read: chapters 7 to 23.",
+  "credibility": 85,
+  "relevancy": 82,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Textbook by a named economist, printed by Chapman & Hall. Provisional score: only the public home page was read.",
+   "relevancy": "Explains how to ask a cause question when you cannot run an experiment. Provisional score: only the public home page was read.",
+   "impact": "not checked"
+  },
+  "license": "free to read online; no open license seen on the home page",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "The book is written in an intuitive and approachable way and doesn’t overload on technical detail.",
+    "file": "cache/txt/statistics-the-effect/0-home.txt"
+   },
+   {
+    "text": "Conditional mean. The mean of one variable given that another variable takes a certain value.",
+    "file": "cache/txt/statistics-the-effect/2-ch04.txt"
+   }
+  ],
+  "key_points": [
+   "A conditional mean is the mean of one variable given a value of another; it describes a relationship.",
+   "Identification: find the part of the variation in the data that answers your causal question, and remove the rest.",
+   "The avocado example: a cloud of weekly price and quantity points does not answer what a 10 percent price rise would do, because prices respond to demand.",
+   "A causal diagram draws the data generating process; back doors through common causes must be closed.",
+   "Free online book; chapters 13 to 22 cover regression, matching, fixed effects, difference-in-differences, IV and regression discontinuity."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "statistics-think-stats",
+  "title": "Think Stats: Exploratory Data Analysis in Python (3rd edition)",
+  "authors": "Allen B. Downey",
+  "year": null,
+  "type": "book",
+  "url": "https://allendowney.github.io/ThinkStats/",
+  "free": true,
+  "area": "statistics",
+  "serves": [
+   "learn statistics by programming"
+  ],
+  "review": "main parts",
+  "review_note": "Read the preface, chapter 1 sections 1.1 (evidence) to 1.4, chapter 8 (estimation) sections 8.1 and 8.7 (sources of error) and the section list of chapters 8 and 9 (hypothesis testing). Checked the LICENSE file of the GitHub repository (MIT for the code) and the text license line (CC BY-NC-SA 4.0). Not read: the other chapters and the exercises.",
+  "credibility": 82,
+  "relevancy": 72,
+  "impact": 74,
+  "evidence": {
+   "credibility": "Named author of several open textbooks. Provisional score: only the public home page was read.",
+   "relevancy": "Suits programmers: each idea is a short program. Provisional score: only the public home page was read.",
+   "impact": "not checked"
+  },
+  "license": "CC BY-NC-SA 4.0 (text); MIT (code)",
+  "license_evidence": "https://raw.githubusercontent.com/AllenDowney/ThinkStats/v3/LICENSE",
+  "quotes": [
+   {
+    "text": "This book emphasizes simple techniques you can use to explore real datasets and answer questions that matter.",
+    "file": "cache/txt/statistics-think-stats/0-home.txt"
+   },
+   {
+    "text": "But remember that this variability is only one source of error, and often it is not the biggest.",
+    "file": "cache/txt/statistics-think-stats/2-ch08.txt"
+   }
+  ],
+  "key_points": [
+   "Statistics here is a set of tools for answering questions with data, taught with Python code.",
+   "Anecdotes fail as evidence because of few observations, selection bias, confirmation bias and inaccuracy.",
+   "Estimation: use a sample to infer the population; report a standard error or a confidence interval.",
+   "Sampling variability is only one source of error and often not the biggest; sampling bias, self-selection and measurement error can be larger.",
+   "Hypothesis testing chapter: coin flips, difference in means, correlation and proportions, all by simulation."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "statistics-wilke-dataviz",
+  "title": "Fundamentals of Data Visualization",
+  "authors": "Claus O. Wilke",
+  "year": null,
+  "type": "book",
+  "url": "https://clauswilke.com/dataviz/",
+  "free": true,
+  "area": "statistics",
+  "serves": [
+   "honest charts in reports and dashboards"
+  ],
+  "review": "main parts",
+  "review_note": "Read chapter 1 (introduction), the directory of visualizations (chapter 5), chapter 16 (visualizing uncertainty, first half), chapter 17 (the principle of proportional ink) and chapter 29 (telling a story) in their main parts. Checked the LICENSE file of the GitHub repository (CC BY-NC-ND 3.0 US). Not read: the other chapters.",
+  "credibility": 87,
+  "relevancy": 84,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Complete author manuscript of a book printed by O’Reilly. Provisional score: only the public home page was read.",
+   "relevancy": "The main open book on choosing and drawing honest charts. Provisional score: only the public home page was read.",
+   "impact": "not checked"
+  },
+  "license": "CC BY-NC-ND 3.0 US (repository LICENSE file); the site states CC BY-NC-ND 4.0",
+  "license_evidence": "https://raw.githubusercontent.com/clauswilke/dataviz/master/LICENSE",
+  "quotes": [
+   {
+    "text": "The book is meant as a guide to making visualizations that accurately reflect the data, tell a story, and look professional.",
+    "file": "cache/txt/statistics-wilke-dataviz/0-home.txt"
+   },
+   {
+    "text": "If one number is twice as large as another, but in the visualization they look to be about the same, then the visualization is wrong.",
+    "file": "cache/txt/statistics-wilke-dataviz/3-ch01-introduction.txt"
+   }
+  ],
+  "key_points": [
+   "A visualization must first convey the data accurately: if one number is twice another, it must look twice as large.",
+   "Principle of proportional ink: a shaded area must be proportional to the value; bars must start at zero.",
+   "Error bars and confidence bands are precise but need expert reading; lay readers understand uncertainty better from pictures of many possible outcomes.",
+   "The book covers static figures for print, web and slides; it is free online and published by O'Reilly.",
+   "Chapter 29: a figure should tell one story; show the reader where to look."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "statistics-calling-bullshit",
+  "title": "Calling Bullshit: Data Reasoning in a Digital World (course site: syllabus and tools)",
+  "authors": "Carl T. Bergstrom, Jevin D. West (University of Washington)",
+  "year": 2023,
+  "type": "course",
+  "url": "https://callingbullshit.org/",
+  "free": true,
+  "access": "open",
+  "area": "statistics",
+  "serves": [
+   "honest charts in reports",
+   "read research and dashboards correctly"
+  ],
+  "review": "main parts",
+  "review_note": "Read the syllabus (learning objectives and the list of lectures) and two tool articles in full: \"Misleading axes on graphs\" and \"The principle of proportional ink\". Not read: the case studies and the videos.",
+  "credibility": 80,
+  "relevancy": 80,
+  "impact": 70,
+  "evidence": {
+   "credibility": "University course by two named professors; the tools cite their sources.",
+   "relevancy": "Teaches the reader to spot misleading charts and claims; needed for every report of the business.",
+   "impact": "not checked; a book of the same name was published in 2020"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Bar chart axes should include zero",
+    "file": "cache/txt/statistics-calling-bullshit/0-misleading-axes.txt"
+   },
+   {
+    "text": "when a shaded region is used to represent a numerical value, the area of that shaded region should be directly proportional to the corresponding value",
+    "file": "cache/txt/statistics-calling-bullshit/1-proportional-ink.txt"
+   }
+  ],
+  "key_points": [
+   "A course on how to detect and explain misleading claims that use data.",
+   "The bars of a bar chart should start at zero, because the length of the bar shows the value.",
+   "A line graph need not include zero, because the position of the line, not its area, shows the value.",
+   "Principle of proportional ink: a shaded area must be proportional to the value it shows (after Tufte, 1983).",
+   "Learning goal: explain to a non-expert, in plain words, why a claim is wrong."
+  ],
+  "raw": []
+ },
+ {
+  "id": "statistics-ioannidis-2005",
+  "title": "Why Most Published Research Findings Are False",
+  "authors": "John P. A. Ioannidis",
+  "year": 2005,
+  "type": "paper",
+  "url": "https://doi.org/10.1371/journal.pmed.0020124",
+  "free": true,
+  "access": "open",
+  "area": "statistics",
+  "serves": [
+   "read research correctly",
+   "judge evidence: one study is not proof"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the framework section and the six corollaries in full. Not read: the worked tables in detail.",
+  "credibility": 88,
+  "relevancy": 70,
+  "impact": 96,
+  "evidence": {
+   "credibility": "Peer-reviewed essay in PLOS Medicine; its model is debated but its warnings are widely accepted.",
+   "relevancy": "Helps judge single studies that the reading cites.",
+   "impact": "one of the most cited papers in science (from general knowledge; over 10,000 citations)"
+  },
+  "license": "CC BY (PLOS)",
+  "license_evidence": "https://journals.plos.org/plosmedicine/s/licenses-and-copyright",
+  "quotes": [
+   {
+    "text": "Corollary 1: The smaller the studies conducted in a scientific field, the less likely the research findings are to be true.",
+    "file": "cache/txt/statistics-ioannidis-2005/0-plos.txt"
+   }
+  ],
+  "key_points": [
+   "Whether a finding is true depends on power, bias, the number of studies, and the share of true relationships among those tested.",
+   "Smaller studies and smaller effects make a finding less likely to be true.",
+   "More flexibility in designs, outcomes and analysis makes false findings more likely.",
+   "Money and prejudice in a field, and many competing teams, also lower the chance that a finding is true.",
+   "The model says that for many designs a claimed finding is more likely false than true."
+  ],
+  "raw": []
+ },
+ {
+  "id": "statistics-kohavi-2009",
+  "title": "Controlled experiments on the web: survey and practical guide",
+  "authors": "Ron Kohavi, Roger Longbotham, Dan Sommerfield, Randal M. Henne",
+  "year": 2009,
+  "type": "paper",
+  "url": "https://doi.org/10.1007/s10618-008-0114-1",
+  "free": true,
+  "access": "open",
+  "area": "statistics",
+  "serves": [
+   "A/B tests of pages, prices and messages",
+   "choose a sample size before a test"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction, the parts on the overall evaluation criterion, sample size (formula 2) and A/A tests, and section 6 (lessons learned: analysis, trust and execution). Not read: section 5 on architectures in detail.",
+  "credibility": 90,
+  "relevancy": 90,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Peer-reviewed (Data Mining and Knowledge Discovery), by the leading practitioners of online experiments.",
+   "relevancy": "The practical guide for A/B tests of pages, messages and prices.",
+   "impact": "widely cited in industry and research (count not checked here)"
+  },
+  "license": "author copy (license not checked)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "An A/A test can be used to (i) collect data and assess its variability for power calculations, and (ii) test the experimentation system",
+    "file": "cache/txt/statistics-kohavi-2009/0-dmkd.txt"
+   }
+  ],
+  "key_points": [
+   "A controlled experiment (A/B test) is the best design to show that a change causes a change in behaviour.",
+   "Decide one overall evaluation criterion (OEC) before the test.",
+   "Rule of thumb for the users needed in each variant: n = 16 sigma squared / delta squared, for 95 percent confidence and 80 percent power; their example needs over 409,000 users to detect a 5 percent change in revenue.",
+   "Run A/A tests: with a 95 percent confidence level the system should reject the null about 5 percent of the time.",
+   "Speed matters: one study saw queries fall 1 percent and ad clicks 1.5 percent when a page slowed by one second.",
+   "Listen to customers through experiments, not to the highest paid person’s opinion (HiPPO)."
+  ],
+  "raw": []
+ },
+ {
+  "id": "statistics-matejka-2017",
+  "title": "Same Stats, Different Graphs: Generating Datasets with Varied Appearance and Identical Statistics through Simulated Annealing",
+  "authors": "Justin Matejka, George Fitzmaurice",
+  "year": 2017,
+  "type": "paper",
+  "url": "https://www.research.autodesk.com/publications/same-stats-different-graphs/",
+  "free": true,
+  "access": "open",
+  "area": "statistics",
+  "serves": [
+   "honest charts in reports",
+   "teach mean and median with real data"
+  ],
+  "review": "main parts",
+  "review_note": "Read the publication page, the abstract, the introduction (Anscombe’s quartet) and the method section; looked at the Datasaurus examples. Not read: the evaluation details.",
+  "credibility": 82,
+  "relevancy": 66,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Peer-reviewed (CHI 2017) by an industry research lab.",
+   "relevancy": "Shows why a chart is needed next to summary numbers.",
+   "impact": "widely used in teaching (count not checked)"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [
+   "Datasets with the same mean, standard deviation and correlation can look completely different when drawn.",
+   "Anscombe’s quartet (1973) is the classic example of four such datasets.",
+   "The authors move points a little at a time and keep the summary numbers the same to two decimal places (simulated annealing).",
+   "The Datasaurus: a dinosaur drawing and twelve other shapes share the same statistics.",
+   "Lesson: always plot the data before trusting averages."
+  ],
+  "raw": []
+ },
+ {
+  "id": "statistics-vanderbles-2020",
+  "title": "The effects of communicating uncertainty on public trust in facts and numbers",
+  "authors": "Anne Marthe van der Bles, Sander van der Linden, Alexandra L. J. Freeman, David J. Spiegelhalter",
+  "year": 2020,
+  "type": "paper",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7149229/",
+  "free": true,
+  "access": "open",
+  "area": "statistics",
+  "serves": [
+   "write numbers to families with a range",
+   "avoid common mistakes in reports"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction and the summary of the five experiments with their main results. Not read: the methods details and supplementary tables.",
+  "credibility": 90,
+  "relevancy": 62,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Peer-reviewed (PNAS 2020), with a preregistered replication and a field experiment.",
+   "relevancy": "Supports giving ranges, not single numbers, in public facts.",
+   "impact": "not checked"
+  },
+  "license": "CC BY 4.0 (PNAS open access, as shown on PubMed Central)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "we observed only a small decrease in trust in numbers and trustworthiness of the source, and mostly for verbal uncertainty communication",
+    "file": "cache/txt/statistics-vanderbles-2020/0-pmc.txt"
+   }
+  ],
+  "key_points": [
+   "Five experiments with 5,780 people in total, including one field experiment on the BBC News website (n = 1,531).",
+   "People see more uncertainty when it is communicated, as expected.",
+   "Trust in the number and in the source fell only a little.",
+   "The small loss of trust came mostly from verbal statements of uncertainty, less from numeric ranges.",
+   "Inference: give families a range, for example \"most students improve by 5 to 15 points\", not one promise."
+  ],
+  "raw": []
+ },
+ {
+  "id": "statistics-spurious-correlations",
+  "title": "Spurious Correlations",
+  "authors": "Tyler Vigen",
+  "year": 2024,
+  "type": "website",
+  "url": "https://www.tylervigen.com/spurious-correlations",
+  "free": true,
+  "access": "open",
+  "area": "statistics",
+  "serves": [
+   "read research and dashboards correctly"
+  ],
+  "review": "full",
+  "review_note": "Read the home page in full: a list of chart pairs with their correlation numbers.",
+  "credibility": 50,
+  "relevancy": 55,
+  "impact": 70,
+  "evidence": {
+   "credibility": "A teaching site with real but meaningless correlations; no claims of cause.",
+   "relevancy": "A quick lesson that correlation is not cause.",
+   "impact": "widely shared (book in 2015)"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "correlation is not causation",
+    "file": "cache/txt/statistics-spurious-correlations/0-home.txt"
+   }
+  ],
+  "key_points": [
+   "Thousands of pairs of unrelated series that move together, for example GMO use in soybeans in North Dakota and geothermal power in Russia (2000 to 2021).",
+   "With enough series, some pairs will correlate closely by chance.",
+   "Two trends that both rise over time correlate even with no link.",
+   "Lesson for dashboards: two lines that move together are not proof that one causes the other."
+  ],
+  "raw": []
+ },
+ {
+  "id": "statistics-simpsons-vudlab",
+  "title": "Simpson’s Paradox (interactive explanation)",
+  "authors": "Lewis Lehe, Victor Powell (Setosa)",
+  "year": 2015,
+  "type": "website",
+  "url": "https://setosa.io/simpsons/",
+  "free": true,
+  "access": "open",
+  "area": "statistics",
+  "serves": [
+   "find out if an action caused a result",
+   "marketing: compare groups correctly"
+  ],
+  "review": "full",
+  "review_note": "Read the page in full with its interactive example.",
+  "credibility": 62,
+  "relevancy": 70,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Short teaching page; cites the Berkeley admissions study.",
+   "relevancy": "The Simpson paradox is the core of the confounder part of the statistics chapter.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "the graduate schools had just accepted 44% of male applicants but only 35% of female applicants",
+    "file": "cache/txt/statistics-simpsons-vudlab/0-page.txt"
+   }
+  ],
+  "key_points": [
+   "In 1973 Berkeley graduate schools admitted 44 percent of male and 35 percent of female applicants.",
+   "Split by department, the data showed a small bias in favour of women: women applied more to crowded humanities departments with fewer places, men more to science departments that accept a large share.",
+   "Simpson’s paradox: the effect of a variable reverses when you account for a lurking third variable.",
+   "Three variables are always involved: the outcome, the visible cause and the lurking cause."
+  ],
+  "raw": []
+ },
+ {
+  "id": "statistics-nist-forecasting",
+  "title": "NIST/SEMATECH e-Handbook: Introduction to Time Series Analysis (6.4) and Exponential Smoothing (6.4.3)",
+  "authors": "NIST and SEMATECH",
+  "year": 2012,
+  "type": "docs",
+  "url": "https://www.itl.nist.gov/div898/handbook/pmc/section4/pmc4.htm",
+  "free": true,
+  "access": "open",
+  "area": "statistics",
+  "serves": [
+   "plan next year: forecast demand by month"
+  ],
+  "review": "full",
+  "review_note": "Read the two short pages in full: section 6.4 (introduction to time series analysis, list of contents) and 6.4.3 (what is exponential smoothing). Not read: the later pages on double and triple smoothing and ARIMA.",
+  "credibility": 94,
+  "relevancy": 66,
+  "impact": 75,
+  "evidence": {
+   "credibility": "United States government institute; reviewed handbook.",
+   "relevancy": "Simple forecasting of monthly demand for lessons.",
+   "impact": "not checked; a standard reference in quality engineering"
+  },
+  "license": "public domain (US federal government work)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Exponential smoothing schemes weight past observations using exponentially decreasing weights",
+    "file": "cache/txt/statistics-nist-forecasting/0-smoothing.txt"
+   }
+  ],
+  "key_points": [
+   "A time series is a list of values in time order; forecasting uses its pattern.",
+   "Exponential smoothing weights recent values more than older ones; the weights fall by a constant factor.",
+   "A moving average gives each of the last N values the same weight 1/N; exponential smoothing does not.",
+   "One or more smoothing parameters set the weights; they must be chosen or estimated.",
+   "The handbook describes single, double and triple exponential smoothing; double and triple handle trend and season."
+  ],
+  "raw": []
+ },
+ {
+  "id": "statistics-petropoulos-2022",
+  "title": "Forecasting: theory and practice",
+  "authors": "Fotios Petropoulos and 79 co-authors",
+  "year": 2022,
+  "type": "paper",
+  "url": "https://arxiv.org/abs/2012.03854",
+  "free": true,
+  "access": "open",
+  "area": "statistics",
+  "serves": [
+   "plan next year: forecast demand by month"
+  ],
+  "review": "abstract only",
+  "review_note": "Read the arXiv abstract page. The 140-page paper was not downloaded.",
+  "credibility": 88,
+  "relevancy": 55,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Peer-reviewed review (International Journal of Forecasting 2022) by many experts.",
+   "relevancy": "A map of forecasting methods; too long for a beginner.",
+   "impact": "not checked"
+  },
+  "license": "CC BY 4.0 (arXiv page)",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [
+   "An encyclopedic review of forecasting theory and practice by about 80 authors.",
+   "Covers statistical, judgmental and machine-learning methods and many application areas.",
+   "Useful as a reference after a first course."
+  ],
+  "raw": []
+ },
+ {
+  "id": "statistics-fpp3",
+  "title": "Forecasting: Principles and Practice (3rd edition)",
+  "authors": "Rob J Hyndman, George Athanasopoulos",
+  "year": 2021,
+  "type": "book",
+  "url": "https://otexts.com/fpp3/",
+  "free": true,
+  "access": "blocked",
+  "area": "statistics",
+  "serves": [
+   "plan next year: forecast demand by month"
+  ],
+  "review": "search results only",
+  "review_note": "otexts.com answered 202 with no text. The GitHub repository of the R package (robjhyndman/fpp3) holds data, not the book text. Scores provisional, based on public information.",
+  "credibility": 85,
+  "relevancy": 70,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Edited online textbook by leading forecasting researchers.",
+   "relevancy": "The standard free text on forecasting demand.",
+   "impact": "widely used in courses (from general knowledge)"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "statistics-franconeri-2021",
+  "title": "The Science of Visual Data Communication: What Works",
+  "authors": "Steven L. Franconeri, Lace M. Padilla, Priti Shah, Jeffrey M. Zacks, Jessica Hullman",
+  "year": 2021,
+  "type": "paper",
+  "url": "https://doi.org/10.1177/15291006211051956",
+  "free": true,
+  "access": "blocked",
+  "area": "statistics",
+  "serves": [
+   "honest charts in reports"
+  ],
+  "review": "search results only",
+  "review_note": "SAGE refused the PDF with 403. Scores provisional, based on public information.",
+  "credibility": 90,
+  "relevancy": 68,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Peer-reviewed review (Psychological Science in the Public Interest).",
+   "relevancy": "Evidence on which charts people read correctly.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "statistics-prophet-2018",
+  "title": "Forecasting at scale",
+  "authors": "Sean J. Taylor, Benjamin Letham",
+  "year": 2018,
+  "type": "paper",
+  "url": "https://peerj.com/preprints/3190/",
+  "free": true,
+  "access": "blocked",
+  "area": "statistics",
+  "serves": [
+   "plan next year: forecast demand by month"
+  ],
+  "review": "search results only",
+  "review_note": "PeerJ refused the request with 403. Scores provisional, based on public information.",
+  "credibility": 75,
+  "relevancy": 55,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Peer-reviewed (The American Statistician 2018), from an industry team.",
+   "relevancy": "A tool for weekly and yearly patterns in demand.",
+   "impact": "widely used software (from general knowledge)"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "statistics-statcan-power",
+  "title": "Statistics: Power from Data!",
+  "authors": "Statistics Canada",
+  "year": 2021,
+  "type": "course",
+  "url": "https://www150.statcan.gc.ca/n1/edu/power-pouvoir/toc-tdm/5214718-eng.htm",
+  "free": true,
+  "access": "blocked",
+  "area": "statistics",
+  "serves": [
+   "first statistics book for the whole team"
+  ],
+  "review": "search results only",
+  "review_note": "statcan.gc.ca refused the request with 403. Scores provisional, based on public information.",
+  "credibility": 92,
+  "relevancy": 62,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Official statistics office.",
+   "relevancy": "A plain first guide to data, surveys and charts.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "statistics-kohavi-trustworthy",
+  "title": "Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing",
+  "authors": "Ron Kohavi, Diane Tang, Ya Xu",
+  "year": 2020,
+  "type": "book",
+  "url": "https://experimentguide.com/",
+  "free": false,
+  "access": "paid",
+  "area": "statistics",
+  "serves": [
+   "A/B tests of pages, prices and messages"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book, named from general knowledge; its page was not opened. Scores provisional. The free paper statistics-kohavi-2009 covers its core.",
+  "credibility": 85,
+  "relevancy": 88,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Leading practitioners; Cambridge University Press.",
+   "relevancy": "The handbook for A/B tests.",
+   "impact": "widely used in industry (from general knowledge)"
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "statistics-fpp-statistics",
+  "title": "Statistics (4th edition)",
+  "authors": "David Freedman, Robert Pisani, Roger Purves",
+  "year": 2007,
+  "type": "book",
+  "url": "https://wwnorton.com/books/9780393929720",
+  "free": false,
+  "access": "paid",
+  "area": "statistics",
+  "serves": [
+   "first statistics book for the whole team"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book, named from general knowledge; its page was not opened. Scores provisional.",
+  "credibility": 85,
+  "relevancy": 70,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Classic textbook by known statisticians.",
+   "relevancy": "A first course without heavy mathematics.",
+   "impact": "used in many courses (from general knowledge)"
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "statistics-spiegelhalter-art",
+  "title": "The Art of Statistics: Learning from Data",
+  "authors": "David Spiegelhalter",
+  "year": 2019,
+  "type": "book",
+  "url": "https://www.penguin.co.uk/books/294857/the-art-of-statistics-by-spiegelhalter-david/9780241258767",
+  "free": false,
+  "access": "paid",
+  "area": "statistics",
+  "serves": [
+   "read research correctly",
+   "write numbers to families with a range"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book, named from general knowledge; its page was not opened. Scores provisional.",
+  "credibility": 85,
+  "relevancy": 72,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Known statistician, former president of the Royal Statistical Society.",
+   "relevancy": "Plain-language statistics for readers of reports.",
+   "impact": "widely read (from general knowledge)"
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "statistics-wheelan-naked",
+  "title": "Naked Statistics: Stripping the Dread from the Data",
+  "authors": "Charles Wheelan",
+  "year": 2013,
+  "type": "book",
+  "url": "https://wwnorton.com/books/Naked-Statistics/",
+  "free": false,
+  "access": "paid",
+  "area": "statistics",
+  "serves": [
+   "first statistics book for the whole team"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book, named from general knowledge; its page was not opened. Scores provisional.",
+  "credibility": 70,
+  "relevancy": 62,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Popular book by an economist and lecturer.",
+   "relevancy": "A gentle start for staff.",
+   "impact": "widely read (from general knowledge)"
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "statistics-pearl-book-of-why",
+  "title": "The Book of Why: The New Science of Cause and Effect",
+  "authors": "Judea Pearl, Dana Mackenzie",
+  "year": 2018,
+  "type": "book",
+  "url": "https://www.basicbooks.com/titles/judea-pearl/the-book-of-why/9780465097609/",
+  "free": false,
+  "access": "paid",
+  "area": "statistics",
+  "serves": [
+   "find out if an action caused a result"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book, named from general knowledge; its page was not opened. Scores provisional.",
+  "credibility": 82,
+  "relevancy": 60,
+  "impact": 85,
+  "evidence": {
+   "credibility": "A founder of causal diagrams (Turing award), with a science writer.",
+   "relevancy": "Causal diagrams and confounders in plain words.",
+   "impact": "widely read (from general knowledge)"
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "statistics-huff-lie",
+  "title": "How to Lie with Statistics",
+  "authors": "Darrell Huff",
+  "year": 1954,
+  "type": "book",
+  "url": "https://wwnorton.com/books/9780393310726",
+  "free": false,
+  "access": "paid",
+  "area": "statistics",
+  "serves": [
+   "honest charts in reports"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book, named from general knowledge; its page was not opened. Scores provisional. Old and short; the free Calling Bullshit tools cover the same ground.",
+  "credibility": 60,
+  "relevancy": 58,
+  "impact": 85,
+  "evidence": {
+   "credibility": "A classic popular book; the author was a journalist.",
+   "relevancy": "Misleading charts and averages.",
+   "impact": "very widely sold (from general knowledge)"
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ }
+]

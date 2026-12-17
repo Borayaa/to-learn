@@ -1,1 +1,44 @@
-/* Styles of the interactive parts in navy2.jsx */
+/* Styles of the interactive parts in navy2.jsx: hiring, luck, delegate, consent, payslip. Colours only through tokens. */
+
+/* hiring */
+.hiring-line { fill: none; stroke-width: 2.5; stroke-linejoin: round; }
+.hiring-mean { stroke-width: 1.5; stroke-dasharray: 4 3; }
+.hiring-zero { stroke: var(--line); stroke-width: 1; }
+
+/* luck */
+.luck-diag { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 3; }
+.luck-fit { stroke: var(--c3); stroke-width: 2; }
+.luck-dot { fill: var(--muted); opacity: 0.45; }
+.luck-dot.luck-w { fill: var(--c2); opacity: 1; }
+.luck-dot.luck-t { fill: var(--c1); opacity: 1; }
+
+/* delegate */
+.delegate-ladder { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.delegate-ladder li {
+  display: flex; align-items: center; gap: 10px; padding: 8px 10px;
+  margin-left: calc(var(--step) * 14px); border: 1px solid var(--line); border-radius: 4px;
+  background: var(--page); color: var(--muted);
+}
+.delegate-ladder li.delegate-below { color: var(--ink); }
+.delegate-ladder li.delegate-on { border-color: var(--navy); color: var(--ink); background: var(--panel); font-weight: 600; box-shadow: inset 4px 0 0 var(--navy); }
+.delegate-n {
+  flex: none; width: 1.7em; height: 1.7em; display: inline-grid; place-items: center; border-radius: 50%;
+  border: 1px solid currentColor; font-variant-numeric: tabular-nums;
+}
+.delegate-on .delegate-n { background: var(--navy); border-color: var(--navy); color: var(--page); }
+@media (max-width: 480px) { .delegate-ladder li { margin-left: calc(var(--step) * 6px); } }
+
+/* consent */
+.consent-items { display: grid; gap: 2px; margin: 4px 0 8px; }
+.consent-line { display: block; width: 100%; height: auto; max-height: 90px; margin-bottom: 10px; }
+.consent-child { fill: var(--c2); opacity: 0.75; }
+.consent-adult { fill: var(--c1); opacity: 0.75; }
+.consent-mark { stroke: var(--ink); stroke-width: 1.2; }
+.consent-t { font-size: 3.2px; fill: var(--muted); }
+.consent-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 6px; }
+.consent-grid li { display: flex; flex-direction: column; gap: 2px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 4px; color: var(--muted); }
+.consent-grid li b { font-weight: 600; color: var(--ink); }
+.consent-grid li.consent-yes { border-color: var(--navy); background: var(--panel); color: var(--ink); }
+.consent-grid li.consent-yes span { color: var(--navy); font-weight: 600; }
+
+/* payslip: uses the shared Bars; nothing more is needed */

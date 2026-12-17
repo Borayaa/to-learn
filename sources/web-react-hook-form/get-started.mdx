@@ -1,0 +1,997 @@
+---
+title: Get Started
+seoTitle: Get Started with React Hook Form
+description: Simple form validation with React Hook Form.
+metaDescription: "Get started with React Hook Form: install the library, register inputs, validate forms, and handle submission in React with minimal code and re-renders."
+sidebar: getStartedLinks
+---
+
+## Quick start {#Quickstart}
+
+React Hook Form manages form values, validation, errors, and submission while working with standard React inputs.
+
+### Install
+
+```bash copy
+npm install react-hook-form
+```
+
+### Build your first form
+
+This example registers an email field, validates it when the form is submitted, and passes valid data to `onSubmit`.
+
+<TabGroup buttonLabels={["TS", "JS"]}>
+
+```tsx copy
+import { useForm, type SubmitHandler } from "react-hook-form"
+
+type FormValues = {
+  email: string
+}
+
+export default function App() {
+  const {
+    register,
+    handleSubmit,
+    formState: { errors },
+  } = useForm<FormValues>({
+    defaultValues: { email: "" },
+  })
+
+  const onSubmit: SubmitHandler<FormValues> = (data) => console.log(data)
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)}>
+      <label htmlFor="email">Email</label>
+      <input
+        id="email"
+        type="email"
+        aria-invalid={errors.email ? "true" : "false"}
+        {...register("email", { required: "Email is required" })}
+      />
+      {errors.email && <p role="alert">{errors.email.message}</p>}
+
+      <button type="submit">Submit</button>
+    </form>
+  )
+}
+```
+
+```javascript copy
+import { useForm } from "react-hook-form"
+
+export default function App() {
+  const {
+    register,
+    handleSubmit,
+    formState: { errors },
+  } = useForm({
+    defaultValues: { email: "" },
+  })
+
+  const onSubmit = (data) => console.log(data)
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)}>
+      <label htmlFor="email">Email</label>
+      <input
+        id="email"
+        type="email"
+        aria-invalid={errors.email ? "true" : "false"}
+        {...register("email", { required: "Email is required" })}
+      />
+      {errors.email && <p role="alert">{errors.email.message}</p>}
+
+      <button type="submit">Submit</button>
+    </form>
+  )
+}
+```
+
+</TabGroup>
+
+The example uses four fundamental pieces:
+
+- [`useForm`](/docs/useform) creates the form and its methods.
+- [`register`](/docs/useform/register) connects a native input to the form and attaches validation rules.
+- [`handleSubmit`](/docs/useform/handlesubmit) validates the form before it calls your submit handler.
+- [`formState.errors`](/docs/useform/formstate) contains the current validation errors.
+
+Use `defaultValues` for the initial value of every field. This gives React Hook Form one consistent baseline for dirty state, resetting, and controlled components.
+
+### Choose your next step
+
+| If you want to…                               | Continue with…                                                                                      |
+| --------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| Validate native inputs                        | [Register fields](/get-started#Registerfields) and [Apply validation](/get-started#Applyvalidation) |
+| Use Zod, Yup, or another schema library       | [Schema validation](/get-started#SchemaValidation) or [integration guides](/integrations)           |
+| Connect shadcn/ui, MUI, React-Select, or AntD | [Controlled inputs](/get-started#IntegratingControlledInputs)                                       |
+| Submit to an API or Server Action             | [Form component](/docs/useform/form)                                                                |
+| Build with React Native                       | [React Native](/get-started#ReactNative)                                                            |
+| Add end-to-end TypeScript types               | [TypeScript](/get-started#TypeScript)                                                               |
+
+## React Web Video Tutorial {#ReactWebVideoTutorial}
+
+This video tutorial illustrates the basic usage and concepts of React Hook Form.
+
+<YouTube youTubeId="RkXv4AXXC_4" />
+
+## Register fields {#Registerfields}
+
+One of the key concepts in React Hook Form is to **`register`** your component into the hook. This will make its value available for both the form validation and submission.
+
+**Note:** Each field is **required** to have a `name` as a key for the registration process.
+
+<TabGroup buttonLabels={["TS", "JS"]} >
+
+```tsx copy sandbox="https://codesandbox.io/s/react-hook-form-get-started-ts-5ksmm"
+import { useForm, SubmitHandler } from "react-hook-form"
+
+enum GenderEnum {
+  female = "female",
+  male = "male",
+  other = "other",
+}
+
+interface IFormInput {
+  firstName: string
+  gender: GenderEnum
+}
+
+export default function App() {
+  const { register, handleSubmit } = useForm<IFormInput>()
+  const onSubmit: SubmitHandler<IFormInput> = (data) => console.log(data)
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)}>
+      <label>First Name</label>
+      <input {...register("firstName")} />
+      <label>Gender Selection</label>
+      <select {...register("gender")}>
+        <option value="female">female</option>
+        <option value="male">male</option>
+        <option value="other">other</option>
+      </select>
+      <input type="submit" />
+    </form>
+  )
+}
+```
+
+```javascript copy sandbox="https://codesandbox.io/s/react-hook-form-get-started-j5wxo"
+import { useForm } from "react-hook-form"
+
+export default function App() {
+  const { register, handleSubmit } = useForm()
+  const onSubmit = (data) => console.log(data)
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)}>
+      <input {...register("firstName")} />
+      <select {...register("gender")}>
+        <option value="female">female</option>
+        <option value="male">male</option>
+        <option value="other">other</option>
+      </select>
+      <input type="submit" />
+    </form>
+  )
+}
+```
+
+</TabGroup>
+
+## Apply validation {#Applyvalidation}
+
+React Hook Form makes form validation easy by aligning with the existing [HTML standard for form validation](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Form_validation).
+
+List of validation rules supported:
+
+- required
+- min
+- max
+- minLength
+- maxLength
+- pattern
+- validate
+
+You can read more details on each rule in the [register section](/docs/useform/register).
+
+<TabGroup buttonLabels={["TS", "JS"]} >
+
+```tsx copy sandbox="https://codesandbox.io/s/react-hook-form-apply-validation-ts-forked-nmbyh"
+import { useForm, SubmitHandler } from "react-hook-form"
+
+interface IFormInput {
+  firstName: string
+  lastName: string
+  age: number
+}
+
+export default function App() {
+  const { register, handleSubmit } = useForm<IFormInput>()
+  const onSubmit: SubmitHandler<IFormInput> = (data) => console.log(data)
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)}>
+      <input {...register("firstName", { required: true, maxLength: 20 })} />
+      <input {...register("lastName", { pattern: /^[A-Za-z]+$/i })} />
+      <input type="number" {...register("age", { min: 18, max: 99 })} />
+      <input type="submit" />
+    </form>
+  )
+}
+```
+
+```javascript copy sandbox="https://codesandbox.io/s/react-hook-form-apply-validation-q5m00"
+import { useForm } from "react-hook-form"
+
+export default function App() {
+  const { register, handleSubmit } = useForm()
+  const onSubmit = (data) => console.log(data)
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)}>
+      <input {...register("firstName", { required: true, maxLength: 20 })} />
+      <input {...register("lastName", { pattern: /^[A-Za-z]+$/i })} />
+      <input type="number" {...register("age", { min: 18, max: 99 })} />
+      <input type="submit" />
+    </form>
+  )
+}
+```
+
+</TabGroup>
+
+## Integrating an existing form {#Integratinganexistingform}
+
+Integrating an existing form is simple. The important step is to register the component's ref and assign the relevant props to your input.
+
+<TabGroup buttonLabels={["TS", "JS"]} >
+
+```tsx copy sandbox="https://codesandbox.io/s/react-hook-form-adapting-existing-form-ts-uzfxm"
+import { forwardRef } from "react"
+import {
+  FieldPath,
+  useForm,
+  UseFormRegister,
+  SubmitHandler,
+} from "react-hook-form"
+
+interface IFormValues {
+  "First Name": string
+  Age: number
+}
+
+type InputProps = {
+  label: FieldPath<IFormValues>
+  register: UseFormRegister<IFormValues>
+  required: boolean
+}
+
+// The following component is an example of your existing Input Component
+const Input = ({ label, register, required }: InputProps) => (
+  <>
+    <label>{label}</label>
+    <input {...register(label, { required })} />
+  </>
+)
+
+// you can use forwardRef to pass the ref too
+const Select = forwardRef<
+  HTMLSelectElement,
+  { label: string } & ReturnType<UseFormRegister<IFormValues>>
+>(({ onChange, onBlur, name, label }, ref) => (
+  <>
+    <label>{label}</label>
+    <select name={name} ref={ref} onChange={onChange} onBlur={onBlur}>
+      <option value="20">20</option>
+      <option value="30">30</option>
+    </select>
+  </>
+))
+
+const App = () => {
+  const { register, handleSubmit } = useForm<IFormValues>()
+
+  const onSubmit: SubmitHandler<IFormValues> = (data) => {
+    alert(JSON.stringify(data))
+  }
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)}>
+      <Input label="First Name" register={register} required />
+      <Select label="Age" {...register("Age")} />
+      <input type="submit" />
+    </form>
+  )
+}
+```
+
+```javascript copy sandbox="https://codesandbox.io/s/react-hook-form-adapting-existing-form-llbnn"
+import { forwardRef } from "react"
+import { useForm } from "react-hook-form"
+
+// The following component is an example of your existing Input Component
+const Input = ({ label, register, required }) => (
+  <>
+    <label>{label}</label>
+    <input {...register(label, { required })} />
+  </>
+)
+
+// you can use forwardRef to pass the ref too
+const Select = forwardRef(({ onChange, onBlur, name, label }, ref) => (
+  <>
+    <label>{label}</label>
+    <select name={name} ref={ref} onChange={onChange} onBlur={onBlur}>
+      <option value="20">20</option>
+      <option value="30">30</option>
+    </select>
+  </>
+))
+
+const App = () => {
+  const { register, handleSubmit } = useForm()
+
+  const onSubmit = (data) => {
+    alert(JSON.stringify(data))
+  }
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)}>
+      <Input label="First Name" register={register} required />
+      <Select label="Age" {...register("Age")} />
+      <input type="submit" />
+    </form>
+  )
+}
+```
+
+</TabGroup>
+
+## Integrating with UI libraries {#IntegratingwithUIlibraries}
+
+React Hook Form has made it easy to integrate with external UI component libraries. If the component doesn't expose the input's `ref`, then you should use the [Controller](/docs/usecontroller/controller) component, which will take care of the registration process.
+
+<TabGroup buttonLabels={["TS", "JS"]} >
+
+```tsx copy sandbox="https://codesandbox.io/s/react-hook-form-with-ui-library-ts-forked-qjgkx"
+import Select from "react-select"
+import { useForm, Controller, SubmitHandler } from "react-hook-form"
+import { Input } from "@mui/material"
+
+interface IFormInput {
+  firstName: string
+  lastName: string
+  iceCreamType: { label: string; value: string }
+}
+
+const App = () => {
+  const { control, handleSubmit } = useForm<IFormInput>({
+    defaultValues: {
+      firstName: "",
+      lastName: "",
+      iceCreamType: { label: "", value: "" },
+    },
+  })
+
+  const onSubmit: SubmitHandler<IFormInput> = (data) => {
+    console.log(data)
+  }
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)}>
+      <Controller
+        name="firstName"
+        control={control}
+        render={({ field }) => <Input {...field} />}
+      />
+      <Controller
+        name="iceCreamType"
+        control={control}
+        render={({ field }) => (
+          <Select
+            {...field}
+            options={[
+              { value: "chocolate", label: "Chocolate" },
+              { value: "strawberry", label: "Strawberry" },
+              { value: "vanilla", label: "Vanilla" },
+            ]}
+          />
+        )}
+      />
+      <input type="submit" />
+    </form>
+  )
+}
+```
+
+```javascript copy sandbox="https://codesandbox.io/s/react-hook-form-with-ui-library-forked-fp5r3"
+import Select from "react-select"
+import { useForm, Controller } from "react-hook-form"
+import { Input } from "@mui/material"
+
+const App = () => {
+  const { control, handleSubmit } = useForm({
+    defaultValues: {
+      firstName: "",
+      select: {},
+    },
+  })
+  const onSubmit = (data) => console.log(data)
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)}>
+      <Controller
+        name="firstName"
+        control={control}
+        render={({ field }) => <Input {...field} />}
+      />
+      <Controller
+        name="select"
+        control={control}
+        render={({ field }) => (
+          <Select
+            {...field}
+            options={[
+              { value: "chocolate", label: "Chocolate" },
+              { value: "strawberry", label: "Strawberry" },
+              { value: "vanilla", label: "Vanilla" },
+            ]}
+          />
+        )}
+      />
+      <input type="submit" />
+    </form>
+  )
+}
+```
+
+</TabGroup>
+
+## Integrating Controlled Inputs {#IntegratingControlledInputs}
+
+This library embraces uncontrolled components and native HTML inputs. However, it's hard to avoid working with external controlled components such as [shadcn/ui](https://ui.shadcn.com/docs/components/form), [React-Select](https://github.com/JedWatson/react-select), [AntD](https://github.com/ant-design/ant-design) and [MUI](https://mui.com/). To make this simple, we provide a wrapper component, [Controller](/docs/usecontroller/controller), to streamline the integration process while still giving you the freedom to use a custom register.
+
+#### Using Component API
+
+<TabGroup buttonLabels={["TS", "JS", 'shadcn/ui']} >
+
+```tsx copy sandbox="https://codesandbox.io/s/react-hook-form-v6-controller-ts-jwyzw"
+import { useForm, Controller, SubmitHandler } from "react-hook-form"
+import { Checkbox } from "@mui/material"
+
+interface IFormInputs {
+  MyCheckbox: boolean
+}
+
+function App() {
+  const { handleSubmit, control, reset } = useForm<IFormInputs>({
+    defaultValues: {
+      MyCheckbox: false,
+    },
+  })
+  const onSubmit: SubmitHandler<IFormInputs> = (data) => console.log(data)
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)}>
+      <Controller
+        name="MyCheckbox"
+        control={control}
+        rules={{ required: true }}
+        render={({ field }) => <Checkbox {...field} />}
+      />
+      <input type="submit" />
+    </form>
+  )
+}
+```
+
+```javascript copy sandbox="https://codesandbox.io/s/react-hook-form-v7-controller-5h1q5"
+import { useForm, Controller } from "react-hook-form"
+import { Checkbox } from "@mui/material"
+
+function App() {
+  const { handleSubmit, control, reset } = useForm({
+    defaultValues: {
+      MyCheckbox: false,
+    },
+  })
+  const onSubmit = (data) => console.log(data)
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)}>
+      <Controller
+        name="MyCheckbox"
+        control={control}
+        rules={{ required: true }}
+        render={({ field }) => <Checkbox {...field} />}
+      />
+      <input type="submit" />
+    </form>
+  )
+}
+```
+
+```tsx copy
+import { zodResolver } from "@hookform/resolvers/zod"
+import { useForm } from "react-hook-form"
+import { z } from "zod"
+import { Form, FormControl, FormField } from "@/components/ui/form"
+import { Input } from "@/components/ui/input"
+
+const FormSchema = z.object({
+  username: z.string().min(2, {
+    message: "Username must be at least 2 characters.",
+  }),
+})
+
+export function InputForm() {
+  const form = useForm({
+    resolver: zodResolver(FormSchema),
+    defaultValues: {
+      username: "",
+    },
+  })
+
+  function onSubmit(data: z.output<typeof FormSchema>) {
+    console.log(data)
+  }
+
+  return (
+    <Form {...form}>
+      <form onSubmit={form.handleSubmit(onSubmit)}>
+        <FormField
+          control={form.control}
+          name="username"
+          render={({ field }) => (
+            <FormControl>
+              <Input {...field} />
+            </FormControl>
+          )}
+        />
+        <button type="submit">Submit</button>
+      </form>
+    </Form>
+  )
+}
+```
+
+</TabGroup>
+
+**Note:** The `shadcn/ui` example above requires installing `@hookform/resolvers` and `zod`:
+
+```bash copy
+npm install @hookform/resolvers zod
+```
+
+If you hit `Cannot find module '@hookform/resolvers/zod'` (or `zod/v4/core`), it's almost always a version mismatch: Zod v4 support requires `@hookform/resolvers` ^3.10 or newer paired with `zod` ^3.25 or `zod` v4, and your `tsconfig.json` needs `"moduleResolution": "bundler"` (or `"node16"`/`"nodenext"`) so the package's subpath exports resolve correctly. See [react-hook-form/resolvers#839](https://github.com/react-hook-form/resolvers/issues/839) for details.
+
+#### Using Hooks API
+
+<TabGroup buttonLabels={["TS", "JS"]} >
+
+```tsx copy sandbox="https://codesandbox.io/s/usecontroller-forked-4t8cx"
+import { useForm, useController, UseControllerProps } from "react-hook-form"
+
+type FormValues = {
+  FirstName: string
+}
+
+function Input(props: UseControllerProps<FormValues>) {
+  const { field, fieldState } = useController(props)
+
+  return (
+    <div>
+      <input {...field} placeholder={props.name} />
+      <p>{fieldState.isTouched && "Touched"}</p>
+      <p>{fieldState.isDirty && "Dirty"}</p>
+      <p>{fieldState.invalid ? "invalid" : "valid"}</p>
+    </div>
+  )
+}
+
+export default function App() {
+  const { handleSubmit, control } = useForm<FormValues>({
+    defaultValues: {
+      FirstName: "",
+    },
+    mode: "onChange",
+  })
+  const onSubmit = (data: FormValues) => console.log(data)
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)}>
+      <Input control={control} name="FirstName" rules={{ required: true }} />
+      <input type="submit" />
+    </form>
+  )
+}
+```
+
+```javascript copy sandbox="https://codesandbox.io/s/usecontroller-tefsc"
+import { TextField } from "@mui/material"
+import { useController, useForm } from "react-hook-form"
+
+function Input({ control, name }) {
+  const {
+    field,
+    fieldState: { invalid, isTouched, isDirty },
+    formState: { touchedFields, dirtyFields },
+  } = useController({
+    name,
+    control,
+    rules: { required: true },
+  })
+
+  return (
+    <TextField
+      onChange={field.onChange} // send the value to hook form
+      onBlur={field.onBlur} // notify when the input is touched or blurred
+      value={field.value} // input value
+      name={field.name} // send the input name
+      inputRef={field.ref} // send input ref, so we can focus on the input when an error appears
+    />
+  )
+}
+```
+
+</TabGroup>
+
+## Integrating with global state {#Integratingwithglobalstate}
+
+This library doesn't require you to rely on a state management library, but you can easily integrate with them.
+
+```javascript copy
+import { useForm } from "react-hook-form"
+import { connect } from "react-redux"
+import updateAction from "./actions"
+
+function App(props) {
+  const { register, handleSubmit, setValue } = useForm({
+    defaultValues: {
+      firstName: "",
+      lastName: "",
+    },
+  })
+  // Submit your data into Redux store
+  const onSubmit = (data) => props.updateAction(data)
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)}>
+      <input {...register("firstName")} />
+      <input {...register("lastName")} />
+      <input type="submit" />
+    </form>
+  )
+}
+
+// Connect your component with redux
+export default connect(({ firstName, lastName }) => ({ firstName, lastName }), {
+  updateAction,
+})(App)
+```
+
+## Handle errors {#Handleerrors}
+
+React Hook Form provides an `errors` object to show you the errors in the form. `errors`' type will return given validation constraints. The following example showcases a required validation rule.
+
+```javascript copy sandbox="https://codesandbox.io/s/react-hook-form-v7-errormessage-multiple-error-messages-3ur2z"
+import { useForm } from "react-hook-form"
+
+export default function App() {
+  const {
+    register,
+    formState: { errors },
+    handleSubmit,
+  } = useForm()
+  const onSubmit = (data) => console.log(data)
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)}>
+      <input
+        {...register("firstName", { required: true })}
+        aria-invalid={errors.firstName ? "true" : "false"}
+      />
+      {errors.firstName?.type === "required" && (
+        <p role="alert">First name is required</p>
+      )}
+
+      <input
+        {...register("mail", { required: "Email Address is required" })}
+        aria-invalid={errors.mail ? "true" : "false"}
+      />
+      {errors.mail && <p role="alert">{errors.mail.message}</p>}
+
+      <input type="submit" />
+    </form>
+  )
+}
+```
+
+## Integrating with services {#Integratingwithservices}
+
+To integrate React Hook Form with a service, you can use the library's built-in submission handling. The `<Form />` component allows you to easily send form data to an API endpoint or other service. [Find out more about the Form component](/docs/useform/form).
+
+```javascript
+import { Form, useForm } from "react-hook-form"
+
+function App() {
+  const { register, control } = useForm()
+
+  return (
+    <Form
+      action="/api/save" // Send post request with the FormData
+      // encType={'application/json'} you can also switch to json object
+      onSuccess={() => {
+        alert("Your application is updated.")
+      }}
+      onError={() => {
+        alert("Submission has failed.")
+      }}
+      control={control}
+    >
+      <input {...register("firstName", { required: true })} />
+      <input {...register("lastName", { required: true })} />
+      <button>Submit</button>
+    </Form>
+  )
+}
+```
+
+## Schema Validation {#SchemaValidation}
+
+React Hook Form supports schema validation through the [`resolver`](/docs/useform#resolver) option. A resolver runs your schema against the complete form data and returns typed values or validation errors. Supported libraries include:
+
+For complete TypeScript examples with Zod and Yup, see the [React Hook Form integration guides](/integrations).
+
+<ul style={{ columns: "200px 2", columnGap: "2rem" }}>
+  <li>
+    <a href="https://github.com/jquense/yup">Yup</a>
+  </li>
+  <li>
+    <a href="https://github.com/colinhacks/zod">Zod</a>
+  </li>
+  <li>
+    <a href="https://github.com/ianstormtaylor/superstruct">Superstruct</a>
+  </li>
+  <li>
+    <a href="https://github.com/sideway/joi">Joi</a>
+  </li>
+  <li>
+    <a href="https://github.com/ealush/vest">Vest</a>
+  </li>
+  <li>
+    <a href="https://github.com/typestack/class-validator">Class Validator</a>
+  </li>
+  <li>
+    <a href="https://github.com/gcanti/io-ts">io-ts</a>
+  </li>
+  <li>
+    <a href="https://github.com/bvego/nope-validator">Nope</a>
+  </li>
+  <li>
+    <a href="https://github.com/neuledge/computed-types">computed-types</a>
+  </li>
+  <li>
+    <a href="https://github.com/arcanis/typanion">typanion</a>
+  </li>
+  <li>
+    <a href="https://github.com/ajv-validator/ajv">Ajv</a>
+  </li>
+  <li>
+    <a href="https://github.com/sinclairzx81/typebox">TypeBox</a>
+  </li>
+  <li>
+    <a href="https://github.com/arktypeio/arktype">ArkType</a>
+  </li>
+  <li>
+    <a href="https://valibot.dev/">Valibot</a>
+  </li>
+  <li>
+    <a href="https://github.com/decs/typeschema">TypeSchema</a>
+  </li>
+  <li>
+    <a href="https://github.com/Effect-TS/effect">effect-ts</a>
+  </li>
+  <li>
+    <a href="https://github.com/vinejs/vine">VineJS</a>
+  </li>
+  <li>
+    <a href="https://github.com/AlexJPotter/fluentvalidation-ts">
+      fluentvalidation-ts
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/nicholasgasior/ata-validator">ata-validator</a>
+  </li>
+  <li>
+    any library that implements{" "}
+    <a href="https://standardschema.dev/">Standard Schema</a>
+  </li>
+</ul>
+
+See the full, up-to-date list in the [`@hookform/resolvers`](https://github.com/react-hook-form/resolvers) repo.
+
+**Step 1:** Install `Yup` into your project.
+
+```bash copy
+npm install @hookform/resolvers yup
+```
+
+**Step 2:** Prepare your schema for validation and register inputs with React Hook Form.
+
+```javascript copy sandbox="https://codesandbox.io/s/react-hook-form-v7-validationschema-rm35t"
+import { useForm } from "react-hook-form"
+import { yupResolver } from "@hookform/resolvers/yup"
+import * as yup from "yup"
+
+const schema = yup
+  .object({
+    firstName: yup.string().required(),
+    age: yup.number().positive().integer().required(),
+  })
+  .required()
+
+export default function App() {
+  const {
+    register,
+    handleSubmit,
+    formState: { errors },
+  } = useForm({
+    resolver: yupResolver(schema),
+  })
+  const onSubmit = (data) => console.log(data)
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)}>
+      <input {...register("firstName")} />
+      <p>{errors.firstName?.message}</p>
+
+      <input {...register("age")} />
+      <p>{errors.age?.message}</p>
+
+      <input type="submit" />
+    </form>
+  )
+}
+```
+
+## React Native {#ReactNative}
+
+You will get the same performance boost and enhancement in React Native. To integrate with input component, you can wrap it with `Controller`.
+
+```javascript copy sandbox="https://snack.expo.io/@bluebill1049/react-hook-form-v7---controller" expo
+import { Text, View, TextInput, Button } from "react-native"
+import { useForm, Controller } from "react-hook-form"
+
+export default function App() {
+  const {
+    control,
+    handleSubmit,
+    formState: { errors },
+  } = useForm({
+    defaultValues: {
+      firstName: "",
+      lastName: "",
+    },
+  })
+  const onSubmit = (data) => console.log(data)
+
+  return (
+    <View>
+      <Controller
+        control={control}
+        rules={{
+          required: true,
+        }}
+        render={({ field: { onChange, onBlur, value } }) => (
+          <TextInput
+            placeholder="First name"
+            onBlur={onBlur}
+            onChangeText={onChange}
+            value={value}
+          />
+        )}
+        name="firstName"
+      />
+      {errors.firstName && <Text>This is required.</Text>}
+
+      <Controller
+        control={control}
+        rules={{
+          maxLength: 100,
+        }}
+        render={({ field: { onChange, onBlur, value } }) => (
+          <TextInput
+            placeholder="Last name"
+            onBlur={onBlur}
+            onChangeText={onChange}
+            value={value}
+          />
+        )}
+        name="lastName"
+      />
+
+      <Button title="Submit" onPress={handleSubmit(onSubmit)} />
+    </View>
+  )
+}
+```
+
+## TypeScript {#TypeScript}
+
+React Hook Form is built with `TypeScript`, and you can define a `FormData` type to support form values.
+
+```tsx copy sandbox="https://codesandbox.io/s/react-hook-form-typescript-qwk7b"
+import { useForm } from "react-hook-form"
+
+type FormData = {
+  firstName: string
+  lastName: string
+}
+
+export default function App() {
+  const {
+    register,
+    setValue,
+    handleSubmit,
+    formState: { errors },
+  } = useForm<FormData>()
+  const onSubmit = handleSubmit((data) => console.log(data))
+  // firstName and lastName will have correct type
+
+  return (
+    <form onSubmit={onSubmit}>
+      <label>First Name</label>
+      <input {...register("firstName")} />
+      <label>Last Name</label>
+      <input {...register("lastName")} />
+      <button
+        type="button"
+        onClick={() => {
+          setValue("lastName", "luo") // ✅ accepts a string
+          // setValue("firstName", true) // TypeScript error: expected string
+          // errors.bill // TypeScript error: field does not exist
+        }}
+      >
+        SetValue
+      </button>
+    </form>
+  )
+}
+```
+
+## Design and philosophy {#Designandphilosophy}
+
+React Hook Form's design and philosophy focus on user and developer experience. The library aims to provide users with a smoother interaction experience by fine-tuning the performance and improving accessibility. Some of the performance enhancements include:
+
+- Introducing form state subscription model through the proxy
+- Avoiding unnecessary computation
+- Isolating component re-rendering when required
+
+Overall, it improves the user experience as users interact with the application. For developers, we introduced built-in validation and are closely aligned with HTML standards, allowing further extension with powerful validation methods and native integration with schema validation. In addition, having a strongly type-checked form with the help of TypeScript provides early build-time feedback to help and guide developers in building a robust form solution.
+
+The following talk given by [Bill](https://twitter.com/bluebill1049) showcased some of the ideas and design patterns:
+
+<YouTube youTubeId="ZFxHdpzaEmM" />
+
+## Next steps {#Nextsteps}
+
+Choose the path that matches what you are building next.
+
+<NextSteps>
+  <NextStep href="/docs/useform" title="Explore the API">
+    Understand every useForm option, method, and form-state property.
+  </NextStep>
+  <NextStep href="/integrations" title="Add schema validation">
+    Connect Zod, Yup, Valibot, or another supported resolver.
+  </NextStep>
+  <NextStep href="/advanced-usage" title="Build advanced forms">
+    Create accessible, reusable, tested, and multi-step form experiences.
+  </NextStep>
+  <NextStep href="/faqs" title="Solve common problems">
+    Find answers about performance, controlled inputs, validation, and testing.
+  </NextStep>
+</NextSteps>

@@ -1,0 +1,1225 @@
+[
+ {
+  "id": "skills-18f-methods-prototyping",
+  "title": "18F Methods (Prototyping, Usability testing, Interviews, Heuristic evaluation) and 18F UX Guide: Build a prototype",
+  "authors": "18F, U.S. General Services Administration",
+  "year": 2023,
+  "type": "docs",
+  "url": "https://methods.18f.gov/",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to prototype",
+   "working skill: how to design for users",
+   "working skill: how to research"
+  ],
+  "review": "main parts",
+  "review_note": "Read raw from raw.githubusercontent.com/18F/methods/main/_methods/ : prototyping.md, usability-testing.md, stakeholder-and-user-interviews.md, heuristic-evaluation.md; and raw.githubusercontent.com/18F/ux-guide/main/_pages/ : design/build-a-prototype.md, our-approach/stay-lean.md. Both repos say they moved to github.com/18F/guides.",
+  "credibility": 85,
+  "relevancy": 80,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Official guidance of a U.S. federal digital service, written from practice.",
+   "relevancy": "The skill \"how to prototype\" (prototype), the skill \"how to design for users\" (design) and the skill \"how to research\" (user research methods).",
+   "impact": "18F/guides README: guides accessed more than 660,000 times in 217 countries (2022 review)."
+  },
+  "license": "CC0 1.0 (public domain in the U.S.)",
+  "license_evidence": "https://raw.githubusercontent.com/18F/methods/main/LICENSE.md",
+  "raw": [],
+  "key_points": [
+   "Build the cheapest thing that answers your question: paper sketch, wireframe, static mock-up or working code.",
+   "Prototyping card: make a rough version, watch the user without instruction, then give a task, ask why; prototypes must be quick to make and quick to throw away (about 4 hours).",
+   "Use prototypes to align the team, test the riskiest assumptions and show that an idea is technically possible.",
+   "Usability test: 30 to 60 minutes each; plan scenarios, recruit, get consent, ask users to think aloud, then synthesise as a team.",
+   "Heuristic evaluation: 3 to 5 evaluators judge alone against a heuristic list, then merge and prioritise.",
+   "Lean design: write a problem statement with measurable criteria, list assumptions, test the riskiest one first."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "skills-adr",
+  "title": "Architecture decision record (ADR): examples, templates and guidance",
+  "authors": "Joel Parker Henderson and contributors (Nygard template)",
+  "year": 2025,
+  "type": "website",
+  "url": "https://github.com/joelparkerhenderson/architecture-decision-record",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to design code architecture",
+   "working skill: how to communicate",
+   "record design decisions"
+  ],
+  "review": "main parts",
+  "review_note": "Read raw: README.md (contents, suggestions for good ADRs) and locales/en-001/templates/decision-record-template-by-michael-nygard/index.md from raw.githubusercontent.com/joelparkerhenderson/architecture-decision-record/main/.",
+  "credibility": 62,
+  "relevancy": 85,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Curated practitioner collection by a named author; the Nygard template (2011) is the common origin.",
+   "relevancy": "A small team that builds software needs a short record of each design decision.",
+   "impact": "Popular collection with many translations; star count not checked (API blocked)."
+  },
+  "license": "CC BY-NC-SA 4.0 or OGL-UK-3.0 (at the recipient's option)",
+  "license_evidence": "https://raw.githubusercontent.com/joelparkerhenderson/architecture-decision-record/main/LICENSE.md",
+  "raw": [],
+  "key_points": [
+   "An ADR records one important architecture decision with its context and consequences.",
+   "Nygard template sections: Title, Status, Context, Decision, Consequences.",
+   "A good ADR has a rationale, is about one decision, has timestamps, and is immutable: supersede it with a new ADR instead of editing it.",
+   "Keep ADRs in the repository next to the code."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "skills-anthropic-multi-agent-research",
+  "title": "How we built our multi-agent research system",
+  "authors": "Anthropic (engineering blog)",
+  "year": 2025,
+  "type": "article",
+  "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to research",
+   "working skill: how to manage a project",
+   "an agent hub that hands tasks to subagents",
+   "research notes on each source"
+  ],
+  "review": "main parts",
+  "review_note": "Read the post (cache/txt/skills-anthropic-multi-agent-research/0-post.txt): benefits, architecture, prompt rules for subagents and the token cost figures.",
+  "credibility": 80,
+  "relevancy": 88,
+  "impact": 70,
+  "evidence": {
+   "credibility": "The maker's own engineering report; numbers come from an internal evaluation, not peer review.",
+   "relevancy": "Directly describes a lead agent that starts parallel subagents for research, as an agent hub needs; the skill \"how to research\" for agents.",
+   "impact": "Widely discussed in 2025 (secondary write-ups seen); no usage number seen."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "A lead agent plans the research and starts parallel subagents, each with its own context window.",
+   "A lead with parallel subagents beat a single agent by 90.2% on the maker's internal research test (a vendor's own measure).",
+   "Token use alone explained 80% of the performance variance in one browsing test; tool calls and model choice explained most of the rest (95% together).",
+   "Agents use about 4 times more tokens than a chat, and multi-agent systems about 15 times more.",
+   "Each subagent needs an objective, an output format, guidance on tools and sources, and clear limits of the task."
+  ],
+  "access": "open",
+  "quotes": [
+   {
+    "text": "agents typically use about 4× more tokens than chat interactions, and multi-agent systems use about 15× more tokens than chats.",
+    "file": "cache/txt/skills-anthropic-multi-agent-research/0-post.txt"
+   }
+  ]
+ },
+ {
+  "id": "skills-asd-ste100",
+  "title": "ASD-STE100 Simplified Technical English, Issue 9",
+  "authors": "ASD Simplified Technical English Maintenance Group (STEMG)",
+  "year": 2025,
+  "type": "standard",
+  "url": "https://www.asd-ste100.org/",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to communicate",
+   "write one report and one guide for each working skill",
+   "write reports in Simplified Technical English"
+  ],
+  "review": "public page only",
+  "review_note": "Read the home page of asd-ste100.org (cache/txt/skills-asd-ste100/0-home.txt): history, status and copyright notice. The standard itself is free only through a request form, so a person must ask for it; not read. Scores provisional, based on the public page.",
+  "credibility": 92,
+  "relevancy": 85,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Official industry standard of ASD (Aerospace, Security and Defence Industries Association of Europe).",
+   "relevancy": "Simplified Technical English keeps guides for a mixed team short and clear.",
+   "impact": "Mandatory in many aerospace maintenance documents; user counts not checked."
+  },
+  "license": "all rights reserved (free copy on request)",
+  "license_evidence": "not checked (search: copyright and trademark of ASD, Brussels)",
+  "raw": [],
+  "key_points": [
+   "Issue 9 is dated 15 January 2025; a free official copy comes through a request form.",
+   "STE began in the late 1970s for aircraft maintenance texts; the first guide came out in 1986, a specification in 2005 and an international standard in 2025.",
+   "It has writing rules and a controlled dictionary of approved words, each with one meaning.",
+   "A common house rule built on STE (not the standard text): an instruction has at most 20 words, a description at most 25; one instruction in each sentence; active voice."
+  ],
+  "access": "human",
+  "quotes": [
+   {
+    "text": "ASD-STE100 Simplified Technical English (STE for short) is a controlled natural language and an international standard to write technical documentation.",
+    "file": "cache/txt/skills-asd-ste100/0-home.txt"
+   }
+  ]
+ },
+ {
+  "id": "skills-buse-weimer-readability",
+  "title": "Learning a Metric for Code Readability",
+  "authors": "Raymond P. L. Buse, Westley R. Weimer",
+  "year": 2010,
+  "type": "paper",
+  "url": "https://doi.org/10.1109/TSE.2009.70",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to write clean code",
+   "a grading rubric for code written with AI agents"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, introduction, the study design with 120 annotators and the correlation results (cache/txt/skills-buse-weimer-readability/0-preprint.txt).",
+  "credibility": 88,
+  "relevancy": 82,
+  "impact": 78,
+  "evidence": {
+   "credibility": "Peer-reviewed, IEEE Transactions on Software Engineering 36(4):546-558; ISSTA 2008 best paper extension.",
+   "relevancy": "A grader for clean code needs evidence-based readability features, not opinion.",
+   "impact": "Many follow-up models reuse its data set; citation count not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "120 people rated the readability of 100 short code snippets.",
+   "A model built from local code features predicted these ratings.",
+   "The readability score correlated with code changes, automated defect reports and defect log messages.",
+   "Blank lines mattered more than comments for local readability judgments.",
+   "Later work (Posnett, Hindle, Devanbu) made a simpler three-feature model on the same data."
+  ],
+  "access": "open",
+  "quotes": [
+   {
+    "text": "our data suggests that comments, in of themselves, are less important than simple blank lines to local judgments of readability.",
+    "file": "cache/txt/skills-buse-weimer-readability/0-preprint.txt"
+   }
+  ]
+ },
+ {
+  "id": "skills-complexity-vs-size",
+  "title": "Empirical analysis of the relationship between CC and SLOC in a large corpus of Java methods and C functions",
+  "authors": "Davy Landman, Alexander Serebrenik, Eric Bouwers, Jurgen J. Vinju",
+  "year": 2016,
+  "type": "paper",
+  "url": "https://homepages.cwi.nl/~jurgenv/papers/JSEP-2015.pdf",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to write clean code",
+   "a grading rubric for code written with AI agents"
+  ],
+  "review": "main parts",
+  "review_note": "Read the summary, introduction, the hypotheses and the discussion (cache/txt/skills-complexity-vs-size/0-cwi.txt).",
+  "credibility": 82,
+  "relevancy": 78,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Peer-reviewed journal; authors from CWI and TU Eindhoven; replicates and corrects an earlier claim.",
+   "relevancy": "Tells whether cyclomatic complexity adds information beyond size before it goes into a rubric.",
+   "impact": "Known in the software-metrics niche; citation count not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "The study tested 17.6 million Java methods and 6.3 million C functions.",
+   "Linear correlation between lines of code and cyclomatic complexity was only moderate: R squared 0.40 and 0.44.",
+   "Earlier, smaller studies reported R squared from 0.51 to 0.96; they do not generalise to these large corpora.",
+   "Aggregation and a log transform raise the correlation, which explains some earlier claims.",
+   "So complexity is not redundant with size; measure both before either goes into a review rubric."
+  ],
+  "access": "open",
+  "quotes": [
+   {
+    "text": "Our results show that linear correlation between SLOC and CC is only moderate as caused by increasingly high variance.",
+    "file": "cache/txt/skills-complexity-vs-size/0-cwi.txt"
+   }
+  ]
+ },
+ {
+  "id": "skills-diataxis",
+  "title": "Diátaxis: a systematic approach to technical documentation",
+  "authors": "Daniele Procida",
+  "year": 2024,
+  "type": "website",
+  "url": "https://diataxis.fr/",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to communicate",
+   "write one report and one guide for each working skill"
+  ],
+  "review": "main parts",
+  "review_note": "Shallow git clone of github.com/evildmp/diataxis-documentation-framework; read source/start-here.rst in full and the file list (tutorials, how-to-guides, reference, explanation, compass). Site diataxis.fr not opened.",
+  "credibility": 72,
+  "relevancy": 88,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Known practitioner framework by a named author; no empirical study behind it.",
+   "relevancy": "A team that writes one report and one guide per topic must know the difference: Diátaxis tells how an explanation (report) and a how-to guide differ.",
+   "impact": "Discussed in the Write the Docs community (README points there); adoption numbers not checked."
+  },
+  "license": "CC BY-SA 4.0",
+  "license_evidence": "https://raw.githubusercontent.com/evildmp/diataxis-documentation-framework/main/LICENSE.rst",
+  "raw": [],
+  "key_points": [
+   "There are four kinds of documentation, for four needs: tutorials, how-to guides, reference and explanation.",
+   "A tutorial is a lesson: the learner does something under guidance, and the writer is responsible for the learner's success.",
+   "A how-to guide helps a competent user reach a real goal; it is about work, not study.",
+   "Reference is neutral technical description; its structure should mirror the structure of the thing it describes.",
+   "Explanation gives context and reasons ('why'); it is for study, not for action.",
+   "Start by applying it to one small part of real documentation, not by reading everything first."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "skills-dont-make-me-think",
+  "title": "Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability (3rd edition)",
+  "authors": "Steve Krug",
+  "year": 2014,
+  "type": "book",
+  "url": "https://sensible.com/dont-make-me-think/",
+  "free": false,
+  "area": "skills",
+  "serves": [
+   "working skill: how to design for users",
+   "working skill: how to prototype"
+  ],
+  "review": "public page only",
+  "review_note": "Publisher and library records through WebSearch. Content not used.",
+  "credibility": 75,
+  "relevancy": 65,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Well-known usability consultant; edited book (New Riders); practitioner, not research.",
+   "relevancy": "The skill \"how to design for users\": plain design rules and cheap usability tests.",
+   "impact": "Widely read since 2000; sales not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Public description: third edition (2014), about 200 pages; adds a chapter on mobile.",
+   "The author says the third edition applies the ideas to almost anything people use, not only web sites."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "skills-dora-documentation-quality",
+  "title": "DORA capability: Documentation quality",
+  "authors": "DORA (Google Cloud)",
+  "year": 2023,
+  "type": "docs",
+  "url": "https://dora.dev/capabilities/documentation-quality/",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to communicate",
+   "write one report and one guide for each working skill"
+  ],
+  "review": "full",
+  "review_note": "Read raw in full: https://raw.githubusercontent.com/dora-team/dora.dev/main/hugo/content/capabilities/documentation-quality/index.md",
+  "credibility": 85,
+  "relevancy": 78,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Research programme with yearly surveys and structural equation models; summary page by the research team.",
+   "relevancy": "Gives evidence that good internal docs (like internal guides) multiply the effect of technical practices.",
+   "impact": "DORA metrics are an industry standard for delivery performance; survey sizes not shown on this page."
+  },
+  "license": "CC BY 4.0",
+  "license_evidence": "https://raw.githubusercontent.com/dora-team/dora.dev/main/README.md (docs CC BY 4.0, file CC-BY-4.0; code Apache-2.0)",
+  "raw": [],
+  "key_points": [
+   "DORA measured documentation quality with eight survey items on clarity, findability and reliability.",
+   "Documentation quality predicted the use of every technical practice that DORA studied in 2021 and 2022.",
+   "Example lift to organisational performance from trunk-based development: 36% with below-average docs, 1525% with above-average docs (2022).",
+   "Practices that help: document critical use cases, set guidelines for updates, define owners, make docs part of the development process, and recognise doc work in reviews."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "skills-dora-generative-culture",
+  "title": "DORA capability: Generative organizational culture",
+  "authors": "DORA (Google Cloud)",
+  "year": 2023,
+  "type": "docs",
+  "url": "https://dora.dev/capabilities/generative-organizational-culture/",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to work in a team",
+   "working skill: how to lead"
+  ],
+  "review": "full",
+  "review_note": "Read raw in full: https://raw.githubusercontent.com/dora-team/dora.dev/main/hugo/content/capabilities/generative-organizational-culture/index.md",
+  "credibility": 85,
+  "relevancy": 72,
+  "impact": 78,
+  "evidence": {
+   "credibility": "Research team summary; builds on Westrum (BMJ Quality & Safety 2004).",
+   "relevancy": "The skill \"how to work in a team\" and \"how to lead\": a culture where messengers are trained, not punished, fits a review ledger that records errors honestly.",
+   "impact": "Westrum typology is widely used in DevOps; numbers not checked."
+  },
+  "license": "CC BY 4.0",
+  "license_evidence": "https://raw.githubusercontent.com/dora-team/dora.dev/main/README.md (docs CC BY 4.0, file CC-BY-4.0; code Apache-2.0)",
+  "raw": [],
+  "key_points": [
+   "Westrum's three culture types: pathological (power oriented), bureaucratic (rule oriented), generative (performance oriented).",
+   "In a generative culture messengers are trained, risks are shared, and failure leads to inquiry, not scapegoating.",
+   "Good information answers the receiver's question, is timely, and is in a form the receiver can use.",
+   "DORA found that a high-trust, generative culture predicts software delivery and organisational performance."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "skills-dora-small-batches-trunk",
+  "title": "DORA capabilities: Working in small batches; Trunk-based development",
+  "authors": "DORA (Google Cloud)",
+  "year": 2025,
+  "type": "docs",
+  "url": "https://dora.dev/capabilities/working-in-small-batches/",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to manage a project",
+   "working skill: how to code",
+   "split a big project into systems",
+   "an agent hub that hands tasks to subagents"
+  ],
+  "review": "full",
+  "review_note": "Read raw in full: https://raw.githubusercontent.com/dora-team/dora.dev/main/hugo/content/capabilities/working-in-small-batches/index.md and https://raw.githubusercontent.com/dora-team/dora.dev/main/hugo/content/capabilities/trunk-based-development/index.md",
+  "credibility": 85,
+  "relevancy": 85,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Research team's own summary of multi-year survey research.",
+   "relevancy": "Small batches and short-lived branches are the evidence-based size rule for any task, including tasks given to AI subagents.",
+   "impact": "DORA research is the basis of the 'Accelerate' metrics used across industry; numbers of users not checked."
+  },
+  "license": "CC BY 4.0",
+  "license_evidence": "https://raw.githubusercontent.com/dora-team/dora.dev/main/README.md (docs CC BY 4.0, file CC-BY-4.0; code Apache-2.0)",
+  "raw": [],
+  "key_points": [
+   "Small batches shorten lead time and feedback loops, so a team can test a hypothesis and correct course early.",
+   "The 2025 update says small batches increase the positive effect of AI adoption on product performance.",
+   "Trunk-based development: each developer merges small changes into trunk at least once a day; branches live a few hours.",
+   "DORA requirements for trunk-based work: three or fewer active branches, merge to trunk at least once a day, no code freezes or integration phases.",
+   "Large handoffs (whole releases from development to test to operations) cause large batches."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "skills-dora-transformational-leadership",
+  "title": "DORA capability: Transformational leadership",
+  "authors": "DORA (Google Cloud)",
+  "year": 2023,
+  "type": "docs",
+  "url": "https://dora.dev/capabilities/transformational-leadership/",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to lead",
+   "working skill: how to manage people"
+  ],
+  "review": "full",
+  "review_note": "Read raw in full: https://raw.githubusercontent.com/dora-team/dora.dev/main/hugo/content/capabilities/transformational-leadership/index.md",
+  "credibility": 85,
+  "relevancy": 72,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Research team summary; uses the validated scale of Rafferty and Griffin (Leadership Quarterly 2004).",
+   "relevancy": "The skill \"how to lead\" and \"how to manage people\": what a lead (human or lead agent) does to enable practices instead of doing the work.",
+   "impact": "Part of DORA's core model; numbers not checked."
+  },
+  "license": "CC BY 4.0",
+  "license_evidence": "https://raw.githubusercontent.com/dora-team/dora.dev/main/README.md (docs CC BY 4.0, file CC-BY-4.0; code Apache-2.0)",
+  "raw": [],
+  "key_points": [
+   "Five dimensions: vision, inspirational communication, intellectual stimulation, supportive leadership, personal recognition.",
+   "These characteristics correlate highly with software delivery performance.",
+   "Leaders do not drive outcomes directly; they enable teams to adopt technical and product-management practices, which then drive outcomes."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "skills-edmondson-psychological-safety",
+  "title": "Psychological Safety and Learning Behavior in Work Teams",
+  "authors": "Amy C. Edmondson",
+  "year": 1999,
+  "type": "paper",
+  "url": "https://doi.org/10.2307/2666999",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to work in a team",
+   "working skill: how to lead"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction, the hypotheses, the results summary and the qualitative discussion of two teams (cache/txt/skills-edmondson-psychological-safety/0-mit.txt).",
+  "credibility": 92,
+  "relevancy": 70,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Peer-reviewed, Administrative Science Quarterly 44(2):350-383; Harvard Business School professor.",
+   "relevancy": "The skill \"how to work in a team\": why people (and a lead who works with agents) must be able to report errors without blame.",
+   "impact": "Origin of the team psychological safety construct used by Google's Project Aristotle; citation count not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Team psychological safety is a shared belief that the team is safe for interpersonal risk taking.",
+   "The study covered 51 work teams in a manufacturing company.",
+   "Learning behaviour (asking questions, seeking feedback, talking about errors) mediates the link between psychological safety and team performance."
+  ],
+  "access": "open",
+  "quotes": [
+   {
+    "text": "a shared belief held by members of a team that the team is safe for interper- sonal risk taking",
+    "file": "cache/txt/skills-edmondson-psychological-safety/0-mit.txt"
+   }
+  ]
+ },
+ {
+  "id": "skills-flyvbjerg-reference-class",
+  "title": "From Nobel Prize to Project Management: Getting Risks Right",
+  "authors": "Bent Flyvbjerg",
+  "year": 2006,
+  "type": "paper",
+  "url": "https://arxiv.org/abs/1302.3642",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to manage a project",
+   "set a time budget for a project"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the explanation of optimism bias and strategic misrepresentation, the method, the Edinburgh tram example and the section on potentials and barriers (cache/txt/skills-flyvbjerg-reference-class/0-pdf.txt).",
+  "credibility": 85,
+  "relevancy": 75,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Peer-reviewed, Project Management Journal 37(3):5-15; Oxford professor of major-project planning.",
+   "relevancy": "Any time budget or plan estimate: use the outside view of past similar work.",
+   "impact": "Method endorsed by the American Planning Association in 2005 (per PMI summary); citation count not checked."
+  },
+  "license": "unknown (arXiv preprint)",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Forecasts of cost and time are often wrong because of optimism bias and strategic misrepresentation.",
+   "Reference class forecasting takes the 'outside view': base the forecast on the real outcomes of a class of similar past projects.",
+   "The method comes from Kahneman and Tversky's work on decisions under uncertainty (2002 Nobel prize in economics).",
+   "The first practical use was a cost forecast for Edinburgh Tram Line 2.",
+   "Inference: for agent work, compare a new slice with the logged time of earlier similar slices, not with the plan's own optimism."
+  ],
+  "access": "open",
+  "quotes": [
+   {
+    "text": "achieves accuracy by basing forecasts on actual performance in a reference class of comparable projects",
+    "file": "cache/txt/skills-flyvbjerg-reference-class/0-pdf.txt"
+   }
+  ]
+ },
+ {
+  "id": "skills-gitlab-communication",
+  "title": "GitLab Handbook: Communication (and Sync vs. async culture)",
+  "authors": "GitLab Inc.",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://handbook.gitlab.com/handbook/communication/",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to communicate",
+   "an agent hub that hands tasks to subagents"
+  ],
+  "review": "main parts",
+  "review_note": "Read raw from https://gitlab.com/gitlab-com/content-sites/handbook/-/raw/main/content/handbook/communication/_index.md (sections: guidelines, asynchronous communication, generative AI, writing style, ubiquitous language, MECEFU, simple language) and https://gitlab.com/gitlab-com/content-sites/handbook/-/raw/main/content/handbook/communication/sync-vs-async-culture.md. The site handbook.gitlab.com is blocked.",
+  "credibility": 75,
+  "relevancy": 82,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Company handbook of a public company, used as its operating manual; practitioner text, not research.",
+   "relevancy": "The skill \"how to communicate\"; written, async rules fit agents that hand work to each other through tasks (an agent hub).",
+   "impact": "Often cited as the reference all-remote handbook; repo has 161 stars on GitLab (API); usage numbers not checked."
+  },
+  "license": "CC BY-SA 4.0",
+  "license_evidence": "https://gitlab.com/gitlab-com/content-sites/handbook/-/raw/main/content/handbook/about/handbook-usage.md",
+  "raw": [],
+  "key_points": [
+   "Asynchronous communication moves work forward without the need for other people to be present at the same time.",
+   "The page says async scales across time zones and leaves durable records, but some decisions (real disagreement, a strategy change) need a short synchronous talk; async-only gives 'eventual consistency on decisions'.",
+   "Number points in a message so people can refer to them; put the answer at the top of an e-mail; use ISO dates (yyyy-mm-dd).",
+   "Use a ubiquitous language: one term for one concept; terms should be mutually exclusive, collectively exhaustive, few words (MECEFU).",
+   "Use simple language; avoid jargon and acronyms, or expand an acronym the first time.",
+   "With generative AI: you own the output, verify facts and code before you share, keep it short, and do not use an AI disclosure to deflect responsibility."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "skills-gitlab-leadership-decisions",
+  "title": "GitLab Handbook: Leadership, Making decisions, Directly Responsible Individuals",
+  "authors": "GitLab Inc.",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://handbook.gitlab.com/handbook/leadership/",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to lead",
+   "working skill: how to manage people",
+   "human review of agent work",
+   "plan approval by one named person"
+  ],
+  "review": "main parts",
+  "review_note": "Read raw: https://gitlab.com/gitlab-com/content-sites/handbook/-/raw/main/content/handbook/leadership/_index.md (managers of one, building high-performing teams), https://gitlab.com/gitlab-com/content-sites/handbook/-/raw/main/content/handbook/leadership/making-decisions.md (full), https://gitlab.com/gitlab-com/content-sites/handbook/-/raw/main/content/handbook/people-group/directly-responsible-individuals.md (full).",
+  "credibility": 75,
+  "relevancy": 82,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Company handbook; practitioner content that quotes Grove's High Output Management.",
+   "relevancy": "Accountable agent work puts one named person in charge of each review and each approval; the DRI model is the same idea.",
+   "impact": "Public and widely copied handbook; numbers not checked."
+  },
+  "license": "CC BY-SA 4.0",
+  "license_evidence": "https://gitlab.com/gitlab-com/content-sites/handbook/-/raw/main/content/handbook/about/handbook-usage.md",
+  "raw": [],
+  "key_points": [
+   "Each decision has one Directly Responsible Individual (DRI) who gathers data and decides.",
+   "Two phases: a data-gathering phase open to all, then a decision phase where one informed person decides without a vote.",
+   "Collaboration is not consensus: a DRI may decide against the majority and need not convince everyone.",
+   "A decision proposal names the what, when, why, people consulted, alternatives, decision and explanation.",
+   "State the quality of the data behind a decision; a judgment call on little data is fine if you say so.",
+   "Leadership is asked of everyone; each person is a 'manager of one'."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "skills-gitlab-one-on-one-delegation",
+  "title": "GitLab Handbook: 1-1s, Effective delegation, Being a great remote manager",
+  "authors": "GitLab Inc.",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://handbook.gitlab.com/handbook/leadership/1-1/",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to manage people",
+   "working skill: how to lead"
+  ],
+  "review": "main parts",
+  "review_note": "Read raw: https://gitlab.com/gitlab-com/content-sites/handbook/-/raw/main/content/handbook/leadership/1-1/_index.md (agenda and conducting a 1-1), https://gitlab.com/gitlab-com/content-sites/handbook/-/raw/main/content/handbook/leadership/effective-delegation.md (first half), headings of https://gitlab.com/gitlab-com/content-sites/handbook/-/raw/main/content/handbook/company/culture/all-remote/being-a-great-remote-manager.md.",
+  "credibility": 72,
+  "relevancy": 70,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Company handbook; practitioner advice, partly quoting Grove and Bill Campbell.",
+   "relevancy": "The skill \"how to manage people\" (manage): concrete routines for a manager of people.",
+   "impact": "Public handbook; numbers not checked."
+  },
+  "license": "CC BY-SA 4.0",
+  "license_evidence": "https://gitlab.com/gitlab-com/content-sites/handbook/-/raw/main/content/handbook/about/handbook-usage.md",
+  "raw": [],
+  "key_points": [
+   "Hold a 1-1 at least once a week; use one agenda document shared only by the two people.",
+   "The 1-1 is the report's meeting: most agenda items should come from the report; if the manager adds more than half, something is wrong.",
+   "The manager should talk about 20% of the time and listen 80%.",
+   "Give feedback right away; do not save it for the 1-1. Do not cancel 1-1s for 'more important' work.",
+   "Delegation moves decision authority to another person; it needs a shared understanding of the problem."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "skills-google-eng-practices",
+  "title": "Google Engineering Practices Documentation (Code Review Developer Guide)",
+  "authors": "Google",
+  "year": 2019,
+  "type": "docs",
+  "url": "https://google.github.io/eng-practices/",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to code",
+   "working skill: how to write clean code",
+   "a grading rubric for code written with AI agents",
+   "human review of agent work"
+  ],
+  "review": "main parts",
+  "review_note": "Read raw in full: https://raw.githubusercontent.com/google/eng-practices/master/review/reviewer/standard.md, looking-for.md, comments.md and https://raw.githubusercontent.com/google/eng-practices/master/review/developer/small-cls.md. Not read: navigate, speed, pushback, handling-comments.",
+  "credibility": 90,
+  "relevancy": 93,
+  "impact": 88,
+  "evidence": {
+   "credibility": "Official, public version of Google's internal code review guidance.",
+   "relevancy": "A review rubric for code (design, complexity, tests, naming, comments), and for human review.",
+   "impact": "Used as a reference by many companies; GitHub star count not checked (API blocked)."
+  },
+  "license": "CC BY 3.0",
+  "license_evidence": "https://raw.githubusercontent.com/google/eng-practices/master/LICENSE",
+  "raw": [
+   {
+    "file": "sources/skills-google-eng-practices/standard.md",
+    "from": "https://raw.githubusercontent.com/google/eng-practices/master/review/reviewer/standard.md",
+    "what": "The Standard of Code Review"
+   },
+   {
+    "file": "sources/skills-google-eng-practices/looking-for.md",
+    "from": "https://raw.githubusercontent.com/google/eng-practices/master/review/reviewer/looking-for.md",
+    "what": "What to look for in a code review"
+   },
+   {
+    "file": "sources/skills-google-eng-practices/comments.md",
+    "from": "https://raw.githubusercontent.com/google/eng-practices/master/review/reviewer/comments.md",
+    "what": "How to write code review comments"
+   },
+   {
+    "file": "sources/skills-google-eng-practices/small-cls.md",
+    "from": "https://raw.githubusercontent.com/google/eng-practices/master/review/developer/small-cls.md",
+    "what": "Small CLs"
+   },
+   {
+    "file": "sources/skills-google-eng-practices/LICENSE.txt",
+    "from": "https://raw.githubusercontent.com/google/eng-practices/master/LICENSE",
+    "what": "Creative Commons Attribution 3.0 Unported"
+   }
+  ],
+  "key_points": [
+   "Senior rule: approve a change once it definitely improves overall code health, even if it is not perfect.",
+   "There is no perfect code, only better code; mark minor points as 'Nit:'.",
+   "Look for: design, functionality, complexity, tests, naming, comments, style, consistency, documentation; review every line and the context.",
+   "'Too complex' means it cannot be understood quickly by readers, or callers are likely to add bugs; reject over-engineering for future needs.",
+   "Small changes are reviewed faster and more thoroughly and are easier to roll back; about 100 lines is usually reasonable, 1000 lines usually too large.",
+   "Comments in a review: be kind, explain the reason, and ask for clearer code instead of explanations in the review tool."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "skills-google-style-guides",
+  "title": "Google Style Guides (incl. Python, TypeScript, Kotlin; documentation best practices)",
+  "authors": "Google",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://google.github.io/styleguide/",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to write clean code",
+   "working skill: how to code",
+   "working skill: how to communicate",
+   "stack: TypeScript, Kotlin, Python"
+  ],
+  "review": "main parts",
+  "review_note": "Read raw: README.md, pyguide.md (background, rule format, line length, parting words) and docguide/best_practices.md (headings) from raw.githubusercontent.com/google/styleguide/gh-pages/.",
+  "credibility": 88,
+  "relevancy": 78,
+  "impact": 88,
+  "evidence": {
+   "credibility": "Official style rules of Google, maintained in public.",
+   "relevancy": "The registry is language-independent (Constraints); one source covers TS, Kotlin and Python style.",
+   "impact": "Many open-source projects adopt them; numbers not checked."
+  },
+  "license": "CC BY 3.0",
+  "license_evidence": "https://raw.githubusercontent.com/google/styleguide/gh-pages/LICENSE",
+  "raw": [],
+  "key_points": [
+   "Guides exist for about 24 languages, including TypeScript, Kotlin, Python, Go, Java and Shell.",
+   "Each Python rule has Definition, Pros, Cons and Decision: the reasons are written down, not only the rule.",
+   "Python: maximum line length is 80 characters; many teams use an auto-formatter to stop arguments.",
+   "Closing rule (Parting Words): BE CONSISTENT with the code around you; but do not use consistency as a reason to keep an old style without thought.",
+   "Documentation best practices: minimum viable docs, update docs with code, delete dead docs, prefer good over perfect."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "skills-govuk-making-prototypes",
+  "title": "GOV.UK Service Manual: Making prototypes; How the alpha phase works (with the GOV.UK Prototype Kit)",
+  "authors": "Government Digital Service (UK)",
+  "year": 2024,
+  "type": "docs",
+  "url": "https://www.gov.uk/service-manual/design/making-prototypes",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to prototype",
+   "working skill: how to manage a project"
+  ],
+  "review": "main parts",
+  "review_note": "Read two GOV.UK Service Manual pages (cache/txt/skills-govuk-making-prototypes/0-alpha.txt and 0-prototypes.txt): how the alpha phase works and making prototypes.",
+  "credibility": 92,
+  "relevancy": 78,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Official UK government service standard guidance.",
+   "relevancy": "The skill \"how to prototype\": when to prototype and when to throw the prototype away; the skill \"how to manage a project\": phases (discovery, alpha, beta, live).",
+   "impact": "Model for many other government service manuals (Australia, NSW); usage not checked."
+  },
+  "license": "Open Government Licence v3.0 (Service Manual); MIT (Prototype Kit)",
+  "license_evidence": "https://raw.githubusercontent.com/alphagov/govuk-prototype-kit/main/LICENCE.txt (kit); service manual licence not checked",
+  "raw": [],
+  "key_points": [
+   "Alpha is the phase to try out different solutions with prototypes.",
+   "Test the riskiest assumptions first; build only what is complex enough to test an idea.",
+   "Expect to throw away the code and many ideas at the end of alpha.",
+   "Alphas tend to last 6 to 8 weeks; the public does not use an alpha service.",
+   "It is acceptable to decide after discovery that an alpha is not worth it."
+  ],
+  "access": "open",
+  "quotes": [
+   {
+    "text": "Expect to throw away any code - and lots of the ideas you test - at the end of alpha.",
+    "file": "cache/txt/skills-govuk-making-prototypes/0-alpha.txt"
+   }
+  ]
+ },
+ {
+  "id": "skills-high-output-management",
+  "title": "High Output Management",
+  "authors": "Andrew S. Grove",
+  "year": 1983,
+  "type": "book",
+  "url": "https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove/",
+  "free": false,
+  "area": "skills",
+  "serves": [
+   "working skill: how to manage people",
+   "working skill: how to lead"
+  ],
+  "review": "public page only",
+  "review_note": "Public descriptions and reviews through WebSearch (Kirkus, Wikipedia, summaries). Content not used.",
+  "credibility": 80,
+  "relevancy": 70,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Book by the former Intel CEO; edited, but anecdotal (one critic notes this).",
+   "relevancy": "The skill \"how to manage people\" and \"how to lead\": the output of a manager is the output of the team; GitLab's handbook builds its 1-1 advice on it.",
+   "impact": "Classic management book, still in print; sales numbers not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Public description: a manager's output equals the output of the organisations under the manager or influenced by the manager.",
+   "Leverage: choose activities with high output per hour, such as decisions that affect many people.",
+   "Applies production thinking (as in a factory) to management work."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "skills-keshav-read-paper",
+  "title": "How to Read a Paper",
+  "authors": "S. Keshav",
+  "year": 2007,
+  "type": "paper",
+  "url": "https://doi.org/10.1145/1273445.1273458",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to research",
+   "research notes on each source"
+  ],
+  "review": "full",
+  "review_note": "Read the whole author copy (cache/txt/skills-keshav-read-paper/0-stanford.txt, two-column text scrambled by extraction): the three passes, the literature survey method and the author's experience.",
+  "credibility": 75,
+  "relevancy": 72,
+  "impact": 78,
+  "evidence": {
+   "credibility": "Short editorial note by a known professor (University of Waterloo), not an empirical study.",
+   "relevancy": "Gives a step method to read the sources that a research note cites.",
+   "impact": "Hosted on many university course pages; citation count not checked."
+  },
+  "license": "unknown",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Read a paper in three passes, not front to back.",
+   "Pass 1 takes about 5 to 10 minutes: title, abstract, introduction, headings, conclusions, references. After it you can answer the 'five Cs': category, context, correctness, contributions, clarity.",
+   "Pass 2 takes up to about one hour: grasp the content and the evidence, but skip proofs and details.",
+   "Pass 3 rebuilds the paper in your head with the authors' assumptions; it can take many hours for a beginner.",
+   "For a literature survey: start with a few recent, highly cited papers, do one pass on each, and follow the references that repeat."
+  ],
+  "access": "open",
+  "quotes": [
+   {
+    "text": "This pass should take about five to ten minutes",
+    "file": "cache/txt/skills-keshav-read-paper/0-stanford.txt"
+   }
+  ]
+ },
+ {
+  "id": "skills-lateral-reading",
+  "title": "Lateral Reading and the Nature of Expertise: Reading Less and Learning More When Evaluating Digital Information",
+  "authors": "Sam Wineburg, Sarah McGrew",
+  "year": 2019,
+  "type": "paper",
+  "url": "https://doi.org/10.1177/016146811912101102",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to research",
+   "research notes on each source",
+   "check each source"
+  ],
+  "review": "abstract only",
+  "review_note": "Abstract and key findings through WebSearch (journal page journals.sagepub.com, Stanford repository purl.stanford.edu/yk133ht8603). Full text not opened: hosts blocked.",
+  "credibility": 88,
+  "relevancy": 80,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Peer-reviewed, Teachers College Record 121 (2019); Stanford History Education Group.",
+   "relevancy": "The skill \"how to research\" asks how to research; research notes need a way to judge each source quickly.",
+   "impact": "Basis of the widely taught SIFT / lateral-reading method; citation count not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "The study compared 45 people: 10 PhD historians, 10 professional fact checkers and 25 Stanford undergraduates, who judged live websites while they thought aloud.",
+   "Historians and students often trusted surface cues of a site (look, About page, domain).",
+   "Fact checkers left the site quickly and opened new tabs to read what other sources say about it ('lateral reading').",
+   "Fact checkers reached better-founded conclusions in a fraction of the time of the other groups.",
+   "Lesson for an agent: check who is behind a source in other sources before you read it deeply."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "skills-mythical-man-month",
+  "title": "The Mythical Man-Month: Essays on Software Engineering (Anniversary Edition)",
+  "authors": "Frederick P. Brooks Jr.",
+  "year": 1995,
+  "type": "book",
+  "url": "https://www.oreilly.com/library/view/the-mythical-man-month/0201835959/",
+  "free": false,
+  "area": "skills",
+  "serves": [
+   "working skill: how to manage a project",
+   "working skill: how to work in a team",
+   "working skill: how to design code architecture"
+  ],
+  "review": "public page only",
+  "review_note": "Publisher listing and secondary summaries through WebSearch only. Content not used.",
+  "credibility": 85,
+  "relevancy": 72,
+  "impact": 92,
+  "evidence": {
+   "credibility": "Classic by the IBM OS/360 project manager and Turing Award winner; edited book.",
+   "relevancy": "Background for topics 3, 4 and 7: team size, communication cost and conceptual integrity of a design.",
+   "impact": "Field-defining book in software engineering; first edition 1975; citation count not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Public description: first published 1975; the 1995 edition adds four chapters, including the 1986 essay 'No Silver Bullet'.",
+   "Best-known idea (Brooks's law): adding people to a late software project makes it later, partly because communication paths grow fast with team size.",
+   "Conceptual integrity: a system should reflect one set of design ideas."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "skills-nielsen-heuristics",
+  "title": "10 Usability Heuristics for User Interface Design",
+  "authors": "Jakob Nielsen (Nielsen Norman Group)",
+  "year": 1994,
+  "type": "article",
+  "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to design for users",
+   "working skill: how to prototype"
+  ],
+  "review": "full",
+  "review_note": "Read the whole article (cache/txt/skills-nielsen-heuristics/0-article.txt): the 10 heuristics with their tips, last reviewed 30 January 2024.",
+  "credibility": 82,
+  "relevancy": 70,
+  "impact": 92,
+  "evidence": {
+   "credibility": "Known expert; heuristics developed with Rolf Molich (1990) and revised in 1994 (per NN/g pages seen in search).",
+   "relevancy": "The skill \"how to design for users\": a short checklist that a design guide and a review can use.",
+   "impact": "Standard checklist in usability practice; no number seen."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Visibility of system status; match between system and real world; user control and freedom; consistency and standards; error prevention.",
+   "Recognition rather than recall; flexibility and efficiency of use; aesthetic and minimalist design; help users recognise, diagnose and recover from errors; help and documentation.",
+   "NN/g staff (Kate Moran, Feifei Liu) updated names, descriptions and examples; year of the update not verified."
+  ],
+  "access": "open",
+  "quotes": [
+   {
+    "text": "The design should always keep users informed about what is going on, through appropriate feedback within a reasonable amount of time.",
+    "file": "cache/txt/skills-nielsen-heuristics/0-article.txt"
+   }
+  ]
+ },
+ {
+  "id": "skills-ousterhout-philosophy",
+  "title": "A Philosophy of Software Design (2nd edition)",
+  "authors": "John Ousterhout",
+  "year": 2021,
+  "type": "book",
+  "url": "https://web.stanford.edu/~ouster/cgi-bin/book.php",
+  "free": false,
+  "area": "skills",
+  "serves": [
+   "working skill: how to design code architecture",
+   "working skill: how to write clean code",
+   "a grading rubric for code written with AI agents"
+  ],
+  "review": "public page only",
+  "review_note": "Author's book page and reviews through WebSearch. Content not used.",
+  "credibility": 82,
+  "relevancy": 85,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Stanford professor; based on a design course he teaches; edited book.",
+   "relevancy": "Topics 7 and 8: a rubric item 'deep modules with simple interfaces' for code review.",
+   "impact": "Widely reviewed by practitioners; sales not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Public description: software design is the fight against complexity.",
+   "Deep modules hide much function behind a simple interface; shallow modules have complex interfaces for little function.",
+   "'Design it twice': sketch two designs before you pick one.",
+   "The 2nd edition (2021) adds a chapter on deciding what matters and compares its views with 'Clean Code'."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "skills-parnas-modules",
+  "title": "On the Criteria To Be Used in Decomposing Systems into Modules",
+  "authors": "D. L. Parnas",
+  "year": 1972,
+  "type": "paper",
+  "url": "https://doi.org/10.1145/361598.361623",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to design code architecture",
+   "working skill: how to write clean code",
+   "define a component by its interface"
+  ],
+  "review": "search results only",
+  "review_note": "Not reachable from the research sandbox (network closed) on 2026-12-17; author copies sit on university hosts outside GitHub. Scores provisional, based on public information (bibliographic data, course notes seen earlier in search results).",
+  "credibility": 95,
+  "relevancy": 88,
+  "impact": 92,
+  "evidence": {
+   "credibility": "Peer-reviewed, Communications of the ACM 15(12):1053-1058; reprinted as an ACM classic (1996).",
+   "relevancy": "A component is defined by its interface; Parnas gives the rule for where to cut modules.",
+   "impact": "First publication of 'information hiding'; called seminal in course notes; citation count not checked."
+  },
+  "license": "all rights reserved (ACM)",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Do not cut a system into modules by the steps of its processing (a flowchart).",
+   "Cut it so that each module hides one design decision that is likely to change (information hiding).",
+   "Then a change touches one module, and teams can work on modules separately through their interfaces.",
+   "The paper compares two decompositions of one small program, a KWIC index (from general knowledge; not read in this review)."
+  ],
+  "access": "blocked"
+ },
+ {
+  "id": "skills-practice-of-programming",
+  "title": "The Practice of Programming",
+  "authors": "Brian W. Kernighan, Rob Pike",
+  "year": 1999,
+  "type": "book",
+  "url": "https://www.cs.princeton.edu/~bwk/tpop.webpage",
+  "free": false,
+  "area": "skills",
+  "serves": [
+   "working skill: how to code",
+   "working skill: how to write clean code"
+  ],
+  "review": "public page only",
+  "review_note": "Publisher description and reviews through WebSearch. Content not used.",
+  "credibility": 85,
+  "relevancy": 70,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Two well-known experts (Bell Labs; co-authors of C and Go history); edited Addison-Wesley book.",
+   "relevancy": "Topics 6 and 8: language-independent habits (style, interfaces, debugging, testing).",
+   "impact": "Long in print; reviewers say it aged well; citation count not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Public description: chapters on style, algorithms and data structures, design, interfaces, debugging, testing, performance, portability and notation.",
+   "Examples are mostly in C, also C++, Java, AWK, Perl and Tcl.",
+   "Its epilogue starts from simplicity and clarity (seen as a snippet only)."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "skills-project-aristotle",
+  "title": "Understand team effectiveness (Project Aristotle)",
+  "authors": "Google re:Work Editorial Team",
+  "year": 2015,
+  "type": "article",
+  "url": "https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "run a small team",
+   "make it safe to report mistakes",
+   "accountable work with AI agents: people must be able to say that a result is wrong"
+  ],
+  "review": "full",
+  "review_note": "Read the whole guide (about 2,700 words) at its new address; the old address gives a 404 page. The linked papers and videos were not opened.",
+  "credibility": 70,
+  "relevancy": 76,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Internal company study, not peer reviewed; it links survey answers with ratings, so it does not prove cause.",
+   "relevancy": "Names five things that a lead of a small team can check with five questions.",
+   "impact": "not checked (no usage number seen; the guide itself links a New York Times article about the study)"
+  },
+  "license": "Google re:Work terms: non-commercial use only, with attribution and a link (not an open licence)",
+  "license_evidence": "https://rework.withgoogle.com/intl/en/terms/",
+  "quotes": [
+   {
+    "text": "what really mattered was less about who is on the team, and more about how the team worked together",
+    "file": "cache/txt/skills-project-aristotle/1-guide2.txt"
+   },
+   {
+    "text": "the research team identified 180 teams to study (115 project teams in engineering and 65 pods in sales)",
+    "file": "cache/txt/skills-project-aristotle/1-guide2.txt"
+   },
+   {
+    "text": "If I make a mistake on our team, it is not held against me.",
+    "file": "cache/txt/skills-project-aristotle/1-guide2.txt"
+   }
+  ],
+  "key_points": [
+   "Google studied 180 teams: 115 engineering project teams and 65 sales teams, from 3 to 50 people, with a median of nine.",
+   "Success was measured in four ways: ratings by executives, by the team lead and by the members, and sales against the quarterly quota.",
+   "Five dynamics, in order of importance: psychological safety, dependability, structure and clarity, meaning, impact.",
+   "Not significantly linked with success at Google: sitting in one office, consensus decisions, extroversion, individual performance, workload, seniority, team size, tenure.",
+   "The guide itself warns that team size matters in other research: many researchers find teams below ten members better.",
+   "The researchers ran more than 35 statistical models on hundreds of variables. Inference: some links can be chance, so use the result as a checklist, not as proof.",
+   "Correction of the old record: the page says \"hundreds\" of interviews and \"over 250 items\" of a staff survey, not 250 team attributes."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "skills-scrum-guide-2020",
+  "title": "The 2020 Scrum Guide",
+  "authors": "Ken Schwaber, Jeff Sutherland",
+  "year": 2020,
+  "type": "docs",
+  "url": "https://scrumguides.org/scrum-guide.html",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to manage a project",
+   "working skill: how to work in a team",
+   "an agent hub that hands tasks to subagents"
+  ],
+  "review": "full",
+  "review_note": "Read the HTML port of the November 2020 guide (cache/txt/skills-scrum-guide-2020/0-guide.txt): definition, theory, values, team, events and artifacts.",
+  "credibility": 90,
+  "relevancy": 65,
+  "impact": 88,
+  "evidence": {
+   "credibility": "The official definition by the two creators of Scrum.",
+   "relevancy": "Background for the skill \"how to manage a project\"; an agent hub with tasks (an agent hub) borrows sprint, backlog and Done ideas.",
+   "impact": "Scrum is the most common agile framework; exact user numbers not checked."
+  },
+  "license": "CC BY-SA 4.0",
+  "license_evidence": "Licence notice in the 2020 PDF (seen in search results only)",
+  "raw": [],
+  "key_points": [
+   "Scrum is a light framework with three accountabilities (Product Owner, Scrum Master, Developers), five events and three artifacts.",
+   "Each artifact has a commitment: Product Goal for the Product Backlog, Sprint Goal for the Sprint Backlog, Definition of Done for the Increment.",
+   "Work is done in Sprints of one month or less; each Sprint makes a usable Increment.",
+   "Statements above come from general knowledge of the 2020 text, not from a read of it in this review (see review field)."
+  ],
+  "access": "open",
+  "quotes": [
+   {
+    "text": "Scrum is a lightweight framework that helps people, teams and organizations generate value through adaptive solutions for complex problems.",
+    "file": "cache/txt/skills-scrum-guide-2020/0-guide.txt"
+   }
+  ]
+ },
+ {
+  "id": "skills-team-topologies",
+  "title": "Team Topologies: Organizing Business and Technology Teams for Fast Flow",
+  "authors": "Matthew Skelton, Manuel Pais",
+  "year": 2019,
+  "type": "book",
+  "url": "https://teamtopologies.com/book",
+  "free": false,
+  "area": "skills",
+  "serves": [
+   "working skill: how to work in a team",
+   "working skill: how to design code architecture",
+   "split a big project into systems"
+  ],
+  "review": "public page only",
+  "review_note": "Publisher excerpt title and reviews through WebSearch only (martinfowler.com, InfoQ). Content not used.",
+  "credibility": 75,
+  "relevancy": 70,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Practitioner book by two consultants; edited, IT Revolution press.",
+   "relevancy": "The skill \"how to work in a team\" and \"how to design code architecture\": team shape follows system shape (Conway's law); separate systems of one product could map to stream-aligned work.",
+   "impact": "Widely referenced in industry (Thoughtworks Radar lists team cognitive load); numbers not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Public description: four team types (stream-aligned, platform, enabling, complicated-subsystem).",
+   "Three interaction modes: collaboration, X-as-a-Service, facilitating.",
+   "Team cognitive load is a design limit for team and system boundaries.",
+   "Critique (martinfowler.com): real organisations do not reduce to four types and three modes."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "skills-wcag-22",
+  "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+  "authors": "W3C Accessibility Guidelines Working Group",
+  "year": 2023,
+  "type": "standard",
+  "url": "https://www.w3.org/TR/WCAG22/",
+  "free": true,
+  "area": "skills",
+  "serves": [
+   "working skill: how to design for users",
+   "stack: React SPA, Astro site, Android"
+  ],
+  "review": "main parts",
+  "review_note": "Read raw from raw.githubusercontent.com/w3c/wcag/main/: guidelines/index.html (structure, comparison with 2.1) and guidelines/sc/22/target-size-minimum.html.",
+  "credibility": 98,
+  "relevancy": 72,
+  "impact": 95,
+  "evidence": {
+   "credibility": "W3C Recommendation; the official standard.",
+   "relevancy": "The skill \"how to design for users\" (design) for the dashboard, website and apps of the project.",
+   "impact": "Referenced by accessibility laws in many countries; field-defining standard."
+  },
+  "license": "W3C Document License",
+  "license_evidence": "https://raw.githubusercontent.com/w3c/wcag/main/LICENSE.md",
+  "raw": [],
+  "key_points": [
+   "Four principles: perceivable, operable, understandable, robust; guidelines under each; testable success criteria at levels A, AA, AAA.",
+   "WCAG 2.2 adds nine success criteria, for example 2.5.8 Target Size (Minimum, AA): pointer targets at least 24 by 24 CSS pixels, with exceptions.",
+   "WCAG 2.2 removes 4.1.1 Parsing.",
+   "Pages that conform to 2.2 also conform to 2.1 and 2.0."
+  ],
+  "access": "open"
+ }
+]

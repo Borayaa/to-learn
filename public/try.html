@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Preview</title>
+<script>
+// The preview of the code exercises. It gets one document from the page, shows it, and sends console lines back.
+// It runs in a sandbox: it cannot read the page, its storage or the network.
+addEventListener('message', function once(e) {
+  if (typeof e.data !== 'string') return;
+  removeEventListener('message', once);
+  var up = parent;
+  var say = function (kind) { return function () { up.postMessage({ tl: kind, text: [].map.call(arguments, function (a) { try { return typeof a === 'string' ? a : JSON.stringify(a); } catch (x) { return String(a); } }).join(' ') }, '*'); }; };
+  document.open();
+  window.console = { log: say('log'), info: say('log'), warn: say('log'), error: say('error') };
+  window.onerror = function (m) { say('error')(m); };
+  document.write(e.data);
+  document.close();
+});
+parent.postMessage({ tl: 'ready' }, '*');
+</script>

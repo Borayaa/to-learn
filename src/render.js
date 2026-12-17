@@ -30,7 +30,7 @@ function mdx(md) {
     .replace(/<(Illustration|Diagram)\b[^>]*?alt=["{']+([^"}']+)["}'][^>]*\/?>/g, (m, t, alt) => '\n\n*[image: ' + alt + ']*\n\n');
 }
 const admonition = (md) => md
-  .replace(/^(\s*)> \[!(\w+)\]\s*$/gm, (m, sp, k) => sp + '> **' + k[0] + k.slice(1).toLowerCase() + '**\n' + sp + '>')
+  .replace(/^(\s*)> \[!(\w+)\][ \t]*(.*)$/gm, (m, sp, k, rest) => sp + '> **' + k[0] + k.slice(1).toLowerCase() + '**' + (rest ? ' ' + rest : '\n' + sp + '>'))
   .replace(/^:::\s*([a-z]+)(?:\[([^\]]*)\]|[ \t]+(.+))?\s*$/gm, (m, k, t1, t2) => '\n**' + (t1 || t2 || k[0].toUpperCase() + k.slice(1)) + '**\n')
   .replace(/^:::\s*$/gm, '');
 
@@ -82,7 +82,9 @@ export function toHtml(text, src, key) {
   if (src.format === 'rst') md = rstToMd(md);
   else if (src.format === 'txt') md = '```\n' + md + '\n```';
   else if (src.format === 'md' || src.format === 'mdx') md = admonition(mdx(mdn(md)));
-  const doc = new DOMParser().parseFromString(marked.parse(md, { async: false }), 'text/html');
+  // Event handler attributes go before the parse: the browser reports each one as a policy violation, even in a parsed copy.
+  const raw = marked.parse(md, { async: false }).replace(/<[a-zA-Z][^>]*>/g, (tag) => tag.replace(/\s(on[a-z]+)\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, ''));
+  const doc = new DOMParser().parseFromString(raw, 'text/html');
   const clean = (n) => {
     for (const c of [...n.childNodes]) {
       if (c.nodeType === 8) { c.remove(); continue; }

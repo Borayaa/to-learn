@@ -1,1 +1,87 @@
-/* Styles of the interactive parts in red.jsx */
+/* Styles of the interactive parts in red.jsx. Colours only through the tokens of main.css. */
+.red-btn { min-height: 2.25rem; }
+.red-btn[aria-pressed='true'] { background: var(--sel-bg); color: var(--sel-ink); border-color: var(--sel-bg); }
+.red-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0; }
+[data-testid^='widget-'] .controls { display: grid; gap: 14px; align-content: start; }
+
+/* memory */
+.memory-massed, .memory-spaced { fill: none; stroke-width: 2.5; stroke-linejoin: round; }
+.memory-massed { stroke: var(--c2); stroke-dasharray: 6 4; }
+.memory-spaced { stroke: var(--c1); }
+.memory-dot { fill: var(--page); stroke: var(--c1); stroke-width: 2.5; }
+.memory-test { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 2 3; }
+
+/* digits */
+.digits-board { min-height: 132px; display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: flex-start; padding: 14px; background: var(--page); border: 1px solid var(--line); border-radius: 6px; }
+.digits-group { display: flex; flex-direction: column; gap: 2px; }
+.digits-group b { font: 700 1.6rem/1.2 var(--f-mono); letter-spacing: 0.04em; color: var(--ink); }
+.digits-group small { font: 0.8rem/1.3 var(--f-ui); color: var(--muted); max-width: 16ch; }
+.digits-cover { margin: auto; color: var(--muted); font-family: var(--f-ui); }
+.digits-type { display: grid; gap: 4px; }
+.digits-type input { width: 100%; font-family: var(--f-mono); letter-spacing: 0.08em; }
+
+/* market */
+.market-d, .market-s { fill: none; stroke-width: 2.5; }
+.market-d { stroke: var(--c1); }
+.market-s { stroke: var(--c2); }
+.market-p { stroke: var(--muted); stroke-width: 1.2; stroke-dasharray: 4 4; }
+.market-short, .market-over { stroke: var(--red); stroke-width: 6; stroke-linecap: round; opacity: 0.85; }
+.market-eq { fill: var(--ink); stroke: var(--page); stroke-width: 2; }
+.market-cs { fill: var(--c1); opacity: 0.18; }
+.market-ps { fill: var(--c2); opacity: 0.18; }
+.market-lbl { fill: var(--ink); font: 600 12px var(--f-ui); }
+
+/* price */
+.price-rev, .price-mar { fill: none; stroke-width: 2.5; }
+.price-rev { stroke: var(--c1); }
+.price-mar { stroke: var(--c3); }
+.price-now { stroke: var(--ink); stroke-width: 1.2; stroke-dasharray: 4 4; }
+.price-best { stroke: var(--c3); stroke-width: 1.2; stroke-dasharray: 2 4; }
+.price-dot-rev { fill: var(--c1); stroke: var(--page); stroke-width: 2; }
+.price-dot-mar { fill: var(--c3); stroke: var(--page); stroke-width: 2; }
+
+/* inflation */
+.inflation-need, .inflation-keep { fill: none; stroke-width: 2.5; }
+.inflation-need { stroke: var(--c2); }
+.inflation-keep { stroke: var(--c1); }
+.inflation-flat { stroke: var(--muted); stroke-width: 1.2; stroke-dasharray: 4 4; }
+
+/* marketsize */
+.marketsize-money { margin: 12px 0 0; font-family: var(--f-ui); }
+.marketsize-money b { font-size: 1.15rem; }
+.marketsize-money span { color: var(--muted); font-size: 0.9rem; }
+
+/* identification */
+.identification-d, .identification-s { fill: none; stroke-width: 2; opacity: 0.7; }
+.identification-d { stroke: var(--c1); stroke-dasharray: 6 4; }
+.identification-s { stroke: var(--c2); stroke-dasharray: 6 4; }
+.identification-dot { fill: var(--grey); opacity: 0.8; }
+.identification-fit { stroke: var(--ink); stroke-width: 3; fill: none; }
+
+/* average */
+.average-mean { stroke: var(--c2); stroke-width: 2.5; }
+.average-median { stroke: var(--c3); stroke-width: 2.5; stroke-dasharray: 6 3; }
+.average-lbl { fill: var(--ink); font: 600 12px var(--f-ui); }
+.average-pt { cursor: pointer; }
+.average-pt circle { fill: var(--c1); stroke: var(--page); stroke-width: 2; }
+.average-pt.is-sel circle { fill: var(--navy); stroke: var(--ink); }
+.average-pt text { fill: #fff; font: 700 11px var(--f-ui); pointer-events: none; }
+.average-pt.is-sel text { fill: var(--page); }
+
+
+/* sample */
+.sample-band { fill: var(--c1); opacity: 0.1; }
+.sample-true { stroke: var(--ink); stroke-width: 2; }
+.sample-dot { fill: var(--c1); }
+.sample-out { fill: var(--red); }
+
+/* abtest */
+.abtest-band { fill: var(--line); opacity: 0.45; }
+.abtest-line { fill: none; stroke: var(--grey); stroke-width: 1.2; opacity: 0.55; }
+.abtest-win { fill: none; stroke: var(--red); stroke-width: 2; }
+.abtest-stop { fill: var(--red); }
+
+/* confounder */
+.confounder-no { fill: var(--c4); }
+.confounder-yes { fill: var(--c1); }
+.confounder-val { fill: var(--ink); font: 600 12px var(--f-ui); }

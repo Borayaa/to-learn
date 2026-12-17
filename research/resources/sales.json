@@ -1,0 +1,935 @@
+[
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "the impact of 1-star reviews is greater than the impact of 5-star reviews.",
+    "file": "cache/txt/sales-chevalier-mayzlin-2006/0-nberpage.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "sales-chevalier-mayzlin-2006",
+  "title": "The Effect of Word of Mouth on Sales: Online Book Reviews",
+  "authors": "Judith A. Chevalier, Dina Mayzlin",
+  "year": 2006,
+  "type": "paper",
+  "url": "https://www.nber.org/papers/w10148",
+  "area": "sales",
+  "serves": [
+   "value family reviews",
+   "answer bad reviews"
+  ],
+  "review": "abstract only",
+  "review_note": "Only the NBER abstract page opened (cache/txt/sales-chevalier-mayzlin-2006/0-nberpage.txt); the NBER PDF returned 403 (1-nberpdf.txt).",
+  "credibility": 94,
+  "relevancy": 72,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Peer-reviewed, Journal of Marketing Research.",
+   "relevancy": "Early proof that reviews move sales and that bad reviews weigh more.",
+   "impact": "7,827 citations of the 2006 article (OpenAlex, 16 Dec 2026); Crossref shows 4,833"
+  },
+  "license": "not checked",
+  "key_points": [
+   "The paper compares the sales of books on two sites, Amazon.com and BarnesandNoble.com.",
+   "Reviews were very positive on both sites.",
+   "Better reviews of a book on one site raised its relative sales on that site.",
+   "A one-star review had more effect than a five-star review."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "fraction of workers receiving a perfect 5-star rating grew from 33% to 85% in just 6 years.",
+    "file": "cache/txt/sales-filippas-reputation-inflation/0-author.txt"
+   },
+   {
+    "text": "average private feedback scores were decreasing over the period they were collected, but at the same time average public feedback scores for the same transactions were increasing.",
+    "file": "cache/txt/sales-filippas-reputation-inflation/0-author.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "sales-filippas-reputation-inflation",
+  "title": "Reputation Inflation",
+  "authors": "Apostolos Filippas, John J. Horton, Joseph M. Golden",
+  "year": 2020,
+  "type": "paper",
+  "url": "https://john-joseph-horton.com/papers/longrun.pdf",
+  "area": "sales",
+  "serves": [
+   "score tutors",
+   "design family feedback"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract and most of the introduction, which states the findings, in the author version of 22 April 2020. Methods and tables not read.",
+  "credibility": 90,
+  "relevancy": 88,
+  "impact": 45,
+  "evidence": {
+   "credibility": "Data from a large online labor market; OpenAlex lists a journal version in Marketing Science (2022), which I did not open.",
+   "relevancy": "A marketplace for people who sell hours of work: the same problem as tutor ratings.",
+   "impact": "88 citations (OpenAlex, 16 Dec 2026)"
+  },
+  "license": "not stated; author copy",
+  "key_points": [
+   "In a large online labor market, the share of perfect 5-star ratings rose from 33% to 85% in 6 years.",
+   "Four other marketplaces showed a similar rise.",
+   "Employers also gave private ratings that the worker did not see. Those fell while the public ratings for the same jobs rose.",
+   "The authors estimate that more than half of the rise is inflation and not better work.",
+   "Cause: people do not want to harm the person whom they rate."
+  ],
+  "access": "open"
+ },
+ {
+  "free": false,
+  "raw": [],
+  "quotes": [],
+  "license_evidence": "not checked",
+  "id": "sales-hbr-short-life-leads-2011",
+  "title": "The Short Life of Online Sales Leads",
+  "authors": "James B. Oldroyd, Kristina McElheran, David Elkington",
+  "year": 2011,
+  "type": "article",
+  "url": "https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
+  "area": "sales",
+  "serves": [
+   "decide how fast customer service must answer a new family"
+  ],
+  "review": "public page only",
+  "review_note": "Only the title, the authors, the date and a short introduction are public. The article itself was not read.",
+  "credibility": 78,
+  "relevancy": 84,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Business magazine article; one author leads the software vendor InsideSales.com.",
+   "relevancy": "The published follow-up to the 2007 lead response study (provisional score).",
+   "impact": "not checked"
+  },
+  "license": "All rights reserved (assumed)",
+  "key_points": [
+   "Public summary only: the authors say most companies answer online questions far too slowly."
+  ],
+  "price": "Price not seen; the page offers a subscription and single copies",
+  "access": "paid"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "The odds of contacting a lead if called in 5 minutes versus 30 minutes drop 100 times. The odds of qualifying a lead if called in 5 minutes versus 30 minutes drop 21 times.",
+    "file": "cache/txt/sales-lead-response-2007/2-original.txt"
+   },
+   {
+    "text": "After 20 hours every additional dial your salespeople make actually hurts your ability to make contact to qualify a lead.",
+    "file": "cache/txt/sales-lead-response-2007/2-original.txt"
+   }
+  ],
+  "license_evidence": "https://cdn2.hubspot.net/hub/25649/file-13535879-pdf/docs/mit_study.pdf (last page)",
+  "id": "sales-lead-response-2007",
+  "title": "The InsideSales.com/MIT Lead Response Management Study",
+  "authors": "James Oldroyd (MIT), Dave Elkington (InsideSales.com)",
+  "year": 2007,
+  "type": "report",
+  "url": "https://cdn2.hubspot.net/hub/25649/file-13535879-pdf/docs/mit_study.pdf",
+  "area": "sales",
+  "serves": [
+   "decide how fast customer service must answer a new family",
+   "measure follow-up speed"
+  ],
+  "review": "full",
+  "review_note": "Read the whole 7-page summary. The original site (leadresponsemanagement.org) now shows a rewritten text with casino links, so this record uses the original PDF copy.",
+  "credibility": 52,
+  "relevancy": 88,
+  "impact": 55,
+  "evidence": {
+   "credibility": "A professor and a software vendor ran it together. The vendor sells tools for fast follow-up. It is not peer-reviewed and it is not an experiment.",
+   "relevancy": "The best-known numbers on the speed of the first answer.",
+   "impact": "not checked"
+  },
+  "license": "All rights reserved (c) 2007, James Oldroyd and InsideSales.com",
+  "key_points": [
+   "Data: more than 15,000 web leads and more than 100,000 call attempts.",
+   "First call after 30 minutes and not after 5 minutes: the odds to reach the person fall 100 times, and the odds to qualify the lead fall 21 times.",
+   "From 5 to 10 minutes: the odds to reach fall 5 times, and the odds to qualify fall 4 times.",
+   "Day and hour matter less: Thursday was 49.7% better than Tuesday to reach a person, and 4 to 6 pm was 114% better than 11 to 12.",
+   "Limits: nobody assigned the delay at random, so other differences between leads and companies can explain part of the gap. The study covers phone calls, not chat."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "a one-star increase in Yelp rating leads to a 5-9 percent increase in revenue",
+    "file": "cache/txt/sales-luca-yelp-2016/0-hbs.txt"
+   },
+   {
+    "text": "consumers do not use all available information and are more responsive to quality changes that are more visible",
+    "file": "cache/txt/sales-luca-yelp-2016/0-hbs.txt"
+   }
+  ],
+  "license_evidence": "https://www.hbs.edu/ris/Publication%20Files/12-016_a7e4a5a2-03f9-490d-b093-8f951238dba2.pdf (first page)",
+  "id": "sales-luca-yelp-2016",
+  "title": "Reviews, Reputation, and Revenue: The Case of Yelp.com",
+  "authors": "Michael Luca",
+  "year": 2016,
+  "type": "paper",
+  "url": "https://www.hbs.edu/ris/Publication%20Files/12-016_a7e4a5a2-03f9-490d-b093-8f951238dba2.pdf",
+  "area": "sales",
+  "serves": [
+   "decide how to show tutor ratings",
+   "value family reviews"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, nearly all of the introduction and some lines on the rounding rule. Tables not read.",
+  "credibility": 85,
+  "relevancy": 80,
+  "impact": 66,
+  "evidence": {
+   "credibility": "Harvard Business School working paper with tax revenue data and a strong natural experiment.",
+   "relevancy": "Shows that visible ratings change revenue, above all for names that buyers do not know.",
+   "impact": "693 citations (OpenAlex, 16 Dec 2026)"
+  },
+  "license": "Copyright Michael Luca; no reproduction without permission",
+  "key_points": [
+   "All restaurants in Seattle, 2003 to 2009, with revenue from the state tax office.",
+   "Yelp rounds the average: 3.24 shows as 3 stars and 3.25 shows as 3.5 stars. Almost equal restaurants get different stars, so the jump shows cause and effect.",
+   "One more star raised revenue by 5 to 9 percent.",
+   "The effect came from independent restaurants. For chains it was close to zero.",
+   "The effect was larger when a restaurant had many reviews.",
+   "Limits: restaurants in one US city."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "just about every objection comes down to one of four reasons: no or not enough money, no perceived need, no sense of urgency, and no trust.",
+    "file": "cache/txt/sales-saylor-power-of-selling/5-objections1.txt"
+   },
+   {
+    "text": "you should never make a promise about a product or service that you cannot deliver.",
+    "file": "cache/txt/sales-saylor-power-of-selling/5-objections1.txt"
+   },
+   {
+    "text": "The bottom line is that it’s best not to make a concession without getting a concession.",
+    "file": "cache/txt/sales-saylor-power-of-selling/8-negotiate.txt"
+   },
+   {
+    "text": "Since it costs about five times more to acquire a new customer than to retain an existing customer",
+    "file": "cache/txt/sales-saylor-power-of-selling/10-satisfaction.txt"
+   }
+  ],
+  "license_evidence": "https://saylordotorg.github.io/text_the-power-of-selling/s00-license.html",
+  "id": "sales-saylor-power-of-selling",
+  "title": "The Power of Selling (version 1.0)",
+  "authors": "Original author not named, at their request; adapted by Saylor Academy",
+  "year": 2012,
+  "type": "book",
+  "url": "https://saylordotorg.github.io/text_the-power-of-selling/",
+  "area": "sales",
+  "serves": [
+   "answer family questions and objections by chat",
+   "negotiate a price or a package",
+   "train customer service staff"
+  ],
+  "review": "main parts",
+  "review_note": "Read: 6.2 (first third, the buying steps), 11.1 and 11.2 on objections (nearly all), 12.2 on negotiation (first three quarters), 13.2 on satisfaction and loyalty (all). Other chapters not read.",
+  "credibility": 74,
+  "relevancy": 86,
+  "impact": 45,
+  "evidence": {
+   "credibility": "Open college textbook; many of its numbers come from trade magazines and sales trainers.",
+   "relevancy": "Covers the daily work of selling by conversation: needs, objections, concessions, follow-up. Rescored on 2026-12-17: useful, but not the first thing to learn.",
+   "impact": "not checked"
+  },
+  "license": "CC BY-NC-SA 3.0",
+  "key_points": [
+   "Buying has steps: see the need, define it, search, compare, decide, and judge the result afterwards. The book describes them for companies.",
+   "Almost every objection has one of four causes: money, no felt need, no urgency or no trust.",
+   "Six ways to answer an objection: treat it as a question, ask a question back, repeat it in your own words, pause, show the experience of past customers, and never argue.",
+   "Six objection types: product, source (the company or the person), price, money, \"already satisfied\" and \"I have to think about it\". The last one is usually a delay that hides a fear.",
+   "Before a negotiation, set the minimum that you accept. Exchange each concession for something in return.",
+   "Weak point: the text says a new customer costs about 5 times more than a kept one. It cites a 2006 article on service failure, not a cost study. I did not open that article."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "today, about 65 percent of buyers leave feedback on eBay, a very high fraction, and an even higher fraction of more than 80 percent left feedback in eBay's earlier days.",
+    "file": "cache/txt/sales-tadelis-reputation-2016/0-author.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "sales-tadelis-reputation-2016",
+  "title": "Reputation and Feedback Systems in Online Platform Markets",
+  "authors": "Steven Tadelis",
+  "year": 2016,
+  "type": "paper",
+  "url": "https://faculty.haas.berkeley.edu/stadelis/Annual_Review_Tadelis.pdf",
+  "area": "sales",
+  "serves": [
+   "score tutors",
+   "design family feedback"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction, the description of eBay feedback and the sections on bias in feedback and its remedies (cache/txt/sales-tadelis-reputation-2016/0-author.txt, author version).",
+  "credibility": 93,
+  "relevancy": 84,
+  "impact": 64,
+  "evidence": {
+   "credibility": "Review article for the Annual Review of Economics by an economist who worked with eBay data.",
+   "relevancy": "Explains why ratings in a marketplace are too positive and what to measure in their place.",
+   "impact": "682 citations (OpenAlex, 16 Dec 2026)"
+  },
+  "license": "not stated; author copy",
+  "key_points": [
+   "Trust is hard because of hidden information (quality that only the seller knows) and hidden action (effort that the buyer cannot see).",
+   "On eBay the average seller had 99.3% positive ratings and the median had 100%. Such a score separates nobody.",
+   "About 65% of eBay buyers leave feedback.",
+   "A better measure divides positive ratings by all transactions. Its mean was 64% and its median 67%. Silence counts as bad news.",
+   "Buyers feared a bad rating in return. In May 2008 eBay stopped negative ratings from sellers to buyers."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "You may use automation when responding during the 24-hour window, but must also have available prompt, clear, and direct escalation paths.",
+    "file": "cache/txt/sales-whatsapp-policy/0-page.txt"
+   },
+   {
+    "text": "You may only initiate conversations using an approved Message Template (as defined in our documentation).",
+    "file": "cache/txt/sales-whatsapp-policy/0-page.txt"
+   },
+   {
+    "text": "You may not forward or otherwise share information from a customer chat with any other customer.",
+    "file": "cache/txt/sales-whatsapp-policy/0-page.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "sales-whatsapp-policy",
+  "title": "WhatsApp Business Messaging Policy",
+  "authors": "WhatsApp (Meta)",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://business.whatsapp.com/policy",
+  "area": "sales",
+  "serves": [
+   "sell and serve by chat within the rules",
+   "plan automatic replies",
+   "ask for permission to send messages"
+  ],
+  "review": "main parts",
+  "review_note": "Read sections 1 to 6 and the start of section 7, in the version of 23 September 2026. The later sections on commerce features and government use were not read.",
+  "credibility": 97,
+  "relevancy": 94,
+  "impact": 88,
+  "evidence": {
+   "credibility": "The official rules of the platform.",
+   "relevancy": "A business that talks with families on WhatsApp can lose its account if it breaks these rules.",
+   "impact": "Applies to every business on WhatsApp Business; user number not checked"
+  },
+  "license": "not stated on the page",
+  "key_points": [
+   "Write first only to a person who gave you the number and agreed to receive messages.",
+   "Respect each request to stop, also when it comes outside WhatsApp.",
+   "On the Business Platform (the API), you may answer freely for 24 hours after each message from the user. After that, only approved templates are allowed.",
+   "Automatic replies are allowed in the 24 hours, but a person must have a clear way to reach a human.",
+   "Do not ask for full card numbers, account numbers or personal ID numbers in chat.",
+   "Do not share what one customer wrote with another customer."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Meta provides every business phone number with a free tier of 1,000 service messages per month.",
+    "file": "cache/txt/sales-whatsapp-pricing/0-page.txt"
+   },
+   {
+    "text": "The FEP window may remain open for up to 7 days.",
+    "file": "cache/txt/sales-whatsapp-pricing/0-page.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "sales-whatsapp-pricing",
+  "title": "Pricing on the WhatsApp Business Platform",
+  "authors": "Meta for Developers",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://developers.facebook.com/docs/whatsapp/pricing",
+  "area": "sales",
+  "serves": [
+   "estimate the cost of a family conversation",
+   "plan ads that open a chat"
+  ],
+  "review": "main parts",
+  "review_note": "Read the charging rules, the free windows, the free monthly amount and the changes of 1 October 2026. The volume tiers, webhooks and country lists were not read. The rupiah rate card was not reached.",
+  "credibility": 97,
+  "relevancy": 90,
+  "impact": 80,
+  "evidence": {
+   "credibility": "The official price page of the platform.",
+   "relevancy": "Replies to families cost money again since 1 October 2026.",
+   "impact": "Applies to every business on the WhatsApp API; user number not checked"
+  },
+  "license": "not stated on the page",
+  "key_points": [
+   "Since 1 July 2025 Meta charges for each delivered message from a business to a user. Messages from users are free.",
+   "Normal replies (\"service\" messages) were free from 1 November 2024. Since 1 October 2026 they cost money again.",
+   "The first 1,000 service messages for each phone number and month are free. They do not move to the next month.",
+   "When a person opens the chat from a click-to-WhatsApp ad on a phone, messages can be free for up to 7 days after the business answers.",
+   "Without a payment method, Meta does not deliver replies above the free amount.",
+   "The page covers the Business Platform (the API). A rupiah rate card exists, but I could not read the rates."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "sales",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "degree of adaptiveness (.27), role ambiguity",
+    "file": "cache/txt/sales-verbeke-sales-drivers-2011/0-pdf.txt"
+   }
+  ],
+  "license": "open access at publication (Springer; the text says 'published with open access')",
+  "license_evidence": "first page of the PDF (cache/txt/sales-verbeke-sales-drivers-2011/0-pdf.txt); exact license not stated in the copy",
+  "id": "sales-verbeke-sales-drivers-2011",
+  "title": "Drivers of sales performance: a contemporary meta-analysis. Have salespeople become knowledge brokers?",
+  "authors": "Willem Verbeke, Bart Dietz, Ernst Verwaal",
+  "year": 2011,
+  "type": "paper",
+  "url": "https://doi.org/10.1007/s11747-010-0211-8",
+  "serves": [
+   "hire and train people who sell tutoring packages",
+   "decide what makes a good customer service seller"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction, the classification of performance drivers and the discussion (cache/txt/sales-verbeke-sales-drivers-2011/0-pdf.txt).",
+  "credibility": 88,
+  "relevancy": 76,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Meta-analysis of studies from 1982 to 2008 in the Journal of the Academy of Marketing Science.",
+   "relevancy": "Says which traits and skills of a seller predict sales; useful when the same staff sell packages by chat.",
+   "impact": "Well cited in sales research; count not checked."
+  },
+  "key_points": [
+   "Synthesis of empirical studies on sales performance from 1982 to 2008.",
+   "Five drivers predict sales: selling-related knowledge (0.28), adaptiveness (0.27), role ambiguity (-0.25), cognitive aptitude (0.23), work engagement (0.23).",
+   "Role ambiguity hurts: sellers who do not know what is expected sell less.",
+   "Effects depend on how performance is measured and on the type of sale.",
+   "Sellers act more and more as knowledge brokers between customer and firm."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "sales",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Companies should be upfront about using bots to help users calibrate their language and their expectations.",
+    "file": "cache/txt/sales-nng-live-chat/0-chat.txt"
+   }
+  ],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "sales-nng-live-chat",
+  "title": "The User Experience of Customer-Service Chat: 20 Guidelines",
+  "authors": "Raluca Budiu (Nielsen Norman Group)",
+  "year": 2019,
+  "type": "article",
+  "url": "https://www.nngroup.com/articles/chat-ux/",
+  "serves": [
+   "customer service by chat",
+   "design the chat entry on the website"
+  ],
+  "review": "full",
+  "review_note": "Read the whole article with its 20 guidelines and conclusion (cache/txt/sales-nng-live-chat/0-chat.txt).",
+  "credibility": 70,
+  "relevancy": 86,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Usability study by a known research firm, but only 8 participants.",
+   "relevancy": "Families reach the marketplace mainly by chat; the guidelines apply directly.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "People like chat: less emotional effort than a call, a written record, and they can multitask.",
+   "Usability test with 8 participants who contacted several businesses by chat.",
+   "Make chat easy to find and label it 'Chat'; do not rely only on a floating button.",
+   "Keep wait times short and tell users how soon they will get an answer.",
+   "Do not make users type their question twice; avoid empty automatic messages.",
+   "Say openly when a bot answers."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "sales",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "BATNA stands for Best Alternative to a Negotiated Agreement. In plain terms, it is what you will do if you do not reach a deal.",
+    "file": "cache/txt/sales-getting-to-yes-pon/0-batna.txt"
+   }
+  ],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "sales-getting-to-yes-pon",
+  "title": "What is BATNA? How to Find Your Best Alternative to a Negotiated Agreement",
+  "authors": "Guhan Subramanian (Program on Negotiation, Harvard Law School)",
+  "year": 2026,
+  "type": "article",
+  "url": "https://www.pon.harvard.edu/daily/batna/translate-your-batna-to-the-current-deal/",
+  "serves": [
+   "negotiate the price of a package with a family",
+   "negotiate the fee with a tutor"
+  ],
+  "review": "full",
+  "review_note": "Read the whole article (cache/txt/sales-getting-to-yes-pon/0-batna.txt): definition of BATNA, why it matters, the insurance example and the advice to compare like with like.",
+  "credibility": 72,
+  "relevancy": 74,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Short article by a Harvard negotiation professor; teaching text, no data.",
+   "relevancy": "BATNA is the first concept for any price talk with a family or a tutor.",
+   "impact": "The concept comes from 'Getting to Yes', a very widely used book; page views not checked."
+  },
+  "key_points": [
+   "BATNA is what you will do if you do not reach a deal.",
+   "It decides whether to accept an offer, how much leverage you have, and when to walk away.",
+   "Compare the offer and the alternative on truly equal terms; a cheaper alternative can be worse once details count.",
+   "Reassess the BATNA when new information comes in."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "sales",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "the pair is said to possess a Zone of Agreement (Raiffa, 1982) or Zone of Possible Agreement (ZOPA) (Fisher, Ury and Patton, 1991).",
+    "file": "cache/txt/sales-fao-negotiation-2008/0-pdf.txt"
+   }
+  ],
+  "license": "FAO: all rights reserved; free reproduction for non-commercial education with source acknowledged",
+  "license_evidence": "copyright notice in the PDF (cache/txt/sales-fao-negotiation-2008/0-pdf.txt)",
+  "id": "sales-fao-negotiation-2008",
+  "title": "Negotiation Theory and Practice: A Review of the Literature (EASYPol Module 179)",
+  "authors": "Tanya Alfredson, Azeta Cungu (FAO)",
+  "year": 2008,
+  "type": "report",
+  "url": "https://www.fao.org/3/bq863e/bq863e.pdf",
+  "serves": [
+   "learn negotiation from the basics",
+   "prepare a price talk with a family or tutor"
+  ],
+  "review": "main parts",
+  "review_note": "Read the table of contents, the introduction, section 3 (basic concepts: reservation point, bottom line, ZOPA, BATNA; distributive and integrative approaches) and the phase theories (cache/txt/sales-fao-negotiation-2008/0-pdf.txt).",
+  "credibility": 76,
+  "relevancy": 68,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Literature review for a UN agency; sound summary of standard theory.",
+   "relevancy": "A free, clear base for the ideas of ZOPA and BATNA used in price talks.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "The reservation point is the worst deal a party still accepts.",
+   "A deal is possible only when the buyer's highest price is above the seller's lowest price: the zone of possible agreement.",
+   "Distributive bargaining splits a fixed value; integrative bargaining creates value by trading on different interests.",
+   "Principled negotiation has seven elements, among them interests, options, criteria and alternatives.",
+   "Phase theories: diagnosis, formula, then details."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "sales",
+  "raw": [],
+  "quotes": [],
+  "license": "CC BY-SA 4.0",
+  "license_evidence": "Wikipedia text license (not opened in this review)",
+  "id": "sales-wikipedia-batna",
+  "title": "Best alternative to a negotiated agreement (Wikipedia)",
+  "authors": "Wikipedia contributors",
+  "year": 2026,
+  "type": "article",
+  "url": "https://en.wikipedia.org/wiki/Best_alternative_to_a_negotiated_agreement",
+  "serves": [
+   "define BATNA and related terms quickly"
+  ],
+  "review": "full",
+  "review_note": "Read the whole article (cache/txt/sales-wikipedia-batna/0-*.txt); the page carries a notice that it needs more sources.",
+  "credibility": 45,
+  "relevancy": 55,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Encyclopedia article with a maintenance notice; use only for definitions.",
+   "relevancy": "Quick reference for BATNA, WATNA and reservation price.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "BATNA is the most advantageous course of action a party can take if talks fail.",
+   "A party should not accept a deal worse than its BATNA.",
+   "Related terms: WATNA (worst alternative) and the reservation price."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "sales",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "players exhibit equitable behavior by making offers that split-the-difference between negotiating positions.",
+    "file": "cache/txt/sales-backus-bargaining-2020/0-nberpage.txt"
+   }
+  ],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "sales-backus-bargaining-2020",
+  "title": "Sequential Bargaining in the Field: Evidence from Millions of Online Bargaining Interactions",
+  "authors": "Matthew Backus, Thomas Blake, Bradley Larsen, Steven Tadelis",
+  "year": 2020,
+  "type": "paper",
+  "url": "https://www.nber.org/papers/w24306",
+  "serves": [
+   "expect how families bargain over a package price",
+   "decide whether to allow price offers"
+  ],
+  "review": "abstract only",
+  "review_note": "Only the NBER abstract page opened (cache/txt/sales-backus-bargaining-2020/0-nberpage.txt); the author PDF returned 404. Published in the Quarterly Journal of Economics 2020.",
+  "credibility": 90,
+  "relevancy": 66,
+  "impact": 62,
+  "evidence": {
+   "credibility": "Top journal; data of 88 million listings.",
+   "relevancy": "Shows how real people bargain: they split the difference; useful when families ask for a discount.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Data: over 88 million eBay Best Offer listings, with back-and-forth bargaining in over 25 million.",
+   "Players with more bargaining strength usually get better outcomes.",
+   "Players often split the difference between the two positions.",
+   "The data set is public for further research."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "sales",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Never give without getting",
+    "file": "sources/sales-gitlab-negotiate-to-close/negotiate-to-close.md"
+   }
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_evidence": "Creative Commons link in the footer of every handbook page (cache/txt/management-gitlab-handbook/0-leadership.txt)",
+  "id": "sales-gitlab-negotiate-to-close",
+  "title": "Negotiate to Close (GitLab Handbook)",
+  "authors": "GitLab",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://handbook.gitlab.com/handbook/sales/negotiate-to-close/",
+  "serves": [
+   "prepare a price negotiation",
+   "never give a discount without getting something"
+  ],
+  "review": "full",
+  "review_note": "Read the whole page from the handbook repository (content/handbook/sales/negotiate-to-close.md, saved in sources/sales-gitlab-negotiate-to-close/).",
+  "credibility": 55,
+  "relevancy": 56,
+  "impact": 45,
+  "evidence": {
+   "credibility": "Company sales handbook; practice, quotes a sales book.",
+   "relevancy": "Business-to-business sales, but the rules on trades and walk-away price carry over to package prices.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Negotiation aims at an agreement acceptable to both sides, with a long-term partner mindset.",
+   "Seven rules (from a cited sales book): be the first choice, know the financial benefit, expect price pressure, handle budget early, trade non-money items, never give without getting, know your walk-away price.",
+   "Preparation starts at the first conversation, with discovery of the customer's needs."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "sales",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "the individual within the customer's organization who is required for the final \"yes\"",
+    "file": "sources/sales-gitlab-meddppicc/meddppicc.md"
+   }
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_evidence": "Creative Commons link in the footer of every handbook page (cache/txt/management-gitlab-handbook/0-leadership.txt)",
+  "id": "sales-gitlab-meddppicc",
+  "title": "MEDDPPICC (GitLab Handbook)",
+  "authors": "GitLab",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://handbook.gitlab.com/handbook/sales/meddppicc/",
+  "serves": [
+   "qualify a sales lead with clear questions"
+  ],
+  "review": "main parts",
+  "review_note": "Read the overview and the qualifying questions for metrics and economic buyer (content/handbook/sales/meddppicc.md, saved in sources/sales-gitlab-meddppicc/).",
+  "credibility": 55,
+  "relevancy": 40,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Company sales handbook; a common enterprise sales method.",
+   "relevancy": "Built for large enterprise deals; only the idea of qualifying questions carries over to family sales.",
+   "impact": "MEDDIC variants are common in enterprise sales; not measured."
+  },
+  "key_points": [
+   "Letters: metrics, economic buyer, decision process, decision criteria, partner, paper process, identify pain, champion, competition.",
+   "Qualify each opportunity early with these questions.",
+   "Inference: for a family, the economic buyer is often a parent, while the student is the user."
+  ]
+ },
+ {
+  "free": true,
+  "access": "blocked",
+  "area": "sales",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "sales-schmitt-referral-2011",
+  "title": "Referral Programs and Customer Value",
+  "authors": "Philipp Schmitt, Bernd Skiera, Christophe Van den Bulte",
+  "year": 2011,
+  "type": "paper",
+  "url": "https://doi.org/10.1509/jmkg.75.1.46",
+  "review": "search results only",
+  "serves": [
+   "design a referral programme for families",
+   "value customers who come by referral"
+  ],
+  "review_note": "Blocked: the Wharton author copies returned 404 (cache/log.tsv). Scores provisional, based on public information.",
+  "credibility": 90,
+  "relevancy": 84,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Peer-reviewed in the Journal of Marketing, with bank customer data.",
+   "relevancy": "Referral by parents is a main channel of a tutoring marketplace.",
+   "impact": "Well cited; count not checked."
+  },
+  "key_points": [
+   "Not read; provisional record. Known from public summaries: referred customers had higher margins and lower churn than other customers."
+  ]
+ },
+ {
+  "free": true,
+  "access": "blocked",
+  "area": "sales",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "sales-berger-wom-2014",
+  "title": "Word of mouth and interpersonal communication: A review and directions for future research",
+  "authors": "Jonah Berger",
+  "year": 2014,
+  "type": "paper",
+  "url": "https://doi.org/10.1016/j.jcps.2014.05.002",
+  "review": "search results only",
+  "serves": [
+   "understand why parents recommend a tutor"
+  ],
+  "review_note": "Blocked: the author copy returned 404 (cache/log.tsv). Scores provisional, based on public information.",
+  "credibility": 86,
+  "relevancy": 72,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Review in the Journal of Consumer Psychology.",
+   "relevancy": "Why people talk about products; background for word of mouth among parents.",
+   "impact": "Widely cited; count not checked."
+  },
+  "key_points": [
+   "Not read; provisional record."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "sales",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "sales-paid-getting-to-yes",
+  "title": "Getting to Yes: Negotiating Agreement Without Giving In",
+  "authors": "Roger Fisher, William Ury, Bruce Patton",
+  "year": 2011,
+  "type": "book",
+  "url": "https://www.pon.harvard.edu/shop/getting-to-yes-negotiating-agreement-without-giving-in/",
+  "review": "search results only",
+  "serves": [
+   "negotiate prices and fees"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge and from the PON article that cites it; review 'search results only'. Scores provisional.",
+  "credibility": 72,
+  "relevancy": 72,
+  "impact": 90,
+  "evidence": {
+   "credibility": "Classic from the Harvard Negotiation Project; built on practice.",
+   "relevancy": "Source of BATNA and principled negotiation.",
+   "impact": "One of the most widely used negotiation books; numbers not checked."
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "sales",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "sales-paid-spin-selling",
+  "title": "SPIN Selling",
+  "authors": "Neil Rackham",
+  "year": 1988,
+  "type": "book",
+  "url": "https://www.mhprofessional.com/",
+  "review": "search results only",
+  "serves": [
+   "ask better questions in a sales chat"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 62,
+  "relevancy": 64,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Based on the author's study of many sales calls, not peer-reviewed.",
+   "relevancy": "Question method (situation, problem, implication, need-payoff) for selling packages.",
+   "impact": "Widely used in sales training; not checked."
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "sales",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "sales-paid-never-split",
+  "title": "Never Split the Difference",
+  "authors": "Chris Voss, Tahl Raz",
+  "year": 2016,
+  "type": "book",
+  "url": "https://www.harpercollins.com/products/never-split-the-difference-chris-vosstahl-raz",
+  "review": "search results only",
+  "serves": [
+   "handle hard price talks"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 45,
+  "relevancy": 58,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Practitioner book by a former hostage negotiator; stories, not data.",
+   "relevancy": "Listening techniques for difficult talks with families.",
+   "impact": "Very popular; not checked."
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "sales",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "sales-paid-effortless-experience",
+  "title": "The Effortless Experience",
+  "authors": "Matthew Dixon, Nick Toman, Rick DeLisi",
+  "year": 2013,
+  "type": "book",
+  "url": "https://www.penguinrandomhouse.com/",
+  "review": "search results only",
+  "serves": [
+   "customer service: reduce customer effort"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 58,
+  "relevancy": 74,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Consultancy research on service contacts; method not peer-reviewed.",
+   "relevancy": "Argues that low customer effort predicts loyalty better than delight; fits a chat service desk.",
+   "impact": "Popular in customer service; not checked."
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "sales",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "sales-paid-influence",
+  "title": "Influence: The Psychology of Persuasion",
+  "authors": "Robert B. Cialdini",
+  "year": 2021,
+  "type": "book",
+  "url": "https://www.influenceatwork.com/",
+  "review": "search results only",
+  "serves": [
+   "understand persuasion in sales and marketing"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 70,
+  "relevancy": 60,
+  "impact": 90,
+  "evidence": {
+   "credibility": "By a research psychologist; summarises experiments, some of which have weaker replications.",
+   "relevancy": "Background on persuasion; use with care for honest selling to parents.",
+   "impact": "Classic with very wide use; not checked."
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ }
+]

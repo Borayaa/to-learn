@@ -1,0 +1,36 @@
+{
+ "sources": [
+  {
+   "resource_id": "bidding-valhalla-docs",
+   "file": "sources/bidding-valhalla-docs/isochrone.md",
+   "title": "Isochrone & isodistance API reference",
+   "source_url": "https://raw.githubusercontent.com/valhalla/valhalla/master/docs/docs/api/isochrone.md",
+   "license": "MIT",
+   "license_url": "https://github.com/valhalla/valhalla/blob/master/COPYING",
+   "attribution": "© Valhalla contributors. Valhalla documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "bidding-valhalla-docs",
+   "file": "sources/bidding-valhalla-docs/route-api-reference.md",
+   "title": "Turn-by-turn API reference (costing models and options)",
+   "source_url": "https://raw.githubusercontent.com/valhalla/valhalla/master/docs/docs/api/route/api-reference.md",
+   "license": "MIT",
+   "license_url": "https://github.com/valhalla/valhalla/blob/master/COPYING",
+   "attribution": "© Valhalla contributors. Valhalla documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "bidding-valhalla-docs",
+   "file": "sources/bidding-valhalla-docs/thor-isochrones.md",
+   "title": "How isochrones are built (thor)",
+   "source_url": "https://raw.githubusercontent.com/valhalla/valhalla/master/docs/docs/contributing/architecture/thor/isochrones.md",
+   "license": "MIT",
+   "license_url": "https://github.com/valhalla/valhalla/blob/master/COPYING",
+   "attribution": "© Valhalla contributors. Valhalla documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  }
+ ],
+ "order": [],
+ "linkOnly": {}
+}

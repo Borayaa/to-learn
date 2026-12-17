@@ -28,7 +28,7 @@ export function loadResources() {
       }
       const access = r.free === false ? 'paid' : r.access || 'open';
       if (!ACCESS.includes(access)) throw new Error(r.id + ': bad access ' + access);
-      if (access === 'open' && r.review === 'search results only') throw new Error(r.id + ': accessible, but nobody opened it. Open it, or say why not (blocked or human)');
+      if (access === 'open' && r.review === 'search results only') { const m = r.id + ': accessible, but nobody opened it. Open it, or say why not (blocked or human)'; if (process.env.TL_LAX) console.warn('warning: ' + m); else throw new Error(m); }
       out.push({ ...r, access, overall: overall(r) });
     }
   }
@@ -57,7 +57,8 @@ const DROP = 'script,style,noscript,template,button,svg,iframe,form,nav,video,au
 /** The main element of a saved page after the page furniture is out. */
 export function mainElement(html, { selector, drop, url } = {}) {
   const doc = new JSDOM(html, { url: url || 'https://example.org/' }).window.document;
-  const el = doc.querySelector(selector || '.devsite-article-body, main, article, body');
+  // Without a selector, the first of these that exists (in this order of preference; querySelector with a list would pick the first in the page, the body).
+  const el = selector ? doc.querySelector(selector) : ['.devsite-article-body', 'main', 'article', 'body'].map((s) => doc.querySelector(s)).find(Boolean);
   if (!el) throw new Error('selector finds nothing: ' + selector);
   el.querySelectorAll(DROP + (drop ? ',' + drop : '')).forEach((n) => n.remove());
   const h1 = doc.querySelector('h1.devsite-page-title') || (el.querySelector('h1') ? null : doc.querySelector('h1'));
@@ -190,7 +191,7 @@ const dirJson = (rel) => { const d = path.join(ROOT, rel); return fs.existsSync(
 /** All statistical series (research/series/*.json). A series id is unique. */
 export function loadSeries() {
   const out = []; const seen = new Set();
-  for (const [f, list] of dirJson('research/series')) for (const s of list) { if (seen.has(s.series_id)) throw new Error('duplicate series ' + s.series_id + ' in ' + f); seen.add(s.series_id); out.push(s); }
+  for (const [f, list] of dirJson('research/series')) for (const s of list) { if (seen.has(s.series_id)) { const m = 'duplicate series ' + s.series_id + ' in ' + f; if (process.env.TL_LAX) { console.warn('warning: ' + m); continue; } throw new Error(m); } seen.add(s.series_id); out.push(s); }
   return out;
 }
 /** The glossary (src/glossary/*.json): term -> definition. The first definition of a term wins. */
@@ -225,3 +226,45 @@ export function loadVerbatim(resources) {
   for (const rid of Object.keys(cfg.linkOnly)) if (withText.has(rid) || !by.get(rid) || by.get(rid).overall < 90) delete cfg.linkOnly[rid];
   return cfg;
 }
+
+export const TYPES = 'paper article website docs book course video dataset standard law report tool'.split(' ');
+export const REVIEWS = ['full', 'main parts', 'abstract only', 'search results only', 'public page only'];
+const normQuote = (s) => s.replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"').replace(/\s+/g, ' ').trim();
+/** The text of a saved copy in which a quote must occur. HTML loses its tags and the common entities. */
+export function quoteText(file) {
+  let text = fs.readFileSync(file, 'utf8');
+  if (/\.x?html?$/.test(file)) text = text.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;|&lsquo;/g, "'").replace(/&quot;|&ldquo;|&rdquo;/g, '"').replace(/&nbsp;/g, ' ');
+  return text;
+}
+/**
+ * Check one resource record. Returns { errors, warnings, quotes } (quotes = number checked).
+ * cache: the folder of the saved copies (cache/txt/...), or null to skip the quote check.
+ */
+export function validateRecord(r, cache) {
+  const errors = [], warnings = [];
+  const err = (m) => errors.push(r.id + ': ' + m);
+  for (const k of ['id', 'title', 'type', 'url', 'area', 'review', 'review_note']) if (!r[k]) err('no ' + k);
+  if (!TYPES.includes(r.type)) err('type ' + r.type);
+  if (!REVIEWS.includes(r.review)) err('review ' + r.review);
+  for (const k of ['credibility', 'relevancy', 'impact']) if (typeof r[k] !== 'number' || r[k] < 1 || r[k] > 100) err('bad ' + k);
+  if (!ACCESS.includes(r.access)) err('access ' + r.access);
+  if (r.access === 'paid' && r.free !== false) err('paid, so free must be false');
+  if (r.access !== 'paid' && r.free === false) err('free is false, so access must be paid');
+  if (r.access === 'paid' && r.review !== 'public page only' && r.review !== 'search results only') err('a paid resource is never read');
+  if (r.access === 'open' && !['full', 'main parts', 'abstract only'].includes(r.review)) err('accessible, but review is "' + r.review + '". Read it, or set access to blocked or human with the reason');
+  if (!Array.isArray(r.serves) || !r.serves.length) err('no serves');
+  if (!r.evidence || !r.evidence.credibility || !r.evidence.relevancy || !r.evidence.impact) err('evidence is not complete');
+  if (r.access === 'open' && (!Array.isArray(r.key_points) || r.key_points.length < 3)) warnings.push(r.id + ': fewer than 3 key points');
+  let quotes = 0;
+  if (cache) for (const q of r.quotes || []) {
+    quotes++;
+    const p = path.join(cache, q.file || ''), alt = path.join(ROOT, q.file || '');
+    const file = fs.existsSync(p) && fs.statSync(p).isFile() ? p : fs.existsSync(alt) && fs.statSync(alt).isFile() ? alt : null;
+    if (!file) { err('quote file not found: ' + q.file); continue; }
+    if (!normQuote(quoteText(file)).includes(normQuote(q.text || ''))) err('quote is not in ' + q.file + ': "' + String(q.text).slice(0, 60) + '..."');
+    if (String(q.text).split(/\s+/).length > 40) warnings.push(r.id + ': quote longer than 40 words');
+  }
+  return { errors, warnings, quotes };
+}
+/** Letters and digits only, for the proof that a conversion kept the words in their order. */
+export const letters = (s) => (String(s).match(/[\p{L}\p{N}]+/gu) || []).join('');

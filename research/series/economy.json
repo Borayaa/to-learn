@@ -1,0 +1,1168 @@
+[
+ {
+  "series_id": "idn-gdp-growth",
+  "title": "Economic growth of Indonesia",
+  "unit": "percent per year",
+  "place": "Indonesia",
+  "resource_id": "economy-wb-data",
+  "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=100",
+  "access_date": "2026-12-16",
+  "how_obtained": "World Bank open data API, last update 2026-11-11; values rounded",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2005",
+    "y": 5.69
+   },
+   {
+    "x": "2006",
+    "y": 5.5
+   },
+   {
+    "x": "2007",
+    "y": 6.35
+   },
+   {
+    "x": "2008",
+    "y": 6.01
+   },
+   {
+    "x": "2009",
+    "y": 4.63
+   },
+   {
+    "x": "2010",
+    "y": 6.22
+   },
+   {
+    "x": "2011",
+    "y": 6.17
+   },
+   {
+    "x": "2012",
+    "y": 6.03
+   },
+   {
+    "x": "2013",
+    "y": 5.56
+   },
+   {
+    "x": "2014",
+    "y": 5.01
+   },
+   {
+    "x": "2015",
+    "y": 4.88
+   },
+   {
+    "x": "2016",
+    "y": 5.03
+   },
+   {
+    "x": "2017",
+    "y": 5.07
+   },
+   {
+    "x": "2018",
+    "y": 5.17
+   },
+   {
+    "x": "2019",
+    "y": 5.02
+   },
+   {
+    "x": "2020",
+    "y": -2.07
+   },
+   {
+    "x": "2021",
+    "y": 3.7
+   },
+   {
+    "x": "2022",
+    "y": 5.31
+   },
+   {
+    "x": "2023",
+    "y": 5.05
+   },
+   {
+    "x": "2024",
+    "y": 5.03
+   },
+   {
+    "x": "2025",
+    "y": 5.11
+   }
+  ],
+  "note": "The fall in 2020 is the pandemic."
+ },
+ {
+  "series_id": "idn-inflation-annual",
+  "title": "Average inflation of Indonesia (consumer prices)",
+  "unit": "percent per year",
+  "place": "Indonesia",
+  "resource_id": "economy-wb-data",
+  "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG?format=json&per_page=100",
+  "access_date": "2026-12-16",
+  "how_obtained": "World Bank open data API, last update 2026-11-11; values rounded",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2005",
+    "y": 10.45
+   },
+   {
+    "x": "2006",
+    "y": 13.11
+   },
+   {
+    "x": "2007",
+    "y": 6.41
+   },
+   {
+    "x": "2008",
+    "y": 10.23
+   },
+   {
+    "x": "2009",
+    "y": 4.39
+   },
+   {
+    "x": "2010",
+    "y": 5.13
+   },
+   {
+    "x": "2011",
+    "y": 5.36
+   },
+   {
+    "x": "2012",
+    "y": 4.28
+   },
+   {
+    "x": "2013",
+    "y": 6.41
+   },
+   {
+    "x": "2014",
+    "y": 6.39
+   },
+   {
+    "x": "2015",
+    "y": 6.36
+   },
+   {
+    "x": "2016",
+    "y": 3.53
+   },
+   {
+    "x": "2017",
+    "y": 3.81
+   },
+   {
+    "x": "2018",
+    "y": 3.2
+   },
+   {
+    "x": "2019",
+    "y": 3.03
+   },
+   {
+    "x": "2020",
+    "y": 1.92
+   },
+   {
+    "x": "2021",
+    "y": 1.56
+   },
+   {
+    "x": "2022",
+    "y": 4.21
+   },
+   {
+    "x": "2023",
+    "y": 3.67
+   },
+   {
+    "x": "2024",
+    "y": 2.18
+   },
+   {
+    "x": "2025",
+    "y": 1.91
+   }
+  ],
+  "note": "Yearly average. The monthly series of Bank Indonesia is a separate series."
+ },
+ {
+  "series_id": "idn-children-0-14",
+  "title": "Children aged 0 to 14 in Indonesia",
+  "unit": "people",
+  "place": "Indonesia",
+  "resource_id": "economy-wb-data",
+  "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SP.POP.0014.TO?format=json&per_page=100",
+  "access_date": "2026-12-16",
+  "how_obtained": "World Bank open data API, last update 2026-11-11; values rounded",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2005",
+    "y": 67076309
+   },
+   {
+    "x": "2006",
+    "y": 67372694
+   },
+   {
+    "x": "2007",
+    "y": 67726805
+   },
+   {
+    "x": "2008",
+    "y": 68099411
+   },
+   {
+    "x": "2009",
+    "y": 68432588
+   },
+   {
+    "x": "2010",
+    "y": 68774870
+   },
+   {
+    "x": "2011",
+    "y": 69163831
+   },
+   {
+    "x": "2012",
+    "y": 69584136
+   },
+   {
+    "x": "2013",
+    "y": 69958145
+   },
+   {
+    "x": "2014",
+    "y": 70288432
+   },
+   {
+    "x": "2015",
+    "y": 70595903
+   },
+   {
+    "x": "2016",
+    "y": 70850388
+   },
+   {
+    "x": "2017",
+    "y": 71016041
+   },
+   {
+    "x": "2018",
+    "y": 71091658
+   },
+   {
+    "x": "2019",
+    "y": 71097803
+   },
+   {
+    "x": "2020",
+    "y": 70996836
+   },
+   {
+    "x": "2021",
+    "y": 70781296
+   },
+   {
+    "x": "2022",
+    "y": 70471815
+   },
+   {
+    "x": "2023",
+    "y": 70113728
+   },
+   {
+    "x": "2024",
+    "y": 69731786
+   },
+   {
+    "x": "2025",
+    "y": 69279544
+   }
+  ],
+  "note": "The number falls after 2019."
+ },
+ {
+  "series_id": "idn-consumption-per-person-growth",
+  "title": "Growth of household consumption per person, after inflation",
+  "unit": "percent per year",
+  "place": "Indonesia",
+  "resource_id": "economy-wb-data",
+  "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.CON.PRVT.PC.KD.ZG?format=json&per_page=100",
+  "access_date": "2026-12-16",
+  "how_obtained": "World Bank open data API, last update 2026-11-11; values rounded",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2005",
+    "y": 2.63
+   },
+   {
+    "x": "2006",
+    "y": 1.82
+   },
+   {
+    "x": "2007",
+    "y": 3.63
+   },
+   {
+    "x": "2008",
+    "y": 3.98
+   },
+   {
+    "x": "2009",
+    "y": 3.54
+   },
+   {
+    "x": "2010",
+    "y": 3.43
+   },
+   {
+    "x": "2011",
+    "y": 3.73
+   },
+   {
+    "x": "2012",
+    "y": 4.17
+   },
+   {
+    "x": "2013",
+    "y": 4.18
+   },
+   {
+    "x": "2014",
+    "y": 4.05
+   },
+   {
+    "x": "2015",
+    "y": 3.67
+   },
+   {
+    "x": "2016",
+    "y": 3.92
+   },
+   {
+    "x": "2017",
+    "y": 3.91
+   },
+   {
+    "x": "2018",
+    "y": 4.12
+   },
+   {
+    "x": "2019",
+    "y": 4.18
+   },
+   {
+    "x": "2020",
+    "y": -3.49
+   },
+   {
+    "x": "2021",
+    "y": 1.29
+   },
+   {
+    "x": "2022",
+    "y": 4.18
+   },
+   {
+    "x": "2023",
+    "y": 4.06
+   },
+   {
+    "x": "2024",
+    "y": 4.26
+   },
+   {
+    "x": "2025",
+    "y": 4.16
+   }
+  ],
+  "note": "Includes spending of non-profit institutions."
+ },
+ {
+  "series_id": "idn-gdp-per-person-usd",
+  "title": "GDP per person",
+  "unit": "current US dollars",
+  "place": "Indonesia",
+  "resource_id": "economy-wb-data",
+  "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.CD?format=json&per_page=100",
+  "access_date": "2026-12-16",
+  "how_obtained": "World Bank open data API, last update 2026-11-11; values rounded",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2005",
+    "y": 1238
+   },
+   {
+    "x": "2006",
+    "y": 1558
+   },
+   {
+    "x": "2007",
+    "y": 1823
+   },
+   {
+    "x": "2008",
+    "y": 2125
+   },
+   {
+    "x": "2009",
+    "y": 2218
+   },
+   {
+    "x": "2010",
+    "y": 3066
+   },
+   {
+    "x": "2011",
+    "y": 3579
+   },
+   {
+    "x": "2012",
+    "y": 3632
+   },
+   {
+    "x": "2013",
+    "y": 3567
+   },
+   {
+    "x": "2014",
+    "y": 3441
+   },
+   {
+    "x": "2015",
+    "y": 3288
+   },
+   {
+    "x": "2016",
+    "y": 3521
+   },
+   {
+    "x": "2017",
+    "y": 3799
+   },
+   {
+    "x": "2018",
+    "y": 3861
+   },
+   {
+    "x": "2019",
+    "y": 4107
+   },
+   {
+    "x": "2020",
+    "y": 3854
+   },
+   {
+    "x": "2021",
+    "y": 4287
+   },
+   {
+    "x": "2022",
+    "y": 4731
+   },
+   {
+    "x": "2023",
+    "y": 4876
+   },
+   {
+    "x": "2024",
+    "y": 4925
+   },
+   {
+    "x": "2025",
+    "y": 5060
+   }
+  ],
+  "note": "Changes with the exchange rate."
+ },
+ {
+  "series_id": "idn-rupiah-per-usd",
+  "title": "Rupiah for one US dollar (yearly average)",
+  "unit": "rupiah",
+  "place": "Indonesia",
+  "resource_id": "economy-wb-data",
+  "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?format=json&per_page=100",
+  "access_date": "2026-12-16",
+  "how_obtained": "World Bank open data API, last update 2026-11-11; values rounded",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2005",
+    "y": 9705
+   },
+   {
+    "x": "2006",
+    "y": 9159
+   },
+   {
+    "x": "2007",
+    "y": 9141
+   },
+   {
+    "x": "2008",
+    "y": 9699
+   },
+   {
+    "x": "2009",
+    "y": 10390
+   },
+   {
+    "x": "2010",
+    "y": 9090
+   },
+   {
+    "x": "2011",
+    "y": 8770
+   },
+   {
+    "x": "2012",
+    "y": 9387
+   },
+   {
+    "x": "2013",
+    "y": 10461
+   },
+   {
+    "x": "2014",
+    "y": 11865
+   },
+   {
+    "x": "2015",
+    "y": 13389
+   },
+   {
+    "x": "2016",
+    "y": 13308
+   },
+   {
+    "x": "2017",
+    "y": 13381
+   },
+   {
+    "x": "2018",
+    "y": 14237
+   },
+   {
+    "x": "2019",
+    "y": 14148
+   },
+   {
+    "x": "2020",
+    "y": 14582
+   },
+   {
+    "x": "2021",
+    "y": 14308
+   },
+   {
+    "x": "2022",
+    "y": 14850
+   },
+   {
+    "x": "2023",
+    "y": 15237
+   },
+   {
+    "x": "2024",
+    "y": 15855
+   },
+   {
+    "x": "2025",
+    "y": 16478
+   }
+  ],
+  "note": ""
+ },
+ {
+  "series_id": "idn-poverty-national",
+  "title": "People below the national poverty line",
+  "unit": "percent of population",
+  "place": "Indonesia",
+  "resource_id": "economy-wb-data",
+  "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SI.POV.NAHC?format=json&per_page=100",
+  "access_date": "2026-12-16",
+  "how_obtained": "World Bank open data API, last update 2026-11-11; values rounded",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2005",
+    "y": 16
+   },
+   {
+    "x": "2006",
+    "y": 17.8
+   },
+   {
+    "x": "2007",
+    "y": 16.6
+   },
+   {
+    "x": "2008",
+    "y": 15.4
+   },
+   {
+    "x": "2009",
+    "y": 14.2
+   },
+   {
+    "x": "2010",
+    "y": 13.3
+   },
+   {
+    "x": "2011",
+    "y": 12.5
+   },
+   {
+    "x": "2012",
+    "y": 12
+   },
+   {
+    "x": "2013",
+    "y": 11.4
+   },
+   {
+    "x": "2014",
+    "y": 11.3
+   },
+   {
+    "x": "2015",
+    "y": 11.2
+   },
+   {
+    "x": "2016",
+    "y": 10.9
+   },
+   {
+    "x": "2017",
+    "y": 10.6
+   },
+   {
+    "x": "2018",
+    "y": 9.8
+   },
+   {
+    "x": "2019",
+    "y": 9.4
+   },
+   {
+    "x": "2020",
+    "y": 9.8
+   },
+   {
+    "x": "2021",
+    "y": 10.1
+   },
+   {
+    "x": "2022",
+    "y": 9.5
+   },
+   {
+    "x": "2023",
+    "y": 9.4
+   },
+   {
+    "x": "2024",
+    "y": 9
+   },
+   {
+    "x": "2025",
+    "y": 8.5
+   }
+  ],
+  "note": "National line; not the World Bank line of US$4.20 a day."
+ },
+ {
+  "series_id": "idn-unemployment-ilo",
+  "title": "Unemployment (ILO model estimate)",
+  "unit": "percent of labour force",
+  "place": "Indonesia",
+  "resource_id": "economy-wb-data",
+  "source_url": "https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+  "access_date": "2026-12-16",
+  "how_obtained": "World Bank open data API, last update 2026-11-11; values rounded",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2005",
+    "y": 7.95
+   },
+   {
+    "x": "2006",
+    "y": 7.55
+   },
+   {
+    "x": "2007",
+    "y": 8.06
+   },
+   {
+    "x": "2008",
+    "y": 7.21
+   },
+   {
+    "x": "2009",
+    "y": 6.11
+   },
+   {
+    "x": "2010",
+    "y": 5.61
+   },
+   {
+    "x": "2011",
+    "y": 5.15
+   },
+   {
+    "x": "2012",
+    "y": 4.47
+   },
+   {
+    "x": "2013",
+    "y": 4.34
+   },
+   {
+    "x": "2014",
+    "y": 4.05
+   },
+   {
+    "x": "2015",
+    "y": 4.51
+   },
+   {
+    "x": "2016",
+    "y": 4.3
+   },
+   {
+    "x": "2017",
+    "y": 3.78
+   },
+   {
+    "x": "2018",
+    "y": 4.39
+   },
+   {
+    "x": "2019",
+    "y": 3.59
+   },
+   {
+    "x": "2020",
+    "y": 4.25
+   },
+   {
+    "x": "2021",
+    "y": 3.83
+   },
+   {
+    "x": "2022",
+    "y": 3.46
+   },
+   {
+    "x": "2023",
+    "y": 3.31
+   },
+   {
+    "x": "2024",
+    "y": 3.3
+   },
+   {
+    "x": "2025",
+    "y": 3.24
+   }
+  ],
+  "note": "Lower than the national survey, which gives 4.7 percent for February 2026. The definitions differ."
+ },
+ {
+  "series_id": "idn-inflation-monthly-2026",
+  "title": "Inflation in 2026, each month against the same month one year before",
+  "unit": "percent",
+  "place": "Indonesia",
+  "resource_id": "economy-bi-indicators",
+  "source_url": "https://www.bi.go.id/en/statistik/indikator/data-inflasi.aspx",
+  "access_date": "2026-12-16",
+  "how_obtained": "read from the table on the page",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2026-02",
+    "y": 4.76
+   },
+   {
+    "x": "2026-03",
+    "y": 3.48
+   },
+   {
+    "x": "2026-04",
+    "y": 2.42
+   },
+   {
+    "x": "2026-05",
+    "y": 3.08
+   },
+   {
+    "x": "2026-06",
+    "y": 3.34
+   },
+   {
+    "x": "2026-07",
+    "y": 2.88
+   },
+   {
+    "x": "2026-08",
+    "y": 3.19
+   },
+   {
+    "x": "2026-09",
+    "y": 3.28
+   },
+   {
+    "x": "2026-10",
+    "y": 3.23
+   },
+   {
+    "x": "2026-11",
+    "y": 3.01
+   }
+  ],
+  "note": "Target 2.5 percent plus or minus 1."
+ },
+ {
+  "series_id": "idn-bi-rate-2026",
+  "title": "BI-Rate, the policy interest rate of Bank Indonesia",
+  "unit": "percent per year",
+  "place": "Indonesia",
+  "resource_id": "economy-bi-indicators",
+  "source_url": "https://www.bi.go.id/en/statistik/indikator/bi-rate.aspx",
+  "access_date": "2026-12-16",
+  "how_obtained": "read from the table on the page",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2026-03-17",
+    "y": 4.75
+   },
+   {
+    "x": "2026-04-22",
+    "y": 4.75
+   },
+   {
+    "x": "2026-05-20",
+    "y": 5.25
+   },
+   {
+    "x": "2026-06-09",
+    "y": 5.5
+   },
+   {
+    "x": "2026-06-18",
+    "y": 5.75
+   },
+   {
+    "x": "2026-07-22",
+    "y": 5.75
+   },
+   {
+    "x": "2026-08-19",
+    "y": 5.75
+   },
+   {
+    "x": "2026-09-23",
+    "y": 5.75
+   },
+   {
+    "x": "2026-10-21",
+    "y": 5.75
+   },
+   {
+    "x": "2026-11-18",
+    "y": 6
+   }
+  ],
+  "note": "Date of the decision."
+ },
+ {
+  "series_id": "idn-real-wage-by-field-2025",
+  "title": "Average real monthly wage by field of study, August 2025",
+  "unit": "rupiah per month",
+  "place": "Indonesia",
+  "resource_id": "economy-wb-iep-2026",
+  "source_url": "https://openknowledge.worldbank.org/bitstreams/16e4721c-9608-44e2-8988-40d5a700963d/download",
+  "access_date": "2026-12-16",
+  "how_obtained": "read from Figure A.11, page 11 (text layer and page image)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "Engineering, manufacturing and construction",
+    "y": 3182159
+   },
+   {
+    "x": "Business, administration and law",
+    "y": 2591711
+   },
+   {
+    "x": "Information and communication technologies",
+    "y": 2374751
+   },
+   {
+    "x": "Social sciences, journalism and information",
+    "y": 2360182
+   },
+   {
+    "x": "Other or not known",
+    "y": 2189166
+   },
+   {
+    "x": "Health and welfare",
+    "y": 2175692
+   },
+   {
+    "x": "Services",
+    "y": 2094366
+   },
+   {
+    "x": "Natural sciences, mathematics and statistics",
+    "y": 2040715
+   },
+   {
+    "x": "Agriculture, forestry, fisheries and veterinary",
+    "y": 2030392
+   },
+   {
+    "x": "Arts and humanities",
+    "y": 1826496
+   },
+   {
+    "x": "Education",
+    "y": 1520104
+   }
+  ],
+  "note": "Source in the report: Sakernas August 2025, World Bank staff calculations. The base year of the price adjustment is not shown, so do not compare with a wage of today."
+ },
+ {
+  "series_id": "idn-real-median-wage-growth-2026",
+  "title": "Growth of the median wage after inflation, February 2025 to February 2026",
+  "unit": "percent",
+  "place": "Indonesia",
+  "resource_id": "economy-wb-iep-2026",
+  "source_url": "https://openknowledge.worldbank.org/bitstreams/16e4721c-9608-44e2-8988-40d5a700963d/download",
+  "access_date": "2026-12-16",
+  "how_obtained": "read from Figure A.9, page 11 (page image)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "Electricity, gas and water",
+    "y": 9.9
+   },
+   {
+    "x": "Manufacturing",
+    "y": 3.4
+   },
+   {
+    "x": "Trade, restaurants and hotels",
+    "y": 3.3
+   },
+   {
+    "x": "Community, social and personal services",
+    "y": 2.9
+   },
+   {
+    "x": "Transport, storage and communications",
+    "y": 2.6
+   },
+   {
+    "x": "Construction",
+    "y": 2.4
+   },
+   {
+    "x": "Agriculture, forestry, livestock and fishing",
+    "y": 2
+   },
+   {
+    "x": "Finance, insurance, real estate and business services",
+    "y": 1.3
+   },
+   {
+    "x": "Mining and quarrying",
+    "y": -3.7
+   },
+   {
+    "x": "Total",
+    "y": 2.1
+   }
+  ],
+  "note": "Source in the report: Sakernas February, World Bank staff calculations."
+ },
+ {
+  "series_id": "idn-growth-projection-wb",
+  "title": "Growth of GDP: actual 2023 to 2025, projection 2026 to 2028",
+  "unit": "percent per year",
+  "place": "Indonesia",
+  "resource_id": "economy-wb-iep-2026",
+  "source_url": "https://openknowledge.worldbank.org/bitstreams/16e4721c-9608-44e2-8988-40d5a700963d/download",
+  "access_date": "2026-12-16",
+  "how_obtained": "read from Table A.3",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2023",
+    "y": 5
+   },
+   {
+    "x": "2024",
+    "y": 5
+   },
+   {
+    "x": "2025",
+    "y": 5.1
+   },
+   {
+    "x": "2026",
+    "y": 5.3
+   },
+   {
+    "x": "2027",
+    "y": 5.2
+   },
+   {
+    "x": "2028",
+    "y": 5.3
+   }
+  ],
+  "note": "2026 to 2028 are World Bank projections of December 2026."
+ },
+ {
+  "series_id": "idn-inflation-projection-wb",
+  "title": "Average inflation: actual 2023 to 2025, projection 2026 to 2028",
+  "unit": "percent per year",
+  "place": "Indonesia",
+  "resource_id": "economy-wb-iep-2026",
+  "source_url": "https://openknowledge.worldbank.org/bitstreams/16e4721c-9608-44e2-8988-40d5a700963d/download",
+  "access_date": "2026-12-16",
+  "how_obtained": "read from Table A.3",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2023",
+    "y": 3.7
+   },
+   {
+    "x": "2024",
+    "y": 2.3
+   },
+   {
+    "x": "2025",
+    "y": 1.9
+   },
+   {
+    "x": "2026",
+    "y": 3.3
+   },
+   {
+    "x": "2027",
+    "y": 3.4
+   },
+   {
+    "x": "2028",
+    "y": 3.4
+   }
+  ],
+  "note": "2026 to 2028 are World Bank projections of December 2026."
+ },
+ {
+  "series_id": "idn-tutoring-buyers-by-fifth-2012",
+  "title": "Who buys private tutoring: share of buyers by fifth of household spending, 2012",
+  "unit": "percent of buying households",
+  "place": "Indonesia",
+  "resource_id": "economy-demand-tutoring-idn-2017",
+  "source_url": "https://doi.org/10.1201/9781315225227-36",
+  "access_date": "2026-12-16",
+  "how_obtained": "read from Table 1, total row",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "Poorest fifth",
+    "y": 12.35
+   },
+   {
+    "x": "Second fifth",
+    "y": 12.97
+   },
+   {
+    "x": "Middle fifth",
+    "y": 16.23
+   },
+   {
+    "x": "Fourth fifth",
+    "y": 22.63
+   },
+   {
+    "x": "Richest fifth",
+    "y": 35.82
+   }
+  ],
+  "note": "Susenas 2012. Old data; no newer source with this split was opened."
+ },
+ {
+  "series_id": "kor-tutoring-share-gdp",
+  "title": "Household spending on private tutoring in Korea",
+  "unit": "percent of GDP",
+  "place": "Republic of Korea",
+  "resource_id": "market-dang-rogers-2008",
+  "source_url": "https://openknowledge.worldbank.org/handle/10986/6587",
+  "access_date": "2026-12-16",
+  "how_obtained": "read from the text of section 2",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "1977",
+    "y": 0.7
+   },
+   {
+    "x": "1990",
+    "y": 1.2
+   },
+   {
+    "x": "1998",
+    "y": 2.9
+   }
+  ],
+  "note": "The paper cites Kim and Lee (2004)."
+ },
+ {
+  "series_id": "vnm-tutoring-by-school-level",
+  "title": "Students who take private tutoring in Vietnam, by school level, 1997-98",
+  "unit": "percent of students",
+  "place": "Vietnam",
+  "resource_id": "market-dang-rogers-2008",
+  "source_url": "https://openknowledge.worldbank.org/handle/10986/6587",
+  "access_date": "2026-12-16",
+  "how_obtained": "read from the text on Vietnam",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "Primary",
+    "y": 31
+   },
+   {
+    "x": "Lower secondary",
+    "y": 56
+   },
+   {
+    "x": "Upper secondary",
+    "y": 77
+   }
+  ],
+  "note": "The paper cites Dang (2007b). The survey years are those of the Vietnam Living Standards Survey named in the same paragraph."
+ }
+]

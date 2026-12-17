@@ -1,0 +1,29 @@
+{
+ "sources": [
+  {
+   "resource_id": "law-uu-27-2022-pdp",
+   "file": "sources/law-uu-27-2022-pdp/uu-27-2022.html",
+   "title": "Undang-Undang Republik Indonesia Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (Wikisource)",
+   "source_url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_27_Tahun_2022",
+   "license": "Indonesian law (UU 28/2014 Article 42: laws and regulations have no copyright)",
+   "license_url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_28_Tahun_2014",
+   "attribution": "Republic of Indonesia; transcription by Wikisource volunteers (Wikisumber bahasa Indonesia).",
+   "selector": "#mw-content-text",
+   "pages_note": "The page as saved on 2026-12-16: the main text of the statute without the official explanation (Penjelasan). Check an article against the State Gazette copy before a legal act.",
+   "drop": "img,.mw-editsection,.printfooter"
+  }
+ ],
+ "order": [
+  {
+   "heading": "The personal data protection law, in its own words",
+   "why": "The statute sets the duties for every family and tutor record and for children's data; read it whole before you design consent, notices and breach handling.",
+   "chapter": "10-law",
+   "blocks": [
+    "law-uu-27-2022-pdp:uu-27-2022:*"
+   ]
+  }
+ ],
+ "linkOnly": {
+  "law-pp-17-2025-tunas": "The government regulation that carries out Article 16A of the electronic transactions law: duties of apps that children use, parent consent and risk self-assessment. The only copy found is on a site whose robots.txt forbids robots, so it is not copied and not quoted here; read it on the official database."
+ }
+}

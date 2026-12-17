@@ -1,0 +1,108 @@
+{
+ "sources": [
+  {
+   "resource_id": "mobile-compose-state",
+   "file": "sources/mobile-compose-state/state.html",
+   "title": "State and Jetpack Compose",
+   "source_url": "https://developer.android.com/develop/ui/compose/state",
+   "license": "CC BY 2.5",
+   "license_url": "https://developer.android.com/license",
+   "attribution": "Portions of this page are reproduced from work created and shared by the Android Open Source Project and used according to terms described in the Creative Commons 2.5 Attribution License. Code samples: Apache 2.0.",
+   "pages_note": "A script took the words of the article body from the saved HTML page. It added Markdown marks for headings, lists and code. Images and page buttons are left out."
+  },
+  {
+   "resource_id": "mobile-kotlin-coroutines-basics",
+   "file": "sources/mobile-kotlin-coroutines-basics/coroutines-basics.md",
+   "title": "Coroutines basics",
+   "source_url": "https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/master/docs/topics/coroutines-basics.md",
+   "license": "Apache-2.0",
+   "license_url": "https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt",
+   "attribution": "© JetBrains s.r.o. and Kotlin contributors. Kotlin documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "mobile-kotlin-coroutines-basics",
+   "file": "sources/mobile-kotlin-coroutines-basics/coroutines-guide.md",
+   "title": "Coroutines guide (table of contents)",
+   "source_url": "https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/master/docs/topics/coroutines-guide.md",
+   "license": "Apache-2.0",
+   "license_url": "https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt",
+   "attribution": "© JetBrains s.r.o. and Kotlin contributors. Kotlin documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "mobile-compose-mental-model",
+   "file": "sources/mobile-compose-mental-model/mental-model.html",
+   "title": "Thinking in Compose",
+   "source_url": "https://developer.android.com/develop/ui/compose/mental-model",
+   "license": "CC BY 2.5",
+   "license_url": "https://developer.android.com/license",
+   "attribution": "Portions of this page are reproduced from work created and shared by the Android Open Source Project and used according to terms described in the Creative Commons 2.5 Attribution License. Code samples: Apache 2.0.",
+   "pages_note": "A script took the words of the article body from the saved HTML page. It added Markdown marks for headings, lists and code. Images and page buttons are left out."
+  },
+  {
+   "resource_id": "mobile-android-architecture",
+   "file": "sources/mobile-android-architecture/architecture.html",
+   "title": "Guide to app architecture",
+   "source_url": "https://developer.android.com/topic/architecture",
+   "license": "CC BY 2.5",
+   "license_url": "https://developer.android.com/license",
+   "attribution": "Portions of this page are reproduced from work created and shared by the Android Open Source Project and used according to terms described in the Creative Commons 2.5 Attribution License. Code samples: Apache 2.0.",
+   "pages_note": "A script took the words of the article body from the saved HTML page. It added Markdown marks for headings, lists and code. Images and page buttons are left out."
+  },
+  {
+   "resource_id": "mobile-android-offline-first",
+   "file": "sources/mobile-android-offline-first/offline-first.html",
+   "title": "Build an offline-first app",
+   "source_url": "https://developer.android.com/topic/architecture/data-layer/offline-first",
+   "license": "CC BY 2.5",
+   "license_url": "https://developer.android.com/license",
+   "attribution": "Portions of this page are reproduced from work created and shared by the Android Open Source Project and used according to terms described in the Creative Commons 2.5 Attribution License. Code samples: Apache 2.0.",
+   "pages_note": "A script took the words of the article body from the saved HTML page. It added Markdown marks for headings, lists and code. Images and page buttons are left out."
+  },
+  {
+   "resource_id": "mobile-kotlin-null-safety",
+   "file": "sources/mobile-kotlin-null-safety/null-safety.md",
+   "title": "Null safety",
+   "source_url": "https://raw.githubusercontent.com/JetBrains/kotlin-web-site/master/docs/topics/null-safety.md",
+   "license": "Apache-2.0",
+   "license_url": "https://github.com/JetBrains/kotlin-web-site/blob/master/LICENSE",
+   "attribution": "© JetBrains s.r.o. and Kotlin contributors. Kotlin documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "mobile-godot-getting-started",
+   "file": "sources/mobile-godot-getting-started/introduction_to_godot.rst",
+   "title": "Introduction to Godot",
+   "source_url": "https://raw.githubusercontent.com/godotengine/godot-docs/master/getting_started/introduction/introduction_to_godot.rst",
+   "license": "CC BY 3.0",
+   "license_url": "https://github.com/godotengine/godot-docs/blob/master/LICENSE.txt",
+   "attribution": "© Juan Linietsky, Ariel Manzur and the Godot community. Godot Engine documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "mobile-godot-getting-started",
+   "file": "sources/mobile-godot-getting-started/nodes_and_scenes.rst",
+   "title": "Nodes and Scenes",
+   "source_url": "https://raw.githubusercontent.com/godotengine/godot-docs/master/getting_started/step_by_step/nodes_and_scenes.rst",
+   "license": "CC BY 3.0",
+   "license_url": "https://github.com/godotengine/godot-docs/blob/master/LICENSE.txt",
+   "attribution": "© Juan Linietsky, Ariel Manzur and the Godot community. Godot Engine documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "mobile-godot-getting-started",
+   "file": "sources/mobile-godot-getting-started/scripting_first_script.rst",
+   "title": "Creating your first script",
+   "source_url": "https://raw.githubusercontent.com/godotengine/godot-docs/master/getting_started/step_by_step/scripting_first_script.rst",
+   "license": "CC BY 3.0",
+   "license_url": "https://github.com/godotengine/godot-docs/blob/master/LICENSE.txt",
+   "attribution": "© Juan Linietsky, Ariel Manzur and the Godot community. Godot Engine documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  }
+ ],
+ "order": [],
+ "linkOnly": {
+  "mobile-fcm-android": "The sandbox could not open firebase.google.com, so the license and the text were not read."
+ }
+}

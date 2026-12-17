@@ -1,0 +1,120 @@
+[
+ {
+  "series_id": "operations-service-level-by-z",
+  "title": "Share of periods without a shortage, by safety factor Z",
+  "unit": "% of cycles",
+  "place": "general formula, not a country",
+  "resource_id": "operations-king-safety-stock",
+  "source_url": "http://web.mit.edu/2.810/www/files/readings/King_SafetyStock.pdf",
+  "access_date": "2026-12-16",
+  "how_obtained": "read in the text of the article",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "0",
+    "y": 50
+   },
+   {
+    "x": "1",
+    "y": 84
+   },
+   {
+    "x": "1.65",
+    "y": 95
+   }
+  ],
+  "note": "x is Z, the number of standard deviations kept in reserve. Not Indonesian data."
+ },
+ {
+  "series_id": "operations-third-year-teacher-gain",
+  "title": "Student results: third-year teachers compared with first-year teachers",
+  "unit": "% of a standard deviation",
+  "place": "New York City, USA, grades 4 to 8",
+  "resource_id": "bidding-kane-rockoff-staiger-2008",
+  "source_url": "https://www.educationnext.org/photo-finish/",
+  "access_date": "2026-12-16",
+  "how_obtained": "read in the article by the authors of the study",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "math",
+    "y": 6
+   },
+   {
+    "x": "reading",
+    "y": 3
+   }
+  ],
+  "note": "School teachers, not home tutors."
+ },
+ {
+  "series_id": "operations-buffer-and-capacity",
+  "title": "Average stock in a plant, by storage limit and capacity",
+  "unit": "tons",
+  "place": "teaching example, MIT course 15.760A, lecture 8",
+  "resource_id": "operations-mit-15-760-operations-management",
+  "source_url": "https://ocw.mit.edu/courses/15-760a-operations-management-spring-2002/",
+  "access_date": "2026-12-16",
+  "how_obtained": "read in the lecture slides",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "capacity 3000, no storage limit",
+    "y": 4000
+   },
+   {
+    "x": "capacity 3000, limit 2400",
+    "y": 1300
+   },
+   {
+    "x": "capacity 3300, limit 2400",
+    "y": 1049
+   }
+  ],
+  "note": "Utilization in the three cases: 100 %, 80 %, 79 %. An invented teaching case, not a measurement."
+ },
+ {
+  "series_id": "operations-ciw-bank-wait",
+  "title": "Mean wait in a simulated bank: three or four servers",
+  "unit": "minutes of waiting",
+  "place": "simulation example, not a country",
+  "resource_id": "operations-ciw-docs",
+  "source_url": "https://ciw.readthedocs.io/",
+  "access_date": "2026-12-17",
+  "how_obtained": "read in Tutorial I part 4 of the Ciw documentation on GitHub",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "3 servers",
+    "y": 5.62
+   },
+   {
+    "x": "4 servers",
+    "y": 0.79
+   }
+  ],
+  "note": "About 12 arrivals an hour, about 10 minutes of service, mean over 10 trials with warm-up and cool-down. A teaching example."
+ },
+ {
+  "series_id": "operations-perfect-rating-share",
+  "title": "Share of rated workers with a perfect 5-star rating in one online labour market",
+  "unit": "% of rated workers",
+  "place": "one online labour market (not named in the paper)",
+  "resource_id": "operations-reputation-inflation",
+  "source_url": "https://www.apostolos-filippas.com/papers/inflation.pdf",
+  "access_date": "2026-12-17",
+  "how_obtained": "read in the introduction of the author copy",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "start",
+    "y": 33
+   },
+   {
+    "x": "6 years later",
+    "y": 85
+   }
+  ],
+  "note": "The paper gives only the start and end values in this sentence; more than half of the rise was inflation."
+ }
+]

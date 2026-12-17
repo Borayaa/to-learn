@@ -35,7 +35,7 @@ export function ticks(min, max, n = 5) {
   const p = Math.pow(10, Math.floor(Math.log10(span / n)));
   const step = [1, 2, 2.5, 5, 10].map((k) => k * p).find((s) => span / s <= n) || p * 10;
   const out = [];
-  for (let v = Math.ceil(min / step - 1e-9) * step; v <= max + step * 1e-6; v += step) out.push(Math.round(v * 1e6) / 1e6);
+  for (let v = Math.ceil(min / step - 1e-9) * step; v <= max + step * 1e-6; v += step) out.push(Math.round(v * 1e6) / 1e6 + 0);
   return out;
 }
 /** A repeatable random source, so that a simulation shows the same picture for the same inputs. */

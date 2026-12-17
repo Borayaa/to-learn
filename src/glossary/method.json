@@ -1,0 +1,7 @@
+{
+ "resource record": "The entry for one source in tab 1: what it is, how deeply it was read, its access kind, its scores with evidence, its license and its main points.",
+ "overall score": "One number from 1 to 100 for a resource: 0.5 × relevancy + 0.3 × credibility + 0.2 × impact.",
+ "access kind": "How a reader can get to a resource: accessible, paid, blocked, or needs a person.",
+ "provisional": "Not final. A provisional score rests on public information only, because nobody read the full text.",
+ "research cascade": "A tool that answers one checkable question with sources. A second attempt and a verifier run when the first answer is not confident."
+}

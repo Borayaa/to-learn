@@ -1,0 +1,494 @@
+[
+ {
+  "series_id": "tech-midtrans-fee-percent",
+  "title": "Payment fee in percent of the price, by method (Midtrans price list)",
+  "unit": "percent of the payment",
+  "place": "Indonesia",
+  "resource_id": "server-midtrans-pricing",
+  "source_url": "https://midtrans.com/pricing",
+  "access_date": "2026-12-16",
+  "how_obtained": "read on the price page",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "QRIS",
+    "y": 0.7
+   },
+   {
+    "x": "DANA",
+    "y": 1.5
+   },
+   {
+    "x": "OVO",
+    "y": 1.5
+   },
+   {
+    "x": "Akulaku PayLater",
+    "y": 1.7
+   },
+   {
+    "x": "GoPay",
+    "y": 2
+   },
+   {
+    "x": "ShopeePay",
+    "y": 2
+   },
+   {
+    "x": "Kredivo",
+    "y": 2
+   },
+   {
+    "x": "Credit card (plus Rp2,000)",
+    "y": 2.9
+   }
+  ],
+  "note": "VAT is added, except for QRIS, GoPay and ShopeePay."
+ },
+ {
+  "series_id": "tech-midtrans-fee-fixed",
+  "title": "Fixed payment fee by method (Midtrans price list)",
+  "unit": "rupiah for each payment",
+  "place": "Indonesia",
+  "resource_id": "server-midtrans-pricing",
+  "source_url": "https://midtrans.com/pricing",
+  "access_date": "2026-12-16",
+  "how_obtained": "read on the price page",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "Bank transfer (virtual account)",
+    "y": 4000
+   },
+   {
+    "x": "Indomaret counter",
+    "y": 5000
+   },
+   {
+    "x": "Alfamart counter",
+    "y": 5000
+   },
+   {
+    "x": "Credit card (plus 2.9%)",
+    "y": 2000
+   }
+  ],
+  "note": "VAT is added."
+ },
+ {
+  "series_id": "tech-bi-qris-mdr",
+  "title": "Official QRIS fee (MDR) by type of merchant",
+  "unit": "percent of the payment",
+  "place": "Indonesia",
+  "resource_id": "server-bi-qris-mdr",
+  "source_url": "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/default.aspx",
+  "access_date": "2026-12-16",
+  "how_obtained": "read in the table on the page",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "Micro, up to Rp500,000",
+    "y": 0
+   },
+   {
+    "x": "Micro, above Rp500,000",
+    "y": 0.3
+   },
+   {
+    "x": "Small, medium, large",
+    "y": 0.7
+   },
+   {
+    "x": "Education",
+    "y": 0.6
+   },
+   {
+    "x": "Fuel station",
+    "y": 0.4
+   },
+   {
+    "x": "Public service, social aid, tax, donation",
+    "y": 0
+   }
+  ],
+  "note": "The page gives no date for the table."
+ },
+ {
+  "series_id": "tech-so2025-languages",
+  "title": "Languages used in the last year, all respondents (Stack Overflow 2025)",
+  "unit": "percent of respondents",
+  "place": "World",
+  "resource_id": "web-so-survey-2025",
+  "source_url": "https://survey.stackoverflow.co/2025/technology/",
+  "access_date": "2026-12-16",
+  "how_obtained": "read from the chart data in the page source",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "JavaScript",
+    "y": 66
+   },
+   {
+    "x": "HTML/CSS",
+    "y": 61.9
+   },
+   {
+    "x": "SQL",
+    "y": 58.6
+   },
+   {
+    "x": "Python",
+    "y": 57.9
+   },
+   {
+    "x": "Bash/Shell",
+    "y": 48.7
+   },
+   {
+    "x": "TypeScript",
+    "y": 43.6
+   },
+   {
+    "x": "Kotlin",
+    "y": 10.8
+   },
+   {
+    "x": "R",
+    "y": 4.9
+   },
+   {
+    "x": "GDScript",
+    "y": 3.3
+   }
+  ],
+  "note": "31,771 answers to this question."
+ },
+ {
+  "series_id": "tech-so2025-web-tools",
+  "title": "Web frameworks and tools used in the last year (Stack Overflow 2025)",
+  "unit": "percent of respondents",
+  "place": "World",
+  "resource_id": "web-so-survey-2025",
+  "source_url": "https://survey.stackoverflow.co/2025/technology/",
+  "access_date": "2026-12-16",
+  "how_obtained": "read from the chart data in the page source",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "Node.js",
+    "y": 48.7
+   },
+   {
+    "x": "React",
+    "y": 44.7
+   },
+   {
+    "x": "jQuery",
+    "y": 23.4
+   },
+   {
+    "x": "Next.js",
+    "y": 20.8
+   },
+   {
+    "x": "Angular",
+    "y": 18.2
+   },
+   {
+    "x": "Vue.js",
+    "y": 17.6
+   },
+   {
+    "x": "Svelte",
+    "y": 7.2
+   },
+   {
+    "x": "Astro",
+    "y": 4.5
+   }
+  ],
+  "note": "23,678 answers to this question."
+ },
+ {
+  "series_id": "tech-so2025-databases",
+  "title": "Databases used in the last year (Stack Overflow 2025)",
+  "unit": "percent of respondents",
+  "place": "World",
+  "resource_id": "web-so-survey-2025",
+  "source_url": "https://survey.stackoverflow.co/2025/technology/",
+  "access_date": "2026-12-16",
+  "how_obtained": "read from the chart data in the page source",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "PostgreSQL",
+    "y": 55.6
+   },
+   {
+    "x": "MySQL",
+    "y": 40.5
+   },
+   {
+    "x": "SQLite",
+    "y": 37.5
+   },
+   {
+    "x": "Microsoft SQL Server",
+    "y": 30.1
+   },
+   {
+    "x": "Redis",
+    "y": 28
+   },
+   {
+    "x": "MongoDB",
+    "y": 24
+   }
+  ],
+  "note": "26,083 answers to this question."
+ },
+ {
+  "series_id": "tech-so2025-ai-use",
+  "title": "Use of AI tools in development work (Stack Overflow 2025)",
+  "unit": "percent of respondents",
+  "place": "World",
+  "resource_id": "web-so-survey-2025",
+  "source_url": "https://survey.stackoverflow.co/2025/ai/",
+  "access_date": "2026-12-16",
+  "how_obtained": "read from the chart data in the page source",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "Daily",
+    "y": 47.1
+   },
+   {
+    "x": "Weekly",
+    "y": 17.7
+   },
+   {
+    "x": "Monthly or less",
+    "y": 13.7
+   },
+   {
+    "x": "Not yet, but planned",
+    "y": 5.3
+   },
+   {
+    "x": "No, and no plan",
+    "y": 16.2
+   }
+  ],
+  "note": "33,662 answers to this question."
+ },
+ {
+  "series_id": "tech-sojs2025-used",
+  "title": "JavaScript tools: share of people who have used them (State of JS 2025)",
+  "unit": "percent of respondents",
+  "place": "World",
+  "resource_id": "web-state-of-js-2025",
+  "source_url": "https://2025.stateofjs.com/en-US/libraries/",
+  "access_date": "2026-12-16",
+  "how_obtained": "read on the page",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "webpack",
+    "y": 86.4
+   },
+   {
+    "x": "Vite",
+    "y": 84.4
+   },
+   {
+    "x": "React",
+    "y": 83.6
+   },
+   {
+    "x": "Express",
+    "y": 79.9
+   },
+   {
+    "x": "Jest",
+    "y": 74.4
+   },
+   {
+    "x": "Next.js",
+    "y": 58.6
+   },
+   {
+    "x": "Storybook",
+    "y": 56.1
+   },
+   {
+    "x": "esbuild",
+    "y": 53.8
+   },
+   {
+    "x": "Vitest",
+    "y": 53.8
+   },
+   {
+    "x": "tsc CLI",
+    "y": 52.7
+   }
+  ],
+  "note": "\"Used\" means ever used, not used now."
+ },
+ {
+  "series_id": "tech-android-basics-hours",
+  "title": "Planned hours for each unit of Android Basics with Compose",
+  "unit": "hours",
+  "place": "World",
+  "resource_id": "mobile-android-basics-compose",
+  "source_url": "https://developer.android.com/courses/android-basics-compose/course",
+  "access_date": "2026-12-16",
+  "how_obtained": "read on the course page",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "1 First app",
+    "y": 10
+   },
+   {
+    "x": "2 App UI",
+    "y": 21
+   },
+   {
+    "x": "3 Lists and design",
+    "y": 15
+   },
+   {
+    "x": "4 Navigation and architecture",
+    "y": 28
+   },
+   {
+    "x": "5 Internet",
+    "y": 9
+   },
+   {
+    "x": "6 Storage",
+    "y": 10
+   },
+   {
+    "x": "7 WorkManager",
+    "y": 3
+   },
+   {
+    "x": "8 Views and Compose",
+    "y": 4
+   }
+  ],
+  "note": "Total 100 hours."
+ },
+ {
+  "series_id": "tech-metr-time-change",
+  "title": "Change in task time with AI tools (METR experiments)",
+  "unit": "percent (minus means faster)",
+  "place": "Open-source projects",
+  "resource_id": "accountable-metr-rct-2025",
+  "source_url": "https://metr.org/blog/2026-02-24-uplift-update/",
+  "access_date": "2026-12-16",
+  "how_obtained": "read in the update of February 2026",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "Early 2025, 16 developers",
+    "y": 19,
+    "low": 2,
+    "high": 39
+   },
+   {
+    "x": "Late 2025, returning developers",
+    "y": -18,
+    "low": -38,
+    "high": 9
+   },
+   {
+    "x": "Late 2025, new developers",
+    "y": -4,
+    "low": -15,
+    "high": 9
+   }
+  ],
+  "note": "low and high are the confidence interval. METR calls the late 2025 numbers weak evidence."
+ },
+ {
+  "series_id": "tech-review-size",
+  "title": "Median lines in one reviewed change",
+  "unit": "lines",
+  "place": "Companies",
+  "resource_id": "accountable-sadowski-google-review-2018",
+  "source_url": "https://research.google/pubs/modern-code-review-a-case-study-at-google/",
+  "access_date": "2026-12-16",
+  "how_obtained": "read in section 5.2 of the paper",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "Google",
+    "y": 24
+   },
+   {
+    "x": "AMD",
+    "y": 44
+   },
+   {
+    "x": "Lucent",
+    "y": 263
+   }
+  ],
+  "note": "AMD and Lucent are older numbers that the paper repeats from Rigby and Bird."
+ },
+ {
+  "series_id": "tech-malicious-package-trigger",
+  "title": "When a malicious package runs its code (174 packages, 2015 to 2019)",
+  "unit": "percent of packages",
+  "place": "World",
+  "resource_id": "accountable-ohm-backstabber-2020",
+  "source_url": "https://arxiv.org/abs/2005.09535",
+  "access_date": "2026-12-16",
+  "how_obtained": "read in figure 6 of the paper",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "During installation",
+    "y": 56
+   },
+   {
+    "x": "When the program runs",
+    "y": 43
+   },
+   {
+    "x": "In the test routine",
+    "y": 1
+   }
+  ],
+  "note": ""
+ },
+ {
+  "series_id": "tech-ai-judge-consistency",
+  "title": "Share of same verdicts after the two answers change places",
+  "unit": "percent",
+  "place": "Benchmark",
+  "resource_id": "accountable-zheng-llm-judge-2023",
+  "source_url": "https://arxiv.org/abs/2306.05685",
+  "access_date": "2026-12-16",
+  "how_obtained": "read in table 2 of the paper",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "Claude-v1",
+    "y": 23.8
+   },
+   {
+    "x": "GPT-3.5",
+    "y": 46.2
+   },
+   {
+    "x": "GPT-4",
+    "y": 65
+   }
+  ],
+  "note": "Default prompt. Models of 2023."
+ }
+]

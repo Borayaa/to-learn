@@ -1,0 +1,160 @@
+[
+ {
+  "access_date": "2026-12-16",
+  "verified_raw": true,
+  "series_id": "ad-lift-true-vs-estimated",
+  "title": "Median lift of Facebook ads: experiment and two statistical methods",
+  "unit": "percent lift",
+  "place": "United States",
+  "resource_id": "marketing-gordon-close-enough-2023",
+  "source_url": "https://arxiv.org/abs/2201.07055",
+  "how_obtained": "Read in the abstract of the arXiv version (text copy 0-arxiv.txt)",
+  "points": [
+   {
+    "x": "Early step: experiment",
+    "y": 29
+   },
+   {
+    "x": "Early step: method DML",
+    "y": 83
+   },
+   {
+    "x": "Early step: method SPSM",
+    "y": 173
+   },
+   {
+    "x": "Middle step: experiment",
+    "y": 18
+   },
+   {
+    "x": "Middle step: method DML",
+    "y": 58
+   },
+   {
+    "x": "Middle step: method SPSM",
+    "y": 176
+   },
+   {
+    "x": "Last step: experiment",
+    "y": 5
+   },
+   {
+    "x": "Last step: method DML",
+    "y": 24
+   },
+   {
+    "x": "Last step: method SPSM",
+    "y": 64
+   }
+  ],
+  "note": "663 tests, November 2019 to March 2020. The experiment is the true value. Show three groups of three bars."
+ },
+ {
+  "access_date": "2026-12-16",
+  "verified_raw": true,
+  "series_id": "reputation-inflation-five-star",
+  "title": "Share of contracts with a perfect 5-star rating in one online labor market",
+  "unit": "percent of contracts",
+  "place": "One online labor market (not named here)",
+  "resource_id": "sales-filippas-reputation-inflation",
+  "source_url": "https://john-joseph-horton.com/papers/longrun.pdf",
+  "how_obtained": "Read in the introduction and the results (text copy 0-author.txt)",
+  "points": [
+   {
+    "x": "Start of the sample",
+    "y": 33
+   },
+   {
+    "x": "About 6 years later",
+    "y": 85
+   }
+  ],
+  "note": "Only the two end points are given in the text. Do not draw a curve between them."
+ },
+ {
+  "access_date": "2026-12-16",
+  "verified_raw": true,
+  "series_id": "lead-response-odds",
+  "title": "How many times lower are the odds, compared with a first call after 5 minutes",
+  "unit": "times lower",
+  "place": "Six companies, 2007",
+  "resource_id": "sales-lead-response-2007",
+  "source_url": "https://cdn2.hubspot.net/hub/25649/file-13535879-pdf/docs/mit_study.pdf",
+  "how_obtained": "Read in the 7-page summary (text copy 2-original.txt)",
+  "points": [
+   {
+    "x": "Reach the person, 10 minutes",
+    "y": 5
+   },
+   {
+    "x": "Reach the person, 30 minutes",
+    "y": 100
+   },
+   {
+    "x": "Qualify the lead, 10 minutes",
+    "y": 4
+   },
+   {
+    "x": "Qualify the lead, 30 minutes",
+    "y": 21
+   }
+  ],
+  "note": "Observed data from a study with a software vendor. Not an experiment. Phone calls, not chat."
+ },
+ {
+  "access_date": "2026-12-16",
+  "verified_raw": true,
+  "series_id": "ebay-search-ads-return",
+  "title": "Return on eBay search ads (not on its own name): simple estimate and experiment",
+  "unit": "percent return on ad cost",
+  "place": "United States",
+  "resource_id": "marketing-blake-nosko-tadelis-2015",
+  "source_url": "https://faculty.haas.berkeley.edu/stadelis/Tadelis.pdf",
+  "how_obtained": "Read in the table of returns and in the text (text copy 2-author2.txt)",
+  "points": [
+   {
+    "x": "Simple estimate",
+    "y": 4173
+   },
+   {
+    "x": "With simple controls",
+    "y": 1632
+   },
+   {
+    "x": "Experiment",
+    "y": -63
+   }
+  ],
+  "note": "95% interval of the experiment: -124% to -3%. The text of the paper rounds the first value to \"over 4,100%\"."
+ },
+ {
+  "access_date": "2026-12-16",
+  "verified_raw": true,
+  "series_id": "ebay-seller-scores",
+  "title": "eBay seller scores: normal and with silence counted",
+  "unit": "percent",
+  "place": "eBay",
+  "resource_id": "sales-tadelis-reputation-2016",
+  "source_url": "https://faculty.haas.berkeley.edu/stadelis/Annual_Review_Tadelis.pdf",
+  "how_obtained": "Read in sections 3 to 5 (text copy 0-author.txt)",
+  "points": [
+   {
+    "x": "Percent positive, mean",
+    "y": 99.3
+   },
+   {
+    "x": "Percent positive, median",
+    "y": 100
+   },
+   {
+    "x": "Effective percent positive, mean",
+    "y": 64
+   },
+   {
+    "x": "Effective percent positive, median",
+    "y": 67
+   }
+  ],
+  "note": "The second measure divides positive ratings by all transactions."
+ }
+]

@@ -1,0 +1,109 @@
+{
+ "sources": [
+  {
+   "resource_id": "server-hono-docs",
+   "file": "sources/server-hono-docs/index.md",
+   "title": "Hono overview",
+   "source_url": "https://raw.githubusercontent.com/honojs/website/main/docs/index.md",
+   "license": "MIT",
+   "license_url": "https://github.com/honojs/website/blob/main/LICENSE",
+   "attribution": "© Yusuke Wada and Hono contributors. Hono documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "server-hono-docs",
+   "file": "sources/server-hono-docs/cloudflare-workers.md",
+   "title": "Hono on Cloudflare Workers",
+   "source_url": "https://raw.githubusercontent.com/honojs/website/main/docs/getting-started/cloudflare-workers.md",
+   "license": "MIT",
+   "license_url": "https://github.com/honojs/website/blob/main/LICENSE",
+   "attribution": "© Yusuke Wada and Hono contributors. Hono documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "server-hono-docs",
+   "file": "sources/server-hono-docs/validation.md",
+   "title": "Validation",
+   "source_url": "https://raw.githubusercontent.com/honojs/website/main/docs/guides/validation.md",
+   "license": "MIT",
+   "license_url": "https://github.com/honojs/website/blob/main/LICENSE",
+   "attribution": "© Yusuke Wada and Hono contributors. Hono documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "server-hono-docs",
+   "file": "sources/server-hono-docs/jwt.md",
+   "title": "JWT Auth Middleware",
+   "source_url": "https://raw.githubusercontent.com/honojs/website/main/docs/middleware/builtin/jwt.md",
+   "license": "MIT",
+   "license_url": "https://github.com/honojs/website/blob/main/LICENSE",
+   "attribution": "© Yusuke Wada and Hono contributors. Hono documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "server-cf-d1-pricing",
+   "file": "sources/server-cf-d1-pricing/pricing.mdx",
+   "title": "D1 Pricing",
+   "source_url": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/d1/platform/pricing.mdx",
+   "license": "CC BY 4.0",
+   "license_url": "https://github.com/cloudflare/cloudflare-docs/blob/production/LICENSE",
+   "attribution": "© Cloudflare, Inc. Cloudflare Docs.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "server-cf-d1-pricing",
+   "file": "sources/server-cf-d1-pricing/d1-pricing-partial.mdx",
+   "title": "D1 billing metrics table (partial)",
+   "source_url": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/partials/workers/d1-pricing.mdx",
+   "license": "CC BY 4.0",
+   "license_url": "https://github.com/cloudflare/cloudflare-docs/blob/production/LICENSE",
+   "attribution": "© Cloudflare, Inc. Cloudflare Docs.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "server-cf-d1-pricing",
+   "file": "sources/server-cf-d1-pricing/faq-pricing-partial.mdx",
+   "title": "D1 pricing FAQ (partial)",
+   "source_url": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/partials/d1/faq-pricing.mdx",
+   "license": "CC BY 4.0",
+   "license_url": "https://github.com/cloudflare/cloudflare-docs/blob/production/LICENSE",
+   "attribution": "© Cloudflare, Inc. Cloudflare Docs.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "server-owasp-password-storage",
+   "file": "sources/server-owasp-password-storage/Password_Storage_Cheat_Sheet.md",
+   "title": "Password Storage Cheat Sheet",
+   "source_url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Password_Storage_Cheat_Sheet.md",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://github.com/OWASP/CheatSheetSeries/blob/master/LICENSE.md",
+   "attribution": "© OWASP Foundation and Cheat Sheets Series contributors. This copy keeps the license CC BY-SA 4.0.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "server-cf-d1-use-indexes",
+   "file": "sources/server-cf-d1-use-indexes/use-indexes.mdx",
+   "title": "Use indexes",
+   "source_url": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/d1/best-practices/use-indexes.mdx",
+   "license": "CC BY 4.0",
+   "license_url": "https://github.com/cloudflare/cloudflare-docs/blob/production/LICENSE",
+   "attribution": "© Cloudflare, Inc. Cloudflare Docs.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "server-cf-how-workers-works",
+   "file": "sources/server-cf-how-workers-works/how-workers-works.mdx",
+   "title": "How Workers works",
+   "source_url": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers/reference/how-workers-works.mdx",
+   "license": "CC BY 4.0",
+   "license_url": "https://github.com/cloudflare/cloudflare-docs/blob/production/LICENSE",
+   "attribution": "© Cloudflare, Inc. Cloudflare Docs.",
+   "pages_note": "This is one selected page of a larger work."
+  }
+ ],
+ "order": [],
+ "linkOnly": {
+  "server-rfc7519-jwt": "The sandbox could not open the RFC text (ietf.org and rfc-editor.org). No quote could be checked.",
+  "server-sqlite-query-planner": "The page is in the public domain, but the sandbox could not open sqlite.org. No text could be copied by script."
+ }
+}

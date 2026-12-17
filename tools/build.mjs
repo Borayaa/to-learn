@@ -77,11 +77,12 @@ if (process.argv.includes('--index')) for (const b of blocks) console.log(b.id.p
 // 4. The long reading.
 const glossary = loadGlossary();
 const terms = new Map(Object.keys(glossary).map((k) => [k.toLowerCase(), k]));
+const lax = (m) => { if (!process.env.TL_LAX) throw new Error(m); console.warn('warning: ' + m); };
 const htmlEsc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const usedSeries = new Set();
 const citedAll = new Set();
 const chDir = path.join(ROOT, 'src/chapters');
-const chapters = fs.readdirSync(chDir).filter((f) => f.endsWith('.md')).sort().map((f) => {
+const chapters = (fs.existsSync(chDir) ? fs.readdirSync(chDir) : []).filter((f) => f.endsWith('.md')).sort().map((f) => {
   const src = fs.readFileSync(path.join(chDir, f), 'utf8').replace(/\r\n/g, '\n');
   const fm = src.match(/^---\n([\s\S]*?)\n---\n/);
   if (!fm) throw new Error(f + ': no front matter');
@@ -93,14 +94,15 @@ const chapters = fs.readdirSync(chDir).filter((f) => f.endsWith('.md')).sort().m
   const refs = [];
   const inlineMarks = (html) => html
     .replace(/(\s*)\[@([a-z0-9-]+)\]/g, (m, sp, id) => {
-      if (!byId.has(id)) throw new Error(f + ': citation of an unknown resource: ' + id);
+      if (!byId.has(id)) { lax(f + ': citation of an unknown resource: ' + id); return m; }
       if (!refs.includes(id)) refs.push(id);
       citedAll.add(id);
       return '<a class="cite" href="#r/' + id + '" data-rid="' + id + '">' + (refs.indexOf(id) + 1) + '</a>';
     })
     .replace(/\{\{([^}|]+)(?:\|([^}]+))?\}\}/g, (m, term, shown) => {
-      const key = terms.get(term.trim().toLowerCase());
-      if (!key) throw new Error(f + ': term without a definition: ' + term);
+      const unEsc = (v) => v.replace(/&#39;|&#x27;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+      const key = terms.get(unEsc(term).trim().toLowerCase());
+      if (!key) { lax(f + ': term without a definition: ' + term); return shown || term; }
       return '<button type="button" class="term" data-term="' + htmlEsc(key) + '">' + (shown || term) + '</button>';
     })
     .replace(/<p>Inference:\s*/g, '<p class="ours"><b>Our conclusion:</b> ')
@@ -124,12 +126,12 @@ const chapters = fs.readdirSync(chDir).filter((f) => f.endsWith('.md')).sort().m
     if (!m) { buf.push(line); continue; }
     flush();
     if (m[1] === 'quiz') { inQuiz = true; parts.push({ t: 'quiz' }); continue; }
-    if (m[1] === 'chart') for (const id of m[2].split('+')) { if (!seriesIds.has(id)) throw new Error(f + ': unknown series ' + id); usedSeries.add(id); }
+    if (m[1] === 'chart') for (const id of m[2].split('+')) { if (!seriesIds.has(id)) lax(f + ': unknown series ' + id); usedSeries.add(id); }
     parts.push({ t: m[1], name: m[2] });
   }
   flush();
   const words = parts.filter((p) => p.t === 'html').map((p) => p.html.replace(/<[^>]+>/g, ' ')).join(' ').split(/\s+/).filter(Boolean).length;
-  for (const q of quiz) if (!q.a) throw new Error(f + ': question without an answer: ' + q.q);
+  for (const q of quiz) if (!q.a) lax(f + ': question without an answer: ' + q.q);
   return { id: f.replace(/^\d+-/, '').replace(/\.md$/, ''), title: meta.title, short: meta.short || meta.title, part: meta.part, when: meta.when || '', moment: meta.moment || '', can: meta.can, words, minutes: Math.max(1, Math.round(words / 190 + parts.filter((p) => p.t === 'widget').length)), parts, quiz, refs };
 });
 writeGlobal('reading.js', 'TL_READING', { chapters, glossary });

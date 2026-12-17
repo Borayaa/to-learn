@@ -26,8 +26,7 @@ jobs:
           node-version: 22
       - run: corepack enable && pnpm install --frozen-lockfile
       - name: Build and check
-        if: ${{ hashFiles('public/index.html') != '' }}
         run: pnpm run build && pnpm run check
       - name: Publish
-        if: ${{ github.event_name != 'pull_request' && env.CLOUDFLARE_API_TOKEN != '' && hashFiles('public/index.html') != '' }}
+        if: ${{ github.event_name != 'pull_request' && env.CLOUDFLARE_API_TOKEN != '' }}
         run: pnpm exec wrangler deploy

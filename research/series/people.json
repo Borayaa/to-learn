@@ -1,0 +1,68 @@
+[
+ {
+  "series_id": "goal-specific-vs-do-your-best-by-complexity",
+  "title": "A specific hard goal helps more on simple work than on complex work",
+  "unit": "effect size d (specific difficult goal against \"do your best\")",
+  "place": "several countries (research review)",
+  "resource_id": "management-locke-latham-2002",
+  "source_url": "https://med.stanford.edu/content/dam/sm/s-spire/documents/PD.locke-and-latham-retrospective_Paper.pdf",
+  "access_date": "2026-12-16",
+  "how_obtained": "read in the article text, page 709, which cites the meta-analyses of Wood, Mento and Locke (1987)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "least complex tasks",
+    "y": 0.77
+   },
+   {
+    "x": "most complex tasks",
+    "y": 0.41
+   }
+  ],
+  "note": "Not Indonesian data."
+ },
+ {
+  "series_id": "goal-difficulty-by-complexity",
+  "title": "A harder goal helps more on simple work than on complex work",
+  "unit": "effect size d (difficult goal against easier goal)",
+  "place": "several countries (research review)",
+  "resource_id": "management-locke-latham-2002",
+  "source_url": "https://med.stanford.edu/content/dam/sm/s-spire/documents/PD.locke-and-latham-retrospective_Paper.pdf",
+  "access_date": "2026-12-16",
+  "how_obtained": "read in the article text, page 709, which cites the meta-analyses of Wood, Mento and Locke (1987)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "least complex tasks",
+    "y": 0.67
+   },
+   {
+    "x": "most complex tasks",
+    "y": 0.48
+   }
+  ],
+  "note": "Not Indonesian data."
+ },
+ {
+  "series_id": "truck-loads-before-after-goal",
+  "title": "Truck loads before and after a clear goal",
+  "unit": "percent of the legal weight",
+  "place": "not stated in the part read (unionised logging truck drivers)",
+  "resource_id": "management-locke-latham-2002",
+  "source_url": "https://med.stanford.edu/content/dam/sm/s-spire/documents/PD.locke-and-latham-retrospective_Paper.pdf",
+  "access_date": "2026-12-16",
+  "how_obtained": "read in the article text, page 711, which cites Latham and Baldes (1975)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "before the goal",
+    "y": 60
+   },
+   {
+    "x": "after the goal",
+    "y": 90
+   }
+  ],
+  "note": "One field study; the chart in the article (Figure 3) has more points that were not read."
+ }
+]

@@ -1,0 +1,8 @@
+{
+ "sources": [],
+ "order": [],
+ "linkOnly": {
+  "data-ilostat-api": "The official source of Indonesian earnings by sector, sex and education level (Labour Force Survey), used for the wage charts of the reading. Data rows, not prose, so no page to copy. Exact row: \"Indonesia,LFS - National Labour Force Survey,Median monthly earnings of employees by sex (local currency),Total,2024,2302539.127\"",
+  "data-uis-api": "The official UNESCO source for pupils and teachers in Indonesia by level, used for the education charts of the reading. Data rows, not prose, so no page to copy. Source note in the data: \"Country's submission to UIS SFE Questionnaire A/B/C\""
+ }
+}

@@ -1,0 +1,2518 @@
+[
+  {
+    "area": "web",
+    "id": "web-astro-starlight",
+    "title": "Astro docs (Why Astro, Islands, Project structure, Components) and Starlight Getting Started",
+    "authors": "Astro core team and contributors",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://docs.astro.build/en/concepts/why-astro/",
+    "free": true,
+    "serves": [
+      "stack: Astro website",
+      "stack: website and maps",
+      "learning app: exam in a web browser",
+      "marketing: landing page forms"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/withastro/docs (main): src/content/docs/en/concepts/why-astro.mdx, concepts/islands.mdx, basics/project-structure.mdx, basics/astro-components.mdx; github.com/withastro/starlight (main): docs/src/content/docs/getting-started.mdx; both LICENSE files (MIT).",
+    "credibility": 92,
+    "relevancy": 88,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official docs of the framework.",
+      "relevancy": "A public website and its developer docs can be built with Astro (Starlight for docs); a web exam page could live there too.",
+      "impact": "Popular content-site framework (State of JS rankings, search only)."
+    },
+    "license": "MIT (docs repo and Starlight)",
+    "license_evidence": "https://raw.githubusercontent.com/withastro/docs/main/LICENSE",
+    "raw": [
+      {
+        "file": "sources/web-astro-starlight/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/withastro/docs/main/LICENSE",
+        "what": "MIT License (Astro docs)"
+      },
+      {
+        "file": "sources/web-astro-starlight/LICENSE-starlight.txt",
+        "from": "https://raw.githubusercontent.com/withastro/starlight/main/LICENSE",
+        "what": "MIT License (Starlight)"
+      },
+      {
+        "file": "sources/web-astro-starlight/why-astro.mdx",
+        "from": "https://raw.githubusercontent.com/withastro/docs/main/src/content/docs/en/concepts/why-astro.mdx",
+        "what": "Why Astro?"
+      },
+      {
+        "file": "sources/web-astro-starlight/islands.mdx",
+        "from": "https://raw.githubusercontent.com/withastro/docs/main/src/content/docs/en/concepts/islands.mdx",
+        "what": "Islands architecture"
+      },
+      {
+        "file": "sources/web-astro-starlight/project-structure.mdx",
+        "from": "https://raw.githubusercontent.com/withastro/docs/main/src/content/docs/en/basics/project-structure.mdx",
+        "what": "Project structure"
+      },
+      {
+        "file": "sources/web-astro-starlight/astro-components.mdx",
+        "from": "https://raw.githubusercontent.com/withastro/docs/main/src/content/docs/en/basics/astro-components.mdx",
+        "what": "Components"
+      },
+      {
+        "file": "sources/web-astro-starlight/starlight-getting-started.mdx",
+        "from": "https://raw.githubusercontent.com/withastro/starlight/main/docs/src/content/docs/getting-started.mdx",
+        "what": "Starlight: Getting Started"
+      }
+    ],
+    "key_points": [
+      "Astro renders most of a page to static HTML on the server and ships JavaScript only for interactive islands.",
+      "A client island hydrates one component; a server island renders slow dynamic parts separately.",
+      "An SPA hydrates the whole page, which costs load time; Astro is content-first.",
+      "Starlight is an Astro theme for documentation sites."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-base-ui",
+    "title": "Base UI docs (React): Overview, Quick start, Accessibility, Styling",
+    "authors": "MUI and Base UI contributors",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://base-ui.com/react/overview/quick-start",
+    "free": true,
+    "serves": [
+      "stack: @base-ui/react 1.8"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/mui/base-ui (master): docs/src/app/(docs)/react/overview/page.mdx, overview/quick-start/page.mdx, overview/accessibility/page.mdx, handbook/styling/page.mdx; LICENSE (MIT). Files not kept (overall below 88).",
+    "credibility": 90,
+    "relevancy": 80,
+    "impact": 60,
+    "evidence": {
+      "credibility": "Official docs of the maintainers.",
+      "relevancy": "The SPA uses @base-ui/react 1.8.0 beside Radix.",
+      "impact": "Young package (npm @base-ui/react created 2025-12-11, from registry); adoption still small."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/mui/base-ui/master/LICENSE",
+    "raw": [],
+    "key_points": [
+      "Unstyled, accessible React components from the team behind MUI and Radix authors.",
+      "Styling works with plain CSS, CSS modules or Tailwind through className and data attributes for state.",
+      "Popups need a portal container setup, described in the quick start."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "web-cs50x",
+    "title": "CS50x: Introduction to Computer Science (Harvard), with Week 8 on the internet, HTML, CSS and JavaScript",
+    "authors": "David J. Malan, Harvard University",
+    "year": 2026,
+    "type": "course",
+    "url": "https://cs50.harvard.edu/x/",
+    "free": true,
+    "area": "web",
+    "serves": [
+      "learn to code from zero",
+      "understand how a page travels to the screen"
+    ],
+    "review": "main parts",
+    "review_note": "Read the course home page, the page of Week 8, the first part of the Week 8 notes (routers, TCP/IP, DNS, DHCP, HTTPS) and the licence page. The lectures (video) and the other weeks were not opened.",
+    "credibility": 92,
+    "relevancy": 78,
+    "impact": 92,
+    "evidence": {
+      "credibility": "Harvard University course with public notes, transcripts and exercises.",
+      "relevancy": "A complete first course for a person who never wrote code. Week 8 explains the web.",
+      "impact": "Home page: two thirds of the students never took computer science before; number of learners not checked"
+    },
+    "license": "CC BY-NC-SA 4.0",
+    "license_evidence": "https://cs50.harvard.edu/x/license/",
+    "quotes": [
+      {
+        "text": "DNS is simply a table or database that links specific, fully qualified domain names to specific IP addresses.",
+        "file": "cache/txt/web-cs50x/2-notes8.txt"
+      },
+      {
+        "text": "Two thirds of CS50 students have never taken CS before.",
+        "file": "cache/txt/web-cs50x/0-home.txt"
+      }
+    ],
+    "key_points": [
+      "The course has eleven weeks. It starts with C, then Python, then SQL, then HTML, CSS and JavaScript, and ends with an own project.",
+      "It is free through OpenCourseWare. Each week has a lecture, notes, short videos and exercises.",
+      "Transcripts exist in English, Portuguese and Spanish.",
+      "Week 8: data travels in small packets from router to router. IP gives the address, TCP keeps the order and asks again for lost packets.",
+      "DNS translates a name such as harvard.edu into an IP address.",
+      "Port 80 means HTTP and port 443 means HTTPS.",
+      "The command \"curl -I <address>\" shows the answer headers of a server, for example 200 (fine) or 301 (moved)."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-css-for-js-devs",
+    "title": "CSS for JavaScript Developers",
+    "authors": "Josh W. Comeau",
+    "year": 2025,
+    "type": "course",
+    "url": "https://css-for-js.dev/",
+    "free": false,
+    "serves": [
+      "stack: CSS, Tailwind 4 (the CSS underneath)"
+    ],
+    "review": "public page only",
+    "review_note": "WebSearch only: 10 modules; Ultimate package $399 USD (course site); modules not sold separately.",
+    "credibility": 75,
+    "relevancy": 72,
+    "impact": 70,
+    "evidence": {
+      "credibility": "Known expert author; public page only.",
+      "relevancy": "Teaches the CSS mental model behind Tailwind classes.",
+      "impact": "Well-known in the React community (numbers not checked)."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Interactive CSS course for people who know JavaScript (public page only)."
+    ],
+    "access": "paid"
+  },
+  {
+    "area": "web",
+    "id": "web-effective-typescript",
+    "title": "Effective TypeScript, 2nd edition: 83 Specific Ways to Improve Your TypeScript",
+    "authors": "Dan Vanderkam",
+    "year": 2024,
+    "type": "book",
+    "url": "https://www.oreilly.com/library/view/effective-typescript-2nd/9781098155056/",
+    "free": false,
+    "serves": [
+      "stack: TypeScript",
+      "accountable AI coding: guides to learn the stack"
+    ],
+    "review": "public page only",
+    "review_note": "WebSearch only: O’Reilly April 2024; 83 items (first edition 62); targets TypeScript 5 and adds type-level programming.",
+    "credibility": 85,
+    "relevancy": 75,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Edited O’Reilly book by a known practitioner.",
+      "relevancy": "Item-based advice for typed code quality; not beginner material.",
+      "impact": "Standard intermediate TS book (citation count not checked)."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "83 short items on what to do and avoid in TypeScript (public page only)."
+    ],
+    "access": "paid"
+  },
+  {
+    "area": "web",
+    "id": "web-eslint",
+    "title": "ESLint docs: Getting Started, Core Concepts, Configuration Files (flat config)",
+    "authors": "OpenJS Foundation and ESLint contributors",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://eslint.org/docs/latest/use/core-concepts/",
+    "free": true,
+    "serves": [
+      "stack: ESLint 9 with typescript-eslint",
+      "DoD gate 2 (lint)"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/eslint/eslint (main): docs/src/use/getting-started.md, core-concepts/index.md, configure/configuration-files.md (headings and main parts); LICENSE (MIT).",
+    "credibility": 95,
+    "relevancy": 85,
+    "impact": 92,
+    "evidence": {
+      "credibility": "Official docs.",
+      "relevancy": "Lint is DoD gate 2 for every task (npm run lint, web:lint).",
+      "impact": "The standard JavaScript linter (numbers not checked)."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/eslint/eslint/main/LICENSE",
+    "raw": [
+      {
+        "file": "sources/web-eslint/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/eslint/eslint/main/LICENSE",
+        "what": "MIT License"
+      },
+      {
+        "file": "sources/web-eslint/getting-started.md",
+        "from": "https://raw.githubusercontent.com/eslint/eslint/main/docs/src/use/getting-started.md",
+        "what": "Getting Started with ESLint"
+      },
+      {
+        "file": "sources/web-eslint/core-concepts.md",
+        "from": "https://raw.githubusercontent.com/eslint/eslint/main/docs/src/use/core-concepts/index.md",
+        "what": "Core Concepts"
+      },
+      {
+        "file": "sources/web-eslint/configuration-files.md",
+        "from": "https://raw.githubusercontent.com/eslint/eslint/main/docs/src/use/configure/configuration-files.md",
+        "what": "Configuration Files"
+      }
+    ],
+    "key_points": [
+      "ESLint reads code statically and reports patterns that break rules; many rules can fix code automatically.",
+      "Rules, shareable configs, plugins (for example react-hooks) and parsers (typescript-eslint) are the main parts.",
+      "Flat config is one eslint.config.js file that exports an array of config objects.",
+      "Note: the main branch docs track ESLint 10 (npm latest 10.17.0); many projects still run ESLint 9."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-frontend-masters",
+    "title": "Frontend Masters (video courses; Beginner learning path)",
+    "authors": "Frontend Masters (various instructors)",
+    "year": 2026,
+    "type": "course",
+    "url": "https://frontendmasters.com/learn/",
+    "free": false,
+    "serves": [
+      "first-principles path for a reader who never coded",
+      "stack: JS, TypeScript, React"
+    ],
+    "review": "public page only",
+    "review_note": "WebSearch only: about $39/month or $390/year (sale $290); Beginner path about 48 h (third-party review).",
+    "credibility": 75,
+    "relevancy": 70,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Courses by known practitioners; vendor and review pages only.",
+      "relevancy": "Covers the whole path but not the exact project versions.",
+      "impact": "Well-known paid platform (numbers not checked)."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Subscription video courses with Beginner, Professional and Expert paths (public page only)."
+    ],
+    "access": "paid"
+  },
+  {
+    "area": "web",
+    "id": "web-github-actions",
+    "title": "GitHub Docs: Understanding GitHub Actions, Continuous integration, Quickstart",
+    "authors": "GitHub",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+    "free": true,
+    "serves": [
+      "stack: GitHub Actions CI (deploys dev on push to development)",
+      "stack: continuous integration and deploy checks"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/github/docs (main): content/actions/get-started/understand-github-actions.md, continuous-integration.md, quickstart.md; LICENSE (CC BY 4.0). Files not kept (overall below 88).",
+    "credibility": 95,
+    "relevancy": 82,
+    "impact": 92,
+    "evidence": {
+      "credibility": "Official docs of the vendor.",
+      "relevancy": "CI runs the checks and the dev deploy for every push.",
+      "impact": "Used by millions of repositories (number not checked)."
+    },
+    "license": "CC BY 4.0 (docs); MIT (code)",
+    "license_evidence": "https://raw.githubusercontent.com/github/docs/main/LICENSE",
+    "raw": [],
+    "key_points": [
+      "A workflow (YAML in .github/workflows) runs on an event such as a push.",
+      "A workflow has jobs; a job runs steps on a runner; a step runs a command or an action.",
+      "CI runs build and tests on every change so a broken change is seen early."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-javascript-info",
+    "title": "The Modern JavaScript Tutorial (javascript.info)",
+    "authors": "Ilya Kantor and contributors",
+    "year": 2025,
+    "type": "book",
+    "url": "https://javascript.info/",
+    "free": true,
+    "serves": [
+      "stack: JavaScript",
+      "first-principles path step 4 (JS)"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/javascript-tutorial/en.javascript.info (master): 1-js/01-getting-started/1-intro, 02-first-steps/04-variables, 15-function-basics, 11-async/02-promise-basics, 08-async-await (article.md) and LICENSE.md. Files not kept (overall score below 88).",
+    "credibility": 75,
+    "relevancy": 80,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Known expert author, edited by a large community; not an official standards body.",
+      "relevancy": "Teaches promises and async/await that every data call of the SPA uses.",
+      "impact": "Widely recommended free JS tutorial; translated into many languages (count not checked)."
+    },
+    "license": "CC BY-NC 4.0 based (NonCommercial); the author asks commercial users to contact him",
+    "license_evidence": "https://raw.githubusercontent.com/javascript-tutorial/en.javascript.info/master/LICENSE.md",
+    "raw": [],
+    "key_points": [
+      "Teaches the language from zero: variables, types, functions, objects, then the browser.",
+      "A promise is an object for a result that arrives later; .then/.catch handle success and failure.",
+      "async/await is a shorter way to write promise code; await pauses only the async function, not the page.",
+      "Each chapter has small tasks with solutions, good for a reader who learns by doing."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-joy-of-react",
+    "title": "The Joy of React",
+    "authors": "Josh W. Comeau",
+    "year": 2025,
+    "type": "course",
+    "url": "https://www.joyofreact.com/",
+    "free": false,
+    "serves": [
+      "stack: React"
+    ],
+    "review": "public page only",
+    "review_note": "WebSearch only: Pro package $399 USD, Ultimate $599 USD (checkout pages); Basic price not found.",
+    "credibility": 75,
+    "relevancy": 75,
+    "impact": 65,
+    "evidence": {
+      "credibility": "Known expert author; public page only.",
+      "relevancy": "Gives a React mental model for a staff web app.",
+      "impact": "Known course (numbers not checked)."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Interactive React course with projects (public page only)."
+    ],
+    "access": "paid"
+  },
+  {
+    "area": "web",
+    "id": "web-maplibre-gl-js",
+    "title": "MapLibre GL JS docs: Introduction, Large GeoJSON data guide, Life of a tile (developer guide)",
+    "authors": "MapLibre contributors",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://maplibre.org/maplibre-gl-js/docs/",
+    "free": true,
+    "serves": [
+      "stack: maplibre-gl 6.15 and react-map-gl 8.1",
+      "stack: website and maps",
+      "matching: 30-minute travel areas (isochrones)",
+      "matching: find tutors inside a travel area"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/maplibre/maplibre-gl-js (main): docs/index.md, docs/guides/large-data.md, developer-guides/life-of-a-tile.md; LICENSE.txt (BSD-3-Clause).",
+    "credibility": 92,
+    "relevancy": 90,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Official docs of the open-source project.",
+      "relevancy": "A map of tutors and students in a staff web app can use MapLibre; travel-time areas are drawn as map layers.",
+      "impact": "Main open fork of Mapbox GL JS, used widely in open mapping (numbers not checked)."
+    },
+    "license": "BSD-3-Clause",
+    "license_evidence": "https://raw.githubusercontent.com/maplibre/maplibre-gl-js/main/LICENSE.txt",
+    "raw": [
+      {
+        "file": "sources/web-maplibre-gl-js/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/maplibre/maplibre-gl-js/main/LICENSE.txt",
+        "what": "BSD 3-Clause License"
+      },
+      {
+        "file": "sources/web-maplibre-gl-js/docs-index.md",
+        "from": "https://raw.githubusercontent.com/maplibre/maplibre-gl-js/main/docs/index.md",
+        "what": "MapLibre GL JS introduction"
+      },
+      {
+        "file": "sources/web-maplibre-gl-js/large-data.md",
+        "from": "https://raw.githubusercontent.com/maplibre/maplibre-gl-js/main/docs/guides/large-data.md",
+        "what": "Optimising performance for large GeoJSON"
+      },
+      {
+        "file": "sources/web-maplibre-gl-js/life-of-a-tile.md",
+        "from": "https://raw.githubusercontent.com/maplibre/maplibre-gl-js/main/developer-guides/life-of-a-tile.md",
+        "what": "Life of a tile"
+      }
+    ],
+    "key_points": [
+      "MapLibre GL JS draws vector maps in the browser with WebGL from a style document (sources and layers).",
+      "For large GeoJSON: remove unused properties, cut coordinate precision to about 6 decimals (the guide says about 1 cm), simplify geometry, minify.",
+      "Prefer vector tiles over one big GeoJSON when the data is large.",
+      "A tile goes through request, parse in a web worker, then render; this explains where time is spent."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-mdn-css-layout",
+    "title": "MDN Learn: The box model, Flexbox and CSS grid layout",
+    "authors": "Mozilla and MDN contributors",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout",
+    "free": true,
+    "serves": [
+      "stack: CSS",
+      "stack: Tailwind 4 (utilities map to these properties)",
+      "marketing: campaign screens for staff",
+      "marketing: campaign tables and reports"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/mdn/content: core/styling_basics/box_model, core/css_layout/flexbox, core/css_layout/grids (index.md). Read headings and the box-model and flex-model sections.",
+    "credibility": 95,
+    "relevancy": 85,
+    "impact": 92,
+    "evidence": {
+      "credibility": "Official Mozilla docs.",
+      "relevancy": "Every Tailwind class (flex, grid, p-*, m-*) is a short name for one of these CSS properties; teaches the concept behind any layout.",
+      "impact": "Standard teaching text for CSS layout (usage number not checked)."
+    },
+    "license": "CC BY-SA 2.5 (prose)",
+    "license_evidence": "https://raw.githubusercontent.com/mdn/content/main/LICENSE.md",
+    "raw": [
+      {
+        "file": "sources/web-mdn-css-layout/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/mdn/content/main/LICENSE.md",
+        "what": "Licenses for MDN content"
+      },
+      {
+        "file": "sources/web-mdn-css-layout/box_model.md",
+        "from": "https://raw.githubusercontent.com/mdn/content/main/files/en-us/learn_web_development/core/styling_basics/box_model/index.md",
+        "what": "The box model"
+      },
+      {
+        "file": "sources/web-mdn-css-layout/flexbox.md",
+        "from": "https://raw.githubusercontent.com/mdn/content/main/files/en-us/learn_web_development/core/css_layout/flexbox/index.md",
+        "what": "Flexbox"
+      },
+      {
+        "file": "sources/web-mdn-css-layout/grids.md",
+        "from": "https://raw.githubusercontent.com/mdn/content/main/files/en-us/learn_web_development/core/css_layout/grids/index.md",
+        "what": "Grids"
+      }
+    ],
+    "key_points": [
+      "Every element is a box with four layers: content, padding, border, margin.",
+      "In the standard model, width sets the content only; with box-sizing: border-box, width includes padding and border.",
+      "Boxes are block (new line, full width) or inline (in the text flow); display changes this.",
+      "Flexbox lays items out in one direction (row or column) and shares free space with flex-grow, flex-shrink and flex-basis.",
+      "Grid lays items out in two dimensions; the fr unit shares free space, and minmax() and repeat() make columns that fit the screen."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-mdn-getting-started",
+    "title": "MDN Learn web development: Getting started (How the web works, Your first website, What is JavaScript?)",
+    "authors": "Mozilla and MDN contributors",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started",
+    "free": true,
+    "serves": [
+      "stack: HTML",
+      "stack: CSS",
+      "stack: JavaScript",
+      "learning app: exam in a web browser",
+      "first-principles path step 1-4"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/mdn/content (main): how_the_web_works, your_first_website/creating_the_content, styling_the_content, adding_interactivity, core/scripting/what_is_javascript (all index.md). Read How the web works fully; headings and key sections of the others.",
+    "credibility": 95,
+    "relevancy": 90,
+    "impact": 95,
+    "evidence": {
+      "credibility": "Official Mozilla docs, edited by a large contributor community; primary reference for the web platform.",
+      "relevancy": "Teaches the HTML, CSS and JavaScript that every staff screen and public page is built from; first stop for a reader who never coded.",
+      "impact": "MDN is the reference used by millions of web developers (adoption number not checked)."
+    },
+    "license": "CC BY-SA 2.5 (prose); code examples added on or after 2010-08-20 CC0 per the same file",
+    "license_evidence": "https://raw.githubusercontent.com/mdn/content/main/LICENSE.md",
+    "raw": [
+      {
+        "file": "sources/web-mdn-getting-started/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/mdn/content/main/LICENSE.md",
+        "what": "Licenses for MDN content"
+      },
+      {
+        "file": "sources/web-mdn-getting-started/how_the_web_works.md",
+        "from": "https://raw.githubusercontent.com/mdn/content/main/files/en-us/learn_web_development/getting_started/web_standards/how_the_web_works/index.md",
+        "what": "How the web works"
+      },
+      {
+        "file": "sources/web-mdn-getting-started/creating_the_content.md",
+        "from": "https://raw.githubusercontent.com/mdn/content/main/files/en-us/learn_web_development/getting_started/your_first_website/creating_the_content/index.md",
+        "what": "Creating the content (HTML)"
+      },
+      {
+        "file": "sources/web-mdn-getting-started/styling_the_content.md",
+        "from": "https://raw.githubusercontent.com/mdn/content/main/files/en-us/learn_web_development/getting_started/your_first_website/styling_the_content/index.md",
+        "what": "Styling the content (CSS)"
+      },
+      {
+        "file": "sources/web-mdn-getting-started/adding_interactivity.md",
+        "from": "https://raw.githubusercontent.com/mdn/content/main/files/en-us/learn_web_development/getting_started/your_first_website/adding_interactivity/index.md",
+        "what": "Adding interactivity (JavaScript)"
+      },
+      {
+        "file": "sources/web-mdn-getting-started/what_is_javascript.md",
+        "from": "https://raw.githubusercontent.com/mdn/content/main/files/en-us/learn_web_development/core/scripting/what_is_javascript/index.md",
+        "what": "What is JavaScript?"
+      }
+    ],
+    "key_points": [
+      "A client (a browser on a device) asks a server for files; the server answers with a copy that the browser assembles into a page.",
+      "The browser first asks DNS for the IP address of the domain, then sends an HTTP request over TCP/IP; the answer comes back in small packets.",
+      "Each packet has a header (addresses, packet number, protocol data) and a payload; small packets make a lost part cheap to resend.",
+      "Common status codes to know: 200, 301, 403, 404, 500.",
+      "A page uses three languages: HTML gives structure and meaning, CSS gives the look, JavaScript gives behavior.",
+      "JavaScript can run from an external file, an internal script or event handlers; addEventListener is preferred over inline handlers."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-mdn-http-fetch",
+    "title": "MDN: Overview of HTTP, Using the Fetch API, Network requests with JavaScript, Offline and background operation (PWA)",
+    "authors": "Mozilla and MDN contributors",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+    "free": true,
+    "serves": [
+      "learning app: keep answers offline and send them later",
+      "learning app: exam timer on the server",
+      "learning app: the server decides time and score",
+      "stack: fetch / Hono API calls from the SPA"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/mdn/content: web/http/guides/overview, web/api/fetch_api/using_fetch, learn_web_development/core/scripting/network_requests, web/progressive_web_apps/guides/offline_and_background_operation (index.md). Read the overview, the status-check and offline/background-sync sections closely.",
+    "credibility": 95,
+    "relevancy": 90,
+    "impact": 92,
+    "evidence": {
+      "credibility": "Official Mozilla docs.",
+      "relevancy": "Directly answers how a web exam can keep answers while offline and resend them; fetch is how a browser app talks to its server.",
+      "impact": "Reference text for HTTP and fetch for the whole web field (usage number not checked)."
+    },
+    "license": "CC BY-SA 2.5 (prose)",
+    "license_evidence": "https://raw.githubusercontent.com/mdn/content/main/LICENSE.md",
+    "raw": [
+      {
+        "file": "sources/web-mdn-http-fetch/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/mdn/content/main/LICENSE.md",
+        "what": "Licenses for MDN content"
+      },
+      {
+        "file": "sources/web-mdn-http-fetch/http_overview.md",
+        "from": "https://raw.githubusercontent.com/mdn/content/main/files/en-us/web/http/guides/overview/index.md",
+        "what": "Overview of HTTP"
+      },
+      {
+        "file": "sources/web-mdn-http-fetch/using_fetch.md",
+        "from": "https://raw.githubusercontent.com/mdn/content/main/files/en-us/web/api/fetch_api/using_fetch/index.md",
+        "what": "Using the Fetch API"
+      },
+      {
+        "file": "sources/web-mdn-http-fetch/network_requests.md",
+        "from": "https://raw.githubusercontent.com/mdn/content/main/files/en-us/learn_web_development/core/scripting/network_requests/index.md",
+        "what": "Making network requests with JavaScript"
+      },
+      {
+        "file": "sources/web-mdn-http-fetch/offline_and_background_operation.md",
+        "from": "https://raw.githubusercontent.com/mdn/content/main/files/en-us/web/progressive_web_apps/guides/offline_and_background_operation/index.md",
+        "what": "Offline and background operation"
+      }
+    ],
+    "key_points": [
+      "HTTP is a simple, extensible request-response protocol; it is stateless, and cookies add sessions on top.",
+      "fetch() rejects only on network errors; a 404 or 500 still resolves, so code must check response.ok or response.status.",
+      "A fetch can be cancelled with an AbortController.",
+      "A service worker can cache pages and intercept requests, so an app can open with no network.",
+      "Background sync lets a service worker finish a send (for example, queued answers) when the device is online again."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-mermaid",
+    "title": "Mermaid docs: Quickstart, Syntax reference, Flowchart syntax",
+    "authors": "Knut Sveidqvist and Mermaid contributors",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://mermaid.js.org/intro/",
+    "free": true,
+    "serves": [
+      "stack: mermaid 12.2 and astro-mermaid (web/docs)",
+      "accountable AI coding: guides to learn the stack"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/mermaid-js/mermaid (develop): packages/docs/intro/index.md, intro/syntax-reference.md, syntax/flowchart.md (headings); LICENSE (MIT). Files not kept (overall below 88).",
+    "credibility": 90,
+    "relevancy": 70,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official docs.",
+      "relevancy": "Diagrams in developer docs; not on a user path.",
+      "impact": "Rendered natively by GitHub and GitLab Markdown (number of users not checked)."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/LICENSE",
+    "raw": [],
+    "key_points": [
+      "Mermaid turns a text description into an SVG diagram (flowchart, sequence, and more).",
+      "Diagrams live as text next to code, so a review sees the diff."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-npm-registry",
+    "title": "npm public registry metadata (registry.npmjs.org): versions, release dates and licenses of the web stack",
+    "authors": "npm, Inc. (GitHub)",
+    "year": 2026,
+    "type": "dataset",
+    "url": "https://registry.npmjs.org/",
+    "free": true,
+    "serves": [
+      "accountable AI coding: pin exact versions and licenses",
+      "accountable AI coding: accept an open-source part (maintained, license, no high advisory)"
+    ],
+    "review": "full",
+    "review_note": "Queried registry.npmjs.org/<package> on 2026-12-16 for 20 packages of the stack and read dist-tags.latest, time[version], license, time.created. api.npmjs.org (download counts) was blocked by the sandbox. Raw JSON not saved (each document is large).",
+    "credibility": 95,
+    "relevancy": 85,
+    "impact": 90,
+    "evidence": {
+      "credibility": "Primary source: the registry that serves the packages.",
+      "relevancy": "Gives three facts to check before you accept a package (last update, license, exact version) directly; stars and downloads need other sources.",
+      "impact": "The registry behind almost all JavaScript installs."
+    },
+    "license": "npm registry terms (metadata, not a content license); not checked",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Pinned vs latest (2026-12-16): react 18.3.1 (2024-04-26) vs 19.3.1; @tanstack/react-query 5.104.5 vs 5.108.7; @tanstack/react-router 1.170.42 vs 1.171.0.",
+      "@tanstack/react-table 8.21.3 (2025-04-14) vs 9.3.1 (major behind); typescript 5.9.3 vs 7.0.2; eslint 9.39.5 vs 10.17.0; pnpm 10.28.0 vs 12.29.0.",
+      "react-hook-form 7.81.0 vs 7.93.0; tailwindcss 4.3.3 vs 4.3.5; maplibre-gl 6.15.0 vs 6.22.0; pmtiles 3.2.1 (2024-10-30) vs 4.5.0; astro 7.4.2 vs 7.5.2; vitest 5.0.5 vs 5.1.2; @playwright/test 1.64.1 vs 1.66.0.",
+      "Licenses: MIT for most packages checked; maplibre-gl and pmtiles BSD-3-Clause; typescript and @playwright/test Apache-2.0. All are common permissive licenses.",
+      "A rule such as 'a release in the last 12 months' needs care: react 18.3.1 and pmtiles 3.2.1 are older than 12 months as pinned versions, though their packages have newer releases."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-odin-project",
+    "title": "The Odin Project: Foundations course",
+    "authors": "The Odin Project contributors (original author Erik Trautman)",
+    "year": 2026,
+    "type": "course",
+    "url": "https://www.theodinproject.com/paths/foundations/courses/foundations",
+    "free": true,
+    "serves": [
+      "first-principles path for a reader who never coded",
+      "stack: HTML, CSS, JavaScript, Git"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/TheOdinProject/curriculum (main): foundations/installations/how_does_the_web_work.md, introduction/introduction_to_web_development.md, html_css/css_foundations/the_box_model.md, javascript_basics/DOM_manipulation_and_events.md; license.md. Files not kept (overall below 88).",
+    "credibility": 75,
+    "relevancy": 72,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Community-edited open curriculum with many reviewers; links out to MDN and others.",
+      "relevancy": "A project-based path from zero; background for the whole stack.",
+      "impact": "Large free curriculum with a big community (numbers not checked)."
+    },
+    "license": "CC BY-NC-SA 4.0",
+    "license_evidence": "https://raw.githubusercontent.com/TheOdinProject/curriculum/main/license.md",
+    "raw": [],
+    "key_points": [
+      "Teaches by projects: each lesson has reading, then a build (landing page, calculator, etch-a-sketch).",
+      "Starts with setup (command line, Git, editor) before code.",
+      "Explains the DOM: the browser turns HTML into a tree of nodes that JavaScript can change and listen to."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-playwright",
+    "title": "Playwright docs: Best Practices, Installation, Writing tests, Locators, Auto-waiting",
+    "authors": "Microsoft Playwright team",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://playwright.dev/docs/best-practices",
+    "free": true,
+    "serves": [
+      "stack: @playwright/test 1.64 (e2e/journeys)",
+      "DoD gate 4 (E2E, no sleeps)",
+      "learning app: exam in a web browser",
+      "learning app: keep answers offline and send them later"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/microsoft/playwright (main): docs/src/best-practices-js.md (full headings and main parts), intro-js.md, writing-tests-js.md, locators.md, actionability.md; LICENSE (Apache-2.0).",
+    "credibility": 95,
+    "relevancy": 92,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Official docs of the maker.",
+      "relevancy": "The standard tool for end-to-end tests of a web app; it can test an exam page that goes offline (context.setOffline).",
+      "impact": "Major E2E tool across the industry (numbers not checked)."
+    },
+    "license": "Apache-2.0",
+    "license_evidence": "https://raw.githubusercontent.com/microsoft/playwright/main/LICENSE",
+    "raw": [
+      {
+        "file": "sources/web-playwright/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/microsoft/playwright/main/LICENSE",
+        "what": "Apache License 2.0"
+      },
+      {
+        "file": "sources/web-playwright/best-practices-js.md",
+        "from": "https://raw.githubusercontent.com/microsoft/playwright/main/docs/src/best-practices-js.md",
+        "what": "Best Practices"
+      },
+      {
+        "file": "sources/web-playwright/intro-js.md",
+        "from": "https://raw.githubusercontent.com/microsoft/playwright/main/docs/src/intro-js.md",
+        "what": "Installation"
+      },
+      {
+        "file": "sources/web-playwright/writing-tests-js.md",
+        "from": "https://raw.githubusercontent.com/microsoft/playwright/main/docs/src/writing-tests-js.md",
+        "what": "Writing tests"
+      },
+      {
+        "file": "sources/web-playwright/locators.md",
+        "from": "https://raw.githubusercontent.com/microsoft/playwright/main/docs/src/locators.md",
+        "what": "Locators"
+      },
+      {
+        "file": "sources/web-playwright/actionability.md",
+        "from": "https://raw.githubusercontent.com/microsoft/playwright/main/docs/src/actionability.md",
+        "what": "Auto-waiting"
+      }
+    ],
+    "key_points": [
+      "Test what the user sees, keep each test isolated, and do not test third-party sites.",
+      "Locators auto-wait and retry; web-first assertions wait until the condition is true, so sleeps are not needed.",
+      "Recommended locator order starts with getByRole; test ids are a fallback (many teams still prefer data-testid).",
+      "Run on CI, collect traces on the first retry, and use parallelism and sharding for speed."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-pmtiles",
+    "title": "PMTiles: README and Version 3 specification",
+    "authors": "Protomaps (Brandon Liu) and contributors",
+    "year": 2025,
+    "type": "standard",
+    "url": "https://github.com/protomaps/PMTiles",
+    "free": true,
+    "serves": [
+      "stack: pmtiles 3.2.1",
+      "stack: website and maps"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/protomaps/PMTiles (main): README.md, the v3 format document (header and directory sections), js/README.md; LICENSE. Files not kept (overall below 88).",
+    "credibility": 90,
+    "relevancy": 85,
+    "impact": 65,
+    "evidence": {
+      "credibility": "The format specification from its author.",
+      "relevancy": "A map of a small marketplace can serve its basemap from one PMTiles archive with no tile server.",
+      "impact": "Known in web mapping; adoption number not checked."
+    },
+    "license": "Spec: public domain / CC0; reference code: BSD-3-Clause",
+    "license_evidence": "https://raw.githubusercontent.com/protomaps/PMTiles/main/LICENSE",
+    "raw": [],
+    "key_points": [
+      "PMTiles is one file that holds all map tiles; a client reads only the byte ranges it needs over HTTP.",
+      "So tiles can live on plain object storage (for example Cloudflare object storage) with no tile server.",
+      "The header is 127 bytes; header plus root directory must fit in the first 16,384 bytes.",
+      "Tile IDs follow a Hilbert curve across zoom levels.",
+      "Note: npm latest is 4.5.0 (2026-08-10); version 3.2.1 dates from 2024-10-30."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-pnpm",
+    "title": "pnpm docs: Motivation, Workspaces, Catalogs, Symlinked node_modules structure",
+    "authors": "Zoltan Kochan and pnpm contributors",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://pnpm.io/motivation",
+    "free": true,
+    "serves": [
+      "stack: pnpm 10.28 monorepo with catalogs",
+      "hard rule: install only with --frozen-lockfile",
+      "accountable AI coding: pin exact versions and licenses"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/pnpm/pnpm.io (main): docs/motivation.md, workspaces.md, catalogs.md, symlinked-node-modules-structure.md; LICENSE (MIT).",
+    "credibility": 92,
+    "relevancy": 88,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official docs.",
+      "relevancy": "A pnpm workspace with a frozen lockfile keeps every install exact; catalog: versions pin one version for all packages.",
+      "impact": "Widely used package manager (State of JS ranks it, search only; numbers not checked)."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/pnpm/pnpm.io/main/LICENSE",
+    "raw": [
+      {
+        "file": "sources/web-pnpm/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/pnpm/pnpm.io/main/LICENSE",
+        "what": "MIT License"
+      },
+      {
+        "file": "sources/web-pnpm/motivation.md",
+        "from": "https://raw.githubusercontent.com/pnpm/pnpm.io/main/docs/motivation.md",
+        "what": "Motivation"
+      },
+      {
+        "file": "sources/web-pnpm/workspaces.md",
+        "from": "https://raw.githubusercontent.com/pnpm/pnpm.io/main/docs/workspaces.md",
+        "what": "Workspace"
+      },
+      {
+        "file": "sources/web-pnpm/catalogs.md",
+        "from": "https://raw.githubusercontent.com/pnpm/pnpm.io/main/docs/catalogs.md",
+        "what": "Catalogs"
+      },
+      {
+        "file": "sources/web-pnpm/symlinked-node-modules-structure.md",
+        "from": "https://raw.githubusercontent.com/pnpm/pnpm.io/main/docs/symlinked-node-modules-structure.md",
+        "what": "Symlinked node_modules structure"
+      }
+    ],
+    "key_points": [
+      "pnpm stores each file once in a content-addressable store and hard-links it into projects, so 100 projects do not need 100 copies.",
+      "node_modules is a tree of symlinks, so code can import only the packages it declares.",
+      "A workspace holds many packages in one repository; workspace:* links them.",
+      "Catalogs define one version per dependency in pnpm-workspace.yaml; package.json files say \"catalog:\"."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-pro-git",
+    "title": "Pro Git (2nd edition)",
+    "authors": "Scott Chacon and Ben Straub",
+    "year": 2014,
+    "type": "book",
+    "url": "https://git-scm.com/book/en/v2",
+    "free": true,
+    "serves": [
+      "stack: Git",
+      "accountable AI coding: a person records each review",
+      "accountable AI coding: a changed file voids its review"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/progit/progit2 (main): book/01-introduction/sections/what-is-git.asc, 02-git-basics/sections/recording-changes.asc, 03-git-branching/sections/nutshell.asc, basic-branching-and-merging.asc; LICENSE.asc. Files not kept (overall below 88).",
+    "credibility": 85,
+    "relevancy": 80,
+    "impact": 92,
+    "evidence": {
+      "credibility": "Book by known Git experts, published by Apress and hosted on git-scm.com.",
+      "relevancy": "Every code change goes through Git; a review that is void when content changes mirrors Git content hashes.",
+      "impact": "The standard free Git book, translated into many languages (number not checked)."
+    },
+    "license": "CC BY-NC-SA 3.0 Unported",
+    "license_evidence": "https://raw.githubusercontent.com/progit/progit2/main/LICENSE.asc",
+    "raw": [],
+    "key_points": [
+      "Git stores snapshots of the whole project, not lists of differences.",
+      "Every object is named by a checksum (SHA-1) of its content, so any change gives a new name.",
+      "A file is untracked, modified, staged or committed; git add stages, git commit records.",
+      "A branch is a light pointer to a commit; merging joins two lines of work."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-radix-primitives",
+    "title": "Radix Primitives docs: Introduction, Getting started, Accessibility, Composition",
+    "authors": "WorkOS and Radix contributors",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://www.radix-ui.com/primitives/docs/overview/introduction",
+    "free": true,
+    "serves": [
+      "stack: @radix-ui/react-dialog, react-popover, react-slot",
+      "stack: user interface"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/radix-ui/website (main): data/primitives/docs/overview/introduction.mdx, getting-started.mdx, accessibility.mdx, guides/composition.mdx; LICENSE (MIT). Files not kept (overall below 88).",
+    "credibility": 90,
+    "relevancy": 82,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Official docs of the maintainers.",
+      "relevancy": "The SPA uses Radix Dialog, Popover and Slot.",
+      "impact": "Base layer of many design systems, including shadcn/ui (adoption number not checked)."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/radix-ui/website/main/LICENSE",
+    "raw": [],
+    "key_points": [
+      "Primitives are unstyled, accessible building blocks for patterns such as dialog, popover, tooltip.",
+      "They follow the WAI-ARIA authoring practices and handle focus, keyboard and screen-reader roles.",
+      "asChild (Slot) lets a primitive pass its behavior to your own element instead of adding a wrapper."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-react-hook-form",
+    "title": "React Hook Form docs: Get Started and FAQs",
+    "authors": "Bill Luo (Beier) and contributors",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://react-hook-form.com/get-started",
+    "free": true,
+    "serves": [
+      "stack: react-hook-form 7.81 with @hookform/resolvers and Valibot",
+      "stack: forms",
+      "learning app: lesson and question editor"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/react-hook-form/documentation (master): src/content/get-started.mdx, src/content/faqs.mdx; LICENSE (MIT).",
+    "credibility": 90,
+    "relevancy": 88,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Official docs of the library author.",
+      "relevancy": "A common form library; a lesson editor with many questions is a large form.",
+      "impact": "One of the most used React form libraries; npm package since 2019 (download count not reachable)."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/react-hook-form/documentation/master/LICENSE",
+    "raw": [
+      {
+        "file": "sources/web-react-hook-form/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/react-hook-form/documentation/master/LICENSE",
+        "what": "MIT License"
+      },
+      {
+        "file": "sources/web-react-hook-form/get-started.mdx",
+        "from": "https://raw.githubusercontent.com/react-hook-form/documentation/master/src/content/get-started.mdx",
+        "what": "Get Started"
+      },
+      {
+        "file": "sources/web-react-hook-form/faqs.mdx",
+        "from": "https://raw.githubusercontent.com/react-hook-form/documentation/master/src/content/faqs.mdx",
+        "what": "FAQs"
+      }
+    ],
+    "key_points": [
+      "register() connects a native input to the form; the library prefers uncontrolled inputs, so typing does not re-render the whole form.",
+      "Controller wraps controlled UI components (for example a Radix or Base UI select).",
+      "A resolver plugs in a schema library for validation.",
+      "The FAQ explains performance (isolated re-renders) and how to make error messages accessible."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-react-learn",
+    "title": "react.dev Learn: Thinking in React, State, Synchronizing with Effects, You Might Not Need an Effect",
+    "authors": "React team (Meta) and contributors",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://react.dev/learn",
+    "free": true,
+    "serves": [
+      "stack: React 18",
+      "learning app: lesson and question editor",
+      "learning app: game editor without code",
+      "learning app: test that a game runs to its end",
+      "marketing: campaign screens for staff"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/reactjs/react.dev (main): src/content/learn/thinking-in-react.md, your-first-component.md, state-a-components-memory.md, synchronizing-with-effects.md, you-might-not-need-an-effect.md; LICENSE-DOCS.md (CC BY 4.0). Read Thinking in React and the opening of You Might Not Need an Effect closely.",
+    "credibility": 95,
+    "relevancy": 92,
+    "impact": 95,
+    "evidence": {
+      "credibility": "Official docs of the React team.",
+      "relevancy": "Official reference of React, the library of the staff web app; every new screen is a React component.",
+      "impact": "React is the most used web framework in the Stack Overflow 2025 survey (about 45%, see web-so-survey-2025)."
+    },
+    "license": "CC BY 4.0 (docs)",
+    "license_evidence": "https://raw.githubusercontent.com/reactjs/react.dev/main/LICENSE-DOCS.md",
+    "raw": [
+      {
+        "file": "sources/web-react-learn/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/reactjs/react.dev/main/LICENSE-DOCS.md",
+        "what": "CC BY 4.0 license of the docs"
+      },
+      {
+        "file": "sources/web-react-learn/thinking-in-react.md",
+        "from": "https://raw.githubusercontent.com/reactjs/react.dev/main/src/content/learn/thinking-in-react.md",
+        "what": "Thinking in React"
+      },
+      {
+        "file": "sources/web-react-learn/your-first-component.md",
+        "from": "https://raw.githubusercontent.com/reactjs/react.dev/main/src/content/learn/your-first-component.md",
+        "what": "Your First Component"
+      },
+      {
+        "file": "sources/web-react-learn/state-a-components-memory.md",
+        "from": "https://raw.githubusercontent.com/reactjs/react.dev/main/src/content/learn/state-a-components-memory.md",
+        "what": "State: A Component's Memory"
+      },
+      {
+        "file": "sources/web-react-learn/synchronizing-with-effects.md",
+        "from": "https://raw.githubusercontent.com/reactjs/react.dev/main/src/content/learn/synchronizing-with-effects.md",
+        "what": "Synchronizing with Effects"
+      },
+      {
+        "file": "sources/web-react-learn/you-might-not-need-an-effect.md",
+        "from": "https://raw.githubusercontent.com/reactjs/react.dev/main/src/content/learn/you-might-not-need-an-effect.md",
+        "what": "You Might Not Need an Effect"
+      }
+    ],
+    "key_points": [
+      "Thinking in React has five steps: split the UI into components, build a static version, find the minimal state, decide where state lives, add inverse data flow.",
+      "State is a component memory: useState returns the value and a setter, and a set triggers a new render.",
+      "Effects are an escape hatch to sync with an outside system (network, browser DOM, a non-React widget).",
+      "Do not use an Effect to transform data for rendering or to handle a user event; compute during render or in the event handler.",
+      "Fetching in an Effect needs cleanup to avoid race conditions; the docs point to a data framework or cache instead (in this project: TanStack Query).",
+      "Note: react.dev documents React 19; a project on React 18.3.1 must check version notes on hooks that are new in 19."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "web-so-survey-2025",
+    "title": "Stack Overflow Developer Survey 2025: technology, AI and method pages",
+    "authors": "Stack Overflow",
+    "year": 2025,
+    "type": "dataset",
+    "url": "https://survey.stackoverflow.co/2025/technology/",
+    "free": true,
+    "area": "web",
+    "serves": [
+      "choose languages and tools with data",
+      "know how developers use and trust AI"
+    ],
+    "review": "main parts",
+    "review_note": "Read the method page in full, the introductions of the language, database and web framework questions and the AI questions on use, trust and frustration. The percentages come from the chart data inside the saved page source, not from the text copy.",
+    "credibility": 80,
+    "relevancy": 64,
+    "impact": 88,
+    "evidence": {
+      "credibility": "One of the largest developer surveys; readers of the site choose to answer, so it is not a random sample.",
+      "relevancy": "Shows that the languages of this stack are common skills on the labour market.",
+      "impact": "49,009 answers from 177 countries"
+    },
+    "license": "Open Database License for the data",
+    "license_evidence": "https://survey.stackoverflow.co/2025/methodology/",
+    "quotes": [
+      {
+        "text": "More developers actively distrust the accuracy of AI tools (46%) than trust it (33%)",
+        "file": "cache/txt/web-so-survey-2025/1-ai.txt"
+      },
+      {
+        "text": "49,009 responses from 177 countries are used in these survey results.",
+        "file": "cache/txt/web-so-survey-2025/2-methodology.txt"
+      }
+    ],
+    "key_points": [
+      "Used in the last year: JavaScript 66%, HTML/CSS 61.9%, SQL 58.6%, Python 57.9%, TypeScript 43.6%, Kotlin 10.8%, R 4.9%.",
+      "Web tools: Node.js 48.7%, React 44.7%, Angular 18.2%, Vue.js 17.6%. These official numbers confirm the ones that the first pass had only from other sites.",
+      "Databases: PostgreSQL 55.6%, MySQL 40.5%, SQLite 37.5%.",
+      "84% use or plan to use AI tools, after 76% the year before. 47.1% use them daily.",
+      "46% do not trust the accuracy of AI tools; 33% trust it.",
+      "66% name the same problem: AI answers that are almost right. 45% say that debugging AI code takes more time."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "web-state-of-js-2025",
+    "title": "State of JavaScript 2025 (survey results)",
+    "authors": "Devographics (Sacha Greif and contributors)",
+    "year": 2025,
+    "type": "dataset",
+    "url": "https://2025.stateofjs.com/en-US/",
+    "free": true,
+    "area": "web",
+    "serves": [
+      "choose web tools with data",
+      "stack: Vite, Vitest, TypeScript, React"
+    ],
+    "review": "main parts",
+    "review_note": "Read the home page, the conclusion, the list of the ten most used libraries, the TypeScript question and part of the country table. The other sections were not read.",
+    "credibility": 74,
+    "relevancy": 62,
+    "impact": 72,
+    "evidence": {
+      "credibility": "Known yearly survey; people choose to take part, so the sample leans to active web developers.",
+      "relevancy": "Confirms that the tools of this stack are common and gain users.",
+      "impact": "Between about 10,000 and 12,000 answers per question on the pages that were read"
+    },
+    "license": "not checked",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "The proportion of developers who write the entirety of their code in TypeScript keeps increasing, and may soon represent a majority of respondents.",
+        "file": "cache/txt/web-state-of-js-2025/4-usage.txt"
+      }
+    ],
+    "key_points": [
+      "Share of people who have used a tool: webpack 86.4%, Vite 84.4%, React 83.6%, Jest 74.4%, Vitest 53.8%.",
+      "Vite is now the second most used item and has been the most liked one for some years.",
+      "4,367 of 10,934 people (about 40%) write all their code in TypeScript. Only 661 (about 6%) use no TypeScript.",
+      "About 77% of the people who answered send all or most of their browser code through a build step.",
+      "The survey says nothing about quality. It shows use and opinion."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-tailwind-docs",
+    "title": "Tailwind CSS v4 documentation (Styling with utility classes, Theme variables, Responsive design)",
+    "authors": "Tailwind Labs",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://tailwindcss.com/docs/styling-with-utility-classes",
+    "free": true,
+    "serves": [
+      "stack: Tailwind 4.3",
+      "stack: user interface"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw (not saved) from github.com/tailwindlabs/tailwindcss.com (main): src/docs/styling-with-utility-classes.mdx (headings and overview), src/docs/theme.mdx (overview); README license section.",
+    "credibility": 95,
+    "relevancy": 90,
+    "impact": 92,
+    "evidence": {
+      "credibility": "Official docs of the maker.",
+      "relevancy": "A React staff app can style every component with Tailwind 4 utilities; themes use @theme variables.",
+      "impact": "Leading CSS framework in State of CSS surveys (number not checked)."
+    },
+    "license": "all rights reserved (README: not an open-source license; source available for education only)",
+    "license_evidence": "https://raw.githubusercontent.com/tailwindlabs/tailwindcss.com/main/README.md",
+    "raw": [],
+    "key_points": [
+      "You style by adding many small single-purpose classes (utilities) in the markup, for example flex, p-6, rounded-xl.",
+      "Variants such as hover:, md: and dark: apply a utility only in that state, screen size or theme.",
+      "Duplication is managed with loops, components and, rarely, custom CSS.",
+      "In v4, @theme defines theme variables (CSS variables) that decide which utilities exist."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-tanstack-form-store",
+    "title": "TanStack Form and TanStack Store docs: Overview, Philosophy, Basic Concepts, Validation; Store overview",
+    "authors": "TanStack contributors",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://tanstack.com/form/latest/docs/overview",
+    "free": true,
+    "serves": [
+      "stack: @tanstack/form-core 1.33, @tanstack/react-store 0.11",
+      "stack: forms",
+      "learning app: lesson and question editor",
+      "learning app: exam blueprint and sections"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/TanStack/form (main): docs/overview.md, philosophy.md, framework/react/guides/basic-concepts.md, validation.md; github.com/TanStack/store (main): docs/overview.md, framework/react/quick-start.md; both LICENSE files (MIT). Files not kept (overall below 88).",
+    "credibility": 90,
+    "relevancy": 85,
+    "impact": 65,
+    "evidence": {
+      "credibility": "Official docs of the maintainers.",
+      "relevancy": "A typed form library for editors of lessons and campaigns; it fits a stack that uses the TanStack family.",
+      "impact": "Newer than react-hook-form; adoption smaller (numbers not checked)."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/TanStack/form/main/LICENSE",
+    "raw": [],
+    "key_points": [
+      "TanStack Form keeps one unified API and accepts a steeper learning curve for it.",
+      "Validation can run on change, blur, submit or mount, per field or for the whole form, with own code or a schema library such as Valibot.",
+      "Error messages can be any object returned by a validator.",
+      "TanStack Store is a small framework-agnostic store that other TanStack libraries use inside; React reads it through a selector hook."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-tanstack-query",
+    "title": "TanStack Query v5 docs (React): Overview, Important Defaults, Query Keys, Caching, Invalidation, Network Mode",
+    "authors": "Tanner Linsley, Dominik Dorfmeister and TanStack contributors",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://tanstack.com/query/latest/docs/framework/react/overview",
+    "free": true,
+    "serves": [
+      "stack: TanStack Query 5.104",
+      "learning app: keep answers offline and send them later",
+      "marketing: campaign tables and reports"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/TanStack/query (main): docs/framework/react/overview.md, guides/important-defaults.md, query-keys.md, caching.md, query-invalidation.md, network-mode.md; LICENSE (MIT).",
+    "credibility": 92,
+    "relevancy": 95,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Official docs of the library maintainers.",
+      "relevancy": "Every server read of a React app can go through useQuery; network modes answer offline behaviour of an exam page.",
+      "impact": "Press reports (heise, The Register, search only) call TanStack Query the leading React data library in State of React 2025."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/TanStack/query/main/LICENSE",
+    "raw": [
+      {
+        "file": "sources/web-tanstack-query/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/TanStack/query/main/LICENSE",
+        "what": "MIT License"
+      },
+      {
+        "file": "sources/web-tanstack-query/overview.md",
+        "from": "https://raw.githubusercontent.com/TanStack/query/main/docs/framework/react/overview.md",
+        "what": "Overview"
+      },
+      {
+        "file": "sources/web-tanstack-query/important-defaults.md",
+        "from": "https://raw.githubusercontent.com/TanStack/query/main/docs/framework/react/guides/important-defaults.md",
+        "what": "Important Defaults"
+      },
+      {
+        "file": "sources/web-tanstack-query/query-keys.md",
+        "from": "https://raw.githubusercontent.com/TanStack/query/main/docs/framework/react/guides/query-keys.md",
+        "what": "Query Keys"
+      },
+      {
+        "file": "sources/web-tanstack-query/caching.md",
+        "from": "https://raw.githubusercontent.com/TanStack/query/main/docs/framework/react/guides/caching.md",
+        "what": "Caching Examples"
+      },
+      {
+        "file": "sources/web-tanstack-query/query-invalidation.md",
+        "from": "https://raw.githubusercontent.com/TanStack/query/main/docs/framework/react/guides/query-invalidation.md",
+        "what": "Query Invalidation"
+      },
+      {
+        "file": "sources/web-tanstack-query/network-mode.md",
+        "from": "https://raw.githubusercontent.com/TanStack/query/main/docs/framework/react/guides/network-mode.md",
+        "what": "Network Mode"
+      }
+    ],
+    "key_points": [
+      "Server state is different from UI state: it lives elsewhere, can change without you, and needs caching and refetching.",
+      "By default cached data is stale at once; staleTime keeps it fresh for a set time.",
+      "Stale queries refetch when a new component mounts, the window regains focus, or the network reconnects.",
+      "Inactive queries are garbage collected after 5 minutes; failed queries retry 3 times with exponential backoff.",
+      "The query key identifies the cached data; invalidateQueries marks matching keys stale and refetches them.",
+      "Network mode online (default) pauses queries with no connection; offlineFirst runs once then pauses retries, useful with a service worker."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-tanstack-router",
+    "title": "TanStack Router docs: Overview, Routing Concepts, File-Based Routing, Search Params, Data Loading, Type Safety",
+    "authors": "Tanner Linsley and TanStack contributors",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://tanstack.com/router/latest/docs/framework/react/overview",
+    "free": true,
+    "serves": [
+      "stack: TanStack Router 1.170",
+      "stack: routes and URLs",
+      "marketing: campaign screens for staff",
+      "marketing: campaign tables and reports",
+      "marketing: protect the ad account API"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/TanStack/router (main): docs/router/overview.md, routing/routing-concepts.md, routing/file-based-routing.md, guide/search-params.md, guide/data-loading.md, guide/type-safety.md; LICENSE (MIT). Read headings and the search-params rationale closely.",
+    "credibility": 92,
+    "relevancy": 92,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Official docs of the maintainers.",
+      "relevancy": "Typed routes and URL filters for a staff web app; each new screen adds a route.",
+      "impact": "Growing adoption (press reports on State of React 2025, search only); smaller than React Router (numbers not checked)."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/TanStack/router/main/LICENSE",
+    "raw": [
+      {
+        "file": "sources/web-tanstack-router/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/TanStack/router/main/LICENSE",
+        "what": "MIT License"
+      },
+      {
+        "file": "sources/web-tanstack-router/overview.md",
+        "from": "https://raw.githubusercontent.com/TanStack/router/main/docs/router/overview.md",
+        "what": "Overview"
+      },
+      {
+        "file": "sources/web-tanstack-router/routing-concepts.md",
+        "from": "https://raw.githubusercontent.com/TanStack/router/main/docs/router/routing/routing-concepts.md",
+        "what": "Routing Concepts"
+      },
+      {
+        "file": "sources/web-tanstack-router/file-based-routing.md",
+        "from": "https://raw.githubusercontent.com/TanStack/router/main/docs/router/routing/file-based-routing.md",
+        "what": "File-Based Routing"
+      },
+      {
+        "file": "sources/web-tanstack-router/search-params.md",
+        "from": "https://raw.githubusercontent.com/TanStack/router/main/docs/router/guide/search-params.md",
+        "what": "Search Params"
+      },
+      {
+        "file": "sources/web-tanstack-router/data-loading.md",
+        "from": "https://raw.githubusercontent.com/TanStack/router/main/docs/router/guide/data-loading.md",
+        "what": "Data Loading"
+      },
+      {
+        "file": "sources/web-tanstack-router/type-safety.md",
+        "from": "https://raw.githubusercontent.com/TanStack/router/main/docs/router/guide/type-safety.md",
+        "what": "Type Safety"
+      }
+    ],
+    "key_points": [
+      "A router maps a URL to the component tree that shows it; nested routes share layouts.",
+      "Route paths, params and search params are fully type-inferred in TypeScript.",
+      "Search params are treated as first-class state: JSON-first, validated and typed, so a filter in the URL survives reload and sharing.",
+      "Routes can load data before render (loaders) with built-in caching; it works with TanStack Query.",
+      "Routes can be file-based (generated route tree) or code-based."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-tanstack-table",
+    "title": "TanStack Table v8 docs: Introduction (headless UI), Overview, Data, Column Defs, Sorting",
+    "authors": "Tanner Linsley and TanStack contributors",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://tanstack.com/table/v8/docs/introduction",
+    "free": true,
+    "serves": [
+      "stack: TanStack Table 8.21.3",
+      "stack: tables and filters",
+      "marketing: campaign tables and reports",
+      "matching: candidate list for customer service"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/TanStack/table at tag v8.21.3 (the pinned version): docs/introduction.md, overview.md, guide/data.md, guide/column-defs.md, guide/sorting.md; LICENSE (MIT, main). Main branch docs are v9, so v8 tag was used on purpose.",
+    "credibility": 92,
+    "relevancy": 88,
+    "impact": 82,
+    "evidence": {
+      "credibility": "Official docs of the maintainers, at the exact pinned version.",
+      "relevancy": "Staff list views (teachers, students, campaigns) are tables built with it.",
+      "impact": "Widely used headless table library (download count not reachable; registry shows package since 2022)."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/TanStack/table/main/LICENSE",
+    "raw": [
+      {
+        "file": "sources/web-tanstack-table/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/TanStack/table/main/LICENSE",
+        "what": "MIT License"
+      },
+      {
+        "file": "sources/web-tanstack-table/introduction.md",
+        "from": "https://raw.githubusercontent.com/TanStack/table/v8.21.3/docs/introduction.md",
+        "what": "Introduction (headless UI)"
+      },
+      {
+        "file": "sources/web-tanstack-table/overview.md",
+        "from": "https://raw.githubusercontent.com/TanStack/table/v8.21.3/docs/overview.md",
+        "what": "Overview"
+      },
+      {
+        "file": "sources/web-tanstack-table/data.md",
+        "from": "https://raw.githubusercontent.com/TanStack/table/v8.21.3/docs/guide/data.md",
+        "what": "Data Guide"
+      },
+      {
+        "file": "sources/web-tanstack-table/column-defs.md",
+        "from": "https://raw.githubusercontent.com/TanStack/table/v8.21.3/docs/guide/column-defs.md",
+        "what": "Column Definitions Guide"
+      },
+      {
+        "file": "sources/web-tanstack-table/sorting.md",
+        "from": "https://raw.githubusercontent.com/TanStack/table/v8.21.3/docs/guide/sorting.md",
+        "what": "Sorting Guide"
+      }
+    ],
+    "key_points": [
+      "Headless UI: the library gives state and logic (sort, filter, page) but no markup or styles; you render the table.",
+      "Trade-off: more control and smaller bundles, but more work than a ready component grid.",
+      "Data must have a stable reference (memoize it), or the table recomputes on every render.",
+      "Column definitions say how to read each cell (accessor), how to show the header and cell.",
+      "Note: npm latest is 9.3.1 (2026-10-12); a project on 8.21.3 must read the v8 docs."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-total-typescript",
+    "title": "Total TypeScript (workshops; also the book \"Total TypeScript\", No Starch Press)",
+    "authors": "Matt Pocock",
+    "year": 2025,
+    "type": "course",
+    "url": "https://www.totaltypescript.com/",
+    "free": false,
+    "serves": [
+      "stack: TypeScript"
+    ],
+    "review": "public page only",
+    "review_note": "WebSearch only: about $500 for the full set in an undated announcement; Pro Essentials once $200; the site also has free tutorials and a book edition (No Starch).",
+    "credibility": 78,
+    "relevancy": 75,
+    "impact": 72,
+    "evidence": {
+      "credibility": "Known TypeScript educator; public page only.",
+      "relevancy": "TypeScript typecheck is DoD gate 1.",
+      "impact": "Widely known TS course (numbers not checked)."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Exercise-driven TypeScript workshops from beginner to advanced (public page only)."
+    ],
+    "access": "paid"
+  },
+  {
+    "area": "web",
+    "id": "web-ts-handbook",
+    "title": "The TypeScript Handbook",
+    "authors": "Microsoft TypeScript team and contributors",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+    "free": true,
+    "serves": [
+      "stack: TypeScript 5.9 (Worker, shared, SPA)",
+      "DoD gate 1 (typecheck)"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/microsoft/TypeScript-Website (branch v2): packages/documentation/copy/en/handbook-v2/The Handbook.md, Basics.md, Everyday Types.md, Narrowing.md; LICENSE (CC BY 4.0 for docs) and README license section.",
+    "credibility": 95,
+    "relevancy": 92,
+    "impact": 92,
+    "evidence": {
+      "credibility": "Official docs of the language maker.",
+      "relevancy": "Official reference of TypeScript, the language of the server, shared code and web app; a clean typecheck is the first gate of each change.",
+      "impact": "TypeScript is used by most respondents of State of JS 2025 (see web-state-of-js-2025); npm package created 2012."
+    },
+    "license": "CC BY 4.0 (documentation); MIT (code)",
+    "license_evidence": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/v2/LICENSE",
+    "raw": [
+      {
+        "file": "sources/web-ts-handbook/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/v2/LICENSE",
+        "what": "CC BY 4.0 license of the docs"
+      },
+      {
+        "file": "sources/web-ts-handbook/The_Handbook.md",
+        "from": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/v2/packages/documentation/copy/en/handbook-v2/The%20Handbook.md",
+        "what": "The TypeScript Handbook (intro)"
+      },
+      {
+        "file": "sources/web-ts-handbook/Basics.md",
+        "from": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/v2/packages/documentation/copy/en/handbook-v2/Basics.md",
+        "what": "The Basics"
+      },
+      {
+        "file": "sources/web-ts-handbook/Everyday_Types.md",
+        "from": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/v2/packages/documentation/copy/en/handbook-v2/Everyday%20Types.md",
+        "what": "Everyday Types"
+      },
+      {
+        "file": "sources/web-ts-handbook/Narrowing.md",
+        "from": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/v2/packages/documentation/copy/en/handbook-v2/Narrowing.md",
+        "what": "Narrowing"
+      }
+    ],
+    "key_points": [
+      "TypeScript is JavaScript plus static types; tsc checks the types before the code runs and then erases them.",
+      "Types catch non-exception failures too, for example a misspelled property name.",
+      "strictNullChecks and noImplicitAny make the checker stricter and are the recommended settings.",
+      "Narrowing: an if, typeof or in check tells the checker which type a value has in that branch.",
+      "Note: the npm registry shows 7.0.2 as latest (2026-07-08) while many projects pin 5.9.x; see web-npm-registry."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-vite",
+    "title": "Vite guide: Why Vite, Getting Started, Features",
+    "authors": "Evan You, VoidZero Inc. and Vite contributors",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://vite.dev/guide/why",
+    "free": true,
+    "serves": [
+      "stack: Vite+ 1.3 (vite-plus-core) for SPA, site and tests",
+      "stack: build and test commands"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/vitejs/vite (main): docs/guide/why.md (full), index.md, features.md (headings); LICENSE (MIT).",
+    "credibility": 95,
+    "relevancy": 88,
+    "impact": 92,
+    "evidence": {
+      "credibility": "Official docs.",
+      "relevancy": "The repo builds and tests through Vite+ (`vp`), which wraps Vite; every `web:build` uses it.",
+      "impact": "State of JS 2025 press coverage (search only): Vite near or above webpack in use, 98% positive opinion."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/vitejs/vite/main/LICENSE",
+    "raw": [
+      {
+        "file": "sources/web-vite/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/vitejs/vite/main/LICENSE",
+        "what": "MIT License"
+      },
+      {
+        "file": "sources/web-vite/why.md",
+        "from": "https://raw.githubusercontent.com/vitejs/vite/main/docs/guide/why.md",
+        "what": "Why Vite"
+      },
+      {
+        "file": "sources/web-vite/index.md",
+        "from": "https://raw.githubusercontent.com/vitejs/vite/main/docs/guide/index.md",
+        "what": "Getting Started"
+      },
+      {
+        "file": "sources/web-vite/features.md",
+        "from": "https://raw.githubusercontent.com/vitejs/vite/main/docs/guide/features.md",
+        "what": "Features"
+      }
+    ],
+    "key_points": [
+      "In development Vite serves source files as native ES modules on demand, so the server starts fast regardless of app size.",
+      "Dependencies are pre-bundled once; Hot Module Replacement updates one module without a full reload.",
+      "For production Vite still bundles, because many small module requests are slow over the network.",
+      "Note: Vite+ (vite-plus 1.3.0) wraps Vite, Vitest and lint tools; `vp` is its command."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-vitest",
+    "title": "Vitest guide: Why Vitest, Getting Started, Writing Tests, Mock Functions, Mocking",
+    "authors": "VoidZero Inc. and Vitest contributors",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://vitest.dev/guide/",
+    "free": true,
+    "serves": [
+      "stack: Vitest 5.0 (Worker tests in workerd, SPA tests in jsdom)",
+      "DoD gate 3 (tests)",
+      "stack: automatic tests"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from github.com/vitest-dev/vitest (main): docs/guide/why.md (full), index.md, learn/writing-tests.md, learn/mock-functions.md, mocking.md (headings and main parts); LICENSE (MIT).",
+    "credibility": 95,
+    "relevancy": 92,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official docs.",
+      "relevancy": "Each requirement needs a test; Worker, pure-logic and React tests can all run in Vitest.",
+      "impact": "State of React 2025 (search only): Vitest 60% vs Jest 62%; State of JS 2025: largest awareness gain, +14 points."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/vitest-dev/vitest/main/LICENSE",
+    "raw": [
+      {
+        "file": "sources/web-vitest/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/vitest-dev/vitest/main/LICENSE",
+        "what": "MIT License"
+      },
+      {
+        "file": "sources/web-vitest/why.md",
+        "from": "https://raw.githubusercontent.com/vitest-dev/vitest/main/docs/guide/why.md",
+        "what": "Why Vitest"
+      },
+      {
+        "file": "sources/web-vitest/index.md",
+        "from": "https://raw.githubusercontent.com/vitest-dev/vitest/main/docs/guide/index.md",
+        "what": "Getting Started"
+      },
+      {
+        "file": "sources/web-vitest/writing-tests.md",
+        "from": "https://raw.githubusercontent.com/vitest-dev/vitest/main/docs/guide/learn/writing-tests.md",
+        "what": "Writing Tests"
+      },
+      {
+        "file": "sources/web-vitest/mock-functions.md",
+        "from": "https://raw.githubusercontent.com/vitest-dev/vitest/main/docs/guide/learn/mock-functions.md",
+        "what": "Mock Functions"
+      },
+      {
+        "file": "sources/web-vitest/mocking.md",
+        "from": "https://raw.githubusercontent.com/vitest-dev/vitest/main/docs/guide/mocking.md",
+        "what": "Mocking"
+      }
+    ],
+    "key_points": [
+      "Vitest is a test runner that reuses the Vite config and transforms, so tests see the same code as the app.",
+      "Its API is Jest-compatible: describe, it/test, expect, vi.fn for mocks.",
+      "A test has three parts: arrange inputs, act, assert the result.",
+      "Mocks replace a dependency (for example a fake routing engine or a fake ad platform) to test one unit."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "web-whatwg-html",
+    "title": "HTML Living Standard: introduction",
+    "authors": "WHATWG",
+    "year": 2026,
+    "type": "standard",
+    "url": "https://html.spec.whatwg.org/multipage/introduction.html",
+    "free": true,
+    "area": "web",
+    "serves": [
+      "stack: HTML",
+      "understand how a page becomes a tree on the screen"
+    ],
+    "review": "main parts",
+    "review_note": "Read sections 1.2 to 1.4, the \"quick introduction to HTML\" and the start of \"Writing secure applications with HTML\" in the introduction chapter. The rest of this very large standard was not read.",
+    "credibility": 100,
+    "relevancy": 66,
+    "impact": 100,
+    "evidence": {
+      "credibility": "The official definition of HTML, kept by the makers of the browsers.",
+      "relevancy": "Exact reference. The introduction is short and useful; the rest is for experts, and the text says so.",
+      "impact": "Every web browser implements it; 9,478 stars on GitHub (16 Dec 2026)"
+    },
+    "license": "CC BY 4.0 (code parts BSD-3-Clause)",
+    "license_evidence": "https://raw.githubusercontent.com/whatwg/html/main/LICENSE",
+    "quotes": [
+      {
+        "text": "HTML documents consist of a tree of elements and text.",
+        "file": "cache/txt/web-whatwg-html/0-introduction.txt"
+      },
+      {
+        "text": "When writing filters to validate user input, it is imperative that filters always be safelist-based, allowing known-safe constructs and disallowing all other input.",
+        "file": "cache/txt/web-whatwg-html/0-introduction.txt"
+      }
+    ],
+    "key_points": [
+      "A page is a tree of elements and text. Tags must nest completely and must not overlap.",
+      "Attributes give an element more information, for example href for the target of a link.",
+      "The browser reads the text and builds a tree in memory, the DOM. Scripts can change this tree while the page is open.",
+      "Check all input from users before use, and escape it before you show it. Without this, a person can run a script in the browser of another person (XSS) or change the database (SQL injection).",
+      "Filters must list what is allowed. A list of bad inputs always misses something.",
+      "The standard says that it is not a good first text for beginners."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "area": "web",
+    "id": "web-webdev-learn-css",
+    "title": "Learn CSS (web.dev course): box model, cascade, flexbox, grid",
+    "authors": "Una Kravets, Andy Bell and the Chrome team (Google)",
+    "year": 2025,
+    "type": "course",
+    "url": "https://web.dev/learn/css",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: CSS",
+      "stack: user interface"
+    ],
+    "review": "main parts",
+    "review_note": "Read the course home and four modules saved in the cache (cache/txt/web-webdev-learn-css/): Box Model, The cascade, Flexbox and Grid (openings, key rules, box-sizing, the four cascade stages). The same pages were saved twice under web-webdev-css. Other modules (selectors, nesting, color, animation) were not opened.",
+    "credibility": 90,
+    "relevancy": 86,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Google's Chrome developer relations team; edited course, kept up to date.",
+      "relevancy": "CSS is used on every screen of a web app; this course teaches the core ideas from zero.",
+      "impact": "web.dev is a major reference for web developers; numbers not checked."
+    },
+    "license": "CC BY 4.0 (text), Apache-2.0 (code samples)",
+    "license_evidence": "cache/txt/license-pages/1-google.txt (Google Developers site policies)",
+    "quotes": [
+      {
+        "text": "It's important to remember that everything displayed by CSS is a box, even if it's just some text, or has a border-radius that makes it look like a circle.",
+        "file": "cache/txt/web-webdev-learn-css/1-box-model.txt"
+      },
+      {
+        "text": "The cascade is the algorithm for solving conflicts where multiple CSS rules apply to an HTML element.",
+        "file": "cache/txt/web-webdev-learn-css/2-cascade.txt"
+      }
+    ],
+    "key_points": [
+      "Everything displayed by CSS is a box; content, padding, border and margin set its size.",
+      "The default box-sizing is content-box, so padding and border add to the width; a common reset applies box-sizing: border-box to every element.",
+      "Extrinsic sizing fixes a size; intrinsic sizing lets content decide; overflow happens when content does not fit a fixed box.",
+      "The cascade resolves conflicts in stages: origin, importance (!important), specificity, then position (the last rule wins).",
+      "Flexbox lays items out in one dimension and wraps them when space runs out, for example a sidebar that drops below content.",
+      "Grid handles two-dimensional layouts such as header, sidebar, body and footer, mixing fixed and flexible sizes."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-webdev-learn-html",
+    "title": "Learn HTML (web.dev course): overview, document structure, semantic HTML, forms",
+    "authors": "Estelle Weyl and the Chrome team (Google)",
+    "year": 2025,
+    "type": "course",
+    "url": "https://web.dev/learn/html",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: HTML",
+      "stack: forms"
+    ],
+    "review": "main parts",
+    "review_note": "Read the course home and the modules Overview of HTML, Document structure, Semantic HTML and Forms (cache/txt/web-webdev-learn-html/ and cache/txt/web-webdev-html/), plus the outline page of the separate Learn Forms course (cache/txt/web-webdev-forms/0-forms.txt). Later modules (tables, media, dialog) were not opened.",
+    "credibility": 90,
+    "relevancy": 86,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Google's Chrome developer relations team; edited course.",
+      "relevancy": "Every page and form of a marketplace (sign-up, booking, payment) is HTML first; teaches it from zero.",
+      "impact": "web.dev is a major reference; numbers not checked."
+    },
+    "license": "CC BY 4.0 (text), Apache-2.0 (code samples)",
+    "license_evidence": "cache/txt/license-pages/1-google.txt (Google Developers site policies)",
+    "quotes": [
+      {
+        "text": "HTML documents are basically a tree of nodes, including HTML elements and text nodes.",
+        "file": "cache/txt/web-webdev-learn-html/1-overview.txt"
+      },
+      {
+        "text": "Writing semantic HTML means using HTML elements to structure your content based on each element's meaning, not its appearance.",
+        "file": "cache/txt/web-webdev-html/0-semantic.txt"
+      }
+    ],
+    "key_points": [
+      "HTML describes the structure of a document as a tree of elements and text nodes; tags in angle brackets mark each element.",
+      "Every page needs <!DOCTYPE html> (standards mode, not quirks mode), an <html> root with a lang attribute, a character set and a title.",
+      "The lang value is an ISO code with an optional region (for example fr-CA); it helps screen readers, search engines and translators.",
+      "Semantic elements (header, nav, main, footer) carry meaning that <div> and <span> do not; there are over 100 elements.",
+      "A <form> can submit data to a server with no JavaScript; its action and method attributes set the URL and the HTTP method.",
+      "HTML attributes such as required can validate input before the form is sent."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-eloquent-javascript",
+    "title": "Eloquent JavaScript, 4th edition",
+    "authors": "Marijn Haverbeke",
+    "year": 2024,
+    "type": "book",
+    "url": "https://eloquentjavascript.net/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: JavaScript"
+    ],
+    "review": "main parts",
+    "review_note": "Read the home page with its license line, the Introduction, the chapter 'Values, Types, and Operators' (opening), 'JavaScript and the Browser', 'The Document Object Model', 'HTTP and Forms' and 'Asynchronous Programming' (openings and main explanations) in cache/txt/web-eloquent-javascript/. Exercises were not done.",
+    "credibility": 85,
+    "relevancy": 82,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Well-known book by the author of CodeMirror; four editions since 2011.",
+      "relevancy": "Teaches the language of the whole stack from zero, including async code and HTTP.",
+      "impact": "One of the most widely read free JavaScript books; numbers not checked."
+    },
+    "license": "CC BY-NC 3.0 (text); code MIT",
+    "license_evidence": "cache/txt/web-eloquent-javascript/0-home.txt",
+    "quotes": [
+      {
+        "text": "An asynchronous model allows multiple things to happen at the same time. When you start an action, your program continues to run.",
+        "file": "cache/txt/web-eloquent-javascript/7-async.txt"
+      }
+    ],
+    "key_points": [
+      "Programming means writing precise instructions; the book starts from values, types and operators.",
+      "In the browser, JavaScript reads and changes the page through the DOM, a tree of nodes.",
+      "A synchronous call blocks until it finishes; an asynchronous model lets the program continue and be told when the result arrives.",
+      "Two network requests in a row take the sum of their times; started together, they overlap.",
+      "HTTP and forms: the browser sends requests with a method, headers and a body; fetch returns a promise.",
+      "The text is free to read online under a non-commercial license; the code is MIT."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-ydkjs",
+    "title": "You Don't Know JS Yet (2nd edition): Get Started",
+    "authors": "Kyle Simpson",
+    "year": 2020,
+    "type": "book",
+    "url": "https://github.com/getify/You-Dont-Know-JS",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: JavaScript"
+    ],
+    "review": "main parts",
+    "review_note": "Read the README and license, and Get Started chapter 1 ('What Is JavaScript?') and chapter 3 ('Digging to the Roots of JS') from the GitHub copy (cache/txt/web-ydkjs/). The other books of the series were not opened.",
+    "credibility": 80,
+    "relevancy": 72,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Known expert author; open drafts on GitHub with community review.",
+      "relevancy": "Explains how JavaScript really works (scope, closures, prototypes); useful after a first course.",
+      "impact": "Over 180,000 GitHub stars (seen in the version 1 notes)."
+    },
+    "license": "CC BY-NC-ND 4.0",
+    "license_evidence": "cache/txt/web-ydkjs/0-readme.txt",
+    "quotes": [
+      {
+        "text": "This is a series of books diving deep into the core mechanisms of the JavaScript language.",
+        "file": "cache/txt/web-ydkjs/0-readme.txt"
+      }
+    ],
+    "key_points": [
+      "A series of short books about the core mechanisms of JavaScript; the second edition starts with Get Started and Scope & Closures.",
+      "Chapter 1 explains what JavaScript is: a standard (ECMAScript) run by engines in browsers and servers, not a version of Java.",
+      "Chapter 3 digs into iteration, closures, this and prototypes.",
+      "The license forbids derivatives (ND) and commercial use (NC); read it online, do not adapt it.",
+      "Best read after a beginner course, when the reader wants to know why code behaves as it does."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-total-typescript-essentials",
+    "title": "Total TypeScript Essentials (free online book)",
+    "authors": "Matt Pocock",
+    "year": 2024,
+    "type": "book",
+    "url": "https://www.totaltypescript.com/books/total-typescript-essentials",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: TypeScript"
+    ],
+    "review": "main parts",
+    "review_note": "Read the book home, chapter 1 (TypeScript's evolution and tools), the chapter on unions, literals and narrowing (first parts), the README and the license file (cache/txt/web-total-typescript-essentials/).",
+    "credibility": 80,
+    "relevancy": 82,
+    "impact": 70,
+    "evidence": {
+      "credibility": "Known TypeScript educator; book also published by No Starch Press.",
+      "relevancy": "A clear path from JavaScript to everyday TypeScript, the language of the whole stack.",
+      "impact": "Popular among TypeScript learners; numbers not checked."
+    },
+    "license": "CC BY-NC-SA 4.0",
+    "license_evidence": "cache/txt/web-total-typescript-essentials/3-license.txt",
+    "quotes": [
+      {
+        "text": "A union type is TypeScript's way of saying that a value can be \"either this type or that type\".",
+        "file": "cache/txt/web-total-typescript-essentials/2-unions.txt"
+      }
+    ],
+    "key_points": [
+      "JavaScript was not built for large systems; TypeScript adds types, autocomplete and inline errors.",
+      "A union type says a value is one type or another, for example string | null.",
+      "TypeScript infers types; hovering in the editor shows them.",
+      "Narrowing (if checks, typeof, in) turns a union into one member inside a branch.",
+      "The free online text is licensed CC BY-NC-SA 4.0."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-react-tutorial",
+    "title": "React tutorial: Tic-Tac-Toe (react.dev)",
+    "authors": "React team (Meta) and contributors",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://react.dev/learn/tutorial-tic-tac-toe",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: React"
+    ],
+    "review": "full",
+    "review_note": "Read the whole tutorial page (cache/txt/web-react-tutorial/0-tutorial.txt): setup, overview of components, props and state, lifting state up, immutability, taking turns, declaring a winner and time travel.",
+    "credibility": 95,
+    "relevancy": 85,
+    "impact": 92,
+    "evidence": {
+      "credibility": "Official React documentation.",
+      "relevancy": "The fastest hands-on start for the library of a staff web app.",
+      "impact": "Official tutorial of the most used UI library; numbers not checked."
+    },
+    "license": "CC BY 4.0 (react.dev content, reactjs/react.dev repository)",
+    "license_evidence": "not checked in this session (version 1 notes)",
+    "quotes": [
+      {
+        "text": "In this tutorial, you'll build an interactive tic-tac-toe game with React.",
+        "file": "cache/txt/web-react-tutorial/0-tutorial.txt"
+      }
+    ],
+    "key_points": [
+      "The tutorial builds a tic-tac-toe game step by step: setup, overview, completing the game, time travel.",
+      "Components are functions that return markup; props pass data from parent to child.",
+      "State remembers values between renders; to share state, lift it up to the closest common parent.",
+      "Do not mutate arrays in place: copy them (slice) so React can compare old and new values and keep history.",
+      "Time travel stores every past board in an array, which shows why immutable data is useful."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-ts-for-new",
+    "title": "TypeScript for the New Programmer (TypeScript handbook)",
+    "authors": "TypeScript team (Microsoft)",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: TypeScript"
+    ],
+    "review": "full",
+    "review_note": "Read the whole page (cache/txt/web-ts-for-new/0-scratch.txt): the history of JavaScript, its quirks, static type checking, the relation of TypeScript to JavaScript and type erasure, and the learning advice.",
+    "credibility": 95,
+    "relevancy": 80,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official TypeScript documentation.",
+      "relevancy": "The first page for a person who never programmed and must read TypeScript code.",
+      "impact": "Part of the official handbook; numbers not checked."
+    },
+    "license": "CC BY 4.0 (microsoft/TypeScript-Website docs)",
+    "license_evidence": "not checked in this session",
+    "quotes": [
+      {
+        "text": "To summarize, we have a language that was designed for quick uses, and then grew to a full-fledged tool to write applications with millions of lines.",
+        "file": "cache/txt/web-ts-for-new/0-scratch.txt"
+      }
+    ],
+    "key_points": [
+      "JavaScript began as a small browser scripting language and grew into a tool for programs with millions of lines.",
+      "Its quirks (for example == coercion, reading a missing property gives undefined) cause bugs.",
+      "TypeScript is JavaScript plus a static type checker that finds errors before the code runs.",
+      "TypeScript keeps JavaScript's runtime behaviour; types are erased when compiled.",
+      "Advice: learn JavaScript and TypeScript together; most JavaScript knowledge transfers."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-fullstackopen",
+    "title": "Full Stack Open (University of Helsinki)",
+    "authors": "Matti Luukkainen and contributors, University of Helsinki",
+    "year": 2025,
+    "type": "course",
+    "url": "https://fullstackopen.com/en/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: React",
+      "stack: HTTP APIs",
+      "stack: automatic tests"
+    ],
+    "review": "main parts",
+    "review_note": "Read the home page, the About page, Part 0a (general info) and Part 0b (fundamentals of web apps, in HTML and Markdown copies), Part 1a (introduction to React) and the license (cache/txt/web-fullstackopen/). Part 9a returned 404. Later parts were not opened.",
+    "credibility": 85,
+    "relevancy": 80,
+    "impact": 85,
+    "evidence": {
+      "credibility": "University course with ECTS credits; open material on GitHub.",
+      "relevancy": "A full path from browser basics to React, REST APIs, tests and databases.",
+      "impact": "Widely taken free course; numbers not checked."
+    },
+    "license": "CC BY-NC-SA 3.0",
+    "license_evidence": "cache/txt/web-fullstackopen/0-home.txt",
+    "quotes": [
+      {
+        "text": "The 1st rule of web development: Always keep the Developer Console open on your web browser.",
+        "file": "cache/txt/web-fullstackopen/2-part0b.txt"
+      }
+    ],
+    "key_points": [
+      "The course teaches single page apps with React that use REST APIs built with Node.js, plus GraphQL, testing, configuration and databases.",
+      "It is free; it gives 5 to 14 ECTS credits of the University of Helsinki.",
+      "Part 0 shows how a browser loads HTML, CSS and JavaScript and how a form posts to a server, using the Network tab.",
+      "Keep the developer console and the Network tab open while you build.",
+      "Part 1 starts React with components, JSX and props."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-mit-missing-semester",
+    "title": "The Missing Semester of Your CS Education (MIT, 2026): version control, agentic coding, shell, code quality",
+    "authors": "Anish Athalye, Jon Gjengset, Jose Javier Gonzalez Ortiz and others (MIT)",
+    "year": 2026,
+    "type": "course",
+    "url": "https://missing.csail.mit.edu/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: git",
+      "accountable AI coding: work with coding agents",
+      "stack: command line"
+    ],
+    "review": "main parts",
+    "review_note": "Read the home page, the license, and the 2026 lectures on version control (git data model, snapshots), agentic coding, the course shell and code quality (Markdown copies in cache/txt/web-mit-missing-semester/).",
+    "credibility": 88,
+    "relevancy": 84,
+    "impact": 85,
+    "evidence": {
+      "credibility": "MIT course by known instructors, updated for 2026.",
+      "relevancy": "Teaches git from its data model and how to work with coding agents, both daily tools.",
+      "impact": "Popular free course; numbers not checked."
+    },
+    "license": "CC BY-NC-SA 4.0",
+    "license_evidence": "cache/txt/web-mit-missing-semester/3-license.txt",
+    "quotes": [
+      {
+        "text": "Version control systems (VCSs) are tools used to track changes to source code",
+        "file": "cache/txt/web-mit-missing-semester/4-version-control-md.txt"
+      }
+    ],
+    "key_points": [
+      "Version control keeps a history of snapshots of a folder and helps people work together.",
+      "Git's model: blobs (files), trees (folders) and commits (snapshots with parents and metadata), addressed by content hashes.",
+      "Learn the model first; the commands then make sense.",
+      "Coding agents are AI models with tools to read and write files, search the web and run shell commands.",
+      "Give an agent a clear task and a check (types, tests) that it can run; review its output.",
+      "Code quality lecture: formatters, linters and tests run automatically."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-learn-git-branching",
+    "title": "Learn Git Branching (interactive visual tutorial)",
+    "authors": "Peter Cottle and contributors",
+    "year": 2025,
+    "type": "tool",
+    "url": "https://learngitbranching.js.org/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: git"
+    ],
+    "review": "main parts",
+    "review_note": "Read the GitHub README (cache/txt/web-learn-git-branching/1-readme.txt). The interactive app page saved only 36 words; the levels were not played.",
+    "credibility": 72,
+    "relevancy": 72,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Popular open-source project; not an edited text.",
+      "relevancy": "A visual way to learn branches, merges and rebases before using them on real code.",
+      "impact": "About 34,000 GitHub stars (version 1 notes)."
+    },
+    "license": "MIT",
+    "license_evidence": "cache/txt/web-learn-git-branching/1-readme.txt",
+    "quotes": [
+      {
+        "text": "LearnGitBranching is a git repository visualizer, sandbox, and a series of educational tutorials and challenges.",
+        "file": "cache/txt/web-learn-git-branching/1-readme.txt"
+      }
+    ],
+    "key_points": [
+      "A browser sandbox that draws the commit tree while you type git commands.",
+      "Levels teach commits, branches, merge, rebase, cherry-pick and remote work.",
+      "Its aim is to make visible what the command line hides.",
+      "Free and open source (MIT)."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-practical-test-pyramid",
+    "title": "The Practical Test Pyramid",
+    "authors": "Ham Vocke (martinfowler.com)",
+    "year": 2018,
+    "type": "article",
+    "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: automatic tests"
+    ],
+    "review": "main parts",
+    "review_note": "Read the introduction, the test pyramid section, unit tests, integration tests, contract tests, UI and end-to-end tests and the summary (cache/txt/web-practical-test-pyramid/0-article.txt, about 12,000 words). The Spring code samples were skimmed.",
+    "credibility": 80,
+    "relevancy": 85,
+    "impact": 82,
+    "evidence": {
+      "credibility": "Long article by a Thoughtworks consultant on Martin Fowler's site.",
+      "relevancy": "Explains which tests to write and how many, the base of a reliable test suite.",
+      "impact": "One of the most cited practical guides on test strategy; numbers not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "Write lots of small and fast unit tests. Write some more coarse-grained tests and very few high-level tests that test your application from end to end.",
+        "file": "cache/txt/web-practical-test-pyramid/0-article.txt"
+      }
+    ],
+    "key_points": [
+      "Mike Cohn's test pyramid has unit tests at the bottom, service tests in the middle and UI tests at the top.",
+      "Write many small fast unit tests, fewer integration tests and very few end-to-end tests.",
+      "Avoid the 'ice-cream cone' with many slow UI tests.",
+      "Integration tests check your code with a real database or service; contract tests check the agreement between two services.",
+      "UI tests and end-to-end tests are different things; end-to-end tests are slow and flaky, so keep only the key journeys.",
+      "Do not duplicate a check at several levels."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-testing-library",
+    "title": "Testing Library docs: guiding principles, queries, and the testing trophy",
+    "authors": "Kent C. Dodds and contributors",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://testing-library.com/docs/guiding-principles",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: automatic tests",
+      "stack: React"
+    ],
+    "review": "main parts",
+    "review_note": "Read Guiding Principles, About Queries (types and priority) and the 'Testing Trophy' article (cache/txt/web-testing-library/). The same principles page was also saved as accountable-testing-library.",
+    "credibility": 85,
+    "relevancy": 85,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Documentation of the de-facto standard library for UI tests.",
+      "relevancy": "Tells how to test React screens the way users use them.",
+      "impact": "About 108.6 million npm downloads in one week of December 2026 (version 1 notes)."
+    },
+    "license": "MIT (docs repository testing-library/testing-library-docs)",
+    "license_evidence": "not checked in this session",
+    "quotes": [
+      {
+        "text": "The more your tests resemble the way your software is used, the more confidence they can give you.",
+        "file": "cache/txt/web-testing-library/0-principles.txt"
+      }
+    ],
+    "key_points": [
+      "Tests should resemble how the software is used: deal with DOM nodes, not component instances.",
+      "getBy throws if nothing or more than one element matches; queryBy returns null; findBy waits (default 1000 ms) and returns a promise.",
+      "Prefer queries that users and assistive technology see: by role, label, text; test ids are a last resort.",
+      "The testing trophy: static checks, unit, integration, end-to-end; most value comes from integration tests.",
+      "'Write tests. Not too many. Mostly integration.'"
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-how-browsers-work-mdn",
+    "title": "MDN: Populating the page: how browsers work",
+    "authors": "Mozilla and contributors",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/How_browsers_work",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: HTML",
+      "stack: web performance"
+    ],
+    "review": "full",
+    "review_note": "Read the whole page (cache/txt/web-how-browsers-work-mdn/0-page.txt): navigation, DNS, TCP and TLS handshakes, response and the 14 KB first packet, parsing, render tree, layout, paint and compositing.",
+    "credibility": 92,
+    "relevancy": 76,
+    "impact": 85,
+    "evidence": {
+      "credibility": "MDN, the standard web reference.",
+      "relevancy": "Explains why a page is slow on a phone in Indonesia: latency and the single main thread.",
+      "impact": "MDN is used by millions of developers; numbers for this page not checked."
+    },
+    "license": "CC BY-SA 2.5 or later",
+    "license_evidence": "cache/txt/license-pages/4-mdn.txt",
+    "quotes": [
+      {
+        "text": "Two major issues in web performance are latency and the fact that, for the most part, browsers are single-threaded.",
+        "file": "cache/txt/web-how-browsers-work-mdn/0-page.txt"
+      }
+    ],
+    "key_points": [
+      "Latency and the single main thread are the two big limits of web performance.",
+      "Loading starts with DNS lookup, a TCP handshake and a TLS negotiation before the first byte.",
+      "Time to First Byte (TTFB) is the time from the request to the first packet of HTML.",
+      "The first response packet holds about 14 KB; put what the first view needs in it.",
+      "The browser parses HTML into the DOM and CSS into the CSSOM, builds the render tree, then lays out, paints and composites."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-browser-engineering",
+    "title": "Web Browser Engineering",
+    "authors": "Pavel Panchekha and Chris Harrelson",
+    "year": 2025,
+    "type": "book",
+    "url": "https://browser.engineering/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: HTTP APIs",
+      "stack: HTML"
+    ],
+    "review": "main parts",
+    "review_note": "Read the home page and the chapters 'Downloading Web Pages' (HTTP by hand) and 'Laying Out Pages' (openings and main sections) in cache/txt/web-browser-engineering/; the licence pages saved only a few words.",
+    "credibility": 85,
+    "relevancy": 60,
+    "impact": 65,
+    "evidence": {
+      "credibility": "Book by a university professor and a Chrome engineer; published by Oxford University Press.",
+      "relevancy": "Deep background on how a browser works; not needed for daily product work.",
+      "impact": "Known niche book; numbers not checked."
+    },
+    "license": "text CC BY-NC-ND 4.0 per the book site (licence page saved only 12 words, not confirmed); code MIT",
+    "license_evidence": "cache/txt/web-browser-engineering/3-book-license.txt (nearly empty)",
+    "quotes": [
+      {
+        "text": "This book explains, building a basic but complete web browser, from networking to JavaScript, in a couple thousand lines of Python.",
+        "file": "cache/txt/web-browser-engineering/0-home.txt"
+      }
+    ],
+    "key_points": [
+      "The book builds a basic but complete browser in a couple thousand lines of Python.",
+      "Chapter 1 sends an HTTP request over a socket by hand: request line, headers, blank line, response.",
+      "Layout turns text into positioned words and lines on a page.",
+      "Good background for people who want to know what the browser does with their code."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-mdn-cors-security",
+    "title": "MDN: Practical security implementation guides",
+    "authors": "Mozilla and contributors",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Practical_implementation_guides",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: web security headers"
+    ],
+    "review": "full",
+    "review_note": "Read the whole index page (cache/txt/web-mdn-cors-security/0-guides.txt): its purpose, the link to HTTP Observatory and the ordered table of guides with impact and difficulty. The linked guides themselves were not opened.",
+    "credibility": 92,
+    "relevancy": 78,
+    "impact": 80,
+    "evidence": {
+      "credibility": "MDN, the standard web reference.",
+      "relevancy": "Gives the order in which to add security headers (TLS, HSTS, CSP, CORS, cookies) to a web app.",
+      "impact": "Tied to the HTTP Observatory tool; numbers not checked."
+    },
+    "license": "CC BY-SA 2.5 or later",
+    "license_evidence": "cache/txt/license-pages/4-mdn.txt",
+    "quotes": [
+      {
+        "text": "The guides in the table below are listed in the order that we recommend implementing the security features they describe.",
+        "file": "cache/txt/web-mdn-cors-security/0-guides.txt"
+      }
+    ],
+    "key_points": [
+      "A list of guides for security HTTP headers, ordered by security impact and ease of implementation.",
+      "The guides match the tests of MDN HTTP Observatory, which grades a site and recommends fixes.",
+      "Topics include TLS and HSTS, Content Security Policy, cookies, CORS, clickjacking and referrer policy.",
+      "Each row states impact, difficulty and whether the feature is required."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-wai-intro",
+    "title": "W3C WAI: Introduction to Web Accessibility",
+    "authors": "W3C Web Accessibility Initiative",
+    "year": 2024,
+    "type": "docs",
+    "url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: accessibility"
+    ],
+    "review": "full",
+    "review_note": "Read the whole page (cache/txt/web-wai-intro/0-intro.txt): what accessibility is, why it matters, examples, how to make it happen and how to evaluate it.",
+    "credibility": 95,
+    "relevancy": 70,
+    "impact": 85,
+    "evidence": {
+      "credibility": "W3C, the standards body of the web.",
+      "relevancy": "Families and tutors use phones of all kinds; accessible forms serve everyone.",
+      "impact": "Standard entry text of WCAG; numbers not checked."
+    },
+    "license": "W3C document license",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "The Web is fundamentally designed to work for all people, whatever their hardware, software, language, location, or ability.",
+        "file": "cache/txt/web-wai-intro/0-intro.txt"
+      }
+    ],
+    "key_points": [
+      "Accessibility means people with diverse hearing, movement, sight and cognitive ability can use the web.",
+      "Badly designed sites create barriers that exclude people.",
+      "Accessibility also helps people with small screens, slow connections, older people and temporary limits.",
+      "International standards (WCAG) define what is needed."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-wai-writing",
+    "title": "W3C WAI: Writing for Web Accessibility",
+    "authors": "W3C Web Accessibility Initiative",
+    "year": 2024,
+    "type": "docs",
+    "url": "https://www.w3.org/WAI/tips/writing/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: accessibility",
+      "marketing: clear copy"
+    ],
+    "review": "full",
+    "review_note": "Read the whole page of tips (cache/txt/web-wai-writing/0-writing.txt): page titles, headings, link text, alternative text, clear instructions, short paragraphs.",
+    "credibility": 95,
+    "relevancy": 68,
+    "impact": 75,
+    "evidence": {
+      "credibility": "W3C, the standards body of the web.",
+      "relevancy": "Clear titles, headings and form instructions help every family that reads a marketplace page.",
+      "impact": "Widely referenced tips page; numbers not checked."
+    },
+    "license": "W3C document license",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "For documents longer than three or four paragraphs, headings and subheadings are important for usability and accessibility.",
+        "file": "cache/txt/web-wai-writing/0-writing.txt"
+      }
+    ],
+    "key_points": [
+      "Give each page a short, unique title; put the most relevant words first.",
+      "Use short headings that outline the content; documents of more than three or four paragraphs need them.",
+      "Write link text that makes sense out of context.",
+      "Give images meaningful alternative text.",
+      "Write clear instructions and error messages for forms; keep content short and plain."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-webdev-vitals",
+    "title": "Web Vitals (web.dev)",
+    "authors": "Philip Walton and the Chrome team (Google)",
+    "year": 2024,
+    "type": "article",
+    "url": "https://web.dev/articles/vitals",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: web performance"
+    ],
+    "review": "full",
+    "review_note": "Read the whole article (cache/txt/web-webdev-vitals/0-vitals.txt): the three Core Web Vitals, thresholds, the 75th percentile rule, tools and the lifecycle of metrics. Also read the outline page of the Learn Performance course (cache/txt/web-webdev-performance/0-performance.txt).",
+    "credibility": 92,
+    "relevancy": 72,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Google's Chrome team; defines the metrics used in Search.",
+      "relevancy": "Gives the three numbers to check for a public page on slow phones.",
+      "impact": "Used in Google Search ranking signals and many tools; numbers not checked."
+    },
+    "license": "CC BY 4.0 (text), Apache-2.0 (code)",
+    "license_evidence": "cache/txt/license-pages/1-google.txt",
+    "quotes": [
+      {
+        "text": "LCP should occur within 2.5 seconds of when the page first starts loading.",
+        "file": "cache/txt/web-webdev-vitals/0-vitals.txt"
+      }
+    ],
+    "key_points": [
+      "Largest Contentful Paint (LCP) measures loading: good is within 2.5 seconds.",
+      "Interaction to Next Paint (INP) measures responsiveness: good is 200 milliseconds or less.",
+      "Cumulative Layout Shift (CLS) measures visual stability: good is 0.1 or less.",
+      "Measure at the 75th percentile of page loads, separately for mobile and desktop.",
+      "A page passes when all three meet their targets at the 75th percentile."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-webdev-accessibility",
+    "title": "Learn Accessibility (web.dev course outline)",
+    "authors": "Chrome team (Google)",
+    "year": 2025,
+    "type": "course",
+    "url": "https://web.dev/learn/accessibility",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: accessibility"
+    ],
+    "review": "abstract only",
+    "review_note": "Read only the course outline page (cache/txt/web-webdev-accessibility/0-a11y.txt, about 500 words). The modules were not opened.",
+    "credibility": 88,
+    "relevancy": 62,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Google's Chrome team; edited course.",
+      "relevancy": "Background for accessible screens; the WAI pages cover the basics.",
+      "impact": "web.dev course; numbers not checked."
+    },
+    "license": "CC BY 4.0 (text), Apache-2.0 (code)",
+    "license_evidence": "cache/txt/license-pages/1-google.txt",
+    "key_points": [
+      "An evergreen course and reference on accessibility.",
+      "It starts from what digital accessibility is and why it matters.",
+      "Modules cover content structure, ARIA and HTML, focus, keyboard, color and contrast, forms, testing."
+    ]
+  },
+  {
+    "area": "web",
+    "id": "web-developer-roadmap",
+    "title": "roadmap.sh: Full Stack Developer roadmap",
+    "authors": "Kamran Ahmed and contributors",
+    "year": 2026,
+    "type": "website",
+    "url": "https://roadmap.sh/full-stack",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: learning path"
+    ],
+    "review": "full",
+    "review_note": "Read the whole text of the roadmap page (cache/txt/web-developer-roadmap/0-fullstack.txt, about 970 words): what a full stack developer is, languages, skills and the step list. The interactive chart itself is an image.",
+    "credibility": 60,
+    "relevancy": 66,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Community project; opinions, not evidence.",
+      "relevancy": "Gives a map of what to learn in which order across the stack.",
+      "impact": "One of the most starred projects on GitHub; exact count not checked."
+    },
+    "license": "not checked",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "A Full Stack Developer is someone who can work on both the front-end and the back-end of an application.",
+        "file": "cache/txt/web-developer-roadmap/0-fullstack.txt"
+      }
+    ],
+    "key_points": [
+      "A full stack developer works on front end and back end and often also deploys.",
+      "Front end languages: HTML, CSS and JavaScript, with a framework of choice.",
+      "Back end languages vary; SQL is common for the database.",
+      "The roadmap lists the skills step by step, from basics to deployment.",
+      "Use it as a map, not as proof of what matters most."
+    ]
+  }
+]

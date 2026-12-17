@@ -1,0 +1,2144 @@
+[
+  {
+    "id": "server-api-security-in-action",
+    "title": "API Security in Action",
+    "authors": "Neil Madden",
+    "year": 2020,
+    "type": "book",
+    "url": "https://www.manning.com/books/api-security-in-action",
+    "free": false,
+    "area": "server",
+    "serves": [
+      "stack: jose (JWT)",
+      "stack: sessions and refresh tokens",
+      "marketing: protect the ad account API"
+    ],
+    "review": "public page only",
+    "review_note": "Public Manning and O'Reilly listings through WebSearch only (Nov 2020, 576 pages, Java examples).",
+    "credibility": 80,
+    "relevancy": 75,
+    "impact": 70,
+    "evidence": {
+      "credibility": "Author with a PhD, security director; Manning edited.",
+      "relevancy": "Token auth, rate limits and audit logs for an API like this Worker.",
+      "impact": "Known in its niche (numbers not checked)."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Builds an API step by step: authentication, token-based auth, OAuth2 and OpenID Connect, authorization, audit logging, rate limiting."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "server-argon2-phc",
+    "title": "Argon2 reference implementation (Password Hashing Competition winner)",
+    "authors": "Biryukov, Dinu, Khovratovich, Aumasson, Neves",
+    "year": 2015,
+    "type": "tool",
+    "url": "https://github.com/P-H-C/phc-winner-argon2",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: argon2"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw https://raw.githubusercontent.com/P-H-C/phc-winner-argon2/master/README.md (intro, parameters, CLI) and LICENSE.",
+    "credibility": 95,
+    "relevancy": 80,
+    "impact": 85,
+    "evidence": {
+      "credibility": "The reference code of the algorithm by its designers.",
+      "relevancy": "Explains the three cost parameters that password hashing code must set.",
+      "impact": "5,414 GitHub stars; Argon2 won the 2015 PHC."
+    },
+    "license": "CC0 1.0 or Apache-2.0",
+    "license_evidence": "https://raw.githubusercontent.com/P-H-C/phc-winner-argon2/master/LICENSE",
+    "raw": [],
+    "key_points": [
+      "Argon2 has three variants: Argon2d (data-dependent, fastest, GPU-resistant), Argon2i (data-independent, side-channel resistant), Argon2id (a hybrid).",
+      "Parameters: time cost (iterations), memory cost (KiB), parallelism (lanes).",
+      "The CLI default is t=3 and m=2^12 KiB, which is a demo value, not a recommendation."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-bi-qris-mdr",
+    "title": "QRIS: merchant discount rate (MDR) and how to become a merchant (Bank Indonesia)",
+    "authors": "Bank Indonesia",
+    "year": 2026,
+    "type": "website",
+    "url": "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/default.aspx",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "set prices: cost of a payment",
+      "payments in Indonesia"
+    ],
+    "review": "main parts",
+    "review_note": "Read the table of fees, the two QRIS models and the steps for merchants on the official QRIS page, in Indonesian, on 16 December 2026. The address in the first pass showed no text.",
+    "credibility": 96,
+    "relevancy": 88,
+    "impact": 80,
+    "evidence": {
+      "credibility": "The central bank that sets the rule.",
+      "relevancy": "Gives the official fee of the most common QR payment, which is part of the cost of each package.",
+      "impact": "Applies to every QRIS merchant in Indonesia; number of merchants not checked"
+    },
+    "license": "not checked",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "Merchant Discount Rate (MDR) untuk pemrosesan transaksi QRIS MPM dan transaksi QRIS CPM ditetapkan sebagai berikut:",
+        "file": "cache/txt/server-bi-qris-mdr/1-qris.txt"
+      }
+    ],
+    "key_points": [
+      "Micro businesses: 0% for a payment up to Rp500,000 and 0.3% above it.",
+      "Small, medium and large businesses: 0.7%.",
+      "Education: 0.6%. Fuel stations: 0.4%.",
+      "Public service bodies, social aid, taxes and non-profit donations: 0%.",
+      "The merchant pays this fee to the payment provider. It is called MDR.",
+      "The page gives no date for the table. It names a regulation of 19 February 2025, the third change of the QRIS rules.",
+      "Open question: which category fits a tutoring marketplace. Ask the payment provider in writing."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "server-cf-d1-database-api",
+    "title": "D1 Database binding API (prepare, batch)",
+    "authors": "Cloudflare",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://developers.cloudflare.com/d1/worker-api/d1-database/",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: D1",
+      "matching: record the family choice safely",
+      "learning app: server API for lessons and exams"
+    ],
+    "review": "main parts",
+    "review_note": "Read the prepare() and batch() sections raw: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/d1/worker-api/d1-database.mdx.",
+    "credibility": 95,
+    "relevancy": 90,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Official Cloudflare documentation.",
+      "relevancy": "Recording a family's choice of tutor must be one batch; this page states the batch is one SQLite transaction.",
+      "impact": "Reference for all D1 users."
+    },
+    "license": "CC BY 4.0",
+    "license_evidence": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/LICENSE",
+    "raw": [
+      {
+        "file": "sources/server-cf-d1-database-api/d1-database.mdx",
+        "from": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/d1/worker-api/d1-database.mdx",
+        "what": "D1 Database"
+      },
+      {
+        "file": "sources/server-cf-d1-database-api/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/LICENSE",
+        "what": "cloudflare-docs LICENSE"
+      }
+    ],
+    "key_points": [
+      "batch() sends many statements in one call; D1 runs them in order in one SQLite transaction and commits them together.",
+      "If one statement in a batch fails, none of the changes in the batch apply (all or nothing).",
+      "Do not put BEGIN/COMMIT in a batch or in a prepared statement; D1 rejects transaction control statements.",
+      "Use prepared statements with bound parameters (also the defence against SQL injection)."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-cf-d1-pricing",
+    "title": "D1 pricing (rows read, rows written)",
+    "authors": "Cloudflare",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://developers.cloudflare.com/d1/platform/pricing/",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: D1",
+      "stack: database cost (rows read)",
+      "learning app: leaderboards"
+    ],
+    "review": "full",
+    "review_note": "Read raw the page and both partials it renders: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/d1/platform/pricing.mdx, https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/partials/workers/d1-pricing.mdx, https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/partials/d1/faq-pricing.mdx.",
+    "credibility": 95,
+    "relevancy": 95,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Official price page of the vendor.",
+      "relevancy": "Directly explains that D1 bills rows read; every query design depends on it.",
+      "impact": "Used by every D1 customer; numbers not checked."
+    },
+    "license": "CC BY 4.0",
+    "license_evidence": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/LICENSE",
+    "raw": [
+      {
+        "file": "sources/server-cf-d1-pricing/pricing.mdx",
+        "from": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/d1/platform/pricing.mdx",
+        "what": "D1 Pricing"
+      },
+      {
+        "file": "sources/server-cf-d1-pricing/d1-pricing-partial.mdx",
+        "from": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/partials/workers/d1-pricing.mdx",
+        "what": "D1 billing metrics table (partial)"
+      },
+      {
+        "file": "sources/server-cf-d1-pricing/faq-pricing-partial.mdx",
+        "from": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/partials/d1/faq-pricing.mdx",
+        "what": "D1 pricing FAQ (partial)"
+      },
+      {
+        "file": "sources/server-cf-d1-pricing/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/LICENSE",
+        "what": "cloudflare-docs LICENSE"
+      }
+    ],
+    "key_points": [
+      "Workers Paid: first 25 billion rows read per month included, then $0.001 per million; first 50 million rows written included, then $1.00 per million; 5 GB storage included, then $0.75 per GB-month.",
+      "Workers Free: 5 million rows read and 100,000 rows written per day; limits reset at 00:00 UTC.",
+      "Rows read counts the rows a query scans, not the rows it returns: a full scan of 5,000 rows costs 5,000 rows read.",
+      "Row size does not matter: a 1 KB row and a 100 KB row each count as one row.",
+      "An index lowers rows read; a write to an indexed column adds at least one extra row written.",
+      "Every query returns a meta object with rows_read and rows_written, so a test can measure cost.",
+      "No egress charge; read replicas cost no extra."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-cf-d1-use-indexes",
+    "title": "D1: Use indexes",
+    "authors": "Cloudflare",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://developers.cloudflare.com/d1/best-practices/use-indexes/",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: D1",
+      "stack: database indexes",
+      "matching: find tutors inside a travel area",
+      "learning app: leaderboards"
+    ],
+    "review": "full",
+    "review_note": "Read the whole page raw: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/d1/best-practices/use-indexes.mdx.",
+    "credibility": 95,
+    "relevancy": 95,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Official Cloudflare documentation.",
+      "relevancy": "Teaches the exact index rules (correlated subquery, multi-column order, EXPLAIN QUERY PLAN) that keep D1 cheap.",
+      "impact": "Niche to D1 users but follows standard SQLite behaviour."
+    },
+    "license": "CC BY 4.0",
+    "license_evidence": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/LICENSE",
+    "raw": [
+      {
+        "file": "sources/server-cf-d1-use-indexes/use-indexes.mdx",
+        "from": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/d1/best-practices/use-indexes.mdx",
+        "what": "Use indexes"
+      },
+      {
+        "file": "sources/server-cf-d1-use-indexes/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/LICENSE",
+        "what": "cloudflare-docs LICENSE"
+      }
+    ],
+    "key_points": [
+      "Index columns used in WHERE, JOIN ON and uniqueness rules; an INTEGER PRIMARY KEY needs no extra index.",
+      "Check index use with EXPLAIN QUERY PLAN and look for USING INDEX; run PRAGMA optimize after you create an index.",
+      "A multi-column index is used only when the query names the leftmost columns.",
+      "Patterns that read too many rows: unindexed WHERE, unindexed JOIN column, correlated subquery with a scan inside, ORDER BY RANDOM(), LIKE with a leading %, CREATE INDEX on every request.",
+      "Find bad queries by a large ratio of rows read to rows returned.",
+      "Partial indexes (CREATE INDEX ... WHERE) keep the index small, for example only open orders."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-cf-durable-objects",
+    "title": "What are Durable Objects? (and Rules of Durable Objects)",
+    "authors": "Cloudflare",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://developers.cloudflare.com/durable-objects/concepts/what-are-durable-objects/",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: Durable Objects",
+      "matching: record the family choice safely",
+      "learning app: exam timer on the server",
+      "learning app: the server decides time and score"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/durable-objects/concepts/what-are-durable-objects.mdx in full (one partial not opened) and the section headings of https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/durable-objects/best-practices/rules-of-durable-objects.mdx.",
+    "credibility": 95,
+    "relevancy": 85,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Official Cloudflare documentation.",
+      "relevancy": "A single-threaded object per exam session or per request is one way to serialise picks and hold a server clock.",
+      "impact": "Core Cloudflare product; adoption numbers not checked."
+    },
+    "license": "CC BY 4.0",
+    "license_evidence": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/LICENSE",
+    "raw": [],
+    "key_points": [
+      "Each Durable Object has a unique ID; the runtime sends all requests for that ID to one instance, which is single-threaded.",
+      "Each object has its own durable, transactional, strongly consistent storage (SQLite-backed is recommended; 1 GB now, 10 GB at GA per the footnote).",
+      "In-memory state is lost when the object hibernates after idle time; persist what you need.",
+      "Alarms wake an object at a set time; the rules page says alarm handlers must be idempotent.",
+      "The rules page warns about races with non-storage I/O (an outbound fetch lets other requests interleave).",
+      "The page relates the model to the Actor model."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-cf-how-workers-works",
+    "title": "How Workers works",
+    "authors": "Cloudflare",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://developers.cloudflare.com/workers/reference/how-workers-works/",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: Cloudflare Workers",
+      "learning app: exam timer on the server",
+      "matching: record the family choice safely"
+    ],
+    "review": "full",
+    "review_note": "Read the whole page raw: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers/reference/how-workers-works.mdx (two embedded partials not opened).",
+    "credibility": 95,
+    "relevancy": 90,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official Cloudflare documentation of the runtime.",
+      "relevancy": "A Worker runs on this model every day; explains why global state is unsafe (matters for exam clocks and two families picking one tutor).",
+      "impact": "Workers is a major serverless platform; adoption numbers not checked."
+    },
+    "license": "CC BY 4.0",
+    "license_evidence": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/LICENSE",
+    "raw": [
+      {
+        "file": "sources/server-cf-how-workers-works/how-workers-works.mdx",
+        "from": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers/reference/how-workers-works.mdx",
+        "what": "How Workers works"
+      },
+      {
+        "file": "sources/server-cf-how-workers-works/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/LICENSE",
+        "what": "cloudflare-docs LICENSE (CC BY 4.0)"
+      }
+    ],
+    "key_points": [
+      "Workers run on the V8 engine inside isolates: light sandboxes, many per process, not one container or VM per app.",
+      "The runtime can evict an isolate at any time (machine limits, a suspicious script, resource limits), so mutable global state is not reliable.",
+      "One isolate can serve several requests at once on one event loop; other requests can run while a request awaits I/O.",
+      "Two requests have no guarantee to reach the same instance, so Cloudflare advises not to use or mutate global state."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-cf-kv-how-it-works",
+    "title": "How KV works",
+    "authors": "Cloudflare",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://developers.cloudflare.com/kv/concepts/how-kv-works/",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: KV",
+      "stack: sessions and refresh tokens"
+    ],
+    "review": "full",
+    "review_note": "Read the whole page raw: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/kv/concepts/how-kv-works.mdx.",
+    "credibility": 95,
+    "relevancy": 80,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Official Cloudflare documentation.",
+      "relevancy": "KV often keeps tokens and cached data; eventual consistency limits what KV can guard.",
+      "impact": "Core Cloudflare product."
+    },
+    "license": "CC BY 4.0",
+    "license_evidence": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/LICENSE",
+    "raw": [],
+    "key_points": [
+      "KV stores data in a few central stores and caches it in Cloudflare data centres after the first read.",
+      "A write goes to the central store; other locations can serve the old cached value until the cache expires (cacheTtl default 60 s).",
+      "KV suits data written rarely and read often; it is not a lock and not a counter.",
+      "Inference: a revoked token in KV can still be accepted in another region for up to the cache time."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-cf-storage-options",
+    "title": "Choose a data or storage product",
+    "authors": "Cloudflare",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://developers.cloudflare.com/workers/platform/storage-options/",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: D1",
+      "stack: KV",
+      "stack: object storage",
+      "stack: Durable Objects",
+      "stack: Queues",
+      "matching: record the family choice safely"
+    ],
+    "review": "full",
+    "review_note": "Read the whole page raw: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers/platform/storage-options.mdx (the products table is a partial, not opened).",
+    "credibility": 95,
+    "relevancy": 90,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Official Cloudflare documentation.",
+      "relevancy": "A Cloudflare app may use D1, KV, object storage, Durable Objects and Queues; this page says which one fits which job.",
+      "impact": "Widely read decision page; numbers not checked."
+    },
+    "license": "CC BY 4.0",
+    "license_evidence": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/LICENSE",
+    "raw": [
+      {
+        "file": "sources/server-cf-storage-options/storage-options.mdx",
+        "from": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers/platform/storage-options.mdx",
+        "what": "Choose a data or storage product"
+      },
+      {
+        "file": "sources/server-cf-storage-options/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/LICENSE",
+        "what": "cloudflare-docs LICENSE"
+      }
+    ],
+    "key_points": [
+      "KV is eventually consistent and cached on the edge; good for sessions, config and keys read very often; about 1 write per second per key; hot reads 500 us to 10 ms.",
+      "Cloudflare object storage is S3-compatible, with no egress fees and strong consistency per object.",
+      "Durable Objects give one single-threaded instance per ID with private, strongly consistent, transactional storage; fit for coordination such as bookings or per-user rate limits.",
+      "D1 is the serverless SQL database for relational, read-heavy data; one database has a maximum of 10 GB.",
+      "Queues give at-least-once delivery with batching, so consumers must accept duplicates.",
+      "D1 and Queues are built on Durable Objects."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-cf-workers-limits",
+    "title": "Workers limits",
+    "authors": "Cloudflare",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://developers.cloudflare.com/workers/platform/limits/",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: Cloudflare Workers",
+      "stack: argon2",
+      "learning app: the server decides time and score"
+    ],
+    "review": "main parts",
+    "review_note": "Read the limits table, CPU time and memory sections raw: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers/platform/limits.mdx. Skimmed the rest.",
+    "credibility": 95,
+    "relevancy": 88,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Official Cloudflare documentation.",
+      "relevancy": "Hard numbers for the paid plan: CPU, memory (the argon2 memory cost must fit), subrequests.",
+      "impact": "Reference page for all Workers users; numbers not checked."
+    },
+    "license": "CC BY 4.0",
+    "license_evidence": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/LICENSE",
+    "raw": [
+      {
+        "file": "sources/server-cf-workers-limits/limits.mdx",
+        "from": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers/platform/limits.mdx",
+        "what": "Workers limits"
+      },
+      {
+        "file": "sources/server-cf-workers-limits/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/LICENSE",
+        "what": "cloudflare-docs LICENSE"
+      }
+    ],
+    "key_points": [
+      "CPU time per HTTP request: 10 ms on Free; on Paid the default is 30 s and the maximum is 5 min (cpu_ms up to 300,000).",
+      "Waiting on fetch, KV or D1 does not count as CPU time; the page says an average Worker uses about 2.2 ms CPU per request, and auth or SSR work often 10 to 20 ms.",
+      "Memory is 128 MB per isolate (not per request), including WebAssembly memory; over the limit gives error 1102.",
+      "Subrequests: 50 per request on Free, 10,000 on Paid; Worker size 64 MiB; startup time 1 s.",
+      "Cron Triggers with intervals of 1 hour or more get up to 15 min CPU."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-cf-workers-secrets",
+    "title": "Workers secrets",
+    "authors": "Cloudflare",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://developers.cloudflare.com/workers/configuration/secrets/",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: wrangler",
+      "marketing: store ad platform keys safely",
+      "stack: keep secrets out of code"
+    ],
+    "review": "main parts",
+    "review_note": "Read the background and access sections raw: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers/configuration/secrets.mdx.",
+    "credibility": 95,
+    "relevancy": 85,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Official Cloudflare documentation.",
+      "relevancy": "Keys of payment and ad platforms must live only as Worker secrets, never in code.",
+      "impact": "Standard reference for Workers users."
+    },
+    "license": "CC BY 4.0",
+    "license_evidence": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/LICENSE",
+    "raw": [],
+    "key_points": [
+      "A secret is a binding with an encrypted text value; the code reads it from env like any variable.",
+      "Secrets are set with wrangler (wrangler secret put) or the Cloudflare web console, not in wrangler.jsonc.",
+      "env can also be imported from cloudflare:workers to read a secret outside a handler."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-ddia-2e",
+    "title": "Designing Data-Intensive Applications, 2nd edition",
+    "authors": "Martin Kleppmann, Chris Riccomini",
+    "year": 2026,
+    "type": "book",
+    "url": "https://www.oreilly.com/library/view/designing-data-intensive/9781098119058/",
+    "free": false,
+    "area": "server",
+    "serves": [
+      "stack: D1",
+      "stack: Durable Objects",
+      "matching: record the family choice safely",
+      "learning app: server API for lessons and exams"
+    ],
+    "review": "public page only",
+    "review_note": "Public O'Reilly listing and the author's page through WebSearch only. Release month differs (Feb vs Mar 2026).",
+    "credibility": 85,
+    "relevancy": 80,
+    "impact": 95,
+    "evidence": {
+      "credibility": "Academic author (Cambridge) plus industry co-author; O'Reilly edited.",
+      "relevancy": "Teaches transactions, consistency and replication behind D1, KV and DO choices.",
+      "impact": "First edition is a standard text (citation count not checked)."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Second edition of the standard book on data systems; chapters on storage and retrieval, transactions, consistency and consensus.",
+      "Provisional score from the public description; content not used."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "server-fowler-feature-toggles",
+    "title": "Feature Toggles (aka Feature Flags)",
+    "authors": "Pete Hodgson (on martinfowler.com)",
+    "year": 2017,
+    "type": "article",
+    "url": "https://martinfowler.com/articles/feature-toggles.html",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "release new features without danger",
+      "test two versions with users"
+    ],
+    "review": "main parts",
+    "review_note": "Read the opening, the table of contents, the sections on release and experiment toggles and the start of the section on ops toggles. The implementation part was not read.",
+    "credibility": 85,
+    "relevancy": 86,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Named expert on a site with a long record in software design.",
+      "relevancy": "The standard explanation of a switch that turns a feature on and off.",
+      "impact": "not checked"
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "Release Toggles allow incomplete and un-tested codepaths to be shipped to production as latent code which may never be turned on.",
+        "file": "cache/txt/server-fowler-feature-toggles/0-article.txt"
+      },
+      {
+        "text": "They should generally not stick around much longer than a week or two, although product-centric toggles may need to remain in place for a longer period.",
+        "file": "cache/txt/server-fowler-feature-toggles/0-article.txt"
+      }
+    ],
+    "key_points": [
+      "A feature flag is a switch in the code: the new code is delivered but stays off until you turn it on.",
+      "There are four kinds: release, experiment, ops and permission flags.",
+      "Release flags let you deliver unfinished work. They should live for a week or two.",
+      "Experiment flags send each person always to the same version. They live until the test has enough data.",
+      "Ops flags turn off a heavy or broken part quickly.",
+      "Each flag has a cost. Remove it when its job is done."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "server-hono-docs",
+    "title": "Hono documentation (overview, Cloudflare Workers, validation, JWT middleware)",
+    "authors": "Yusuke Wada and Hono contributors",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://hono.dev/docs/",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: Hono",
+      "stack: Valibot",
+      "stack: jose (JWT)"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw https://raw.githubusercontent.com/honojs/website/main/docs/index.md, docs/getting-started/cloudflare-workers.md, docs/guides/validation.md, docs/middleware/builtin/jwt.md; headings of docs/guides/best-practices.md.",
+    "credibility": 95,
+    "relevancy": 95,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official docs of the framework, by its maker.",
+      "relevancy": "Official reference of Hono, a Worker framework used in every route of such an API.",
+      "impact": "hono repo has 33,383 GitHub stars (search API, 2026-12)."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/honojs/website/main/LICENSE",
+    "raw": [
+      {
+        "file": "sources/server-hono-docs/index.md",
+        "from": "https://raw.githubusercontent.com/honojs/website/main/docs/index.md",
+        "what": "Hono overview"
+      },
+      {
+        "file": "sources/server-hono-docs/cloudflare-workers.md",
+        "from": "https://raw.githubusercontent.com/honojs/website/main/docs/getting-started/cloudflare-workers.md",
+        "what": "Hono on Cloudflare Workers"
+      },
+      {
+        "file": "sources/server-hono-docs/validation.md",
+        "from": "https://raw.githubusercontent.com/honojs/website/main/docs/guides/validation.md",
+        "what": "Validation"
+      },
+      {
+        "file": "sources/server-hono-docs/jwt.md",
+        "from": "https://raw.githubusercontent.com/honojs/website/main/docs/middleware/builtin/jwt.md",
+        "what": "JWT Auth Middleware"
+      },
+      {
+        "file": "sources/server-hono-docs/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/honojs/website/main/LICENSE",
+        "what": "honojs/website LICENSE (MIT)"
+      }
+    ],
+    "key_points": [
+      "Hono is a small web framework built only on Web Standards (Request, Response, fetch); it runs on Workers, Deno, Bun, Node and others.",
+      "Bindings (D1, KV, secrets) reach a handler through c.env; types come from a Bindings generic.",
+      "Validation runs as middleware before the handler; a Standard Schema validator accepts Valibot schemas.",
+      "The JWT middleware requires both secret and alg; iss is not checked unless you set it, aud is checked only if you set it.",
+      "The best-practices page advises to put handlers next to routes so types flow (no Rails-like controllers)."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-jose",
+    "title": "jose: JWT, JWS, JWE, JWK for JavaScript (README and jwtVerify)",
+    "authors": "Filip Skokan",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://github.com/panva/jose",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: jose (JWT)",
+      "learning app: the server decides time and score"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw https://raw.githubusercontent.com/panva/jose/main/README.md and docs/jwt/verify/functions/jwtVerify.md.",
+    "credibility": 90,
+    "relevancy": 88,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official docs by the maintainer of the library.",
+      "relevancy": "A standard library to sign and verify tokens in a Worker.",
+      "impact": "7,924 GitHub stars (search API); widely used npm package (downloads not checked)."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/panva/jose/main/LICENSE.md",
+    "raw": [
+      {
+        "file": "sources/server-jose/README.md",
+        "from": "https://raw.githubusercontent.com/panva/jose/main/README.md",
+        "what": "jose README"
+      },
+      {
+        "file": "sources/server-jose/jwtVerify.md",
+        "from": "https://raw.githubusercontent.com/panva/jose/main/docs/jwt/verify/functions/jwtVerify.md",
+        "what": "jwtVerify"
+      },
+      {
+        "file": "sources/server-jose/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/panva/jose/main/LICENSE.md",
+        "what": "jose LICENSE (MIT)"
+      }
+    ],
+    "key_points": [
+      "jose has zero dependencies and exports tree-shakeable ESM; it runs in Workers.",
+      "jwtVerify checks the signature and the claims set; options include an algorithms allowlist, issuer, audience, clock tolerance and maximum token age.",
+      "SignJWT builds and signs a token; decodeJwt only reads claims and does NOT verify them."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-learning-sql-3e",
+    "title": "Learning SQL, 3rd edition",
+    "authors": "Alan Beaulieu",
+    "year": 2020,
+    "type": "book",
+    "url": "https://www.oreilly.com/library/view/learning-sql-3rd/9781492057604/",
+    "free": false,
+    "area": "server",
+    "serves": [
+      "stack: SQL and relational design"
+    ],
+    "review": "public page only",
+    "review_note": "Public O'Reilly listing through WebSearch only (March 2020, about 380 pages, beginner level).",
+    "credibility": 75,
+    "relevancy": 70,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Experienced practitioner, O'Reilly edited.",
+      "relevancy": "Beginner SQL path for a reader with no knowledge.",
+      "impact": "Popular beginner book (numbers not checked)."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Beginner SQL book with one self-contained lesson per chapter; 3rd edition adds analytic functions and very large databases."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "server-mdn-http-overview",
+    "title": "MDN: An overview of HTTP (and Glossary: Idempotent)",
+    "authors": "MDN contributors (Mozilla)",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: HTTP and REST basics",
+      "learning app: server API for lessons and exams",
+      "learning app: keep answers offline and send them later"
+    ],
+    "review": "full",
+    "review_note": "Read raw https://raw.githubusercontent.com/mdn/content/main/files/en-us/web/http/guides/overview/index.md and files/en-us/glossary/idempotent/index.md; license from mdn/content LICENSE.md.",
+    "credibility": 88,
+    "relevancy": 75,
+    "impact": 95,
+    "evidence": {
+      "credibility": "Edited reference by Mozilla and community.",
+      "relevancy": "First-principles page for the reader: client, server, request, response, statelessness.",
+      "impact": "MDN is used by millions of developers."
+    },
+    "license": "CC BY-SA 2.5 (prose)",
+    "license_evidence": "https://raw.githubusercontent.com/mdn/content/main/LICENSE.md",
+    "raw": [],
+    "key_points": [
+      "HTTP is a client-server protocol: a client sends a request (method, path, headers, optional body), the server sends a response (status code, headers, body).",
+      "HTTP is stateless; cookies add sessions on top.",
+      "A method is idempotent when many identical requests have the same intended effect as one: GET, HEAD, PUT, DELETE yes; POST and PATCH not guaranteed.",
+      "Proxies and caches can sit between client and server."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-midtrans-agent-skills",
+    "title": "Midtrans Agent Skills: Snap checkout, runtime patterns, operations and go-live",
+    "authors": "PT Midtrans",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://github.com/veritrans/midtrans-agent-skills",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: Midtrans payments (sandbox)",
+      "bidding: payments stay sandbox only",
+      "learning app: server API for lessons and exams"
+    ],
+    "review": "full",
+    "review_note": "docs.midtrans.com is blocked. Read raw README.md, integrate-midtrans-payments/SKILL.md (part), references/snap-checkout.md, references/midtrans-runtime-patterns.md, references/operations-and-go-live.md (all at https://raw.githubusercontent.com/veritrans/midtrans-agent-skills/main/...). Did not run any script.",
+    "credibility": 90,
+    "relevancy": 98,
+    "impact": 60,
+    "evidence": {
+      "credibility": "Official repository of PT Midtrans (copyright line in LICENSE), written against docs.midtrans.com.",
+      "relevancy": "Exact Snap flow, webhook signature and status mapping for card and bank payments in Indonesia.",
+      "impact": "17 GitHub stars; new (2026); Midtrans itself is a major Indonesian gateway."
+    },
+    "license": "BSD-3-Clause",
+    "license_evidence": "https://raw.githubusercontent.com/veritrans/midtrans-agent-skills/main/LICENSE",
+    "raw": [
+      {
+        "file": "sources/server-midtrans-agent-skills/snap-checkout.md",
+        "from": "https://raw.githubusercontent.com/veritrans/midtrans-agent-skills/main/integrate-midtrans-payments/references/snap-checkout.md",
+        "what": "Snap Checkout Playbook"
+      },
+      {
+        "file": "sources/server-midtrans-agent-skills/midtrans-runtime-patterns.md",
+        "from": "https://raw.githubusercontent.com/veritrans/midtrans-agent-skills/main/integrate-midtrans-payments/references/midtrans-runtime-patterns.md",
+        "what": "Midtrans Runtime Patterns"
+      },
+      {
+        "file": "sources/server-midtrans-agent-skills/operations-and-go-live.md",
+        "from": "https://raw.githubusercontent.com/veritrans/midtrans-agent-skills/main/integrate-midtrans-payments/references/operations-and-go-live.md",
+        "what": "Operations And Go-Live"
+      },
+      {
+        "file": "sources/server-midtrans-agent-skills/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/veritrans/midtrans-agent-skills/main/LICENSE",
+        "what": "LICENSE (BSD 3-Clause)"
+      }
+    ],
+    "key_points": [
+      "Snap flow: create the local order, set state creating_payment, call POST https://app.sandbox.midtrans.com/snap/v1/transactions with Basic auth base64(serverKey + ':'), store the token, set awaiting_payment, open Snap.",
+      "Frontend callbacks (onSuccess etc.) are UX hints only; fulfil only from a verified webhook or a server-side status lookup (GET /v2/{order_id}/status on api.sandbox.midtrans.com).",
+      "Signature: SHA512(order_id + status_code + gross_amount + key), using the raw gross_amount string from the payload.",
+      "The repo says that since 28 October 2026 the key is the Signature Secret Key, not the server key; older accounts start with equal values until a new server key is made.",
+      "Webhook: verify first, map transaction_status and fraud_status with one rule, be idempotent, return 2xx fast, log only allowlisted fields; a late pending/expire must not overwrite paid.",
+      "Status map: settlement = paid; capture = paid only with accepted fraud status; pending; deny/cancel/expire/failure = failed; refund/partial_refund.",
+      "order_id must be unique per attempt; gross_amount is an integer IDR; without page_expiry a Snap token lives 24 hours; request body under 16 KB.",
+      "Notification URL: public HTTPS, no redirects, TLS 1.2 still enabled; IP allowlists do not replace signature checks."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-midtrans-nodejs-client",
+    "title": "Midtrans Node.js client README",
+    "authors": "Midtrans",
+    "year": 2024,
+    "type": "docs",
+    "url": "https://github.com/Midtrans/midtrans-nodejs-client",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: Midtrans payments (sandbox)"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw https://raw.githubusercontent.com/Midtrans/midtrans-nodejs-client/master/README.md (sections 2.2 Snap, 2.3 HTTP notification, 2.4 transaction actions, 4 override notification URL) and LICENSE.",
+    "credibility": 90,
+    "relevancy": 85,
+    "impact": 65,
+    "evidence": {
+      "credibility": "Official Midtrans library repository.",
+      "relevancy": "Shows the reference way to handle a notification: fetch the status from Midtrans, do not trust the POST body alone.",
+      "impact": "222 GitHub stars (search API)."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/Midtrans/midtrans-nodejs-client/master/LICENSE",
+    "raw": [],
+    "key_points": [
+      "isProduction: false selects the sandbox; the Snap JS sandbox URL is https://app.sandbox.midtrans.com/snap/snap.js with data-client-key.",
+      "Do not update the database from frontend callbacks only; use a separate notification endpoint.",
+      "apiClient.transaction.notification() re-fetches the status from Midtrans for the order in the notification.",
+      "The X-Override-Notification header changes the notification URL for one transaction.",
+      "Transaction actions: status, approve, deny, cancel, expire, refund."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-midtrans-pricing",
+    "title": "Midtrans: transparent pricing (fee for each payment method)",
+    "authors": "Midtrans",
+    "year": 2026,
+    "type": "website",
+    "url": "https://midtrans.com/pricing",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "set prices: cost of a payment",
+      "choose which payment methods to offer"
+    ],
+    "review": "main parts",
+    "review_note": "Read the English price page on 16 December 2026: all payment methods and the start of the Indonesian explanation.",
+    "credibility": 86,
+    "relevancy": 87,
+    "impact": 55,
+    "evidence": {
+      "credibility": "Official price list of the payment provider; prices can change at any time.",
+      "relevancy": "Gives the real cost of each payment method in Indonesia, so it goes directly into the cost of a package.",
+      "impact": "not checked"
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "This is all you will be charged - setting up is free, and you're only charged for successful transactions",
+        "file": "cache/txt/server-midtrans-pricing/0-pricing.txt"
+      },
+      {
+        "text": "All charges are exclusive of Value-Added Tax (VAT), except for QRIS, GoPay, and ShopeePay",
+        "file": "cache/txt/server-midtrans-pricing/0-pricing.txt"
+      }
+    ],
+    "key_points": [
+      "Set-up is free. The seller pays only for successful payments.",
+      "Bank transfer (virtual account): Rp4,000 for each payment.",
+      "QRIS 0.7%; GoPay and ShopeePay 2%; DANA and OVO 1.5%.",
+      "Credit card: 2.9% plus Rp2,000.",
+      "Indomaret and Alfamart counters: Rp5,000. PayLater: Akulaku 1.7%, Kredivo 2%.",
+      "Withdrawal to any bank account: Rp5,000 for each transaction; to GoPay Rp2,500.",
+      "VAT comes on top, except for QRIS, GoPay and ShopeePay.",
+      "A fixed fee is better for a large payment, a percentage is better for a small one."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "server-owasp-asvs5",
+    "title": "OWASP Application Security Verification Standard 5.0 (V7 Session Management, V9 Self-contained Tokens)",
+    "authors": "OWASP ASVS project (Cuthbert, Grossman, Lang)",
+    "year": 2025,
+    "type": "standard",
+    "url": "https://github.com/OWASP/ASVS",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: jose (JWT)",
+      "stack: sessions and refresh tokens"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw README.md and 5.0/en/0x18-V9-Self-contained-Tokens.md in full; downloaded 5.0/en/0x16-V7-Session-Management.md and read it in part.",
+    "credibility": 92,
+    "relevancy": 80,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official OWASP standard, versioned 5.0.0 (May 2025).",
+      "relevancy": "Gives testable requirements for token and session code.",
+      "impact": "Used as a verification baseline in industry; repo 3,901 stars."
+    },
+    "license": "CC BY-SA 4.0",
+    "license_evidence": "https://raw.githubusercontent.com/OWASP/ASVS/master/README.md",
+    "raw": [],
+    "key_points": [
+      "9.1.1: validate a token signature or MAC before using its content.",
+      "9.1.2: allow only listed algorithms; never 'none'.",
+      "9.1.3: take verification keys only from trusted, pre-configured sources (not from a jku/x5u header).",
+      "9.2.1: check nbf and exp; 9.2.2: check the token type and purpose; 9.2.3: check aud against an allowlist.",
+      "ASVS 5.0.0 is the stable version dated May 2025."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-owasp-password-storage",
+    "title": "OWASP Password Storage Cheat Sheet",
+    "authors": "OWASP Cheat Sheet Series",
+    "year": 2025,
+    "type": "standard",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: argon2",
+      "stack: staff and app login"
+    ],
+    "review": "full",
+    "review_note": "Read the whole cheat sheet raw: https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Password_Storage_Cheat_Sheet.md.",
+    "credibility": 88,
+    "relevancy": 95,
+    "impact": 90,
+    "evidence": {
+      "credibility": "OWASP community standard, edited and widely cited.",
+      "relevancy": "Gives the argon2id baseline (m=19456, t=2, p=1) and pepper advice that password code on a Worker can use directly.",
+      "impact": "Cheat sheet repo has 34,485 GitHub stars; cited across the industry."
+    },
+    "license": "CC BY-SA 4.0",
+    "license_evidence": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/LICENSE.md",
+    "raw": [
+      {
+        "file": "sources/server-owasp-password-storage/Password_Storage_Cheat_Sheet.md",
+        "from": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Password_Storage_Cheat_Sheet.md",
+        "what": "Password Storage Cheat Sheet"
+      },
+      {
+        "file": "sources/server-owasp-password-storage/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/LICENSE.md",
+        "what": "CheatSheetSeries LICENSE (CC BY-SA 4.0)"
+      }
+    ],
+    "key_points": [
+      "Hash passwords with a slow, salted function; never encrypt them and never store plain text.",
+      "First choice: Argon2id with at least 19 MiB memory, 2 iterations, parallelism 1 (m=19456, t=2, p=1).",
+      "Equal-strength Argon2id options: 46 MiB/t=1, 19 MiB/t=2, 12 MiB/t=3, 9 MiB/t=4, 7 MiB/t=5, all p=1.",
+      "Fallbacks: scrypt N=2^17, r=8, p=1; bcrypt work factor 10 or more (72-byte limit); PBKDF2-HMAC-SHA256 with 600,000 iterations for FIPS.",
+      "A salt is unique per password; a pepper is one shared secret stored apart from the database, for defence in depth.",
+      "Raise the work factor over time and re-hash at the next login."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-owasp-rest-security",
+    "title": "OWASP REST Security Cheat Sheet",
+    "authors": "OWASP Cheat Sheet Series",
+    "year": 2025,
+    "type": "standard",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "matching: keep the tutor fee hidden from families",
+      "matching: record the family choice safely",
+      "learning app: the server decides time and score",
+      "marketing: approve before publish"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw the JWT, out-of-order execution, input validation and error sections: https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/REST_Security_Cheat_Sheet.md.",
+    "credibility": 88,
+    "relevancy": 85,
+    "impact": 85,
+    "evidence": {
+      "credibility": "OWASP community standard.",
+      "relevancy": "Its out-of-order workflow section maps to the family's pick of a tutor and to an approve-before-publish rule for ads.",
+      "impact": "Part of the 34k-star cheat sheet series."
+    },
+    "license": "CC BY-SA 4.0",
+    "license_evidence": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/LICENSE.md",
+    "raw": [],
+    "key_points": [
+      "Reject unsigned JWTs (alg none); the verifier picks the algorithm from its own config, never from the token header.",
+      "For API access tokens require and check iss, aud and exp.",
+      "Out-of-order execution: a client can call a later workflow step directly (confirm before pay); enforce the state machine on the server for every request.",
+      "Validate input type, length and range; check Content-Type; return generic error messages.",
+      "Keep audit logs of security-relevant events."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-owasp-session-management",
+    "title": "OWASP Session Management Cheat Sheet",
+    "authors": "OWASP Cheat Sheet Series",
+    "year": 2025,
+    "type": "standard",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: sessions and refresh tokens",
+      "learning app: leaderboards"
+    ],
+    "review": "main parts",
+    "review_note": "Read the entropy, token storage and cookie sections raw: https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Session_Management_Cheat_Sheet.md.",
+    "credibility": 88,
+    "relevancy": 85,
+    "impact": 85,
+    "evidence": {
+      "credibility": "OWASP community standard.",
+      "relevancy": "An app that issues sessions and refresh-token families needs the safe defaults that this sheet defines.",
+      "impact": "Part of the 34k-star cheat sheet series."
+    },
+    "license": "CC BY-SA 4.0",
+    "license_evidence": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/LICENSE.md",
+    "raw": [],
+    "key_points": [
+      "A session ID needs at least 64 bits of entropy from a CSPRNG; at 10,000 guesses per second that takes about 585 years to guess.",
+      "For a stored token or verifier, use at least 128 bits, preferably 160 or more.",
+      "Store a hash of the token (identifier plus secret verifier split) so a leaked session table cannot be replayed.",
+      "Cookies: Secure, HttpOnly, SameSite; never keep tokens in localStorage or sessionStorage.",
+      "Regenerate the session ID after login and end it on logout on the server side."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-owasp-top10-2025",
+    "title": "OWASP Top 10:2025",
+    "authors": "OWASP Top 10 team (van der Stock, Glas, Smithline, Janca, Gigler)",
+    "year": 2025,
+    "type": "standard",
+    "url": "https://owasp.org/Top10/2025/",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: web security",
+      "matching: keep the tutor fee hidden from families",
+      "marketing: protect the ad account API"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw https://raw.githubusercontent.com/OWASP/Top10/master/2025/docs/en/0x00_2025-Introduction.md and A01_2025-Broken_Access_Control.md, plus README.md.",
+    "credibility": 92,
+    "relevancy": 85,
+    "impact": 98,
+    "evidence": {
+      "credibility": "Official OWASP project, data from contributed application tests.",
+      "relevancy": "A map of the risks for a Worker API; A01 (broken access control) matches the rule that families never see the tutor fee.",
+      "impact": "The best-known web security awareness list; repo 6,742 stars."
+    },
+    "license": "CC BY-SA 4.0",
+    "license_evidence": "https://raw.githubusercontent.com/OWASP/Top10/master/LICENSE",
+    "raw": [
+      {
+        "file": "sources/server-owasp-top10-2025/0x00_2025-Introduction.md",
+        "from": "https://raw.githubusercontent.com/OWASP/Top10/master/2025/docs/en/0x00_2025-Introduction.md",
+        "what": "Introduction (Top 10:2025)"
+      },
+      {
+        "file": "sources/server-owasp-top10-2025/A01_2025-Broken_Access_Control.md",
+        "from": "https://raw.githubusercontent.com/OWASP/Top10/master/2025/docs/en/A01_2025-Broken_Access_Control.md",
+        "what": "A01:2025 Broken Access Control"
+      },
+      {
+        "file": "sources/server-owasp-top10-2025/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/OWASP/Top10/master/LICENSE",
+        "what": "Top10 LICENSE (CC BY-SA 4.0)"
+      }
+    ],
+    "key_points": [
+      "The 2025 list: A01 Broken Access Control, A02 Security Misconfiguration, A03 Software Supply Chain Failures, A04 Cryptographic Failures, A05 Injection, A06 Insecure Design, A07 Authentication Failures, A08 Software or Data Integrity Failures, A09 Security Logging and Alerting Failures, A10 Mishandling of Exceptional Conditions.",
+      "A01 stays first: 100 % of tested applications had some form of broken access control; average incidence 3.73 %.",
+      "A02 Misconfiguration moved from 5th (2021) to 2nd; A03 extends 'vulnerable components' to the whole supply chain.",
+      "A10 is new and holds 24 CWEs about error handling and failing open."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-posthog-flag-best-practices",
+    "title": "PostHog feature flag best practices",
+    "authors": "PostHog",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://posthog.com/docs/feature-flags/best-practices",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: PostHog feature flags",
+      "stack: feature flags"
+    ],
+    "review": "full",
+    "review_note": "Read raw https://raw.githubusercontent.com/PostHog/posthog.com/master/contents/docs/feature-flags/best-practices.mdx and contents/docs/feature-flags/index.mdx; LICENSE says the /contents/ folder is MIT.",
+    "credibility": 88,
+    "relevancy": 85,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Official vendor docs of the flag service.",
+      "relevancy": "Gates new work by flags and mirrors them to an analytics tool; practical rules for flag hygiene.",
+      "impact": "posthog.com repo 1,208 stars; PostHog is widely used (numbers not checked)."
+    },
+    "license": "MIT (contents folder only)",
+    "license_evidence": "https://raw.githubusercontent.com/PostHog/posthog.com/master/LICENSE",
+    "raw": [],
+    "key_points": [
+      "A flag is a pure function of flag key and distinct ID: same inputs, same answer.",
+      "Rollout hash: position = first 15 hex digits of sha1(flag_key + '.' + distinct_id) / LONG_SCALE; the user is in when position <= rollout % / 100.",
+      "Server-side local evaluation is the recommended default; evaluate once and record the result.",
+      "undefined means 'not evaluated yet', not false.",
+      "Clean up a flag at 100 %; call a flag in as few places as possible; roll out progressively."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-rfc7519-jwt",
+    "title": "RFC 7519: JSON Web Token (JWT)",
+    "authors": "Michael B. Jones, John Bradley, Nat Sakimura",
+    "year": 2015,
+    "type": "standard",
+    "url": "https://www.rfc-editor.org/rfc/rfc7519",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "keep a person logged in",
+      "app login tokens"
+    ],
+    "review": "main parts",
+    "review_note": "Read from the saved HTML of rfc-editor.org (cache/raw/server-rfc7519-jwt/0-rfc.html; the text copy kept only 1,101 words): the abstract, terminology, the registered claims of section 4.1 (exp, nbf, iat, jti), the example header, section 11 (Security Considerations: trust decisions, signing and encryption order) and section 12 (Privacy Considerations). The IANA sections were skimmed.",
+    "credibility": 98,
+    "relevancy": 72,
+    "impact": 92,
+    "evidence": {
+      "credibility": "Official internet standard (IETF Standards Track).",
+      "relevancy": "Defines the token that proves a login between the app and the server.",
+      "impact": "not checked"
+    },
+    "license": "IETF Trust legal provisions",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "Omitting privacy-sensitive information from a JWT is the simplest way of minimizing privacy issues.",
+        "file": "cache/raw/server-rfc7519-jwt/0-rfc.html"
+      }
+    ],
+    "key_points": [
+      "A JWT carries a JSON claims set; a claim is a name/value pair about a subject.",
+      "The exp claim gives a time on or after which the token must not be accepted; a leeway of a few minutes for clock skew is allowed.",
+      "nbf (not before), iat (issued at) and jti (a unique ID that can prevent replay) are other registered claims; all are optional.",
+      "The contents of a JWT cannot be trusted unless they are cryptographically secured and the signing key is under the issuer's control.",
+      "A signed JWT is readable by anyone: privacy-sensitive data must be encrypted, sent only over TLS, or better left out."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "server-rfc8725-jwt-bcp",
+    "title": "RFC 8725: JSON Web Token Best Current Practices",
+    "authors": "Yaron Sheffer, Dick Hardt, Michael B. Jones",
+    "year": 2020,
+    "type": "standard",
+    "url": "https://www.rfc-editor.org/rfc/rfc8725",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "keep a person logged in safely"
+    ],
+    "review": "main parts",
+    "review_note": "Read part of the introduction and sections 2.1 (weak signatures), 3.1 and 3.2 (check the algorithm) on rfc-editor.org.",
+    "credibility": 98,
+    "relevancy": 74,
+    "impact": 70,
+    "evidence": {
+      "credibility": "Official best current practice of the IETF.",
+      "relevancy": "Short list of the mistakes that break login tokens.",
+      "impact": "not checked"
+    },
+    "license": "IETF Trust legal provisions",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "The algorithm can be changed to \"none\" by an attacker, and some libraries would trust this value and \"validate\" the JWT without checking any signature.",
+        "file": "cache/txt/server-rfc8725-jwt-bcp/0-rfc.txt"
+      }
+    ],
+    "key_points": [
+      "Some libraries accepted a token with the algorithm \"none\", so an attacker could write any content.",
+      "Another attack changes RS256 to HS256 and uses the public key as the secret.",
+      "The program must name the allowed algorithms and refuse all others.",
+      "Use each key with exactly one algorithm, and check this every time.",
+      "Plan for a change of algorithm, because old ones become weak."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "server-rfc9106-argon2",
+    "title": "RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications",
+    "authors": "Alex Biryukov, Daniel Dinu, Dmitry Khovratovich, Simon Josefsson",
+    "year": 2021,
+    "type": "standard",
+    "url": "https://www.rfc-editor.org/rfc/rfc9106",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "store passwords safely"
+    ],
+    "review": "main parts",
+    "review_note": "Read section 4 (Parameter Choice) on rfc-editor.org. The algorithm itself was not read.",
+    "credibility": 98,
+    "relevancy": 70,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Official document of the internet standards bodies.",
+      "relevancy": "Gives the settings for the password hash of a login.",
+      "impact": "not checked"
+    },
+    "license": "IETF Trust legal provisions",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "If you do not know the difference between the types or you consider side-channel attacks to be a viable threat, choose Argon2id.",
+        "file": "cache/txt/server-rfc9106-argon2/0-rfc.txt"
+      }
+    ],
+    "key_points": [
+      "A password is never stored. The server stores a slow hash, and Argon2id is the recommended type if you do not know the difference.",
+      "First recommended option: 1 pass, 4 lanes, 2 GiB of memory, 128-bit salt, 256-bit result.",
+      "Second recommended option, for less memory: 3 passes, 4 lanes, 64 MiB of memory.",
+      "The first pass of this reading list had these memory numbers only from a search summary. They are now confirmed.",
+      "The memory makes an attack with special computers expensive.",
+      "Inference: a small serverless function often cannot give 64 MiB to each login, so test the limit of your platform before you choose the setting."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "server-rfc9110-http-semantics",
+    "title": "RFC 9110: HTTP Semantics",
+    "authors": "Roy T. Fielding, Mark Nottingham, Julian Reschke",
+    "year": 2022,
+    "type": "standard",
+    "url": "https://www.rfc-editor.org/rfc/rfc9110",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: HTTP",
+      "understand how a page travels to the screen",
+      "payments: safe retry"
+    ],
+    "review": "main parts",
+    "review_note": "Read section 1.1 (purpose), 9.2.2 (idempotent methods), the status code classes in section 15 and 15.5.10 (409 Conflict) on rfc-editor.org. This is a small part of a document of about 68,000 words.",
+    "credibility": 99,
+    "relevancy": 80,
+    "impact": 97,
+    "evidence": {
+      "credibility": "The official internet standard for HTTP.",
+      "relevancy": "Final answer for questions on methods and status codes of an API.",
+      "impact": "All web traffic follows it; no number checked"
+    },
+    "license": "IETF Trust legal provisions",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "A request method is considered \"idempotent\" if the intended effect on the server of multiple identical requests with that method is the same as the effect for a single such request.",
+        "file": "cache/txt/server-rfc9110-http-semantics/0-rfc.txt"
+      }
+    ],
+    "key_points": [
+      "HTTP is a set of rules for requests and answers. Each request can be understood alone (stateless).",
+      "The first digit of the status code gives the class: 2 success, 3 redirect, 4 mistake of the caller, 5 mistake of the server.",
+      "Idempotent means: to send the same request many times has the same effect as to send it once. GET, PUT and DELETE are idempotent. POST is not.",
+      "A program may repeat an idempotent request by itself after a broken connection. It should not repeat a POST without a special protection.",
+      "409 Conflict means: the request does not fit the present state, and the person can perhaps solve it and send it again."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "server-sql-performance-explained",
+    "title": "SQL Performance Explained",
+    "authors": "Markus Winand",
+    "year": 2012,
+    "type": "book",
+    "url": "https://use-the-index-luke.com/sql-performance-explained",
+    "free": false,
+    "area": "server",
+    "serves": [
+      "stack: D1",
+      "stack: SQL and relational design"
+    ],
+    "review": "public page only",
+    "review_note": "Public description through WebSearch only (sold as PDF and print from about 9.95 EUR).",
+    "credibility": 80,
+    "relevancy": 75,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Known expert, self-published.",
+      "relevancy": "Indexing depth beyond the D1 page.",
+      "impact": "Well known among developers (numbers not checked)."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Paid book form of Use The Index, Luke; same content plus PDF and print."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "server-sqlite-query-planner",
+    "title": "SQLite: Query Planning and EXPLAIN QUERY PLAN",
+    "authors": "SQLite developers",
+    "year": null,
+    "type": "docs",
+    "url": "https://sqlite.org/queryplanner.html",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: SQL and Cloudflare D1 (D1 is SQLite)",
+      "keep the cost of reading rows low"
+    ],
+    "review": "main parts",
+    "review_note": "Read the overview and sections 1.1, 1.2 and the start of 1.3 of \"Query Planning\", and the start of section 1 of \"EXPLAIN QUERY PLAN\" (https://sqlite.org/eqp.html). The parts on sorting and on many columns were not read.",
+    "credibility": 98,
+    "relevancy": 90,
+    "impact": 95,
+    "evidence": {
+      "credibility": "The documentation of the makers of SQLite.",
+      "relevancy": "Explains with one small table why a query reads all rows or only one. A database that bills each row read makes this daily knowledge.",
+      "impact": "37.5% of the people in the Stack Overflow survey 2025 used SQLite in the last year"
+    },
+    "license": "public domain (stated for code and documentation on the copyright page)",
+    "license_evidence": "https://sqlite.org/copyright.html",
+    "quotes": [
+      {
+        "text": "When programming in SQL you tell the system what you want to compute, not how to compute it.",
+        "file": "cache/txt/server-sqlite-query-planner/0-queryplanner.txt"
+      },
+      {
+        "text": "With a table of only 7 rows, a full table scan is acceptable, but if the table contained 7 million rows, a full table scan might read megabytes of content in order to find a single 8-byte number.",
+        "file": "cache/txt/server-sqlite-query-planner/0-queryplanner.txt"
+      }
+    ],
+    "key_points": [
+      "SQL says what you want, not how to get it. A part of the database, the query planner, chooses the way.",
+      "Without an index, the database reads every row (full table scan). For 7 rows this is fine, for 7 million rows it is slow.",
+      "An index is a second table that is sorted by the column you search. The database finds the place quickly and then reads only the rows it needs.",
+      "The planner needs your help: programmers must add the indexes.",
+      "The command EXPLAIN QUERY PLAN shows if a query uses an index.",
+      "The output format of this command can change, so do not build a program on it."
+    ],
+    "raw": [
+      {
+        "file": "sources/server-sqlite-query-planner/queryplanner.html",
+        "from": "https://sqlite.org/queryplanner.html",
+        "what": "Query Planning",
+        "selector": "body"
+      },
+      {
+        "file": "sources/server-sqlite-query-planner/eqp.html",
+        "from": "https://sqlite.org/eqp.html",
+        "what": "EXPLAIN QUERY PLAN",
+        "selector": "body"
+      }
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-stripe-idempotency",
+    "title": "Idempotent requests (Stripe API reference) and the Stripe article on idempotency",
+    "authors": "Stripe",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://docs.stripe.com/api/idempotent_requests",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "payments: never charge twice",
+      "safe retry after a broken connection"
+    ],
+    "review": "full",
+    "review_note": "Read the API page in full and the middle part of the article https://stripe.com/blog/idempotency (exactly-once part).",
+    "credibility": 88,
+    "relevancy": 87,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Manual of a large payment company that describes its own rule.",
+      "relevancy": "Shows the pattern that stops a double payment when a family taps \"pay\" twice.",
+      "impact": "not checked"
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "Stripe saves the status code and body of the first request made with a given idempotency key after endpoint execution begins",
+        "file": "cache/txt/server-stripe-idempotency/1-md.txt"
+      },
+      {
+        "text": "Avoid using sensitive data (for example, email addresses or personal identifiers) as idempotency keys.",
+        "file": "cache/txt/server-stripe-idempotency/1-md.txt"
+      }
+    ],
+    "key_points": [
+      "The client makes a random key and sends it with the request. The server stores the first answer under this key.",
+      "If the client sends the same key again, the server returns the stored answer and does not charge again.",
+      "If the same key comes with other data, the server answers with an error.",
+      "Stripe (API v1) deletes a key after at least 24 hours. After that, the same key counts as a new request.",
+      "Do not use an e-mail address or other personal data as the key.",
+      "GET and DELETE need no key, because they are idempotent already."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "server-use-the-index-luke",
+    "title": "Use The Index, Luke: a guide to database performance for developers",
+    "authors": "Markus Winand",
+    "year": null,
+    "type": "book",
+    "url": "https://use-the-index-luke.com/",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: SQL",
+      "keep the cost of reading rows low"
+    ],
+    "review": "main parts",
+    "review_note": "Read the first parts of the pages \"Anatomy of an SQL Index\", \"The Search Tree\" and \"Concatenated Indexes\". The other chapters were not read.",
+    "credibility": 82,
+    "relevancy": 86,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Known expert who also sells a book and training on the topic.",
+      "relevancy": "Explains in plain words how an index works and why the order of columns matters.",
+      "impact": "not checked"
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "Searching in a database index is like searching in a printed telephone directory.",
+        "file": "cache/txt/server-use-the-index-luke/1-anatomy.txt"
+      },
+      {
+        "text": "the column order of a concatenated index has great impact on its usability so it must be chosen carefully",
+        "file": "cache/txt/server-use-the-index-luke/4-concatenated-keys.txt"
+      }
+    ],
+    "key_points": [
+      "An index is a sorted copy of some columns, like the index at the end of a book. It needs space and is updated with every change.",
+      "The database uses two structures: a chain of sorted pages and a search tree (B-tree) above them.",
+      "In a balanced tree, the way from the top to each page has the same length, so every search needs few steps.",
+      "An index on two columns is sorted by the first column, then by the second. A search with only the second column cannot use it.",
+      "A slow query often looks fast on a small test computer and fails later with real data."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "server-valibot",
+    "title": "Valibot guides: Introduction",
+    "authors": "Fabian Hiller and contributors",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://valibot.dev/guides/introduction/",
+    "free": true,
+    "area": "server",
+    "serves": [
+      "stack: Valibot",
+      "learning app: the server decides time and score",
+      "learning app: keep answers offline and send them later",
+      "marketing: validate ad data"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw https://raw.githubusercontent.com/open-circle/valibot/main/website/src/routes/guides/(get-started)/introduction/index.mdx and the LICENSE.md.",
+    "credibility": 90,
+    "relevancy": 90,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Official docs by the author of the library.",
+      "relevancy": "Validates every request body with small schemas that the server and the browser can share.",
+      "impact": "open-circle/valibot has 9,170 GitHub stars (search API)."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/open-circle/valibot/main/LICENSE.md",
+    "raw": [],
+    "key_points": [
+      "A schema describes the shape of data and checks it at run time; TypeScript types alone are not executed.",
+      "Valibot is modular, so the bundle starts below 700 bytes; no dependencies; 100 % test coverage claimed.",
+      "The library is based on a bachelor thesis by the author (linked from the page).",
+      "Inference: validate at the edge of the server (request bodies, webhook payloads) and never trust a client value."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "server-web-app-security-2e",
+    "title": "Web Application Security, 2nd edition",
+    "authors": "Andrew Hoffman",
+    "year": 2024,
+    "type": "book",
+    "url": "https://www.oreilly.com/library/view/web-application-security/9781098143923/",
+    "free": false,
+    "area": "server",
+    "serves": [
+      "stack: web security"
+    ],
+    "review": "public page only",
+    "review_note": "Public O'Reilly listing through WebSearch only; publication month differs between sources (Jan to May 2024).",
+    "credibility": 75,
+    "relevancy": 70,
+    "impact": 70,
+    "evidence": {
+      "credibility": "Industry security engineer, O'Reilly edited.",
+      "relevancy": "Broad attack and defence background for the Worker API.",
+      "impact": "Known in its niche (numbers not checked)."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Three parts: reconnaissance, offense, defense; 2nd edition adds GraphQL, cloud and CDN topics."
+    ],
+    "access": "paid"
+  },
+  {
+    "area": "server",
+    "id": "server-midtrans-docs",
+    "title": "Midtrans documentation: Snap integration guide, HTTP notifications (webhooks), transaction status cycle, sandbox testing",
+    "authors": "Midtrans (PT Midtrans, GoTo Financial)",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://docs.midtrans.com/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "payments: card, bank transfer and e-wallet payments in Indonesia",
+      "payments: webhooks and idempotent handling",
+      "payments: sandbox testing"
+    ],
+    "review": "main parts",
+    "review_note": "Read in cache/txt/server-midtrans-docs/: the Snap integration guide (the three steps, the token request fields, snap.js), the HTTP notification (webhook) page in full (configuration, sample bodies, signature key, status codes, retries, best practices), the notification verification page, the transaction status table and the sandbox testing page (test credentials). The FAQ lists were skimmed.",
+    "credibility": 92,
+    "relevancy": 92,
+    "impact": 70,
+    "evidence": {
+      "credibility": "Official documentation of a licensed Indonesian payment gateway.",
+      "relevancy": "The official reference of the payment tool of an Indonesian marketplace: how money arrives and how to trust the message that says so.",
+      "impact": "Midtrans is a major payment gateway in Indonesia; numbers not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked (no open license on the page)",
+    "quotes": [
+      {
+        "text": "Implement notification handling in an idempotent way. In extremely rare cases, we may send multiple notifications for the same transaction event.",
+        "file": "cache/txt/server-midtrans-docs/2-webhooks.txt"
+      },
+      {
+        "text": "SHA512(order_id+status_code+gross_amount+SignatureSecretKey)",
+        "file": "cache/txt/server-midtrans-docs/2-webhooks.txt"
+      }
+    ],
+    "key_points": [
+      "Snap flow in three steps: the backend asks for a Snap token with the Server Key, the frontend shows the payment page (snap.js or redirect_url), the customer pays.",
+      "A token request needs at least the Server Key, a unique order_id (one use only, at most 50 characters) and gross_amount (an integer).",
+      "Midtrans posts an HTTP notification to a public HTTPS URL on a standard port; it cannot reach localhost, a password-protected URL or a VPN.",
+      "Check the signature_key: SHA512 of order_id + status_code + gross_amount + the secret key; or confirm with the GET Status API.",
+      "A payment is successful when status_code is 200, transaction_status is settlement or capture, and fraud_status (if present) is ACCEPT.",
+      "Statuses: pending, capture, settlement, deny, cancel, expire, failure (and refund).",
+      "Answer 200 fast (ideally within 5 seconds; Midtrans waits up to 15). Retries depend on the code: 500 once, 503 four times, 400/404 twice, others five times; 2xx means no retry.",
+      "Notifications can repeat or arrive out of order (settlement before pending): handle them idempotently by order_id and parse JSON loosely so new fields do not break the handler.",
+      "Frontend callback data can be changed by the user; always verify the status on the server."
+    ]
+  },
+  {
+    "area": "server",
+    "id": "server-ietf-idempotency-key",
+    "title": "The Idempotency-Key HTTP Header Field (IETF HTTPAPI working group draft)",
+    "authors": "Jayadeba Jena, Sanjay Dalal (IETF HTTPAPI working group)",
+    "year": 2026,
+    "type": "standard",
+    "url": "https://github.com/ietf-wg-httpapi/idempotency",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "payments: webhooks and idempotent handling",
+      "stack: HTTP APIs"
+    ],
+    "review": "main parts",
+    "review_note": "Read the current working draft from GitHub (raw draft-ietf-httpapi-idempotency-key-header.md on the main branch, read 2026-12-17, not saved in the cache): introduction, header syntax, uniqueness, expiry, fingerprints, enforcement and the error scenarios (400, 422, 409). The security section was skimmed.",
+    "credibility": 88,
+    "relevancy": 86,
+    "impact": 60,
+    "evidence": {
+      "credibility": "IETF working group draft; not yet an RFC, so details can change.",
+      "relevancy": "The general pattern for safe retries of a payment or booking request, beyond one vendor.",
+      "impact": "Draft, already used by several payment APIs as a convention; numbers not checked."
+    },
+    "license": "IETF Trust legal provisions (code components BSD)",
+    "license_evidence": "cache/txt/license-pages/5-ietf.txt",
+    "key_points": [
+      "An idempotent operation gives the same result whether it runs once or many times; POST and PATCH are not idempotent by default.",
+      "The client sends a unique Idempotency-Key header (a UUID is recommended) so the server can recognise a retry of the same request.",
+      "A key must not be reused with a different payload; a server may store a fingerprint of the payload with the key to detect this.",
+      "First request: process normally. Retry after completion: return a response consistent with the first result. Retry while the first is still running: 409 Conflict.",
+      "Missing key where required: 400. Same key with a different payload: 422.",
+      "Servers should document their key rules and the expiry time of keys."
+    ]
+  },
+  {
+    "area": "server",
+    "id": "server-cf-workers-get-started",
+    "title": "Cloudflare Workers: Get started guide, Workers best practices, and D1 get started",
+    "authors": "Cloudflare",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://developers.cloudflare.com/workers/get-started/guide/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: Cloudflare Workers",
+      "stack: Cloudflare D1"
+    ],
+    "review": "main parts",
+    "review_note": "Read in cache/txt/server-cf-workers-get-started/: the Get started guide (create, develop, deploy), the whole Workers Best Practices page (configuration, request handling, architecture, observability, code patterns) and the D1 Get started tutorial (create a database, bind it, run schema locally and remotely). The same D1 page was saved again as server-cf-d1-get-started.",
+    "credibility": 95,
+    "relevancy": 92,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official Cloudflare documentation.",
+      "relevancy": "The official start and the rules of good practice for the server platform of the stack.",
+      "impact": "Cloudflare Workers serve a large share of web traffic; numbers not checked."
+    },
+    "license": "CC BY 4.0",
+    "license_evidence": "cache/txt/license-pages/3-cloudflare-docs.txt",
+    "quotes": [
+      {
+        "text": "Workers reuse isolates across requests. A variable set during one request is still present during the next.",
+        "file": "cache/txt/server-cf-workers-get-started/2-best-practices.txt"
+      },
+      {
+        "text": "Never use Math.random() for anything security-sensitive. It is not cryptographically secure.",
+        "file": "cache/txt/server-cf-workers-get-started/2-best-practices.txt"
+      }
+    ],
+    "key_points": [
+      "Start a Worker with the create-cloudflare CLI (C3), develop locally, then deploy.",
+      "Keep the compatibility date current, generate binding types with wrangler types, and store secrets with wrangler secret, never in source.",
+      "Do not keep request-scoped state in global variables: isolates are reused, so data leaks between requests.",
+      "Await every promise or pass it to ctx.waitUntil(); a floating promise can be dropped when the isolate ends.",
+      "Use bindings (D1, KV, Queues, Durable Objects, service bindings) rather than REST APIs from inside a Worker; use Queues and Workflows for background work.",
+      "Use crypto.randomUUID() and crypto.getRandomValues() for tokens, never Math.random().",
+      "D1: create the database, add the binding, run the schema with --local first, then against the remote database."
+    ]
+  },
+  {
+    "area": "server",
+    "id": "server-sqlite-transactions",
+    "title": "SQLite: Transaction (BEGIN, COMMIT, ROLLBACK)",
+    "authors": "SQLite developers (D. Richard Hipp)",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://www.sqlite.org/lang_transaction.html",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: Cloudflare D1",
+      "matching: record the family choice safely"
+    ],
+    "review": "full",
+    "review_note": "Read the whole page (cache/txt/server-sqlite-transactions/0-transactions.txt): automatic and manual transactions, read and write transactions, DEFERRED, IMMEDIATE and EXCLUSIVE, savepoints, and response to errors.",
+    "credibility": 98,
+    "relevancy": 82,
+    "impact": 90,
+    "evidence": {
+      "credibility": "Official SQLite documentation; D1 is built on SQLite.",
+      "relevancy": "Two families picking one tutor at once is a write race; transactions decide who wins.",
+      "impact": "SQLite is the most deployed database engine; numbers not checked."
+    },
+    "license": "public domain",
+    "license_evidence": "https://www.sqlite.org/copyright.html (not opened in this session)",
+    "quotes": [
+      {
+        "text": "No reads or writes occur except within a transaction.",
+        "file": "cache/txt/server-sqlite-transactions/0-transactions.txt"
+      }
+    ],
+    "key_points": [
+      "Every SQL command runs inside a transaction; SQLite starts one automatically if none is open.",
+      "BEGIN ... COMMIT transactions do not nest; use SAVEPOINT and RELEASE for nesting.",
+      "Many read transactions can run at once, but only one write transaction.",
+      "A transaction is rolled back if the database closes or an error with ROLLBACK resolution occurs.",
+      "Inference: on D1, put the check ('is this tutor still free?') and the write in one batch so no second write slips in between."
+    ]
+  },
+  {
+    "area": "server",
+    "id": "server-sqlite-foreign-keys",
+    "title": "SQLite Foreign Key Support",
+    "authors": "SQLite developers",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://www.sqlite.org/foreignkeys.html",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: Cloudflare D1",
+      "stack: database design"
+    ],
+    "review": "main parts",
+    "review_note": "Read sections 1 to 4 (cache/txt/server-sqlite-foreign-keys/0-keys.txt): the example, enabling foreign keys with PRAGMA foreign_keys, required and suggested indexes, and ON DELETE / ON UPDATE actions. Sections on deferred constraints and CREATE/ALTER limits were skimmed.",
+    "credibility": 98,
+    "relevancy": 74,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official SQLite documentation.",
+      "relevancy": "Foreign keys keep bookings, payments and students linked; a daily concern in D1 schemas.",
+      "impact": "Part of the SQLite reference; numbers not checked."
+    },
+    "license": "public domain",
+    "license_evidence": "https://www.sqlite.org/copyright.html (not opened in this session)",
+    "quotes": [
+      {
+        "text": "SQL foreign key constraints are used to enforce \"exists\" relationships between tables.",
+        "file": "cache/txt/server-sqlite-foreign-keys/0-keys.txt"
+      }
+    ],
+    "key_points": [
+      "A foreign key enforces an 'exists' relation, for example every track must point to an existing artist.",
+      "SQLite needs foreign keys switched on at runtime with PRAGMA foreign_keys (check the default of your platform).",
+      "The parent key must be a primary key or have a unique index; index the child key too, or deletes become slow.",
+      "ON DELETE and ON UPDATE actions (CASCADE, SET NULL, RESTRICT) decide what happens to children."
+    ]
+  },
+  {
+    "area": "server",
+    "id": "server-sqlite-types",
+    "title": "Datatypes In SQLite",
+    "authors": "SQLite developers",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://www.sqlite.org/datatype3.html",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: Cloudflare D1",
+      "stack: database design"
+    ],
+    "review": "main parts",
+    "review_note": "Read sections 1 to 3 (cache/txt/server-sqlite-types/0-types.txt): storage classes, dates as text or numbers, type affinity, and the note on STRICT tables. Collation and comparison sections were skimmed.",
+    "credibility": 98,
+    "relevancy": 76,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official SQLite documentation.",
+      "relevancy": "Explains why D1 stores money as integers and dates as text; surprises here cause bugs.",
+      "impact": "Part of the SQLite reference; numbers not checked."
+    },
+    "license": "public domain",
+    "license_evidence": "https://www.sqlite.org/copyright.html (not opened in this session)",
+    "quotes": [
+      {
+        "text": "In SQLite, the datatype of a value is associated with the value itself, not with its container.",
+        "file": "cache/txt/server-sqlite-types/0-types.txt"
+      }
+    ],
+    "key_points": [
+      "SQLite uses dynamic typing: the type belongs to the value, not to the column.",
+      "Five storage classes: NULL, INTEGER, REAL, TEXT, BLOB; INTEGER uses 0 to 8 bytes by size.",
+      "There is no date type: store dates as ISO text, Julian day numbers or Unix time.",
+      "Columns have a type affinity that converts values when it can.",
+      "Since version 3.37.0 (2021-11-27), STRICT tables enforce types rigidly.",
+      "Inference: store rupiah amounts as integers, never as floating-point numbers."
+    ]
+  },
+  {
+    "area": "server",
+    "id": "server-sqlite-when-to-use",
+    "title": "Appropriate Uses For SQLite",
+    "authors": "SQLite developers",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://www.sqlite.org/whentouse.html",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: Cloudflare D1",
+      "stack: choose a database"
+    ],
+    "review": "full",
+    "review_note": "Read the whole page (cache/txt/server-sqlite-when-to-use/0-when.txt): where SQLite works well, where a client/server database is better, and the checklist for choosing.",
+    "credibility": 95,
+    "relevancy": 72,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Official SQLite documentation, written by its authors.",
+      "relevancy": "Shows that a SQLite-based database is enough for a small marketplace and when it is not.",
+      "impact": "Widely cited page; numbers not checked."
+    },
+    "license": "public domain",
+    "license_evidence": "https://www.sqlite.org/copyright.html (not opened in this session)",
+    "quotes": [
+      {
+        "text": "Generally speaking, any site that gets fewer than 100K hits/day should work fine with SQLite.",
+        "file": "cache/txt/server-sqlite-when-to-use/0-when.txt"
+      }
+    ],
+    "key_points": [
+      "SQLite does not compete with client/server databases; it competes with fopen().",
+      "It needs no administration and suits devices, apps and edge servers.",
+      "It works for most low to medium traffic websites; fewer than 100,000 hits a day is a conservative bound, and ten times that has worked.",
+      "Choose a client/server database when many machines write over a network, for very high write concurrency, or for very large data."
+    ]
+  },
+  {
+    "area": "server",
+    "id": "server-hpbn",
+    "title": "High Performance Browser Networking",
+    "authors": "Ilya Grigorik",
+    "year": 2013,
+    "type": "book",
+    "url": "https://hpbn.co/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: web performance",
+      "stack: HTTP APIs"
+    ],
+    "review": "main parts",
+    "review_note": "Read the home page with license, chapter 1 'Primer on Latency and Bandwidth', the chapter 'Brief History of HTTP' and chapter 2 'Building Blocks of TCP' (three-way handshake, slow start), plus the optimizing section (cache/txt/server-hpbn/). Later chapters (TLS, mobile, HTTP/2, WebSocket) were not opened.",
+    "credibility": 85,
+    "relevancy": 68,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Book by a Google performance engineer, published by O'Reilly.",
+      "relevancy": "Explains why each round trip costs time on mobile networks; background for fast pages and APIs.",
+      "impact": "Classic of web performance; numbers not checked."
+    },
+    "license": "CC BY-NC-ND 4.0",
+    "license_evidence": "cache/txt/server-hpbn/0-home.txt",
+    "quotes": [
+      {
+        "text": "Simply put, speed is a feature.",
+        "file": "cache/txt/server-hpbn/1-latency.txt"
+      }
+    ],
+    "key_points": [
+      "Latency (time for a packet to arrive) and bandwidth (maximum throughput) limit all network traffic.",
+      "Every TCP connection starts with a three-way handshake, a full round trip before data moves.",
+      "TCP slow start sends little data at first, so new connections are slow; reuse connections.",
+      "For most web pages latency, not bandwidth, is the bottleneck.",
+      "The book is free online under a no-derivatives license."
+    ]
+  },
+  {
+    "area": "server",
+    "id": "server-copenhagen-book",
+    "title": "The Copenhagen Book: sessions and password authentication",
+    "authors": "Pilcrow (author of Lucia) and contributors",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://thecopenhagenbook.com/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: login and sessions",
+      "stack: security"
+    ],
+    "review": "main parts",
+    "review_note": "Read the pages Sessions and Password authentication in full and the license (cache/txt/server-copenhagen-book/). Other pages (OAuth, email verification, CSRF) were not opened.",
+    "credibility": 75,
+    "relevancy": 84,
+    "impact": 60,
+    "evidence": {
+      "credibility": "Practitioner guide by a known author of auth libraries; reviewed in public on GitHub, not peer-reviewed.",
+      "relevancy": "Short, concrete rules for sessions and passwords of a staff and family login.",
+      "impact": "Popular among web developers since 2024; numbers not checked."
+    },
+    "license": "MIT",
+    "license_evidence": "cache/txt/server-copenhagen-book/3-license.txt",
+    "quotes": [
+      {
+        "text": "Passwords must be salted and hashed before storage. We recommend using Argon2id with salting.",
+        "file": "cache/txt/server-copenhagen-book/2-passwords.txt"
+      }
+    ],
+    "key_points": [
+      "HTTP is stateless; a session keeps state on the server under a long random ID sent as a token.",
+      "Session IDs must be long and random; they can be hashed before storage.",
+      "Sessions for security-critical apps must expire automatically, matching a normal sitting.",
+      "Allow long passwords (a maximum around 64 to 256 characters) and all Unicode characters.",
+      "Check new passwords against leaks with haveibeenpwned (send only the first 5 characters of the SHA-1 hash).",
+      "Hash passwords with Argon2id and a salt."
+    ]
+  },
+  {
+    "area": "server",
+    "id": "server-portswigger-academy",
+    "title": "PortSwigger Web Security Academy: SQL injection and access control",
+    "authors": "PortSwigger",
+    "year": 2026,
+    "type": "course",
+    "url": "https://portswigger.net/web-security",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: security"
+    ],
+    "review": "main parts",
+    "review_note": "Read the topic pages SQL injection and Access control vulnerabilities (cache/txt/server-portswigger-academy/2-sqli.txt and 3-access-control.txt), and the home and learning-path pages. The labs need a free account and were not done.",
+    "credibility": 85,
+    "relevancy": 80,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Maker of Burp Suite; widely used free training.",
+      "relevancy": "Shows the two attacks that matter most for a marketplace API: injection and broken access control.",
+      "impact": "Large free security academy; numbers not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "Access control is the application of constraints on who or what is authorized to perform actions or access resources.",
+        "file": "cache/txt/server-portswigger-academy/3-access-control.txt"
+      }
+    ],
+    "key_points": [
+      "SQL injection lets an attacker change the queries an app sends to its database, to read or change data.",
+      "A successful injection can expose passwords, card details and personal data, and can lead to a backdoor.",
+      "Prevent it with parameterized queries (prepared statements), not string building.",
+      "Access control depends on authentication (who you are) and session management (which requests are yours).",
+      "Broken access control: users reach data or actions of others, for example by changing an ID in a URL.",
+      "Hands-on labs need a free account."
+    ]
+  },
+  {
+    "area": "server",
+    "id": "server-cs50-sql",
+    "title": "CS50's Introduction to Databases with SQL",
+    "authors": "Carter Zenke, David J. Malan (Harvard)",
+    "year": 2024,
+    "type": "course",
+    "url": "https://cs50.harvard.edu/sql/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: SQL"
+    ],
+    "review": "main parts",
+    "review_note": "Read the course home, lecture notes 0 (querying) and 5 (optimizing: indexes, transactions, race conditions), and the license (cache/txt/server-cs50-sql/).",
+    "credibility": 88,
+    "relevancy": 80,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Harvard course with full notes; uses SQLite.",
+      "relevancy": "A free course in SQL on SQLite, the engine behind D1.",
+      "impact": "CS50 courses reach millions of learners; numbers for this course not checked."
+    },
+    "license": "CC BY-NC-SA 4.0",
+    "license_evidence": "cache/txt/server-cs50-sql/3-license.txt",
+    "quotes": [
+      {
+        "text": "Every row in a table stores one item in that set (here, one worker).",
+        "file": "cache/txt/server-cs50-sql/1-notes0.txt"
+      }
+    ],
+    "key_points": [
+      "A table stores a set of information; each row is one item and each column one attribute.",
+      "Lecture 0 teaches SELECT, WHERE, LIKE, ORDER BY, LIMIT and aggregate functions on SQLite.",
+      "Lecture 5 covers indexes (and their cost in space and write time), EXPLAIN QUERY PLAN, transactions and race conditions.",
+      "Transactions make a group of changes all-or-nothing, which prevents two people taking the same last item."
+    ]
+  },
+  {
+    "area": "server",
+    "id": "server-sqlbolt",
+    "title": "SQLBolt: interactive SQL lessons",
+    "authors": "SQLBolt",
+    "year": 2024,
+    "type": "course",
+    "url": "https://sqlbolt.com/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: SQL"
+    ],
+    "review": "main parts",
+    "review_note": "Read the home and introduction, Lesson 1 (SELECT) and Lesson 6 (multi-table queries with JOINs) in cache/txt/server-sqlbolt/. The exercises were not done.",
+    "credibility": 65,
+    "relevancy": 72,
+    "impact": 70,
+    "evidence": {
+      "credibility": "Popular free tutorial with no named author.",
+      "relevancy": "The quickest hands-on start in SQL in a browser.",
+      "impact": "Widely recommended beginner tutorial; numbers not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "key_points": [
+      "Short lessons with an exercise in the browser after each one.",
+      "Lesson 1: SELECT columns FROM a table.",
+      "Lessons 2 to 4: WHERE constraints, filtering and sorting results.",
+      "Lesson 6: JOIN combines rows of two tables on a key.",
+      "Later topics: subqueries, unions, creating and altering tables."
+    ]
+  },
+  {
+    "area": "server",
+    "id": "server-select-star-sql",
+    "title": "Select Star SQL",
+    "authors": "Zi Chong Kao",
+    "year": 2020,
+    "type": "book",
+    "url": "https://selectstarsql.com/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: SQL"
+    ],
+    "review": "main parts",
+    "review_note": "Read the home page, the front matter, the README and the chapter 'Beazley's Last Statement' and 'Claims of Innocence' (cache/txt/server-select-star-sql/). The chapter on Dallas returned only 69 words.",
+    "credibility": 70,
+    "relevancy": 68,
+    "impact": 65,
+    "evidence": {
+      "credibility": "Interactive book by a single author with an open repository.",
+      "relevancy": "Teaches SQL through one real dataset with exercises.",
+      "impact": "Known niche book; numbers not checked."
+    },
+    "license": "text CC BY-SA 4.0; code and data CC0",
+    "license_evidence": "cache/txt/server-select-star-sql/3-readme.txt",
+    "quotes": [
+      {
+        "text": "A high proportion of the material consists of exercises, and struggling with them should occupy most of your time.",
+        "file": "cache/txt/server-select-star-sql/2-frontmatter.txt"
+      }
+    ],
+    "key_points": [
+      "An interactive SQL book built around one real dataset (Texas death row records).",
+      "Most of the learning is in exercises that run in the browser.",
+      "Each chapter adds more advanced SQL (aggregation, grouping, joins) while answering real questions about the data.",
+      "Prose is CC BY-SA 4.0; code and data are public domain (CC0)."
+    ]
+  },
+  {
+    "area": "server",
+    "id": "server-cs253",
+    "title": "Stanford CS253: Web Security (course page)",
+    "authors": "Feross Aboukhadijeh (Stanford University)",
+    "year": 2025,
+    "type": "course",
+    "url": "https://web.stanford.edu/class/cs253/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: security"
+    ],
+    "review": "abstract only",
+    "review_note": "Read only the course home page (cache/txt/server-cs253/0-home.txt): description, topic list and schedule. The lecture slides and videos were not opened.",
+    "credibility": 88,
+    "relevancy": 70,
+    "impact": 70,
+    "evidence": {
+      "credibility": "Stanford course.",
+      "relevancy": "A full university course on web attacks and defences; deeper than daily needs.",
+      "impact": "Known course; numbers not checked."
+    },
+    "license": "not checked",
+    "license_evidence": "not checked",
+    "key_points": [
+      "A comprehensive course on the most common web attacks and their countermeasures.",
+      "Topics: browser security model, same-origin policy, XSS, injection, denial of service, TLS attacks, privacy, fingerprinting, authentication.",
+      "Slides are public on the course page."
+    ]
+  },
+  {
+    "area": "server",
+    "id": "server-everything-curl",
+    "title": "Everything curl",
+    "authors": "Daniel Stenberg and contributors",
+    "year": 2025,
+    "type": "book",
+    "url": "https://everything.curl.dev/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: HTTP APIs",
+      "stack: command line"
+    ],
+    "review": "abstract only",
+    "review_note": "Read the home page (cache/txt/server-everything-curl/0-home.txt). The HTTP chapter saved only 108 words; other chapters were not opened.",
+    "credibility": 88,
+    "relevancy": 60,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Written by the creator of curl.",
+      "relevancy": "curl is the daily tool to test an API or a webhook by hand.",
+      "impact": "curl runs on billions of devices; the book's reach is not checked."
+    },
+    "license": "CC BY 4.0 (stated on the book site; not confirmed in the saved text)",
+    "license_evidence": "not checked",
+    "key_points": [
+      "An extensive free guide to curl: the tool, the library and the project.",
+      "Read chapters as needed, not front to back.",
+      "The book is itself an open project that takes contributions."
+    ]
+  }
+]

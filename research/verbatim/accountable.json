@@ -1,0 +1,88 @@
+{
+ "sources": [
+  {
+   "resource_id": "accountable-github-review-controls",
+   "file": "sources/accountable-github-review-controls/about-protected-branches.md",
+   "title": "About protected branches",
+   "source_url": "https://raw.githubusercontent.com/github/docs/main/content/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches.md",
+   "license": "CC BY 4.0",
+   "license_url": "https://github.com/github/docs/blob/main/LICENSE",
+   "attribution": "© GitHub, Inc. GitHub Docs.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "accountable-github-review-controls",
+   "file": "sources/accountable-github-review-controls/about-code-owners.md",
+   "title": "About code owners",
+   "source_url": "https://raw.githubusercontent.com/github/docs/main/content/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners.md",
+   "license": "CC BY 4.0",
+   "license_url": "https://github.com/github/docs/blob/main/LICENSE",
+   "attribution": "© GitHub, Inc. GitHub Docs.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "accountable-github-review-controls",
+   "file": "sources/accountable-github-review-controls/about-commit-signature-verification.md",
+   "title": "About commit signature verification",
+   "source_url": "https://raw.githubusercontent.com/github/docs/main/content/authentication/managing-commit-signature-verification/about-commit-signature-verification.md",
+   "license": "CC BY 4.0",
+   "license_url": "https://github.com/github/docs/blob/main/LICENSE",
+   "attribution": "© GitHub, Inc. GitHub Docs.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "accountable-github-review-controls",
+   "file": "sources/accountable-github-review-controls/about-rulesets.md",
+   "title": "About rulesets",
+   "source_url": "https://raw.githubusercontent.com/github/docs/main/content/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets.md",
+   "license": "CC BY 4.0",
+   "license_url": "https://github.com/github/docs/blob/main/LICENSE",
+   "attribution": "© GitHub, Inc. GitHub Docs.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "accountable-github-review-controls",
+   "file": "sources/accountable-github-review-controls/available-rules-for-rulesets.md",
+   "title": "Available rules for rulesets",
+   "source_url": "https://raw.githubusercontent.com/github/docs/main/content/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets.md",
+   "license": "CC BY 4.0",
+   "license_url": "https://github.com/github/docs/blob/main/LICENSE",
+   "attribution": "© GitHub, Inc. GitHub Docs.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "accountable-spdx-licenses",
+   "file": "sources/accountable-spdx-licenses/spdx-license-expressions.md",
+   "title": "SPDX license expressions (Normative annex)",
+   "source_url": "https://raw.githubusercontent.com/spdx/spdx-spec/development/v3.0.1/docs/annexes/spdx-license-expressions.md",
+   "license": "Community Specification License 1.0",
+   "license_url": "https://github.com/spdx/spdx-spec/blob/main/LICENSE",
+   "attribution": "© SPDX contributors, The Linux Foundation. SPDX specification, annex on license expressions.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "accountable-ossf-scorecard",
+   "file": "sources/accountable-ossf-scorecard/checks.md",
+   "title": "Scorecard check documentation",
+   "source_url": "https://raw.githubusercontent.com/ossf/scorecard/main/docs/checks.md",
+   "license": "Apache-2.0",
+   "license_url": "https://github.com/ossf/scorecard/blob/main/LICENSE",
+   "attribution": "© OpenSSF Scorecard authors. Scorecard documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "accountable-ossf-scorecard",
+   "file": "sources/accountable-ossf-scorecard/README.md",
+   "title": "Scorecard README (aggregate score, API)",
+   "source_url": "https://raw.githubusercontent.com/ossf/scorecard/main/README.md",
+   "license": "Apache-2.0",
+   "license_url": "https://github.com/ossf/scorecard/blob/main/LICENSE",
+   "attribution": "© OpenSSF Scorecard authors. Scorecard documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  }
+ ],
+ "order": [],
+ "linkOnly": {
+  "accountable-zheng-llm-judge-2023": "The paper was not opened (arxiv.org is blocked) and its license was not read. Only the abstract was seen."
+ }
+}

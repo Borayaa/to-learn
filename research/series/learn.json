@@ -1,0 +1,476 @@
+[
+ {
+  "series_id": "forgetting-savings-ebbinghaus",
+  "title": "Forgetting curve: savings of Hermann Ebbinghaus (published 1885)",
+  "unit": "percent of learning time saved",
+  "place": "laboratory, one person",
+  "resource_id": "learnhow-murre-dros-2015-forgetting-curve",
+  "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0120644&type=printable",
+  "access_date": "2026-12-16",
+  "how_obtained": "Table 3 in the PDF of the article (the text of the web page does not contain the table)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": 20,
+    "y": 58.2
+   },
+   {
+    "x": 60,
+    "y": 44.2
+   },
+   {
+    "x": 540,
+    "y": 35.8
+   },
+   {
+    "x": 1440,
+    "y": 33.7
+   },
+   {
+    "x": 2880,
+    "y": 27.8
+   },
+   {
+    "x": 8640,
+    "y": 25.4
+   },
+   {
+    "x": 44640,
+    "y": 21.1
+   }
+  ],
+  "note": "x is the time since learning, in minutes (20 minutes, 1 hour, 9 hours, 1, 2, 6 and 31 days; minutes calculated from these labels). y is savings: the share of learning time saved when the list is learned again. It is not the share remembered. One person only."
+ },
+ {
+  "series_id": "forgetting-savings-dros-2015",
+  "title": "Forgetting curve: savings in the 2015 replication (Dros)",
+  "unit": "percent of learning time saved",
+  "place": "laboratory, one person",
+  "resource_id": "learnhow-murre-dros-2015-forgetting-curve",
+  "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0120644&type=printable",
+  "access_date": "2026-12-16",
+  "how_obtained": "Table 3 in the PDF of the article (the text of the web page does not contain the table)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": 20,
+    "y": 47.2
+   },
+   {
+    "x": 60,
+    "y": 37.3
+   },
+   {
+    "x": 540,
+    "y": 27.6
+   },
+   {
+    "x": 1440,
+    "y": 31.7
+   },
+   {
+    "x": 2880,
+    "y": 23
+   },
+   {
+    "x": 8640,
+    "y": 16.8
+   },
+   {
+    "x": 44640,
+    "y": 4.1
+   }
+  ],
+  "note": "x is the time since learning, in minutes (20 minutes, 1 hour, 9 hours, 1, 2, 6 and 31 days; minutes calculated from these labels). y is savings: the share of learning time saved when the list is learned again. It is not the share remembered. One person only."
+ },
+ {
+  "series_id": "forgetting-savings-mack",
+  "title": "Forgetting curve: savings of Mack (older replication)",
+  "unit": "percent of learning time saved",
+  "place": "laboratory, one person",
+  "resource_id": "learnhow-murre-dros-2015-forgetting-curve",
+  "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0120644&type=printable",
+  "access_date": "2026-12-16",
+  "how_obtained": "Table 3 in the PDF of the article (the text of the web page does not contain the table)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": 20,
+    "y": 54.4
+   },
+   {
+    "x": 60,
+    "y": 43.2
+   },
+   {
+    "x": 540,
+    "y": 28.5
+   },
+   {
+    "x": 1440,
+    "y": 31.6
+   },
+   {
+    "x": 2880,
+    "y": 36.5
+   },
+   {
+    "x": 8640,
+    "y": 30.9
+   },
+   {
+    "x": 44640,
+    "y": 25.8
+   }
+  ],
+  "note": "x is the time since learning, in minutes (20 minutes, 1 hour, 9 hours, 1, 2, 6 and 31 days; minutes calculated from these labels). y is savings: the share of learning time saved when the list is learned again. It is not the share remembered. One person only."
+ },
+ {
+  "series_id": "forgetting-savings-seitz",
+  "title": "Forgetting curve: savings of Seitz (older replication)",
+  "unit": "percent of learning time saved",
+  "place": "laboratory, one person",
+  "resource_id": "learnhow-murre-dros-2015-forgetting-curve",
+  "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0120644&type=printable",
+  "access_date": "2026-12-16",
+  "how_obtained": "Table 3 in the PDF of the article (the text of the web page does not contain the table)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": 20,
+    "y": 44.2
+   },
+   {
+    "x": 60,
+    "y": 32.5
+   },
+   {
+    "x": 540,
+    "y": 27
+   },
+   {
+    "x": 1440,
+    "y": 27
+   },
+   {
+    "x": 2880,
+    "y": 28.6
+   },
+   {
+    "x": 8640,
+    "y": 20.5
+   },
+   {
+    "x": 44640,
+    "y": 20.1
+   }
+  ],
+  "note": "x is the time since learning, in minutes (20 minutes, 1 hour, 9 hours, 1, 2, 6 and 31 days; minutes calculated from these labels). y is savings: the share of learning time saved when the list is learned again. It is not the share remembered. One person only."
+ },
+ {
+  "series_id": "recall-after-restudy",
+  "title": "Recall of a text after reading it again",
+  "unit": "percent recalled",
+  "place": "United States, university students",
+  "resource_id": "learning-roediger-karpicke-2006",
+  "source_url": "http://learninglab.psych.purdue.edu/downloads/2006/2006_Roediger_Karpicke_PsychSci.pdf",
+  "access_date": "2026-12-16",
+  "how_obtained": "results text of experiment 1",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "5 minutes",
+    "y": 81
+   },
+   {
+    "x": "2 days",
+    "y": 54
+   },
+   {
+    "x": "1 week",
+    "y": 42
+   }
+  ],
+  "note": "120 students. Compare with recall-after-test."
+ },
+ {
+  "series_id": "recall-after-test",
+  "title": "Recall of a text after one recall test",
+  "unit": "percent recalled",
+  "place": "United States, university students",
+  "resource_id": "learning-roediger-karpicke-2006",
+  "source_url": "http://learninglab.psych.purdue.edu/downloads/2006/2006_Roediger_Karpicke_PsychSci.pdf",
+  "access_date": "2026-12-16",
+  "how_obtained": "results text of experiment 1",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "5 minutes",
+    "y": 75
+   },
+   {
+    "x": "2 days",
+    "y": 68
+   },
+   {
+    "x": "1 week",
+    "y": 56
+   }
+  ],
+  "note": "120 students, no corrections given. Compare with recall-after-restudy."
+ },
+ {
+  "series_id": "recall-week-by-study-plan",
+  "title": "Recall after one week, by study plan",
+  "unit": "percent recalled",
+  "place": "United States, university students",
+  "resource_id": "learning-roediger-karpicke-2006",
+  "source_url": "http://learninglab.psych.purdue.edu/downloads/2006/2006_Roediger_Karpicke_PsychSci.pdf",
+  "access_date": "2026-12-16",
+  "how_obtained": "results text of experiment 2",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "four readings",
+    "y": 40
+   },
+   {
+    "x": "three readings, one test",
+    "y": 56
+   },
+   {
+    "x": "one reading, three tests",
+    "y": 61
+   }
+  ],
+  "note": "After 5 minutes the order was the opposite: 83, 78 and 71 percent."
+ },
+ {
+  "series_id": "best-gap-by-test-delay",
+  "title": "Best gap between two study sessions, by time until the test",
+  "unit": "days",
+  "place": "online study, more than 1,350 people",
+  "resource_id": "learnhow-cepeda-2008-spacing-gap",
+  "source_url": "https://files.eric.ed.gov/fulltext/ED505660.pdf",
+  "access_date": "2026-12-16",
+  "how_obtained": "results text",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "7",
+    "y": 1
+   },
+   {
+    "x": "35",
+    "y": 11
+   },
+   {
+    "x": "70",
+    "y": 21
+   },
+   {
+    "x": "350",
+    "y": 21
+   }
+  ],
+  "note": "x is the number of days between the second session and the test. Best of the gaps that were tested, for recall. The fitted curve gives 23 days for 350."
+ },
+ {
+  "series_id": "gain-of-best-gap",
+  "title": "Extra recall of the best gap against no gap",
+  "unit": "percent more recall",
+  "place": "online study, more than 1,350 people",
+  "resource_id": "learnhow-cepeda-2008-spacing-gap",
+  "source_url": "https://files.eric.ed.gov/fulltext/ED505660.pdf",
+  "access_date": "2026-12-16",
+  "how_obtained": "results text",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "7",
+    "y": 10
+   },
+   {
+    "x": "35",
+    "y": 59
+   },
+   {
+    "x": "70",
+    "y": 111
+   },
+   {
+    "x": "350",
+    "y": 77
+   }
+  ],
+  "note": "x is days between the second session and the test. Study time is equal."
+ },
+ {
+  "series_id": "mixed-or-blocked-practice",
+  "title": "Surprise test one month after four months of practice",
+  "unit": "percent correct",
+  "place": "United States, 54 classes of grade 7",
+  "resource_id": "learnhow-rohrer-2020-interleaving",
+  "source_url": "https://files.eric.ed.gov/fulltext/ED595322.pdf",
+  "access_date": "2026-12-16",
+  "how_obtained": "abstract and results",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "mixed problems",
+    "y": 61
+   },
+   {
+    "x": "blocked problems",
+    "y": 38
+   }
+  ],
+  "note": "787 students, d = 0.83."
+ },
+ {
+  "series_id": "feedback-effect-by-type",
+  "title": "Effect of feedback by type",
+  "unit": "standard deviations (d)",
+  "place": "many countries",
+  "resource_id": "learnhow-wisniewski-2020-feedback",
+  "source_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2019.03087/full",
+  "access_date": "2026-12-16",
+  "how_obtained": "Table 3 of the article",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "reward or punishment",
+    "y": 0.24
+   },
+   {
+    "x": "right or wrong, with the answer",
+    "y": 0.46
+   },
+   {
+    "x": "detailed: task, method and self-control",
+    "y": 0.99
+   }
+  ],
+  "note": "Number of effects: 39, 238 and 42."
+ },
+ {
+  "series_id": "tutoring-effect-by-size",
+  "title": "Effect of tutoring by size of the program",
+  "unit": "standard deviations",
+  "place": "mostly United States",
+  "resource_id": "learnhow-kraft-tutoring-at-scale",
+  "source_url": "https://edworkingpapers.com/ai24-1031",
+  "access_date": "2026-12-16",
+  "how_obtained": "paper, results by number of students",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "fewer than 100",
+    "y": 0.55
+   },
+   {
+    "x": "100 to 399",
+    "y": 0.32
+   },
+   {
+    "x": "400 to 999",
+    "y": 0.25
+   },
+   {
+    "x": "1,000 or more",
+    "y": 0.14
+   }
+  ],
+  "note": "Small studies give larger effects. Use the last bars for a real service."
+ },
+ {
+  "series_id": "tutoring-effect-by-ratio",
+  "title": "Effect of tutoring by students per tutor",
+  "unit": "standard deviations",
+  "place": "mostly United States",
+  "resource_id": "learnhow-kraft-tutoring-at-scale",
+  "source_url": "https://edworkingpapers.com/ai24-1031",
+  "access_date": "2026-12-16",
+  "how_obtained": "paper, results by ratio",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "1",
+    "y": 0.43
+   },
+   {
+    "x": "2",
+    "y": 0.41
+   },
+   {
+    "x": "3",
+    "y": 0.3
+   },
+   {
+    "x": "4",
+    "y": 0.34
+   }
+  ],
+  "note": "x is the number of students per tutor."
+ },
+ {
+  "series_id": "eef-months-of-progress",
+  "title": "Average extra progress by type of help (EEF toolkit)",
+  "unit": "months of extra progress in a year",
+  "place": "studies from many countries, summary for England",
+  "resource_id": "learning-eef-toolkit",
+  "source_url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit",
+  "access_date": "2026-12-16",
+  "how_obtained": "headline number on each toolkit page",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "metacognition and self-regulation",
+    "y": 8
+   },
+   {
+    "x": "feedback",
+    "y": 6
+   },
+   {
+    "x": "one to one tuition",
+    "y": 5
+   },
+   {
+    "x": "homework",
+    "y": 5
+   },
+   {
+    "x": "small group tuition",
+    "y": 4
+   }
+  ],
+  "note": "Months are a translation of effect sizes. Evidence for homework is rated low."
+ },
+ {
+  "series_id": "ai-chat-practice-and-exam",
+  "title": "Change in mathematics scores with an AI chat, against books and notes only",
+  "unit": "percent",
+  "place": "Turkey, one high school",
+  "resource_id": "learnhow-bastani-2025-ai-guardrails",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/",
+  "access_date": "2026-12-16",
+  "how_obtained": "abstract",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "practice, guarded tutor",
+    "y": 127
+   },
+   {
+    "x": "practice, normal chat",
+    "y": 48
+   },
+   {
+    "x": "exam without AI, normal chat",
+    "y": -17
+   }
+  ],
+  "note": "For the guarded tutor the exam result was about equal to books only; the abstract gives no exact number."
+ }
+]

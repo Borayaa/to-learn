@@ -1,0 +1,59 @@
+{
+ "sources": [
+  {
+   "resource_id": "learning-godot-docs",
+   "file": "sources/learning-godot-docs/exporting_for_android.rst",
+   "title": "Exporting for Android",
+   "source_url": "https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/export/exporting_for_android.rst",
+   "license": "CC BY 3.0",
+   "license_url": "https://github.com/godotengine/godot-docs/blob/master/LICENSE.txt",
+   "attribution": "© Juan Linietsky, Ariel Manzur and the Godot community. Godot Engine documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "learning-godot-docs",
+   "file": "sources/learning-godot-docs/exporting_for_web.rst",
+   "title": "Exporting for the Web",
+   "source_url": "https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/export/exporting_for_web.rst",
+   "license": "CC BY 3.0",
+   "license_url": "https://github.com/godotengine/godot-docs/blob/master/LICENSE.txt",
+   "attribution": "© Juan Linietsky, Ariel Manzur and the Godot community. Godot Engine documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "learning-godot-docs",
+   "file": "sources/learning-godot-docs/command_line_tutorial.rst",
+   "title": "Command line tutorial",
+   "source_url": "https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/editor/command_line_tutorial.rst",
+   "license": "CC BY 3.0",
+   "license_url": "https://github.com/godotengine/godot-docs/blob/master/LICENSE.txt",
+   "attribution": "© Juan Linietsky, Ariel Manzur and the Godot community. Godot Engine documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "learning-godot-docs",
+   "file": "sources/learning-godot-docs/class_json.rst",
+   "title": "JSON class reference",
+   "source_url": "https://raw.githubusercontent.com/godotengine/godot-docs/master/classes/class_json.rst",
+   "license": "CC BY 3.0",
+   "license_url": "https://github.com/godotengine/godot-docs/blob/master/LICENSE.txt",
+   "attribution": "© Juan Linietsky, Ariel Manzur and the Godot community. Godot Engine documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  },
+  {
+   "resource_id": "learning-godot-docs",
+   "file": "sources/learning-godot-docs/android_plugin.rst",
+   "title": "Godot Android plugins",
+   "source_url": "https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/platform/android/android_plugin.rst",
+   "license": "CC BY 3.0",
+   "license_url": "https://github.com/godotengine/godot-docs/blob/master/LICENSE.txt",
+   "attribution": "© Juan Linietsky, Ariel Manzur and the Godot community. Godot Engine documentation.",
+   "pages_note": "This is one selected page of a larger work."
+  }
+ ],
+ "order": [],
+ "linkOnly": {
+  "learning-uu-pdp": "A law text is free to copy in Indonesia, but the sandbox could not open the official text. A search summary is not the text, so nothing is quoted.",
+  "learning-pp-tunas": "A regulation is free to copy in Indonesia, but the sandbox could not open the official text. A search summary is not the text, so nothing is quoted."
+ }
+}

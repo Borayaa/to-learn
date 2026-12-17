@@ -1,0 +1,1849 @@
+[
+ {
+  "id": "operations-ahrq-checklists",
+  "title": "Checklists (Patient Safety Network primer)",
+  "authors": "Agency for Healthcare Research and Quality (USA)",
+  "year": 2019,
+  "type": "article",
+  "url": "https://psnet.ahrq.gov/primer/checklists",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "keep quality the same: checklists for staff and tutors"
+  ],
+  "review": "main parts",
+  "review_note": "Read the background, the current use and most of the controversies (about two thirds of 1,257 words). The year is a guess and not checked.",
+  "credibility": 90,
+  "relevancy": 80,
+  "impact": 58,
+  "evidence": {
+   "credibility": "US government health agency.",
+   "relevancy": "Says what a checklist can and cannot prevent.",
+   "impact": "Not checked."
+  },
+  "license": "not checked (US government page)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "most errors are caused by slips rather than mistakes, and checklists represent a simple, elegant method to reduce the risk of slips.",
+    "file": "cache/txt/operations-ahrq-checklists/0-page.txt"
+   },
+   {
+    "text": "Checklists are a remarkably useful tool in improving safety, but they are not a panacea.",
+    "file": "cache/txt/operations-ahrq-checklists/0-page.txt"
+   }
+  ],
+  "key_points": [
+   "A slip is an error in a routine task, caused by distraction or tiredness.",
+   "A mistake is an error in planning or judgment, caused by lack of skill.",
+   "Checklists reduce slips, not mistakes.",
+   "A checklist in intensive care units cut blood infections strongly.",
+   "A checklist needs agreement on the right steps, and leaders who support it.",
+   "Use in normal work is often poor when nobody prepares and checks it."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-chernev-2015-overload",
+  "title": "Choice overload: A conceptual review and meta-analysis",
+  "authors": "Alexander Chernev, Ulf Böckenholt, Joseph Goodman",
+  "year": 2015,
+  "type": "paper",
+  "url": "https://chernev.com/wp-content/uploads/2017/02/ChoiceOverload_JCP_2015.pdf",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "matching: offer a choice of two"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the contents, the results section with Table 2 (the effect of each factor) and the first part of the general discussion in the author copy (21,737 words).",
+  "credibility": 90,
+  "relevancy": 88,
+  "impact": 66,
+  "evidence": {
+   "credibility": "Peer-reviewed meta-analysis, Journal of Consumer Psychology.",
+   "relevancy": "Says when a short list helps; it answers the 2010 result.",
+   "impact": "Not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "https://chernev.com/wp-content/uploads/2017/02/ChoiceOverload_JCP_2015.pdf",
+  "quotes": [
+   {
+    "text": "In a meta-analysis of 99 observations (N = 7202) reported by prior research, we identify four key factors",
+    "file": "cache/txt/operations-chernev-2015-overload/0-author-pdf.txt"
+   }
+  ],
+  "key_points": [
+   "A meta-analysis of 99 observations with 7,202 people asks when a large choice set hurts choice.",
+   "Four factors make choice overload stronger: a complex choice set, a difficult decision task, unclear preferences, and a goal to spend little effort.",
+   "The four factors explain 68 % of the variance between studies that a model without them leaves.",
+   "Satisfaction, regret, delay of the choice and switching are equally good measures of overload.",
+   "With the factors in the model, the main effect of a large assortment on overload is significant, against an earlier meta-analysis.",
+   "Lesson for a marketplace: a short list of comparable options suits a parent who is unsure what she wants."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-cullen-farronato-2021",
+  "title": "Outsourcing Tasks Online: Matching Supply and Demand on Peer-to-Peer Internet Platforms",
+  "authors": "Zoe Cullen, Chiara Farronato",
+  "year": 2021,
+  "type": "paper",
+  "url": "https://doi.org/10.1287/mnsc.2020.3730",
+  "free": false,
+  "area": "operations",
+  "serves": [
+   "matching: growth city by city"
+  ],
+  "review": "search results only",
+  "review_note": "Not opened. I saw only the OpenAlex record (title, year, citations), which lists no free copy. Scores are provisional.",
+  "credibility": 91,
+  "relevancy": 88,
+  "impact": 52,
+  "evidence": {
+   "credibility": "Peer-reviewed journal.",
+   "relevancy": "A platform for tasks at home, so it is close to home tutoring (judged from the title).",
+   "impact": "187 citations in OpenAlex."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [
+   "No content read."
+  ],
+  "raw": [],
+  "price": "not seen",
+  "access": "paid"
+ },
+ {
+  "id": "operations-easley-kleinberg-ch10",
+  "title": "Networks, Crowds, and Markets, chapter 10: Matching Markets",
+  "authors": "David Easley, Jon Kleinberg",
+  "year": 2010,
+  "type": "book",
+  "url": "https://www.cs.cornell.edu/~kleinber/networks-book/networks-book-ch10.pdf",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "matching: prices and pairs"
+  ],
+  "review": "main parts",
+  "review_note": "Read sections 10.1 (bipartite graphs, perfect matchings, constricted sets) and 10.3 (prices and the market-clearing property) with the worked example of three buyers and three sellers, in the chapter PDF (13,303 words).",
+  "credibility": 92,
+  "relevancy": 80,
+  "impact": 74,
+  "evidence": {
+   "credibility": "Textbook by two Cornell professors, Cambridge University Press.",
+   "relevancy": "Shows how prices can lead buyers and sellers to good pairs.",
+   "impact": "Not checked."
+  },
+  "license": "not stated in the parts I read (free preprint)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "We call the set of three students in this example a constricted set, since their edges to the other side of the bipartite graph “constrict” the formation of a perfect matching.",
+    "file": "cache/txt/operations-easley-kleinberg/0-ch10-pdf.txt"
+   }
+  ],
+  "key_points": [
+   "A bipartite graph has two kinds of nodes, for example students and tutors, and edges only between the kinds.",
+   "A perfect matching gives each node exactly one partner.",
+   "A constricted set (more people than acceptable partners) proves that no perfect matching exists.",
+   "Each buyer has a valuation for each seller; the payoff is valuation minus price.",
+   "Prices are market-clearing when each buyer's preferred seller is a different one.",
+   "Worked example: with prices 5, 2, 0 three buyers who all value seller a most still end on different sellers.",
+   "The chapter shows that market-clearing prices always exist and give a socially optimal assignment."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-fradkin-airbnb",
+  "title": "Search, Matching, and the Role of Digital Marketplace Design in Enabling Trade: Evidence from Airbnb",
+  "authors": "Andrey Fradkin",
+  "year": 2017,
+  "type": "paper",
+  "url": "https://andreyfradkin.com/assets/SearchMatchingEfficiency.pdf",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "matching: keep tutor calendars current",
+   "matching: tutor says no"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the first part of the introduction and the section 'Discussion and Implications for Platform Design' in the author copy (17,712 words).",
+  "credibility": 84,
+  "relevancy": 90,
+  "impact": 52,
+  "evidence": {
+   "credibility": "Working paper by a known platform economist, with data from the firm.",
+   "relevancy": "Measures how much a rejected request costs a marketplace.",
+   "impact": "69 citations in Crossref for the SSRN version."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "rejections of guests by hosts occur for 42% of inquiries regarding booking and these rejections causally decrease the rate at which guests eventually book on the platform by 43% to 70%.",
+    "file": "cache/txt/operations-fradkin-airbnb/0-author-pdf.txt"
+   }
+  ],
+  "key_points": [
+   "In a two-sided market both sides choose, so a request can be refused.",
+   "Up to 2014, hosts refused 42 % of booking inquiries on Airbnb.",
+   "A refusal lowers the chance that the guest books at all by 43 % to 70 %.",
+   "Most refusals come from stale availability and from hosts who screen guests.",
+   "Tracking availability in search cut refusals by 59 % in the model.",
+   "Instant booking grew from under 10 % of bookings in the sample to 60 % in 2017.",
+   "Lesson: keep each tutor's free hours current, and rank tutors by how likely they are to accept."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-govuk-whole-problem",
+  "title": "Map and understand a user's whole problem (GOV.UK Service Manual)",
+  "authors": "UK government, Design community",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://www.gov.uk/service-manual/design/map-a-users-whole-problem",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "design the service: from first chat to last lesson"
+  ],
+  "review": "full",
+  "review_note": "Read the whole page (1,246 words): the four steps, service landscape, experience map, and how to make bigger changes happen.",
+  "credibility": 90,
+  "relevancy": 74,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Official guide for UK public services.",
+   "relevancy": "Teaches to map the whole journey and not one form.",
+   "impact": "Not checked."
+  },
+  "license": "not checked (GOV.UK normally uses the Open Government Licence)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "For users to complete complicated tasks like these successfully, all the different parts of the journey need to join up coherently.",
+    "file": "cache/txt/operations-govuk-service-manual/0-map.txt"
+   }
+  ],
+  "key_points": [
+   "A transaction is usually one step of a bigger task of the user.",
+   "Map the whole journey with every organisation that delivers a part of it.",
+   "A service landscape shows touchpoints, back-end processes and the evidence users must give.",
+   "An experience map shows where users struggle, from the user's view.",
+   "Look for dead ends, confusing choices and duplicated requests.",
+   "Lesson: map a family's whole journey, from the first chat to the tenth lesson and the payment."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-grab-supply-demand",
+  "title": "Understanding Supply & Demand in Ride-hailing Through the Lens of Data",
+  "authors": "Aayush Garg, Lara PuReum Yim, ChunKai Phang (Grab)",
+  "year": 2019,
+  "type": "article",
+  "url": "https://engineering.grab.com/understanding-supply-demand-ride-hailing-data",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "matching: measure supply and demand per area"
+  ],
+  "review": "main parts",
+  "review_note": "Read the first half: goal, definitions, mapping and metrics (about 60 % of 1,870 words). The results part is unread.",
+  "credibility": 66,
+  "relevancy": 86,
+  "impact": 48,
+  "evidence": {
+   "credibility": "Engineers of a ride-hailing firm describe their own method; no outside check.",
+   "relevancy": "A Southeast Asian firm shows how to measure supply near each customer.",
+   "impact": "Not checked."
+  },
+  "license": "not stated in the parts I read",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "a driver is more available to nearer passengers compared to further ones.",
+    "file": "cache/txt/operations-grab-supply-demand/0-blog.txt"
+   }
+  ],
+  "key_points": [
+   "One unit of supply is a driver who is online and free at the start of a short time slot.",
+   "One unit of demand is a passenger who checks a fare in the same slot.",
+   "The map is cut into small cells.",
+   "Each driver is shared among nearby passengers, with more weight for shorter distance.",
+   "Two measures follow for each area and time: supply divided by demand, and supply minus demand.",
+   "The article uses straight-line distance to keep the work simple."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-hall-horton-ride-sharing",
+  "title": "Ride-Sharing Markets Re-Equilibrate",
+  "authors": "Jonathan V. Hall, John J. Horton, Daniel T. Knoepfle",
+  "year": 2023,
+  "type": "paper",
+  "url": "https://john-joseph-horton.com/papers/uber_price.pdf",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "set prices: what a higher price does to tutor income"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the first page of the introduction, the disclosure note and the closing discussion before the references in the author copy (18,195 words).",
+  "credibility": 78,
+  "relevancy": 82,
+  "impact": 52,
+  "evidence": {
+   "credibility": "Uses company data; two authors worked for Uber and held shares.",
+   "relevancy": "Shows that a higher price alone may not raise income per hour.",
+   "impact": "Not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "This market adjustment brings the hourly earnings rate back to about the rate that prevailed before the fare increase, in roughly two months.",
+    "file": "cache/txt/operations-hall-horton-uber/0-uber-pdf.txt"
+   }
+  ],
+  "key_points": [
+   "After a fare increase, drivers first earn more for each trip and for each hour.",
+   "Drivers then work more hours, while higher fares lower demand.",
+   "Each driver spends a smaller share of the hour with a passenger: utilization falls.",
+   "Hourly earnings return to about the old level in roughly two months.",
+   "Passengers wait less, but the higher fare likely made them worse off in the period studied.",
+   "Two authors were employees of the platform; the paper says it was not reviewed by it before release.",
+   "Lesson for a tutoring marketplace: a higher tutor fee can attract more tutors than there are lessons, so each tutor's hours fill less."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-horton-reducing-congestion",
+  "title": "Reducing Congestion in Labor Markets: A Case Study in Simple Market Design",
+  "authors": "John J. Horton and co-authors",
+  "year": 2024,
+  "type": "paper",
+  "url": "https://john-joseph-horton.com/papers/autopause.pdf",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "matching: how many tutors may answer one request"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the start of the introduction and the conclusion before the references in the author copy (8,828 words).",
+  "credibility": 82,
+  "relevancy": 82,
+  "impact": 40,
+  "evidence": {
+   "credibility": "Field experiment on an online labour platform; working paper.",
+   "relevancy": "Shows that a soft limit on answers saves effort without harm.",
+   "impact": "Not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "reducing the number of applicants to treated jobs by 11%",
+    "file": "cache/txt/operations-horton-congestion/0-autopause-pdf.txt"
+   }
+  ],
+  "key_points": [
+   "Some job openings get far more applications than they need.",
+   "A field experiment put a soft cap on applications; an employer could remove it with one click.",
+   "The cap cut the number of applicants to treated jobs by 11 %.",
+   "The chance of a hire and the quality of the match did not change.",
+   "Small interface rules of a platform can change market outcomes a lot.",
+   "Lesson: limit how many tutors can answer one family request, and let staff lift the limit."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-horton-seller-capacity",
+  "title": "Buyer Uncertainty About Seller Capacity: Causes, Consequences, and a Partial Solution",
+  "authors": "John J. Horton",
+  "year": 2019,
+  "type": "paper",
+  "url": "http://john-joseph-horton.com/papers/scs.pdf",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "matching: show which tutor has free hours"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the start of the introduction and the closing discussion on market design responses (pages 45-46) in the author copy (17,445 words).",
+  "credibility": 90,
+  "relevancy": 92,
+  "impact": 54,
+  "evidence": {
+   "credibility": "Peer-reviewed, Management Science, with data from an online labour platform.",
+   "relevancy": "Its problem is ours: families ask for tutors who have no free hours.",
+   "impact": "76 citations in Crossref."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "a smaller fraction of those invitations, quoted a lower price to do the work, and was more likely to be hired.",
+    "file": "cache/txt/operations-horton-capacity/2-scs-pdf.txt"
+   }
+  ],
+  "key_points": [
+   "Employers often contact workers who have no time left.",
+   "These workers refuse more often, so fewer job openings are filled.",
+   "The platform let workers signal that they have free capacity.",
+   "Workers who signalled capacity got more invitations, refused fewer, quoted a lower price and were hired more often.",
+   "A rough calculation gives up to 6 % more market surplus.",
+   "A fixed best-to-worst ranking makes the problem worse: the most shown worker is also the most likely to be full.",
+   "Lesson: ask each tutor to mark free hours, and lower the rank of a tutor who is full."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-iyengar-lepper-2000",
+  "title": "When Choice Is Demotivating: Can One Desire Too Much of a Good Thing?",
+  "authors": "Sheena S. Iyengar, Mark R. Lepper",
+  "year": 2000,
+  "type": "paper",
+  "url": "https://doi.org/10.1037/0022-3514.79.6.995",
+  "free": false,
+  "area": "operations",
+  "serves": [
+   "matching: offer a choice of two"
+  ],
+  "review": "search results only",
+  "review_note": "Not opened. I saw only the OpenAlex record (title, year, citations), which lists no free copy. Scores are provisional.",
+  "credibility": 86,
+  "relevancy": 76,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Peer-reviewed journal.",
+   "relevancy": "The first famous study; later reviews limit its claim.",
+   "impact": "5,082 citations in OpenAlex."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [
+   "No content read; compare the two meta-analyses in this set."
+  ],
+  "raw": [],
+  "price": "not seen",
+  "access": "paid"
+ },
+ {
+  "id": "operations-king-safety-stock",
+  "title": "Crack the Code: Understanding safety stock and mastering its equations",
+  "authors": "Peter L. King",
+  "year": 2011,
+  "type": "article",
+  "url": "http://web.mit.edu/2.810/www/files/readings/King_SafetyStock.pdf",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "keep reserve tutors"
+  ],
+  "review": "main parts",
+  "review_note": "Read the introduction, the Z-score section and the lead-time formula (about half of 2,114 words). APICS magazine, July/August 2011, on an MIT course page.",
+  "credibility": 76,
+  "relevancy": 80,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Named practitioner in a trade magazine, used in an MIT course.",
+   "relevancy": "Gives a formula for how much reserve to keep.",
+   "impact": "Not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Safety stock simply is inventory that is carried to prevent stockouts.",
+    "file": "cache/txt/operations-king-safety-stock/0-pdf.txt"
+   }
+  ],
+  "key_points": [
+   "Safety stock is extra stock that prevents running out.",
+   "Safety stock = Z x the standard deviation of demand.",
+   "Z = 0 covers 50 % of cycles, Z = 1 covers 84 %, Z = 1.65 covers 95 %.",
+   "At 95 % about half of the cycles use no safety stock and about 5 % still run out.",
+   "When delivery time varies: safety stock = Z x standard deviation of lead time x average demand.",
+   "A fixed rule such as 10 or 20 percent generally performs poorly."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-koole-call-center-optimization",
+  "title": "Call Center Optimization",
+  "authors": "Ger Koole",
+  "year": 2013,
+  "type": "book",
+  "url": "http://www.gerkoole.com/CCO/",
+  "free": false,
+  "area": "operations",
+  "serves": [
+   "plan capacity: chat staff"
+  ],
+  "review": "public page only",
+  "review_note": "Read the book page (174 words). The page offers the first chapters and free Erlang calculators; I did not open them. The year is from memory.",
+  "credibility": 80,
+  "relevancy": 80,
+  "impact": 48,
+  "evidence": {
+   "credibility": "Professor who writes on call centers.",
+   "relevancy": "Covers workload forecasts and the number of staff in a contact center.",
+   "impact": "Not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "gives a practical introduction to call center workforce management and related topics.",
+    "file": "cache/txt/operations-koole-callcenter/0-page.txt"
+   }
+  ],
+  "key_points": [
+   "Contents from the page: workload forecasting, the Erlang formulas and simulation.",
+   "It explains the results without the mathematics behind them.",
+   "Scores are provisional."
+  ],
+  "raw": [],
+  "price": "not shown on the page",
+  "access": "paid"
+ },
+ {
+  "id": "operations-lee-1997-bullwhip",
+  "title": "Information Distortion in a Supply Chain: The Bullwhip Effect",
+  "authors": "Hau L. Lee, V. Padmanabhan, Seungjin Whang",
+  "year": 1997,
+  "type": "paper",
+  "url": "https://doi.org/10.1287/mnsc.43.4.546",
+  "free": false,
+  "area": "operations",
+  "serves": [
+   "understand demand swings"
+  ],
+  "review": "search results only",
+  "review_note": "Not opened. I saw only the OpenAlex record (title, year, citations), which lists no free copy. Scores are provisional.",
+  "credibility": 93,
+  "relevancy": 70,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Peer-reviewed journal.",
+   "relevancy": "The standard paper on why orders swing more than demand.",
+   "impact": "5,599 citations in OpenAlex."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [
+   "No content read; the free beer game page covers the same effect."
+  ],
+  "raw": [],
+  "price": "not seen",
+  "access": "paid"
+ },
+ {
+  "id": "operations-little-1961-proof",
+  "title": "A Proof for the Queuing Formula: L = lambda W",
+  "authors": "John D. C. Little",
+  "year": 1961,
+  "type": "paper",
+  "url": "https://doi.org/10.1287/opre.9.3.383",
+  "free": false,
+  "area": "operations",
+  "serves": [
+   "plan capacity"
+  ],
+  "review": "search results only",
+  "review_note": "Not opened. I saw only the OpenAlex record (title, year, citations), which lists no free copy. Scores are provisional.",
+  "credibility": 95,
+  "relevancy": 66,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Peer-reviewed journal.",
+   "relevancy": "The original proof; the 2011 article is easier to read.",
+   "impact": "3,942 citations in OpenAlex."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [
+   "No content read; see operations-little-2011-anniversary."
+  ],
+  "raw": [],
+  "price": "not seen",
+  "access": "paid"
+ },
+ {
+  "id": "operations-little-2011-anniversary",
+  "title": "Little's Law as Viewed on Its 50th Anniversary",
+  "authors": "John D. C. Little",
+  "year": 2011,
+  "type": "paper",
+  "url": "https://doi.org/10.1287/opre.1110.0940",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "plan capacity: open requests and waiting time"
+  ],
+  "review": "main parts",
+  "review_note": "Read in a copy on a university course reading page (13,005 words): the abstract, the introduction, the practice section with the hospital emergency department example, and the concluding thoughts (4.3). The publisher page still refuses our request.",
+  "credibility": 95,
+  "relevancy": 86,
+  "impact": 58,
+  "evidence": {
+   "credibility": "Written by the author of the original proof, in Operations Research.",
+   "relevancy": "Links open requests, arrivals and waiting time in one line.",
+   "impact": "313 citations in OpenAlex; the 1961 proof has 3,942."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Simple ideas can be extremely powerful. Little’s Law seems to be one of them.",
+    "file": "cache/txt/operations-little-graves-2008/3-little2011-umass.txt"
+   }
+  ],
+  "key_points": [
+   "Little's Law: the average number of items in a system (L) equals the arrival rate (λ) times the average time in the system (W).",
+   "It links three averages, so you can find one when you know the other two.",
+   "The paper adds versions for a finite time period, which is how managers see real data.",
+   "Hospital example: with 10 patients an hour and a doctor who treats 2.5 an hour, the minimum is 4 doctors.",
+   "Because arrivals and service times vary, the practitioner in the example adds 10 % to 20 % staff above that minimum.",
+   "If one kind of staff is short, it becomes the bottleneck and extra staff of another kind stay idle; balanced staffing is better."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-little-graves-2008-chapter",
+  "title": "Little's Law (chapter in Building Intuition)",
+  "authors": "John D. C. Little, Stephen C. Graves",
+  "year": 2008,
+  "type": "book",
+  "url": "https://doi.org/10.1007/978-0-387-73699-0_5",
+  "free": false,
+  "area": "operations",
+  "serves": [
+   "plan capacity"
+  ],
+  "review": "search results only",
+  "review_note": "Not opened. I saw only the OpenAlex record (title, year, citations), which lists no free copy. Scores are provisional.",
+  "credibility": 93,
+  "relevancy": 86,
+  "impact": 58,
+  "evidence": {
+   "credibility": "Edited book, Springer.",
+   "relevancy": "A chapter for beginners by the author of the law.",
+   "impact": "464 citations in OpenAlex."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [
+   "No content read. The old free address on web.mit.edu now leads to a faculty home page."
+  ],
+  "raw": [],
+  "price": "not seen",
+  "access": "paid"
+ },
+ {
+  "id": "operations-lpi-teaching-experience",
+  "title": "Does Teaching Experience Increase Teacher Effectiveness? A Review of the Research",
+  "authors": "Tara Kini, Anne Podolsky (Learning Policy Institute)",
+  "year": 2016,
+  "type": "report",
+  "url": "https://files.eric.ed.gov/fulltext/ED606426.pdf",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "score teachers: experience"
+  ],
+  "review": "main parts",
+  "review_note": "Read the executive summary with its four findings and its policy suggestions in the ERIC copy (29,324 words); skimmed the contents.",
+  "credibility": 84,
+  "relevancy": 86,
+  "impact": 52,
+  "evidence": {
+   "credibility": "Policy institute; review of 30 studies with a stated method.",
+   "relevancy": "Answers how much each year of experience should count.",
+   "impact": "Not checked."
+  },
+  "license": "CC BY-NC 4.0",
+  "license_evidence": "https://files.eric.ed.gov/fulltext/ED606426.pdf",
+  "quotes": [
+   {
+    "text": "Teaching experience is positively associated with student achievement gains throughout a teacher’s career.",
+    "file": "cache/txt/operations-lpi-experience/0-eric-pdf.txt"
+   }
+  ],
+  "key_points": [
+   "The report reviews 30 United States studies from the 15 years before 2016.",
+   "Teacher effectiveness rises with experience, most steeply in the first years, and keeps rising into the second and often third decade.",
+   "Students of experienced teachers also do better on other measures, such as attendance.",
+   "Gains are faster in a supportive workplace and when the teacher stays with one grade, subject or district.",
+   "Not every new teacher is weaker; variation is large at every stage.",
+   "Lesson: keeping tutors, and keeping a tutor on the same subject and level, has value; turnover has a cost."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-metzler-woessmann-2012",
+  "title": "The Impact of Teacher Subject Knowledge on Student Achievement: Evidence from Within-Teacher Within-Student Variation",
+  "authors": "Johannes Metzler, Ludger Woessmann",
+  "year": 2012,
+  "type": "paper",
+  "url": "https://docs.iza.org/dp4999.pdf",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "score teachers: subject test"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract and the conclusion before the references in the IZA discussion paper (12,132 words).",
+  "credibility": 92,
+  "relevancy": 86,
+  "impact": 62,
+  "evidence": {
+   "credibility": "Peer-reviewed, Journal of Development Economics.",
+   "relevancy": "Tests subject knowledge in a developing country.",
+   "impact": "510 citations in OpenAlex."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "one standard deviation in subject-specific teacher achievement increases student achievement by about 10 percent of a standard deviation.",
+    "file": "cache/txt/operations-metzler-woessmann-2012/0-iza-pdf.txt"
+   }
+  ],
+  "key_points": [
+   "Data from Peru tested grade 6 students and their teachers in two subjects.",
+   "The same teacher taught both subjects, so fixed effects remove many biases.",
+   "One standard deviation more teacher subject knowledge raises student results by about 0.1 standard deviation.",
+   "The authors say subject knowledge belongs in hiring, training and pay.",
+   "The setting has low achievement, so the result may not carry to rich countries.",
+   "Lesson: a short subject test for new tutors measures something that matters, but only a part of quality."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-mit-15-760-operations-management",
+  "title": "15.760A Operations Management (Spring 2002), lecture notes",
+  "authors": "MIT OpenCourseWare, MIT Sloan School of Management",
+  "year": 2002,
+  "type": "course",
+  "url": "https://ocw.mit.edu/courses/15-760a-operations-management-spring-2002/",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "plan capacity: chat staff and tutors",
+   "understand waiting time"
+  ],
+  "review": "main parts",
+  "review_note": "Read the course page, the course outline (lecture 3), the inventory questions (lecture 4), the full slides of class 8 on queueing basics, the case questions of classes 9 and 10, and the start of lecture 16 on supply chain design.",
+  "credibility": 90,
+  "relevancy": 88,
+  "impact": 66,
+  "evidence": {
+   "credibility": "University course notes.",
+   "relevancy": "Works through a service with staff, queues and peaks.",
+   "impact": "Not checked."
+  },
+  "license": "Creative Commons (the course page shows the label; I did not read the exact type)",
+  "license_evidence": "https://ocw.mit.edu/courses/15-760a-operations-management-spring-2002/",
+  "quotes": [
+   {
+    "text": "Unoccupied time feels longer than occupied time",
+    "file": "cache/txt/operations-ocw-15-760/3-lec08.txt"
+   }
+  ],
+  "key_points": [
+   "Utilization ρ equals the arrival rate divided by the service capacity.",
+   "Little's Law: average queue length equals arrival rate times average waiting time; 300 students a year for 2 years gives 600 students.",
+   "With random arrivals and service, waiting grows sharply as ρ approaches 1: L = ρ²/(1-ρ).",
+   "Waiting also grows with the variability of service times.",
+   "A fish processing example shows the trade-off between processing capacity, storage capacity and output.",
+   "The class lists eight propositions on the psychology of waiting, for example unexplained and uncertain waits feel longer.",
+   "The bullwhip effect comes from information and delivery lags along the chain."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-mit-15-761-intro",
+  "title": "15.761 Introduction to Operations Management (Spring 2013)",
+  "authors": "MIT OpenCourseWare",
+  "year": 2013,
+  "type": "course",
+  "url": "https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "plan capacity"
+  ],
+  "review": "abstract only",
+  "review_note": "Only the course home page opened (512 words: instructors, topics, menu). The lecture notes page gave 404 on 2026-12-16, so no course material was read.",
+  "credibility": 88,
+  "relevancy": 66,
+  "impact": 50,
+  "evidence": {
+   "credibility": "University course.",
+   "relevancy": "Covers uncertainty, quality, process design and revenue management.",
+   "impact": "Not checked."
+  },
+  "license": "Creative Commons (the course page shows the label; I did not read the exact type)",
+  "license_evidence": "https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/",
+  "quotes": [
+   {
+    "text": "It emphasizes the effect of uncertainty in decision-making",
+    "file": "cache/txt/operations-ocw-15-761/0-course.txt"
+   }
+  ],
+  "key_points": [
+   "The course covers production control, risk pooling, quality, process design and revenue management.",
+   "It stresses the effect of uncertainty on decisions.",
+   "I did not see any lecture content."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-mit-15-762-supply-chain",
+  "title": "15.762J Supply Chain Planning (Spring 2011)",
+  "authors": "MIT OpenCourseWare",
+  "year": 2011,
+  "type": "course",
+  "url": "https://ocw.mit.edu/courses/15-762j-supply-chain-planning-spring-2011/",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "keep reserve tutors"
+  ],
+  "review": "abstract only",
+  "review_note": "Only the course home page and its course description opened (552 words). The lecture notes page gave 404 on 2026-12-16, so no course material was read.",
+  "credibility": 88,
+  "relevancy": 60,
+  "impact": 50,
+  "evidence": {
+   "credibility": "University course.",
+   "relevancy": "Risk pooling and stock placement carry over to shared reserve tutors.",
+   "impact": "Not checked."
+  },
+  "license": "Creative Commons (the course page shows the label; I did not read the exact type)",
+  "license_evidence": "https://ocw.mit.edu/courses/15-762j-supply-chain-planning-spring-2011/",
+  "quotes": [
+   {
+    "text": "The course introduces and utilizes key tactics such as risk pooling and inventory placement, integrated planning and collaboration, and information sharing.",
+    "file": "cache/txt/operations-ocw-15-762-scplanning/0-course.txt"
+   }
+  ],
+  "key_points": [
+   "A graduate course on supply chain planning for global firms, taught by Stephen Graves.",
+   "It teaches how to plan supply chain parts as one coordinated system.",
+   "It stresses the key trade-offs in supply chain planning.",
+   "Materials listed: readings, problem sets and written assignments."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-mit-15-768-services",
+  "title": "15.768 Management of Services: Concepts, Design, and Delivery (Fall 2010)",
+  "authors": "Charles H. Fine, Gabriel R. Bitran (MIT OpenCourseWare)",
+  "year": 2010,
+  "type": "course",
+  "url": "https://ocw.mit.edu/courses/15-768-management-of-services-concepts-design-and-delivery-fall-2010/",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "design the service"
+  ],
+  "review": "main parts",
+  "review_note": "Read the course page, the slides of class 1 (the case and reading plan for all sessions) and the first part of class 6 (Clockspeed: supply chain and value chain design).",
+  "credibility": 90,
+  "relevancy": 74,
+  "impact": 55,
+  "evidence": {
+   "credibility": "University course.",
+   "relevancy": "One of few open courses about services and not factories.",
+   "impact": "Not checked."
+  },
+  "license": "Creative Commons (the course page shows the label; I did not read the exact type)",
+  "license_evidence": "https://ocw.mit.edu/courses/15-768-management-of-services-concepts-design-and-delivery-fall-2010/",
+  "quotes": [
+   {
+    "text": "Case: Benihana Reading: Frances Frei, “Breaking the Trade-off between Efficiency and Service,” HBR",
+    "file": "cache/txt/operations-ocw-15-768-services/2-lec01.txt"
+   }
+  ],
+  "key_points": [
+   "The course teaches service operations through cases: Benihana, CVS pharmacy, Ritz-Carlton, Zipcar, McDonald's, Starbucks and Southwest Airlines.",
+   "Themes: process design for order fulfilment, the role of the employee and the role of the customer.",
+   "The operations strategy must fit the business model of each firm.",
+   "Clockspeed: industries with fast change need supply chains designed for change.",
+   "Value chain design includes make or buy, partners and core competences."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-mit-beer-game",
+  "title": "The Beer Game: teaching management skills by simulation",
+  "authors": "John D. Sterman",
+  "year": 1992,
+  "type": "article",
+  "url": "http://web.mit.edu/jsterman/www/SDG/beergame.html",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "understand demand swings",
+   "teach the team by a game"
+  ],
+  "review": "main parts",
+  "review_note": "Read the introduction, the rules and the typical results (about two thirds of 2,717 words). The year 1992 is from memory and not checked on the page.",
+  "credibility": 90,
+  "relevancy": 76,
+  "impact": 74,
+  "evidence": {
+   "credibility": "Written by the MIT professor who studies the game.",
+   "relevancy": "Shows how a small rise in demand becomes a large swing up the chain.",
+   "impact": "The page says that thousands of people worldwide played it."
+  },
+  "license": "not stated in the parts I read",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Average costs are ten times greater than optimal!",
+    "file": "cache/txt/operations-beer-game/0-mit-page.txt"
+   },
+   {
+    "text": "The peak order rate at the factory is on average more than double the peak order rate at retail.",
+    "file": "cache/txt/operations-beer-game/0-mit-page.txt"
+   }
+  ],
+  "key_points": [
+   "Four players form a chain: retailer, wholesaler, distributor and factory.",
+   "Each player sees only the orders of the next player, and deliveries take time.",
+   "Average team costs are about $2,000; the best possible result is about $200.",
+   "The peak order at the factory is on average more than double the peak at the retailer.",
+   "Orders swing with a period of about 20 weeks.",
+   "The same pattern appears with students and with managers."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-mit-esd-260-logistics",
+  "title": "ESD.260J Logistics Systems (Fall 2006), lecture notes",
+  "authors": "Chris Caplice, Yossi Sheffi (MIT OpenCourseWare)",
+  "year": 2006,
+  "type": "course",
+  "url": "https://ocw.mit.edu/courses/esd-260j-logistics-systems-fall-2006/",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "forecast demand",
+   "keep reserve tutors",
+   "matching: price and service in one number"
+  ],
+  "review": "main parts",
+  "review_note": "Read the course page and the slides of lectures 2 (supply chain fundamentals), 11 (inventory with probabilistic demand, ABC analysis) and 14 (single period model, the magazine example); skimmed lectures 3, 18, 19 and 25.",
+  "credibility": 92,
+  "relevancy": 86,
+  "impact": 64,
+  "evidence": {
+   "credibility": "MIT Center for Transportation and Logistics, course notes.",
+   "relevancy": "A tutor hour is a perishable good; lecture 14 gives the rule for that case.",
+   "impact": "Not checked."
+  },
+  "license": "Creative Commons (the course page shows the label; I did not read the exact type)",
+  "license_evidence": "https://ocw.mit.edu/courses/esd-260j-logistics-systems-fall-2006/",
+  "quotes": [
+   {
+    "text": "Average: 77.4 Mag/week",
+    "file": "cache/txt/operations-ocw-esd-260-logistics/4-lect14.txt"
+   }
+  ],
+  "key_points": [
+   "Supply chain management manages flows of materials, information and money between suppliers, makers, distributors and customers.",
+   "ABC analysis: a few A items need close attention; many C items need simple rules.",
+   "The single-period (newsvendor) model sets one order before demand is known.",
+   "Magazine example: price 15 dollars, cost 8, demand averages 77.4 a week; expected profit peaks near an order of 80.",
+   "Order one more unit while the expected margin from selling it exceeds the expected loss of keeping it.",
+   "The course also covers forecasting, supply contracts and transport procurement."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-mitzenmacher-two-choices",
+  "title": "The Power of Two Choices in Randomized Load Balancing",
+  "authors": "Michael Mitzenmacher",
+  "year": 2001,
+  "type": "paper",
+  "url": "https://www.eecs.harvard.edu/~michaelm/postscripts/tpds2001.pdf",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "matching: spread students over tutors"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction, the simulation tables and their discussion, and the conclusions in the author copy (9,398 words); the proofs were skipped.",
+  "credibility": 94,
+  "relevancy": 76,
+  "impact": 73,
+  "evidence": {
+   "credibility": "Peer-reviewed, IEEE Transactions on Parallel and Distributed Systems.",
+   "relevancy": "Explains why two options can spread load almost as well as many.",
+   "impact": "1,395 citations in OpenAlex."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "For arrival rates of up to 95 percent of the service rate",
+    "file": "cache/txt/operations-mitzenmacher-two-choices/0-author-pdf.txt"
+   }
+  ],
+  "key_points": [
+   "The supermarket model: customers arrive at n servers and each looks at d servers chosen at random, then joins the shortest queue.",
+   "Two choices instead of one give an exponential cut in the expected time in the system.",
+   "Three choices are only a constant factor better than two.",
+   "The limiting model predicts simulations within a few percent up to 95 % load, and within 10 % at 99 % load with two choices.",
+   "Lesson: asking two available tutors, not one random tutor, spreads work far better at almost no cost."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-nobel-2009-governance",
+  "title": "Economic governance: the organization of cooperation (Nobel Prize 2009, information for the public)",
+  "authors": "The Royal Swedish Academy of Sciences",
+  "year": 2009,
+  "type": "report",
+  "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2009.pdf",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "decide: do it yourself or buy it"
+  ],
+  "review": "main parts",
+  "review_note": "Read the popular information text (2,437 words) in full: Ostrom on the commons and Williamson on why some transactions happen inside firms. The advanced text was not read.",
+  "credibility": 95,
+  "relevancy": 74,
+  "impact": 62,
+  "evidence": {
+   "credibility": "Official background of the 2009 prize in economic sciences.",
+   "relevancy": "Explains when a firm should do work itself instead of buying it.",
+   "impact": "Not checked."
+  },
+  "license": "not stated in the parts I read",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "firms tend to emerge whenever transaction costs, i.e., the costs of exchanging goods, services, and money, are lower inside a firm than in the corresponding market.",
+    "file": "cache/txt/operations-nobel-2009-governance/0-popular-pdf.txt"
+   }
+  ],
+  "key_points": [
+   "Markets need contracts that can be written and enforced, so institutions matter.",
+   "Ostrom found that users of a shared resource often make and enforce good rules themselves.",
+   "Coase: firms exist where transaction costs are lower inside the firm than in the market.",
+   "Williamson: a hierarchy can settle conflicts more cheaply than haggling between separate parties.",
+   "Hierarchy also has costs, which is why outsourcing happens.",
+   "Lesson for a marketplace: deciding whether tutors are employees or independent partners is a choice between hierarchy and market."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-nobel-2012-matching",
+  "title": "Stable matching: Theory, evidence, and practical design (Nobel Prize 2012, information for the public)",
+  "authors": "The Royal Swedish Academy of Sciences",
+  "year": 2012,
+  "type": "report",
+  "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2012.pdf",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "matching: idea of a stable pair",
+   "matching: who proposes first"
+  ],
+  "review": "main parts",
+  "review_note": "Read the popular information text (2,479 words) in full: the Gale-Shapley algorithm, the market for new doctors, and the design of school choice. The advanced text did not convert (104 words).",
+  "credibility": 95,
+  "relevancy": 88,
+  "impact": 62,
+  "evidence": {
+   "credibility": "Official background of the 2012 prize in economic sciences.",
+   "relevancy": "The shortest clear explanation of stable matching that I found.",
+   "impact": "Not checked."
+  },
+  "license": "not stated in the parts I read",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "An allocation where no individuals perceive any gains from further trade is called stable.",
+    "file": "cache/txt/operations-nobel-2012-matching/0-popular-pdf.txt"
+   }
+  ],
+  "key_points": [
+   "Some markets cannot use prices, for example school places and organs; they still need a way to assign.",
+   "A matching is stable when no pair would both prefer each other to their assigned partners.",
+   "The Gale-Shapley deferred acceptance algorithm always ends in a stable matching.",
+   "The side that proposes gets its best stable outcome; the other side gets its worst.",
+   "The redesigned United States doctor match, adopted in 1997, matches over 20,000 positions a year and handles couples.",
+   "Roth found that regional matching schemes in the United Kingdom that gave stable matches survived and the others broke down."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-nobel-2020-auctions",
+  "title": "The quest for the perfect auction (Nobel Prize 2020, popular science background)",
+  "authors": "The Royal Swedish Academy of Sciences",
+  "year": 2020,
+  "type": "report",
+  "url": "https://www.nobelprize.org/uploads/2020/09/popular-economicsciencesprize2020.pdf",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "set prices: fixed fee or bidding"
+  ],
+  "review": "main parts",
+  "review_note": "Read the first half of the popular science background (3,276 words): auction formats, private values, common values and the winner's curse.",
+  "credibility": 95,
+  "relevancy": 66,
+  "impact": 62,
+  "evidence": {
+   "credibility": "Official background of the 2020 prize in economic sciences.",
+   "relevancy": "Background on auctions for readers without training.",
+   "impact": "Not checked."
+  },
+  "license": "not stated in the parts I read",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "This leads to the well-known phenomenon of low bids in real auctions, which goes by the name of the winner’s curse.",
+    "file": "cache/txt/operations-nobel-2020-auctions/0-popular-pdf.txt"
+   }
+  ],
+  "key_points": [
+   "The outcome of an auction depends on its rules, the object and the bidders' information.",
+   "With private values, Vickrey showed that English and Dutch auctions give the same expected revenue to rational, risk-neutral bidders.",
+   "With common values, the winner is often the bidder who overestimated most: the winner's curse.",
+   "Rational bidders therefore bid low when values are common.",
+   "Lesson: a marketplace that lets tutors bid for lessons must think about who knows what; posted prices are simpler."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-nyc-tlc-trip-data",
+  "title": "TLC Trip Record Data (New York City taxi and ride-hailing trips)",
+  "authors": "NYC Taxi and Limousine Commission",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "practice: waiting time and travel time with real trips"
+  ],
+  "review": "main parts",
+  "review_note": "Read the data page (6,523 words): the description of the yellow, green and for-hire vehicle records, the caveats on accuracy, the data dictionaries, and the monthly download list.",
+  "credibility": 88,
+  "relevancy": 58,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Official city data, sent in by the taxi and ride-hailing firms.",
+   "relevancy": "Real trips to practise on; it is not about tutoring or Indonesia.",
+   "impact": "Not checked."
+  },
+  "license": "City of New York, all rights reserved on the page; no open license seen",
+  "license_evidence": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+  "quotes": [
+   {
+    "text": "Trip data is published monthly on this website, typically with a two-month delay to allow time for full vendor submissions.",
+    "file": "cache/txt/operations-nyc-tlc/0-page.txt"
+   }
+  ],
+  "key_points": [
+   "Records give pickup and drop-off times and places, distances, fares and payment types.",
+   "The data come from technology providers; the agency does not vouch for their accuracy.",
+   "High-volume for-hire trips have a separate, more detailed dataset since 2019.",
+   "Files are in Parquet format and appear monthly with about two months of delay.",
+   "From 2025 a congestion fee column was added.",
+   "Use: practice data for demand by hour and place, and for travel time models."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-openstax-business-ch10",
+  "title": "Introduction to Business, chapter 10: Achieving World-Class Operations Management",
+  "authors": "OpenStax (Rice University)",
+  "year": 2018,
+  "type": "book",
+  "url": "https://openstax.org/books/introduction-business/pages/10-introduction",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "learn the words of operations"
+  ],
+  "review": "main parts",
+  "review_note": "Read the chapter introduction in the cache (1,101 words) and, in the open source files of the second edition on GitHub (openstax/osbooks-introduction-business), modules 10.1 (overview), 10.4 (resource planning: inventory and supply chain) and the first half of 10.5 (routing, scheduling, Gantt charts).",
+  "credibility": 86,
+  "relevancy": 76,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Edited open textbook of a university publisher.",
+   "relevancy": "Starts from zero: process types, location, suppliers, schedules, quality.",
+   "impact": "Not checked."
+  },
+  "license": "CC BY-NC-SA 4.0",
+  "license_evidence": "https://raw.githubusercontent.com/openstax/osbooks-introduction-business/main/README.md",
+  "quotes": [
+   {
+    "text": "Deciding how much inventory to keep on hand is one of the biggest challenges facing operations managers.",
+    "file": "sources/operations-openstax-business-ch10/m67723-resource-planning.cnxml"
+   }
+  ],
+  "key_points": [
+   "Operations management turns inputs into products and services and manages that conversion.",
+   "Decisions come in three stages: production planning, production control and improvement.",
+   "Service firms gain an advantage when operating decisions consider customer satisfaction.",
+   "Inventory management keeps ordering and holding costs low while keeping enough on hand.",
+   "Routing sets the work flow; scheduling sets the time of each step.",
+   "Gantt charts suit few, long tasks; the critical path method and PERT show dependencies.",
+   "Six Sigma allows at most 3.4 defects per million."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-ortools-assignment",
+  "title": "OR-Tools: Solving an Assignment Problem",
+  "authors": "Google",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://developers.google.com/optimization/assignment/assignment_example",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "matching: assign many requests at once",
+   "stack: scheduling tool"
+  ],
+  "review": "main parts",
+  "review_note": "Read the page (1,989 words): the problem statement, the cost table of five workers and four tasks, the MIP and CP-SAT solutions in Python, and the license note.",
+  "credibility": 88,
+  "relevancy": 84,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Official documentation of the tool.",
+   "relevancy": "Free software that pairs workers and tasks at the lowest total cost.",
+   "impact": "Not checked."
+  },
+  "license": "CC BY 4.0 (text), Apache 2.0 (code)",
+  "license_evidence": "footer of https://developers.google.com/optimization/assignment/assignment_example",
+  "quotes": [
+   {
+    "text": "The problem is to assign each worker to at most one task, with no two workers performing the same task, while minimizing the total cost.",
+    "file": "cache/txt/operations-ortools/0-assignment.txt"
+   }
+  ],
+  "key_points": [
+   "The assignment problem gives each task to one worker at the lowest total cost.",
+   "The example has five workers, four tasks and a table of costs, so one worker stays free.",
+   "The page solves it with a mixed integer program (SCIP) and with the CP-SAT solver.",
+   "Each worker gets at most one task; each task gets exactly one worker.",
+   "The same model fits tutors and lesson requests when the cost is travel time or a mismatch score.",
+   "Page text is CC BY 4.0 and code samples are Apache 2.0."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-reputation-inflation",
+  "title": "Reputation Inflation",
+  "authors": "Apostolos Filippas, John J. Horton, Joseph M. Golden",
+  "year": 2022,
+  "type": "paper",
+  "url": "https://www.apostolos-filippas.com/papers/inflation.pdf",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "score teachers: star ratings"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction with its numbers and the closing discussion before the references in the author copy (11,360 words).",
+  "credibility": 86,
+  "relevancy": 86,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Platform economists with data from five marketplaces.",
+   "relevancy": "Warns that star ratings rise without better service.",
+   "impact": "Not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "the fraction of workers receiving a perfect 5-star rating grew from 33% to 85% in just 6 years.",
+    "file": "cache/txt/operations-reputation-inflation/0-author-pdf.txt"
+   }
+  ],
+  "key_points": [
+   "Average ratings grew more positive over time in five online marketplaces.",
+   "In one labour market the share of workers with a perfect 5-star rating grew from 33 % to 85 % in six years.",
+   "More than half of the rise was inflation, not more satisfied buyers.",
+   "Inflated ratings carry less information, so good and average sellers look alike.",
+   "Higher scale ceilings help only for a time; the authors cite Campbell's law.",
+   "Lesson: do not rely only on stars from families; add checked measures such as attendance and repeat bookings."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-roughgarden-cs269i",
+  "title": "CS269I Incentives in Computer Science: lectures 1 and 2 (college admissions, stable matching)",
+  "authors": "Tim Roughgarden",
+  "year": 2016,
+  "type": "course",
+  "url": "http://timroughgarden.org/f16/l/l2.pdf",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "matching: rules that people cannot cheat"
+  ],
+  "review": "main parts",
+  "review_note": "Read lecture 2 (3,316 words) in full: the model, the deferred acceptance algorithm, its proof of termination and stability, student-optimality and incentives; looked at the start of lecture 1.",
+  "credibility": 90,
+  "relevancy": 82,
+  "impact": 56,
+  "evidence": {
+   "credibility": "Stanford lecture notes by a known expert.",
+   "relevancy": "Plain words for what makes an allocation rule good.",
+   "impact": "Not checked."
+  },
+  "license": "copyright Tim Roughgarden; no open license seen",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "A matching of students to hospitals is stable if there is no pair s ∈ S and h ∈ H such that all of the following properties hold",
+    "file": "cache/txt/operations-roughgarden-cs269i/0-l2-pdf.txt"
+   }
+  ],
+  "key_points": [
+   "A blocking pair is a student and a hospital that both prefer each other to their assignment.",
+   "A matching is stable exactly when it has no blocking pair.",
+   "Deferred acceptance always ends with a stable matching.",
+   "With students proposing, every student gets the best hospital possible in any stable matching.",
+   "Proposing students cannot gain by lying; hospitals sometimes can.",
+   "Hospitals can have capacities above one, like a tutor with several free slots."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-sterman-1989-feedback",
+  "title": "Modeling Managerial Behavior: Misperceptions of Feedback in a Dynamic Decision Making Experiment",
+  "authors": "John D. Sterman",
+  "year": 1989,
+  "type": "paper",
+  "url": "https://doi.org/10.1287/mnsc.35.3.321",
+  "free": false,
+  "area": "operations",
+  "serves": [
+   "understand demand swings"
+  ],
+  "review": "search results only",
+  "review_note": "Not opened. I saw only the OpenAlex record (title, year, citations), which lists no free copy. Scores are provisional.",
+  "credibility": 93,
+  "relevancy": 64,
+  "impact": 78,
+  "evidence": {
+   "credibility": "Peer-reviewed journal.",
+   "relevancy": "The research paper behind the beer game page.",
+   "impact": "2,985 citations in OpenAlex."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [
+   "No content read; see operations-mit-beer-game."
+  ],
+  "raw": [],
+  "price": "not seen",
+  "access": "paid"
+ },
+ {
+  "id": "operations-uber-matching",
+  "title": "How Uber matches riders with drivers",
+  "authors": "Uber",
+  "year": 2026,
+  "type": "website",
+  "url": "https://www.uber.com/us/en/marketplace/matching/",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "matching: one by one or in groups"
+  ],
+  "review": "main parts",
+  "review_note": "Read most of the page (565 words); the list of questions at the end is partly unread. The year is the access year.",
+  "credibility": 42,
+  "relevancy": 76,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Marketing page of the firm itself.",
+   "relevancy": "Shows in two pictures why a short wait can give better matches.",
+   "impact": "Not checked."
+  },
+  "license": "not stated in the parts I read",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "But if we wait just a few seconds after a request, it can make a big difference.",
+    "file": "cache/txt/operations-uber-matching/0-page.txt"
+   }
+  ],
+  "key_points": [
+   "At first the nearest free driver got each request at once.",
+   "Now the system waits a few seconds and matches a group together.",
+   "In the picture the total wait falls from 11 to 8 minutes.",
+   "The firm says the aim is the shortest average wait for everyone."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-urban-operations-research",
+  "title": "Urban Operations Research (online edition)",
+  "authors": "Richard C. Larson, Amedeo R. Odoni",
+  "year": 1981,
+  "type": "book",
+  "url": "http://web.mit.edu/urban_or_book/www/book/index.html",
+  "free": true,
+  "area": "operations",
+  "serves": [
+   "matching: travel time",
+   "route home visits"
+  ],
+  "review": "abstract only",
+  "review_note": "Opened the table of contents (118 words) and the opening of section 5.1 on server-to-customer systems (840 words). The queueing chapter (4) itself was not opened; scores provisional.",
+  "credibility": 88,
+  "relevancy": 80,
+  "impact": 58,
+  "evidence": {
+   "credibility": "Textbook by two MIT professors.",
+   "relevancy": "Has chapters on queues, queues spread over a map and networks.",
+   "impact": "Not checked."
+  },
+  "license": "MIT, all rights reserved (free to read online)",
+  "license_evidence": "http://web.mit.edu/urban_or_book/www/book/index.html",
+  "quotes": [
+   {
+    "text": "The first type of system, called a server-to-customer system, could be an emergency service system",
+    "file": "cache/txt/operations-larson-odoni/0-ch5.txt"
+   }
+  ],
+  "key_points": [
+   "A free online textbook by Larson and Odoni (1981), with chapters on probability, queueing, spatial queues, networks and simulation.",
+   "Spatial queues: requests arrive at random over a city, and either a server travels to the customer or the customer travels to a facility.",
+   "Home visits by a social worker or nurse are examples of server-to-customer systems, like a tutor who visits a home.",
+   "The authors aim for simple rules of thumb from back-of-the-envelope calculations."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "operations-ciw-docs",
+  "title": "Ciw documentation: Tutorial I and Kendall's notation",
+  "authors": "Geraint Palmer, Vincent Knight and contributors",
+  "year": 2024,
+  "type": "docs",
+  "url": "https://ciw.readthedocs.io/",
+  "free": true,
+  "access": "open",
+  "area": "operations",
+  "serves": [
+   "staffing: how many customer service staff or tutors for a given demand",
+   "simulate waiting times before a change"
+  ],
+  "review": "main parts",
+  "review_note": "Read on GitHub (CiwPython/Ciw, docs folder): Tutorial I parts 1 and 4 (a bank with three servers, warm-up, cool-down, trials and a what-if with four servers) and the background page on Kendall's notation.",
+  "credibility": 72,
+  "relevancy": 76,
+  "impact": 45,
+  "evidence": {
+   "credibility": "Maintained open-source library from academic authors at Cardiff University, with a peer-reviewed software paper; documentation is tested code.",
+   "relevancy": "Lets a small team test staffing and response times by simulation before it hires.",
+   "impact": "Known in its niche of Python queueing simulation; download numbers not checked."
+  },
+  "license": "MIT",
+  "license_evidence": "https://raw.githubusercontent.com/CiwPython/Ciw/master/LICENSE.txt",
+  "quotes": [
+   {
+    "text": "By adding an extra server, we can reduce waits from an average 5.62 minutes to 0.79 minutes!",
+    "file": "sources/operations-ciw-docs/tutorial-part-4.rst"
+   },
+   {
+    "text": "Kendall's notation is used as shorthand to denote single node queueing systems",
+    "file": "sources/operations-ciw-docs/kendall.rst"
+   }
+  ],
+  "key_points": [
+   "Example: customers arrive about 12 an hour, service takes about 10 minutes, and three servers work.",
+   "Simulation makes the computer pretend customers arrive and get served, then you study the virtual records.",
+   "Use a warm-up and a cool-down period, so that the empty start and the unfinished end do not bias results.",
+   "Run many trials with different seeds: ten single runs gave mean waits from 1.6 to 7.5 minutes.",
+   "The average over trials was 5.62 minutes of waiting; a fourth server cut it to 0.79 minutes.",
+   "Kendall's notation A/B/C names arrival and service distributions and the number of servers, for example M/M/1."
+  ],
+  "raw": []
+ },
+ {
+  "id": "operations-saylor-small-business-supply-chain",
+  "title": "Small Business Management in the 21st Century, Chapter 11: Supply Chain Management",
+  "authors": "Saylor Academy (author not named at the licensor's request)",
+  "year": 2012,
+  "type": "book",
+  "url": "https://saylordotorg.github.io/text_small-business-management-in-the-21st-century/s15-supply-chain-management-you-be.html",
+  "free": true,
+  "access": "open",
+  "area": "operations",
+  "serves": [
+   "supply chain: who supplies a tutoring service and who depends on it",
+   "bullwhip effect in plain words"
+  ],
+  "review": "main parts",
+  "review_note": "Read sections 11.1 (what a supply chain is, its components, the bullwhip effect) and 11.3 (benefits and risks) in the HTML files on GitHub (saylordotorg/text_small-business-management-in-the-21st-century), and the license page.",
+  "credibility": 66,
+  "relevancy": 62,
+  "impact": 45,
+  "evidence": {
+   "credibility": "An edited open textbook, but adapted without a named author; one sentence on safety stock is wrong (it says more certain demand needs more safety stock).",
+   "relevancy": "Supply chain for a small firm; a tutoring service has few physical goods, so this is background.",
+   "impact": "Open textbook used in Saylor courses; numbers not checked."
+  },
+  "license": "CC BY-NC-SA 3.0",
+  "license_evidence": "https://raw.githubusercontent.com/saylordotorg/text_small-business-management-in-the-21st-century/master/s00-license.html",
+  "quotes": [
+   {
+    "text": "The bullwhip effect calls for integrating information across the entire supply chain.",
+    "file": "sources/operations-saylor-small-business-supply-chain/s15-01-supply-chain.html"
+   }
+  ],
+  "key_points": [
+   "The five core activities of any supply chain are make, move, store, buy and sell.",
+   "A small firm often knows only its direct suppliers and customers, not the whole chain.",
+   "Each level forecasts demand and keeps safety stock, so swings grow as you move up the chain: the bullwhip effect.",
+   "Shared demand information and shorter lead times make the bullwhip weaker.",
+   "Benefits of supply chain management include fewer silos, better supplier choice, lower inventory cost and fewer errors.",
+   "Read with care: the text says more certain demand needs more safety stock; the opposite is true."
+  ],
+  "raw": []
+ },
+ {
+  "id": "operations-google-sre-slo",
+  "title": "Site Reliability Engineering, Chapter 4: Service Level Objectives",
+  "authors": "Chris Jones, John Wilkes, Niall Murphy, Cody Smith; edited by Betsy Beyer",
+  "year": 2016,
+  "type": "book",
+  "url": "https://sre.google/sre-book/service-level-objectives/",
+  "free": true,
+  "access": "open",
+  "area": "operations",
+  "serves": [
+   "set service levels: reply time to families, uptime of the booking pages",
+   "choose few measures that drive action"
+  ],
+  "review": "full",
+  "review_note": "Read the whole chapter (8,091 words): terminology (SLI, SLO, SLA), the Chubby planned outage, choosing indicators, and the advice on objectives in practice.",
+  "credibility": 86,
+  "relevancy": 74,
+  "impact": 88,
+  "evidence": {
+   "credibility": "Written by engineers who run large services at Google, edited and published by O'Reilly.",
+   "relevancy": "Gives a method to define a reply-time or uptime promise and measure it; a small team needs a light version.",
+   "impact": "The SRE book is a standard text of the field, used by many companies."
+  },
+  "license": "CC BY-NC-ND 4.0",
+  "license_evidence": "footer of https://sre.google/sre-book/service-level-objectives/",
+  "quotes": [
+   {
+    "text": "Choose just enough SLOs to provide good coverage of your system’s attributes.",
+    "file": "cache/txt/operations-google-sre-slo/0-slo.txt"
+   }
+  ],
+  "key_points": [
+   "An SLI is a measured quantity, for example request latency, error rate or availability.",
+   "An SLO is a target value or range for an SLI; an SLA is a contract with consequences.",
+   "Use percentiles, not only averages, because a few slow requests hurt users most.",
+   "Keep a tighter internal SLO than the one you publish: a safety margin.",
+   "Do not overachieve: a service that is always better than its SLO creates over-reliance, as with the Chubby lock service.",
+   "Have as few SLOs as possible, and drop one that never decides a priority."
+  ],
+  "raw": []
+ },
+ {
+  "id": "operations-kanban-guide",
+  "title": "The Kanban Guide (May 2025)",
+  "authors": "John Coleman, Daniel Vacanti and others",
+  "year": 2025,
+  "type": "standard",
+  "url": "https://kanbanguides.org/english/",
+  "free": true,
+  "access": "open",
+  "area": "operations",
+  "serves": [
+   "manage the work of a small team: requests, matches, software tasks",
+   "flow metrics: work in progress, throughput, cycle time"
+  ],
+  "review": "full",
+  "review_note": "Read the whole guide (4,260 words): definition, why use Kanban, theory, the three practices, the four flow metrics, history and license.",
+  "credibility": 70,
+  "relevancy": 72,
+  "impact": 66,
+  "evidence": {
+   "credibility": "A short community standard from known practitioners; it rests on Little's Law and practice, not on trials.",
+   "relevancy": "A small team can track family requests and code tasks as a flow with limits on work in progress.",
+   "impact": "Widely used in software teams; the guide's own reach not checked."
+  },
+  "license": "CC BY-SA 4.0",
+  "license_evidence": "https://kanbanguides.org/english/ (license section)",
+  "quotes": [
+   {
+    "text": "Kanban is a strategy for optimizing the flow of value through a process.",
+    "file": "cache/txt/operations-kanban-guide/0-guide.txt"
+   }
+  ],
+  "key_points": [
+   "Kanban has three practices: define and visualize the workflow, actively manage items, and improve the workflow.",
+   "Flow is the movement of potential value through a system.",
+   "Four flow metrics are required: work in progress, throughput, work item age and cycle time.",
+   "Limiting work in progress controls cycle time, by Little's Law.",
+   "The aim is a balance of effectiveness, efficiency and predictability.",
+   "The practices come from the Toyota Production System and a software team at Corbis in 2006."
+  ],
+  "raw": []
+ },
+ {
+  "id": "operations-jordan-graves-1995",
+  "title": "Principles on the Benefits of Manufacturing Process Flexibility",
+  "authors": "William C. Jordan, Stephen C. Graves",
+  "year": 1995,
+  "type": "paper",
+  "url": "https://doi.org/10.1287/mnsc.41.4.577",
+  "free": true,
+  "access": "blocked",
+  "area": "operations",
+  "serves": [
+   "matching: let each tutor cover two subjects or areas (chaining)"
+  ],
+  "review": "search results only",
+  "review_note": "The MIT DSpace copy answered 429 (too many requests) on 2026-12-16; no other legal copy opened. Scores provisional, based on public information about the paper.",
+  "credibility": 92,
+  "relevancy": 74,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Peer-reviewed, Management Science; the chaining result is confirmed by later work.",
+   "relevancy": "Chaining suggests that a few tutors who can teach two subjects give most of the benefit of full flexibility.",
+   "impact": "A classic of process flexibility; citation count not checked here."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "operations-cramer-krueger-2016",
+  "title": "Disruptive Change in the Taxi Business: The Case of Uber",
+  "authors": "Judd Cramer, Alan B. Krueger",
+  "year": 2016,
+  "type": "paper",
+  "url": "https://doi.org/10.1257/aer.p20161002",
+  "free": true,
+  "access": "blocked",
+  "area": "operations",
+  "serves": [
+   "capacity utilization of providers on a platform"
+  ],
+  "review": "search results only",
+  "review_note": "The Princeton DataSpace copy answered 401 on 2026-12-16; no other legal copy opened. Scores provisional, based on public information.",
+  "credibility": 88,
+  "relevancy": 62,
+  "impact": 70,
+  "evidence": {
+   "credibility": "American Economic Review Papers and Proceedings, by known labour economists.",
+   "relevancy": "Measures how much of a driver's working time is paid; the same measure applies to tutors' hours.",
+   "impact": "Widely cited in platform economics; count not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "operations-gans-2003-call-centers",
+  "title": "Telephone Call Centers: Tutorial, Review, and Research Prospects",
+  "authors": "Noah Gans, Ger Koole, Avishai Mandelbaum",
+  "year": 2003,
+  "type": "paper",
+  "url": "https://doi.org/10.1287/msom.5.2.79.16071",
+  "free": true,
+  "access": "blocked",
+  "area": "operations",
+  "serves": [
+   "staffing of customer service chat",
+   "queueing: Erlang models for reply times"
+  ],
+  "review": "search results only",
+  "review_note": "The University of Pennsylvania repository copy gave no text (4 words) on 2026-12-16. Scores provisional, based on public information.",
+  "credibility": 92,
+  "relevancy": 72,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Peer-reviewed tutorial in Manufacturing and Service Operations Management.",
+   "relevancy": "Staffing a chat team that answers families is a call-centre problem.",
+   "impact": "The standard review of call-centre operations; count not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "operations-nhs-demand-capacity",
+  "title": "Demand and capacity: a comprehensive guide",
+  "authors": "NHS England",
+  "year": 2022,
+  "type": "report",
+  "url": "https://www.england.nhs.uk/ourwork/demand-and-capacity/",
+  "free": true,
+  "access": "blocked",
+  "area": "operations",
+  "serves": [
+   "measure demand against capacity of a service team"
+  ],
+  "review": "search results only",
+  "review_note": "The page answered 202 with no text and the PDF gave 404 on 2026-12-16. Scores provisional.",
+  "credibility": 84,
+  "relevancy": 64,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Official guidance of a national health service.",
+   "relevancy": "Plain method to compare requests with staff hours; transfers to a tutoring service.",
+   "impact": "Used in the health service of one country; not checked."
+  },
+  "license": "Open Government Licence (not checked)",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "operations-ecampus-intro-operations",
+  "title": "Introduction to Operations Management (open textbook)",
+  "authors": "eCampusOntario Pressbooks",
+  "year": 2022,
+  "type": "book",
+  "url": "https://ecampusontario.pressbooks.pub/introductiontooperationsmanagement/",
+  "free": true,
+  "access": "blocked",
+  "area": "operations",
+  "serves": [
+   "learn operations management from the start"
+  ],
+  "review": "search results only",
+  "review_note": "The site answered 403 on 2026-12-16 (also for the sister book Fundamentals of Operations Management). Scores provisional.",
+  "credibility": 70,
+  "relevancy": 66,
+  "impact": 40,
+  "evidence": {
+   "credibility": "An open textbook from a public provincial platform.",
+   "relevancy": "A free first course in operations; content not seen.",
+   "impact": "Small, regional open textbook; not checked."
+  },
+  "license": "CC BY (not checked)",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "operations-fpp3",
+  "title": "Forecasting: Principles and Practice (3rd edition)",
+  "authors": "Rob J. Hyndman, George Athanasopoulos",
+  "year": 2021,
+  "type": "book",
+  "url": "https://otexts.com/fpp3/",
+  "free": true,
+  "access": "blocked",
+  "area": "operations",
+  "serves": [
+   "forecast lesson demand by week and season"
+  ],
+  "review": "search results only",
+  "review_note": "The site answered 202 with no text on 2026-12-16. Scores provisional, based on public information about the book.",
+  "credibility": 88,
+  "relevancy": 70,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Free online textbook by known forecasting researchers.",
+   "relevancy": "Demand for lessons moves with the school calendar; this book teaches seasonal forecasting.",
+   "impact": "Very widely used free forecasting text; count not checked."
+  },
+  "license": "CC BY-NC-ND (not checked)",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "operations-christopher-peck-2004",
+  "title": "Building the Resilient Supply Chain",
+  "authors": "Martin Christopher, Helen Peck",
+  "year": 2004,
+  "type": "paper",
+  "url": "https://doi.org/10.1108/09574090410700275",
+  "free": true,
+  "access": "blocked",
+  "area": "operations",
+  "serves": [
+   "supply chain risk: what if a key tutor or a payment provider fails"
+  ],
+  "review": "search results only",
+  "review_note": "The Cranfield repository answered 403 on 2026-12-16; no other legal copy opened. Scores provisional, based on public information.",
+  "credibility": 86,
+  "relevancy": 56,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Peer-reviewed, International Journal of Logistics Management, by known supply chain scholars.",
+   "relevancy": "Background on resilience; a tutoring service depends on few critical suppliers such as payment and hosting.",
+   "impact": "A classic on supply chain resilience; count not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ }
+]

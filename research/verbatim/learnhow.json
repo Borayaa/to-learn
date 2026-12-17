@@ -1,0 +1,9 @@
+{
+ "sources": [
+  {"resource_id": "learnhow-ies-organizing-instruction", "file": "sources/learnhow-ies-organizing-instruction/guide-text.txt", "title": "Organizing Instruction and Study to Improve Student Learning (IES Practice Guide, 2007), text of the PDF", "source_url": "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/20072004.pdf", "license": "public domain (work of the United States government)", "license_url": "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/20072004.pdf", "attribution": "Pashler, H., Bain, P., Bottge, B., Graesser, A., Koedinger, K., McDaniel, M., and Metcalfe, J. (2007). Organizing Instruction and Study to Improve Student Learning. National Center for Education Research, Institute of Education Sciences, U.S. Department of Education.", "pages_note": "The text layer of the whole PDF in reading order, as extracted from the published file without edits. The unedited PDF is kept beside it (guide.pdf)."}
+ ],
+ "order": [
+  {"heading": "Seven recommendations for organizing instruction and study", "why": "The official guide joins spacing, worked examples, words with pictures, quizzing and deep questions, and rates the evidence of each, so a tutor can read the method in one place.", "chapter": "01-learn", "blocks": ["learnhow-ies-organizing-instruction:guide-text:*"]}
+ ],
+ "linkOnly": {}
+}

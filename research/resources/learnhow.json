@@ -1,0 +1,1749 @@
+[
+ {
+  "id": "learnhow-agarwal-2021-classrooms",
+  "title": "Retrieval Practice Consistently Benefits Student Learning: a Systematic Review of Applied Research in Schools and Classrooms",
+  "authors": "Pooja K. Agarwal, Ludmila D. Nunes, Janell R. Blunt",
+  "year": 2021,
+  "type": "paper",
+  "url": "https://doi.org/10.1007/s10648-021-09595-9",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "learning platform: quizzes in real classes",
+   "train tutors: start with a quiz",
+   "question writing: which format"
+  ],
+  "review": "main parts",
+  "review_note": "Read the preprint on OSF: abstract, introduction, the summary of effect sizes, the part on countries and the results on feedback and formats; searched the rest.",
+  "credibility": 90,
+  "relevancy": 85,
+  "impact": 63,
+  "evidence": {
+   "credibility": "Peer-reviewed systematic review of 50 classroom experiments with 5,374 learners.",
+   "relevancy": "Shows that quizzes help real pupils in real lessons, not only students in a laboratory.",
+   "impact": "OpenAlex: 438 citations."
+  },
+  "license": "CC BY for the preprint (according to OpenAlex); journal version all rights reserved",
+  "license_evidence": "OpenAlex record of doi 10.1007/s10648-021-09595-9; not checked on the file",
+  "quotes": [
+   {
+    "text": "Our review yielded 49 effect sizes and a total n = 5,374, the majority of which (57%) revealed medium or large benefits from retrieval practice.",
+    "file": "cache/txt/learnhow-agarwal-2021/0-osf-reading-order.txt"
+   },
+   {
+    "text": "only 6% of experiments were conducted in non-WEIRD countries.",
+    "file": "cache/txt/learnhow-agarwal-2021/0-osf-reading-order.txt"
+   }
+  ],
+  "key_points": [
+   "From nearly 2,000 abstracts the authors kept 50 classroom experiments with 5,374 learners.",
+   "28 of the 49 effect sizes (57 percent) were medium or large, above half a standard deviation. Only 3 were negative.",
+   "The gain held across ages, subjects, quiz formats and timing, including multiple choice and short answer.",
+   "Experiments without feedback gave mostly small effects, so show the right answer after a quiz.",
+   "Only 6 percent of the experiments took place outside rich Western countries (Pakistan, Taiwan, Turkey). None was in Indonesia."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-bastani-2025-ai-guardrails",
+  "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+  "authors": "Hamsa Bastani, Osbert Bastani, Alp Sungu, Haosen Ge, Özge Kabakcı, Rei Mariman",
+  "year": 2025,
+  "type": "paper",
+  "url": "https://doi.org/10.1073/pnas.2422633122",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "learning platform: AI help that does not give the answer",
+   "rules for AI use in homework",
+   "learn to code with AI without losing skill"
+  ],
+  "review": "main parts",
+  "review_note": "Read the significance statement, abstract, introduction, main results, design of both tutors and the set-up of the experiment on PubMed Central. The journal published a correction in August 2025, which did not open here.",
+  "credibility": 92,
+  "relevancy": 88,
+  "impact": 78,
+  "evidence": {
+   "credibility": "Randomized field experiment with nearly 1,000 students, published in PNAS.",
+   "relevancy": "Answers a design question of the learning platform: AI must give hints, not answers.",
+   "impact": "OpenAlex: 1,632 citations in about one year and a half."
+  },
+  "license": "CC BY-NC-ND 4.0 (according to OpenAlex)",
+  "license_evidence": "OpenAlex record of doi 10.1073/pnas.2422633122; not checked on the journal page",
+  "quotes": [
+   {
+    "text": "when access is subsequently taken away, students actually perform worse than those who never had access (17% reduction in grades for GPT Base)",
+    "file": "cache/txt/learnhow-bastani-2025/0-pmc.txt"
+   },
+   {
+    "text": "students do not perceive any reduction in their learning or subsequent performance as a consequence of copying solutions",
+    "file": "cache/txt/learnhow-bastani-2025/0-pmc.txt"
+   }
+  ],
+  "key_points": [
+   "A high school in Turkey randomly gave about fifty classes one of three conditions: a normal AI chat, a guarded AI tutor, or only books and notes.",
+   "During practice, the normal chat raised scores by 48 percent and the guarded tutor by 127 percent.",
+   "In the exam without AI, the normal-chat group scored 17 percent lower than the group with books only. The guarded group scored about the same as the books group, not better.",
+   "The guarded tutor gave hints only, knew the correct solution and the common mistakes, and had them from teachers.",
+   "Students used the normal chat to copy answers and did not notice that they learned less.",
+   "Limit: one school, one subject, four sessions of 90 minutes, and a 2023 AI model."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-case-remember-forever",
+  "title": "How to Remember Anything Forever-ish (interactive comic on spaced repetition)",
+  "authors": "Nicky Case",
+  "year": 2018,
+  "type": "website",
+  "url": "https://ncase.me/remember/",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "learn faster yourself: flashcard habit",
+   "explain spacing to students and parents",
+   "learning platform: interactive visuals"
+  ],
+  "review": "full",
+  "review_note": "Read the whole text of the comic (about 4,000 words), its further reading list and the repository README. The simulations were not run here.",
+  "credibility": 68,
+  "relevancy": 88,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Independent maker, not a researcher, but it names its sources (Ebbinghaus, Dunlosky, Willingham, Nielsen, Wozniak). One claim goes beyond the evidence: growing gaps are always best.",
+   "relevancy": "Teaches testing plus spacing in 20 minutes and gives a method that needs only a box and paper cards.",
+   "impact": "Very well known in the explorable-explanation community; visits not published, so the number is not checked."
+  },
+  "license": "Public domain (the author dedicates it); some sounds are CC BY or CC BY-NC",
+  "license_evidence": "https://raw.githubusercontent.com/ncase/remember/gh-pages/README.md",
+  "quotes": [
+   {
+    "text": "In short, Spaced Repetition = testing + time.",
+    "file": "cache/txt/learnhow-case-remember/0-home.txt"
+   },
+   {
+    "text": "In the Leitner Box, we review Level 1 cards every day, Level 2 every two days, Level 3 every FOUR days, Level 4 every EIGHT days",
+    "file": "cache/txt/learnhow-case-remember/0-home.txt"
+   },
+   {
+    "text": "As a rule of thumb, each flashcard should have one & only one idea.",
+    "file": "cache/txt/learnhow-case-remember/0-home.txt"
+   }
+  ],
+  "key_points": [
+   "Spaced repetition means testing plus time: test yourself on a fact, then again after a longer gap.",
+   "Leitner box: seven levels. A correct card moves up one level. A wrong card goes back to level 1. The gap doubles at each level: 1, 2, 4, 8, 16, 32, 64 days.",
+   "Start with 5 new cards a day. A daily session takes 20 to 30 minutes when the habit is built.",
+   "Good cards are small (one idea), connected (picture, sound, context) and meaningful (linked to something you want to do).",
+   "Best order in practice: try to do a real task, get stuck, look up what you need, then make a card of it.",
+   "Habit tip: tie the review to a fixed moment, such as after you wake up, and mark each day on a calendar.",
+   "Caution: the comic says growing gaps are best. A 2020 meta-analysis did not find that growing gaps beat equal gaps in general (see the notes)."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-cepeda-2008-spacing-gap",
+  "title": "Spacing Effects in Learning: A Temporal Ridgeline of Optimal Retention",
+  "authors": "Nicholas J. Cepeda, Edward Vul, Doug Rohrer, John T. Wixted, Harold Pashler",
+  "year": 2008,
+  "type": "paper",
+  "url": "https://files.eric.ed.gov/fulltext/ED505660.pdf",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "learning platform: when to repeat an item",
+   "plan lessons inside a package of meetings",
+   "plan your own reviews"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, introduction, results on the best gap, model equation, educational advice and the table of gaps, in the authors' \"in press\" manuscript on ERIC.",
+  "credibility": 90,
+  "relevancy": 88,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Peer-reviewed (Psychological Science) with more than 1,350 people and tests up to one year later.",
+   "relevancy": "Gives a rule for the gap between two reviews when the test date is known.",
+   "impact": "OpenAlex: 863 citations."
+  },
+  "license": "All rights reserved (copy shared by the authors on ERIC)",
+  "license_evidence": "no license statement in the ERIC copy",
+  "quotes": [
+   {
+    "text": "if you want to know the optimal distribution of study time, you need to decide how long you wish to remember something",
+    "file": "cache/txt/learnhow-cepeda-2008/4-eric-reading-order.txt"
+   },
+   {
+    "text": "The optimum gap value was about 20% of the test delay for delays of a few weeks, falling to about 5% when delay was one year.",
+    "file": "cache/txt/learnhow-cepeda-2008/4-eric-reading-order.txt"
+   }
+  ],
+  "key_points": [
+   "People learned facts, reviewed them once after a gap of 0 to 105 days, and took a test 7, 35, 70 or 350 days after the review.",
+   "The best gap (of those tested, for recall) was 1 day for a test after 7 days, 11 days for 35 days, 21 days for 70 days and 21 days for 350 days.",
+   "A rule of thumb: the gap is about 20 percent of the time until the test for a few weeks, and about 5 to 10 percent for a year.",
+   "With the same study time, the best gap gave 64 percent more recall on average than two sessions on one day. By test delay the gain was 10, 59, 111 and 77 percent.",
+   "A gap that is too short costs much more than a gap that is too long.",
+   "Lessons packed into one week give a false feeling of mastery that does not last."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-dunlosky-toolbox",
+  "title": "Strengthening the Student Toolbox: Study Strategies to Boost Learning",
+  "authors": "John Dunlosky",
+  "year": 2013,
+  "type": "article",
+  "url": "https://www.aft.org/ae/fall2013/dunlosky",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "learn faster yourself: choose study methods",
+   "train tutors: what to tell students",
+   "learning platform: which exercise types to build"
+  ],
+  "review": "full",
+  "review_note": "Read the whole article in the PDF edition (American Educator, Fall 2013, pages 12 to 21), including the table and the tips box.",
+  "credibility": 88,
+  "relevancy": 92,
+  "impact": 72,
+  "evidence": {
+   "credibility": "The lead author of the 2013 peer-reviewed review summarises it for teachers; the review rated 10 strategies.",
+   "relevancy": "Ranks the ten most common study methods, so a learner, a tutor and a product team can pick the two that work best.",
+   "impact": "OpenAlex: this article 175 citations; the journal review it summarises (Dunlosky and others 2013) 5,013 citations."
+  },
+  "license": "All rights reserved (American Federation of Teachers); free to read",
+  "license_evidence": "not stated on the article page; no open license found",
+  "quotes": [
+   {
+    "text": "We rated two strategies—practice testing and distributed practice—as the most effective of those we reviewed because they can help students regardless of age",
+    "file": "cache/txt/learnhow-dunlosky-toolbox/0-aft-reading-order.txt"
+   },
+   {
+    "text": "students who massed practice performed horribly. By contrast, those who interleaved did three times better on the exam",
+    "file": "cache/txt/learnhow-dunlosky-toolbox/0-aft-reading-order.txt"
+   },
+   {
+    "text": "A survey conducted at an elite university revealed that 84 percent of the students studied by rereading their notes or textbooks.",
+    "file": "cache/txt/learnhow-dunlosky-toolbox/0-aft-reading-order.txt"
+   }
+  ],
+  "key_points": [
+   "Ten strategies were rated. Best: practice testing and distributed practice (spacing). They work across ages and materials.",
+   "Promising, need more research: interleaved practice, elaborative interrogation (ask \"why is this true?\") and self-explanation.",
+   "Less useful, though popular: rereading, highlighting, summarising without training, keyword mnemonics and mental images. At one elite university, 84 percent of students studied by rereading.",
+   "Flashcard rule: write or say the answer before you turn the card. Put a missed card at the back. Stop when you recall each one correctly, then come back on another day.",
+   "Interleaving example: learners who mixed four kinds of geometry problems did worse during practice but about three times better on a test one week later.",
+   "Interleaving does not help everywhere: one study of French vocabulary and one of comma rules found no benefit.",
+   "Learning feels slower when it is spaced and mixed. That feeling misleads learners into choosing cramming.",
+   "Strategies help only motivated learners who use them, and they do not solve every problem."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-ies-organizing-instruction",
+  "title": "Organizing Instruction and Study to Improve Student Learning (IES Practice Guide, NCER 2007-2004)",
+  "authors": "Harold Pashler, Patrice Bain, Brian Bottge, Arthur Graesser, Kenneth Koedinger, Mark McDaniel, Janet Metcalfe (US Department of Education)",
+  "year": 2007,
+  "type": "report",
+  "url": "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/20072004.pdf",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "learn faster yourself: study plan",
+   "train tutors: lesson plan",
+   "learning platform: quizzes and spaced review",
+   "question writing: deep questions"
+  ],
+  "review": "main parts",
+  "review_note": "Read: license page, overview, table of recommendations with evidence levels, checklist, recommendations 1, 2, 3 (start), 5b, 6a and 7 (start). Skimmed the rest and the technical appendix.",
+  "credibility": 95,
+  "relevancy": 94,
+  "impact": 74,
+  "evidence": {
+   "credibility": "US government practice guide by a panel of seven researchers and a teacher; each recommendation has a graded evidence level.",
+   "relevancy": "Seven concrete actions for lessons, homework and quizzes, usable by a tutor, a learner and a quiz platform.",
+   "impact": "OpenAlex shows two entries with 329 and 277 citations; also the standard official guide for US schools (use not counted)."
+  },
+  "license": "Public domain (US government)",
+  "license_evidence": "Page ii of the PDF: \"This report is in the public domain.\"",
+  "quotes": [
+   {
+    "text": "On a final test given 9 months after the review session, the 16-week delay group showed significantly greater performance (almost 100 percent increase) as compared to the 1-week delayed group.",
+    "file": "cache/txt/learnhow-ies-organizing/0-guide-reading-order.txt"
+   },
+   {
+    "text": "researchers have found that having students take a test is almost always a more potent learning device than having students spend additional time studying the target material.",
+    "file": "cache/txt/learnhow-ies-organizing/0-guide-reading-order.txt"
+   },
+   {
+    "text": "without training, most learners cannot accurately judge what they do and don’t know, and typically overestimate how well they have mastered material when they are finished studying.",
+    "file": "cache/txt/learnhow-ies-organizing/0-guide-reading-order.txt"
+   }
+  ],
+  "key_points": [
+   "Seven recommendations: space learning, alternate worked examples with problems, combine pictures with words, connect abstract and concrete, use quizzes, help learners judge what they know, ask deep \"why\" questions.",
+   "Evidence is graded. Strong: quizzes that re-expose learners to content (5b) and deep questions (7). Moderate: spacing, worked examples, graphics with words, concrete with abstract. Low: pre-questions and self-judgment training.",
+   "Spacing: review each main point at least twice, several weeks to several months apart. The gap should be at least about 5 percent of the time you must remember the content. Too much gap costs less than too little.",
+   "In one 8th-grade history class, a review after 16 weeks gave almost 100 percent better results on a test 9 months later than a review after 1 week.",
+   "Worked examples: give a solved problem, then a similar unsolved one, in turn. In an algebra experiment, learners with four pairs took less time and did better than learners who solved eight problems. Use fewer examples as skill grows.",
+   "Quizzes: use closed-book recall with the correct answer given after. Recall questions help more than recognition questions.",
+   "Illusion of knowing: judge what you know after a delay (an hour, a day or a week), with only the question visible, not the answer.",
+   "Limit: the panel says most spacing studies used isolated facts and vocabulary; few tested complex bodies of knowledge."
+  ],
+  "raw": [
+   {
+    "file": "sources/learnhow-ies-organizing-instruction/guide.pdf",
+    "from": "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/20072004.pdf",
+    "what": "The complete practice guide as published (PDF, unedited).",
+    "selector": "whole file"
+   }
+  ],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-jpal-tutoring-review",
+  "title": "The Transformative Potential of Tutoring for Pre K-12 Learning Outcomes: Lessons from Randomized Evaluations",
+  "authors": "Abdul Latif Jameel Poverty Action Lab (J-PAL)",
+  "year": 2020,
+  "type": "report",
+  "url": "https://www.povertyactionlab.org/publication/transformative-potential-tutoring-pre-k-12-learning-outcomes-lessons-randomized",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "explain an effect size to families",
+   "decide who can be a tutor",
+   "plan the timing of meetings"
+  ],
+  "review": "main parts",
+  "review_note": "Read most of the summary page with its list of findings. The full review (PDF) was not opened.",
+  "credibility": 88,
+  "relevancy": 80,
+  "impact": 62,
+  "evidence": {
+   "credibility": "Research center known for randomized evaluations; the page summarizes the 2020 meta-analysis by Nickow and others, which later got a lower number.",
+   "relevancy": "Translates the effect of tutoring into plain words and says who should tutor.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "This impact translates to a student advancing from the 50th percentile to nearly the 66th percentile.",
+    "file": "cache/txt/learnhow-jpal-tutoring/0-page.txt"
+   }
+  ],
+  "key_points": [
+   "All studies together: 0.37 SD, which moves a student from rank 50 to almost rank 66 of 100. The later journal version gives 0.288 SD.",
+   "Teachers and trained assistants as tutors gave better results than volunteers and parents.",
+   "Effects are strongest in the early grades. A smaller number of secondary-school programs also worked.",
+   "Reading help worked better up to grade 1. Mathematics help worked better in grades 2 to 5.",
+   "Meetings during school hours worked better than meetings after school.",
+   "Limit: studies from high-income countries only."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-kraft-tutoring-at-scale",
+  "title": "What Impacts Should We Expect from Tutoring at Scale? Exploring Meta-Analytic Generalizability",
+  "authors": "Matthew A. Kraft, Beth E. Schueler, Grace Falken",
+  "year": 2024,
+  "type": "paper",
+  "url": "https://edworkingpapers.com/ai24-1031",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "honest sales claims about tutoring",
+   "design a tutoring package: frequency and hours",
+   "quality when the business grows",
+   "online or in-person lessons"
+  ],
+  "review": "main parts",
+  "review_note": "Read the October 2024 working paper: abstract, introduction, full-sample results, preferred estimates, the bundle of design features, online delivery, group size, peer tutors and dosage. The version published in 2026 in Review of Educational Research did not open.",
+  "credibility": 93,
+  "relevancy": 92,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Meta-analysis of 265 randomized trials (282 on the web abstract of the updated version); later accepted by the top review journal of education.",
+   "relevancy": "Gives the effect a tutoring business can honestly expect, and the design features that keep the effect when it grows.",
+   "impact": "OpenAlex: 61 citations; 5,057 views on the working paper page."
+  },
+  "license": "Working paper: not stated. Published version: CC BY-NC (OpenAlex)",
+  "license_evidence": "OpenAlex record of doi 10.3102/00346543261446660; not checked on the journal page",
+  "quotes": [
+   {
+    "text": "we find that programs offering tutoring to fewer than 100 students have a pooled effect size of 0.55 SD, whereas programs tutoring between 100 and 399 students have a pooled effect size of 0.32 SD.",
+    "file": "cache/txt/learnhow-kraft-scale-2024/1-paper-reading-order.txt"
+   },
+   {
+    "text": "we estimate a pooled effect size of 0.21 SD for programs serving between 400 and 999 students and 0.16 SD for programs serving 1,000 students or more.",
+    "file": "cache/txt/learnhow-kraft-scale-2024/1-paper-reading-order.txt"
+   },
+   {
+    "text": "Unfortunately, there are no studies to our knowledge that provide a direct causal comparison between virtual and in-person programs",
+    "file": "cache/txt/learnhow-kraft-scale-2024/1-paper-reading-order.txt"
+   }
+  ],
+  "key_points": [
+   "Average effect over 265 randomized trials: 0.42 standard deviations (SD). Reading 0.44 and mathematics 0.39. Single studies can range from about -0.31 to 1.16 SD.",
+   "The effect shrinks with size: 0.55 SD for programs with fewer than 100 students, 0.32 for 100 to 399, 0.25 for 400 to 999, 0.14 for 1,000 or more.",
+   "For large US programs measured with standard tests, expect 0.16 to 0.21 SD, one third to one half of the headline number. The authors still call this meaningful.",
+   "A bundle of features protects the effect: in person, in school hours, at most 3 students per tutor, at least 3 sessions a week, at least 15 hours in total, and a set curriculum.",
+   "By students per tutor in the full sample: 0.43 (1:1), 0.41 (2:1), 0.30 (3:1), 0.34 (4:1). Pairs can work almost as well as one to one.",
+   "Online tutoring: pooled 0.07 SD from 6 studies, mostly in the pandemic. After controls the difference is not significant, and no study compares online and in-person directly.",
+   "Programs of more than 60 hours did not do better. The four experiments on dosage still suggest that cutting hours can weaken the effect.",
+   "Limit: most studies are small US reading programs in primary schools, 86 percent of them at school."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-latimier-2020-spaced-retrieval",
+  "title": "A Meta-Analytic Review of the Benefit of Spacing out Retrieval Practice Episodes on Retention",
+  "authors": "Alice Latimier, Hugo Peyre, Franck Ramus",
+  "year": 2020,
+  "type": "paper",
+  "url": "https://doi.org/10.1007/s10648-020-09572-8",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "learning platform: review schedule",
+   "learn faster yourself: flashcards",
+   "train tutors: quiz again later"
+  ],
+  "review": "main parts",
+  "review_note": "Read the free preprint on OSF: abstract, introduction, inclusion rules and the part on schedules. Did not read the moderator tables in detail.",
+  "credibility": 91,
+  "relevancy": 84,
+  "impact": 58,
+  "evidence": {
+   "credibility": "Peer-reviewed meta-analysis of 29 studies in Educational Psychology Review.",
+   "relevancy": "Tells a platform what matters in a review schedule: that reviews are spaced, not that the gaps grow.",
+   "impact": "OpenAlex: 153 citations."
+  },
+  "license": "Preprint on OSF: not stated; journal version: all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Results from subset 1 indicated a strong benefit of spaced retrieval practice in comparison to massed retrieval practice (g = 0.74).",
+    "file": "cache/txt/learnhow-latimier-2021/2-osf-docx.txt"
+   },
+   {
+    "text": "Results from subset 2 indicated no significant difference between expanding and uniform spacing schedules of retrieval practice (g = 0.032).",
+    "file": "cache/txt/learnhow-latimier-2021/2-osf-docx.txt"
+   }
+  ],
+  "key_points": [
+   "Spaced quizzes beat quizzes done back to back: effect g = 0.74 (39 comparisons). This is a large effect in memory studies.",
+   "Growing gaps (1, 2, 4, 8 days) and equal gaps gave the same result on average: g = 0.032 (54 comparisons), not significant.",
+   "When learners are tested many times on an item, growing gaps did gain some advantage.",
+   "It also reports two earlier meta-analyses of quizzes against rereading or other activities: g = 0.50 (Rowland 2014) and g = 0.61 (Adesope 2017).",
+   "So the main rule is simple: test again later. The exact pattern of gaps matters less.",
+   "Limit: most studies use words and facts in a laboratory."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-learning-scientists-materials",
+  "title": "Six Strategies for Effective Learning: Materials for Teachers and Students",
+  "authors": "Yana Weinstein, Megan Smith, Oliver Caviglioli (The Learning Scientists)",
+  "year": null,
+  "type": "website",
+  "url": "https://www.learningscientists.org/downloadable-materials",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "give students a one-page study guide",
+   "train tutors",
+   "content for families"
+  ],
+  "review": "main parts",
+  "review_note": "Read the download page with its description and terms of use. The posters and slides themselves were not opened. The page shows no year.",
+  "credibility": 84,
+  "relevancy": 76,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Made by cognitive psychologists; the same authors published the peer-reviewed review [learnhow-weinstein-2018-six-strategies].",
+   "relevancy": "Ready posters, slides and bookmarks of the six strategies, also in other languages.",
+   "impact": "not checked"
+  },
+  "license": "CC BY-NC-ND 4.0: share unchanged with the name of the authors, no commercial use",
+  "license_evidence": "https://www.learningscientists.org/downloadable-materials",
+  "quotes": [
+   {
+    "text": "We ask that you attribute us when you use the materials, and that you do not use portions of the materials or remove information from the materials. The materials may not be used commercially.",
+    "file": "cache/txt/learnhow-learning-scientists/0-downloads.txt"
+   },
+   {
+    "text": "we cannot guarantee success, and we cannot predict students' grades based on the use of these strategies",
+    "file": "cache/txt/learnhow-learning-scientists/0-downloads.txt"
+   }
+  ],
+  "key_points": [
+   "Free posters, slides, bookmarks and sticker templates for six strategies: spacing, interleaving, retrieval, elaboration, concrete examples, dual coding.",
+   "Posters and slides also exist in other languages.",
+   "The authors say honestly that they cannot guarantee success or better grades.",
+   "A business may not use the materials commercially, and nobody may change them. So link to the page; do not copy the posters into a paid product."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-macnamara-2019-deliberate-practice",
+  "title": "The role of deliberate practice in expert performance: revisiting Ericsson, Krampe and Tesch-Römer (1993)",
+  "authors": "Brooke N. Macnamara, Megha Maitra",
+  "year": 2019,
+  "type": "paper",
+  "url": "https://doi.org/10.1098/rsos.190327",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "learn faster yourself: what practice can and cannot do",
+   "set honest goals with students",
+   "train staff"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, introduction, main results on accumulated practice, and the conclusion, on PubMed Central.",
+  "credibility": 88,
+  "relevancy": 72,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Preregistered, double-blind replication in Royal Society Open Science with open data; 39 violinists, so still small.",
+   "relevancy": "Corrects the \"10,000 hours\" rule that many teachers and parents repeat.",
+   "impact": "OpenAlex: 162 citations; the original 1993 study has more than 9,000 according to the authors."
+  },
+  "license": "CC BY 4.0 (according to OpenAlex)",
+  "license_evidence": "OpenAlex record of doi 10.1098/rsos.190327; not checked on the journal page",
+  "quotes": [
+   {
+    "text": "We did not replicate the core finding that accumulated amounts of deliberate practice corresponded to each skill level.",
+    "file": "cache/txt/learnhow-macnamara-2019/1-pmc.txt"
+   },
+   {
+    "text": "amount of deliberate practice explains substantially less variance in performance among expert violinists than reported in the original study",
+    "file": "cache/txt/learnhow-macnamara-2019/1-pmc.txt"
+   }
+  ],
+  "key_points": [
+   "Deliberate practice means practice that is planned to improve a weak point, with effort and feedback.",
+   "The famous 1993 study of violin students said that practice hours explain most of the difference between good and best. A popular book turned this into the \"10,000 hour rule\".",
+   "The replication found that the best students had practised 8,224 hours by age 18 and the good ones 9,844, so the best did not have more hours. The less accomplished group had 4,558.",
+   "Practice hours explained about 26 percent of the difference between groups, not 48 percent as in 1993.",
+   "Practice designed by a teacher did not explain more than practice alone.",
+   "Conclusion: practice is necessary and it helps each person, but hours alone do not decide who becomes the best."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-murre-dros-2015-forgetting-curve",
+  "title": "Replication and Analysis of Ebbinghaus' Forgetting Curve",
+  "authors": "Jaap M. J. Murre, Joeri Dros",
+  "year": 2015,
+  "type": "paper",
+  "url": "https://doi.org/10.1371/journal.pone.0120644",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "learning platform: when to repeat an item",
+   "interactive visual: forgetting curve",
+   "check popular claims about forgetting"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, introduction, savings method, time intervals, Tables 2 to 5 and the part on equations, in the PLOS page and PDF.",
+  "credibility": 88,
+  "relevancy": 78,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Peer-reviewed and open, with data tables; but the replication has one subject, as the original had.",
+   "relevancy": "Gives the real numbers and the formula behind every \"forgetting curve\" picture.",
+   "impact": "OpenAlex: 1,125 citations."
+  },
+  "license": "CC BY 4.0 (PLOS ONE)",
+  "license_evidence": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644 (copyright statement)",
+  "quotes": [
+   {
+    "text": "One subject spent 70 hours learning lists and relearning them after 20 min, 1 hour, 9 hours, 1 day, 2 days, or 31 days.",
+    "file": "cache/txt/learnhow-murre-dros-2015/0-article.txt"
+   },
+   {
+    "text": "Savings is defined as the relative amount of time saved on the second learning trial as a result of having had the first.",
+    "file": "cache/txt/learnhow-murre-dros-2015/0-article.txt"
+   }
+  ],
+  "key_points": [
+   "Hermann Ebbinghaus learned lists of nonsense syllables around 1880 and measured how fast he could relearn them later. He was the only subject.",
+   "The measure is savings: the share of learning time you save the second time. It is not the share of facts you remember.",
+   "Ebbinghaus saved 58.2 percent after 20 minutes, 44.2 after 1 hour, 35.8 after 9 hours, 33.7 after 1 day, 27.8 after 2 days, 25.4 after 6 days and 21.1 after 31 days.",
+   "The 2015 replication found a similar shape: 47.2, 37.3, 27.6, 31.7, 23.0, 16.8 and 4.1 percent.",
+   "Formula of Ebbinghaus (1885): Q = 1.84 / ((log10 t)^1.25 + 1.84), with t in minutes.",
+   "Forgetting is fast at first and slow later. There may be a small rise after one night, perhaps from sleep.",
+   "Limit: nonsense syllables are the hardest case. Meaningful material is forgotten more slowly."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-nickow-2024-promise-of-tutoring",
+  "title": "The Promise of Tutoring for PreK-12 Learning: A Systematic Review and Meta-Analysis of the Experimental Evidence",
+  "authors": "Andre Nickow, Philip Oreopoulos, Vincent Quan",
+  "year": 2024,
+  "type": "paper",
+  "url": "https://doi.org/10.3102/00028312231208687",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "honest sales claims about tutoring",
+   "choose and train tutors",
+   "design a tutoring package: frequency"
+  ],
+  "review": "abstract only",
+  "review_note": "Read the abstract of the journal version in the ERIC database, the abstract and page of the 2020 working paper at NBER, and the J-PAL summary page. The full texts did not open here.",
+  "credibility": 94,
+  "relevancy": 88,
+  "impact": 64,
+  "evidence": {
+   "credibility": "Peer-reviewed meta-analysis of randomized experiments in a leading journal.",
+   "relevancy": "The study behind most claims that tutoring works; its final number is lower than the famous first one.",
+   "impact": "OpenAlex: 202 citations for the journal version and 319 for the working paper."
+  },
+  "license": "All rights reserved (journal)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "We find that tutoring programs yield consistently substantial positive impacts on learning, with an overall pooled ES of 0.288 SD",
+    "file": "cache/txt/learnhow-nickow-tutoring/3-eric-api.txt"
+   },
+   {
+    "text": "We find that tutoring programs yield consistent and substantial positive impacts on learning outcomes, with an overall pooled effect size estimate of 0.37 SD.",
+    "file": "cache/txt/learnhow-nickow-tutoring/0-nber-page.txt"
+   }
+  ],
+  "key_points": [
+   "The journal version gives an average effect of 0.288 SD. The 2020 working paper by the same authors gave 0.37 SD. Many web pages still quote 0.37.",
+   "Effects tend to be largest with teachers or trained assistants as tutors, in the lower grades, at least 3 days a week, and during school.",
+   "Volunteers and parents as tutors had smaller effects on average in the 2020 version.",
+   "J-PAL translates 0.37 SD as a move from the 50th percentile to nearly the 66th. With 0.288 SD the move is to about the 61st (own calculation from the normal curve).",
+   "Limit: the studies cover high-income countries."
+  ],
+  "raw": [],
+  "access": "blocked"
+ },
+ {
+  "id": "learnhow-nsw-cognitive-load",
+  "title": "Cognitive load theory: Research that teachers really need to understand, and the guide Cognitive load theory in practice",
+  "authors": "Centre for Education Statistics and Evaluation, NSW Department of Education",
+  "year": 2017,
+  "type": "report",
+  "url": "https://education.nsw.gov.au/about-us/education-data-and-research/cese/publications/literature-reviews/cognitive-load-theory",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "train tutors: explain without overload",
+   "learning platform: screen and exercise design",
+   "write better help pages"
+  ],
+  "review": "main parts",
+  "review_note": "Read the summary page, most of the 2017 literature review (memory, types of load, evidence, criticism, explicit teaching) and the classroom guide: introduction, strategy overview and the main pages of strategies 1 to 7.",
+  "credibility": 90,
+  "relevancy": 87,
+  "impact": 66,
+  "evidence": {
+   "credibility": "Government research centre; checked by John Sweller, the author of the theory, and it also lists the criticism.",
+   "relevancy": "Explains why a beginner needs worked examples and why too much at once blocks learning: useful for lessons, screens and manuals.",
+   "impact": "Widely shared teacher guide; citations not checked."
+  },
+  "license": "CC BY 4.0 (State of New South Wales, Department of Education)",
+  "license_evidence": "https://education.nsw.gov.au/about-us/copyright",
+  "quotes": [
+   {
+    "text": "The average person can only hold about four ‘chunks’ of information in their working memory at one time.",
+    "file": "cache/txt/learnhow-cese-clt/0-page.txt"
+   },
+   {
+    "text": "In a meta-analysis of studies on the effectiveness of worked examples, Crissman (2006) found an effect size of 0.52.",
+    "file": "cache/txt/learnhow-cese-clt/1-review-2017-reading-order.txt"
+   },
+   {
+    "text": "fully guided instruction becomes redundant or even counter-productive and students benefit more from independent problem-solving.",
+    "file": "cache/txt/learnhow-cese-clt/1-practice-guide-reading-order.txt"
+   }
+  ],
+  "key_points": [
+   "Working memory is the small space where we think. It holds only a few new pieces at a time (about four chunks). Long-term memory is very large.",
+   "A schema is an organised pattern in long-term memory. The letters y-m-r-e-o-m are six items; the word \"memory\" is one item, because you already have a schema for it.",
+   "Intrinsic load comes from the difficulty of the topic for this learner. Extraneous load comes from poor presentation. Reduce extraneous load first.",
+   "Seven practical strategies: match the lesson to prior knowledge, use many worked examples, fade them, cut extra information, put related information together, combine voice with pictures, and let learners imagine the steps when they know them.",
+   "Worked example effect: one 2006 meta-analysis cited here found an effect size of 0.52.",
+   "Expertise reversal: full guidance helps beginners but slows experts. So the same lesson cannot fit both.",
+   "Criticism in the review: load is hard to measure directly, the types of load are hard to separate, and many studies are short and artificial."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-pashler-2008-learning-styles",
+  "title": "Learning Styles: Concepts and Evidence",
+  "authors": "Harold Pashler, Mark McDaniel, Doug Rohrer, Robert Bjork",
+  "year": 2008,
+  "type": "paper",
+  "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/07/Pashler_McDaniel_Rohrer_Bjork_2009_PSPI.pdf",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "match by ability, not by \"learning style\"",
+   "train tutors",
+   "check claims in marketing"
+  ],
+  "review": "main parts",
+  "review_note": "Read the summary, introduction and the rule for evidence at the start of the report, in the copy of the authors' lab.",
+  "credibility": 90,
+  "relevancy": 82,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Review asked for by a scientific society (Association for Psychological Science), four known memory researchers.",
+   "relevancy": "Stops a common wrong feature: a quiz that sorts students into visual or auditory.",
+   "impact": "OpenAlex: 3,675 citations."
+  },
+  "license": "All rights reserved",
+  "license_evidence": "\"Copyright 2009 Association for Psychological Science\" on page 105",
+  "quotes": [
+   {
+    "text": "at present, there is no adequate evidence base to justify incorporating learningstyles assessments into general educational practice",
+    "file": "cache/txt/learnhow-pashler-2008-styles/0-bjorklab-reading-order.txt"
+   },
+   {
+    "text": "it would be an error to conclude that all possible versions of learning styles have been tested and found wanting; many have simply not been tested at all",
+    "file": "cache/txt/learnhow-pashler-2008-styles/0-bjorklab-reading-order.txt"
+   }
+  ],
+  "key_points": [
+   "The claim: a \"visual\" student learns more from pictures and an \"auditory\" student learns more from speech.",
+   "A fair test needs three steps: sort students by style, give each group both methods by chance, then use one equal test for all.",
+   "The claim is true only if the best method differs between the groups. The authors found almost no study with that result, and several studies against it.",
+   "People do have preferences, and people do differ in ability and in what they already know.",
+   "So adapt to what the student knows now, not to a style.",
+   "Honest limit: many versions of the idea were never tested well. \"No good evidence\" is not \"proved impossible\"."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-rohrer-2020-interleaving",
+  "title": "A Randomized Controlled Trial of Interleaved Mathematics Practice",
+  "authors": "Doug Rohrer, Robert F. Dedrick, Marissa K. Hartwig, Chi-Ngai Cheung",
+  "year": 2020,
+  "type": "paper",
+  "url": "https://files.eric.ed.gov/fulltext/ED595322.pdf",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "learning platform: mix the problem types in a practice set",
+   "write homework after a lesson",
+   "exam simulations"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, impact statement, introduction, sample and attrition, main test result, discussion, the four caveats and the part on feasibility, in the accepted manuscript on ERIC.",
+  "credibility": 93,
+  "relevancy": 87,
+  "impact": 52,
+  "evidence": {
+   "credibility": "Pre-registered randomized trial with 54 classes and 787 students, paid by the US Department of Education.",
+   "relevancy": "Tells how to order the problems in a worksheet or an exam simulation.",
+   "impact": "OpenAlex: 129 citations."
+  },
+  "license": "All rights reserved (accepted manuscript on ERIC)",
+  "license_evidence": "no license statement in the ERIC copy",
+  "quotes": [
+   {
+    "text": "month later, students took an unannounced test, and the interleaved group outscored the blocked group, 61% vs. 38%, d = 0.83.",
+    "file": "cache/txt/learnhow-rohrer-2020-interleaving/1-eric-reading-order.txt"
+   },
+   {
+    "text": "choosing a strategy on the basis of the problem itself, which is precisely what students must do when they encounter a problem on a cumulative exam",
+    "file": "cache/txt/learnhow-rohrer-2020-interleaving/1-eric-reading-order.txt"
+   }
+  ],
+  "key_points": [
+   "Blocked practice: many problems of one kind in a row. Interleaved practice: no two neighbours need the same method.",
+   "54 classes of grade 7 got mixed or blocked worksheets for four months. Both groups then did the same mixed review.",
+   "On a surprise test one month later the mixed group had 61 percent correct and the blocked group 38 percent (d = 0.83).",
+   "Why it works: the student must choose the method, the topics return over time, and the student must recall.",
+   "Four warnings by the authors: mixed sets take more time, the gain may be smaller on an early test, a little blocked practice must come first, and corrections are probably necessary.",
+   "Cheap way to start: take one problem from each of twelve old worksheets."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-rosenshine-principles",
+  "title": "Principles of Instruction: Research-Based Strategies That All Teachers Should Know",
+  "authors": "Barak Rosenshine",
+  "year": 2012,
+  "type": "article",
+  "url": "https://www.aft.org/sites/default/files/Rosenshine.pdf",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "train tutors: lesson routine",
+   "quality check of a lesson",
+   "learning platform: difficulty and success rate"
+  ],
+  "review": "full",
+  "review_note": "Read all ten principles and the box with 17 principles (American Educator, Spring 2012, pages 12 to 19 and 39). The older 2010 booklet of the International Academy of Education did not open.",
+  "credibility": 86,
+  "relevancy": 92,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Emeritus professor who observed teachers for four decades; combines cognitive science, studies of master teachers and studies of supports. A narrative summary, not a meta-analysis.",
+   "relevancy": "Gives a tutor a lesson routine that can be taught in one hour and checked by an observer.",
+   "impact": "OpenAlex: 1,055 citations."
+  },
+  "license": "All rights reserved (American Federation of Teachers); free to read",
+  "license_evidence": "not stated in the PDF; no open license found",
+  "quotes": [
+   {
+    "text": "The research also suggests that the optimal success rate for fostering student achievement appears to be about 80 percent.",
+    "file": "cache/txt/learnhow-rosenshine/0-aft-reading-order.txt"
+   },
+   {
+    "text": "In one study, the least effective teachers asked only nine questions in a 40-minute period.",
+    "file": "cache/txt/learnhow-rosenshine/0-aft-reading-order.txt"
+   },
+   {
+    "text": "the less effective teachers simply asked, “Are there any questions?” and, if there were no questions, they assumed the students had learned the material",
+    "file": "cache/txt/learnhow-rosenshine/0-aft-reading-order.txt"
+   }
+  ],
+  "key_points": [
+   "Ten principles: short review first, small steps with practice, many questions, models and worked examples, guided practice, check understanding, high success rate, temporary supports, independent practice, weekly and monthly review.",
+   "The most effective teachers opened with a five- to eight-minute review of earlier work.",
+   "In one mathematics study the best teachers spent about 23 of 40 minutes on explaining, showing, questioning and worked examples; the least effective spent 11 minutes.",
+   "Target about 80 percent correct answers in practice. In one grade-4 study, answers were 82 percent correct in the best classrooms and 73 percent in the weakest.",
+   "\"Are there any questions?\" is a weak check. Ask each learner to answer, explain or summarise.",
+   "A scaffold is a temporary support, such as a checklist or a half-solved problem. Take it away step by step.",
+   "Review rhythm that worked in schools: last week every Monday, last month every fourth Monday.",
+   "Limit: much evidence comes from observation of classrooms, so it shows what good teachers do, not always what causes the gain."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-sweller-2019-cognitive-load",
+  "title": "Cognitive Architecture and Instructional Design: 20 Years Later",
+  "authors": "John Sweller, Jeroen J. G. van Merriënboer, Fred Paas",
+  "year": 2019,
+  "type": "paper",
+  "url": "https://doi.org/10.1007/s10648-019-09465-5",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "write lessons and worked examples",
+   "learning platform: layout of a question and its solution",
+   "train tutors"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the section on element interactivity and intrinsic load, and the conclusions in the open-access Springer copy (18,072 words); the tables of new effects were skimmed.",
+  "credibility": 90,
+  "relevancy": 84,
+  "impact": 83,
+  "evidence": {
+   "credibility": "Peer-reviewed review by the authors of the theory; they judge their own theory, so read a critic too.",
+   "relevancy": "Explains why a solved example, one integrated picture and less text help a beginner.",
+   "impact": "OpenAlex: 4,354 citations."
+  },
+  "license": "CC BY 4.0",
+  "license_evidence": "Article page of https://doi.org/10.1007/s10648-019-09465-5 (Creative Commons Attribution 4.0)",
+  "quotes": [
+   {
+    "text": "Once information is stored in long-term memory, the capacity and duration limits of working memory disappear transforming our ability to function.",
+    "file": "cache/txt/learnhow-sweller-2019/0-article.txt"
+   }
+  ],
+  "key_points": [
+   "New information is processed first in a working memory with limited capacity and duration, then stored in an unlimited long-term memory.",
+   "Intrinsic load depends on element interactivity: how many elements must be held together, which depends on what the learner already knows.",
+   "For an expert many elements form one chunk, so the same task loads memory less.",
+   "Twenty years of work added effects such as self-explanation, imagination, isolated elements and collective working memory.",
+   "Compound effects such as expertise reversal show the limits of other effects: help that suits a novice can hurt an expert.",
+   "Lesson for tutors: give worked examples to beginners, then fade them as the student gains skill."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-vonhippel-two-sigma",
+  "title": "Two-Sigma Tutoring: Separating Science Fiction from Science Fact",
+  "authors": "Paul T. von Hippel",
+  "year": 2024,
+  "type": "article",
+  "url": "https://www.educationnext.org/two-sigma-tutoring-separating-science-fiction-from-science-fact/",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "honest sales claims about tutoring",
+   "design a lesson: quiz, feedback, quiz again",
+   "check claims of AI tutors"
+  ],
+  "review": "full",
+  "review_note": "Read the whole article, including the analysis of the two original dissertations and the part on AI tutors.",
+  "credibility": 84,
+  "relevancy": 88,
+  "impact": 48,
+  "evidence": {
+   "credibility": "Professor and associate dean for research at the LBJ School, University of Texas, who read the original 1980s dissertations; an edited magazine of education research, not a journal article.",
+   "relevancy": "Stops a tutoring business from repeating the false \"2 sigma\" promise and shows which parts of tutoring worked.",
+   "impact": "Cited by later tutoring papers (Kraft and others 2024); count not checked."
+  },
+  "license": "All rights reserved (Education Next)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "About one-third of a standard deviation seems to be the typical effect of an intense, well-designed program evaluated against broad tests.",
+    "file": "cache/txt/learnhow-vonhippel-two-sigma/0-article.txt"
+   },
+   {
+    "text": "tutoring effects averaged 0.84 standard deviations when measured on narrow tests developed by the study authors, versus just 0.27 standard deviations when measured on broader standardized tests.",
+    "file": "cache/txt/learnhow-vonhippel-two-sigma/0-article.txt"
+   }
+  ],
+  "key_points": [
+   "Benjamin Bloom wrote in 1984 that tutoring lifts results by two standard deviations. The claim rests on two student dissertations with three-week experiments.",
+   "Those tutored students also got extra quizzes, feedback, retests, extra time and specially trained tutors. Quizzes and feedback alone explain about 1.1 of the 2 sigmas.",
+   "The tests were narrow: they covered only the new topic of the three weeks. Narrow tests give much bigger effects (0.84) than broad ones (0.27).",
+   "In a 1982 review only 1 of 65 tutoring studies reached two sigma. In the 2020 review none of 96 did.",
+   "Good case: Saga Education, 45 minutes a day, 2 students per tutor, 100 hours of tutor training, 0.16 to 0.37 SD in mathematics, $3,500 to $4,300 per student per year.",
+   "Bad case: paid programs in four US districts gave about half an hour a week per student. Only one district saw a gain, 0.06 SD.",
+   "Cheap worksheet tutoring with no feedback keeps parents paying but does not teach much."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-weinstein-2018-six-strategies",
+  "title": "Teaching the science of learning (tutorial review of six learning strategies)",
+  "authors": "Yana Weinstein, Christopher R. Madan, Megan A. Sumeracki",
+  "year": 2018,
+  "type": "paper",
+  "url": "https://doi.org/10.1186/s41235-017-0087-y",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "learn faster yourself: study plan",
+   "train tutors: six strategies",
+   "write study tips for families"
+  ],
+  "review": "main parts",
+  "review_note": "Read the significance section, spaced practice, interleaving, retrieval practice (most), elaboration (part), concrete examples, the start of dual coding, the figure texts and the license.",
+  "credibility": 88,
+  "relevancy": 86,
+  "impact": 62,
+  "evidence": {
+   "credibility": "Peer-reviewed tutorial by three memory researchers (the first and third founded The Learning Scientists); it names the limits of each strategy.",
+   "relevancy": "The clearest open text that explains each strategy, why it works and where the evidence stops.",
+   "impact": "OpenAlex: 341 citations."
+  },
+  "license": "CC BY 4.0",
+  "license_evidence": "https://cognitiveresearchjournal.springeropen.com/articles/10.1186/s41235-017-0087-y (section Rights and permissions)",
+  "quotes": [
+   {
+    "text": "the same amount of repeated studying of the same information spaced out over time will lead to greater retention of that information in the long run",
+    "file": "cache/txt/learnhow-weinstein-2018/0-article.txt"
+   },
+   {
+    "text": "students sometimes ask whether they should interleave material from different subjects – a practice that has not received empirical support",
+    "file": "cache/txt/learnhow-weinstein-2018/0-article.txt"
+   }
+  ],
+  "key_points": [
+   "Six strategies: spaced practice, interleaving, retrieval practice, elaboration, concrete examples and dual coding (words plus pictures).",
+   "Ebbinghaus already found in 1885 that spreading repetitions over 3 days almost halved the repetitions he needed to relearn a list.",
+   "Storage strength and retrieval strength: cramming makes recall easy today (retrieval strength) but does not store well (storage strength).",
+   "Interleaving works for related material, such as different problem types in mathematics. Mixing whole school subjects has no support.",
+   "Use at least two examples with different surface details. Beginners remember the surface; experts see the structure.",
+   "Elaboration can hurt when the learner invents a wrong explanation, so check the answer.",
+   "Learners feel less sure when they space their study. Tell them this is normal."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "learnhow-wisniewski-2020-feedback",
+  "title": "The Power of Feedback Revisited: A Meta-Analysis of Educational Feedback Research",
+  "authors": "Benedikt Wisniewski, Klaus Zierer, John Hattie",
+  "year": 2020,
+  "type": "paper",
+  "url": "https://doi.org/10.3389/fpsyg.2019.03087",
+  "free": true,
+  "area": "learnhow",
+  "serves": [
+   "train tutors: how to correct",
+   "learning platform: feedback after each answer",
+   "feedback between team members"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, introduction, coding of feedback types, main result, outliers, the full moderator table, discussion of the average, limitations and conclusion.",
+  "credibility": 86,
+  "relevancy": 86,
+  "impact": 74,
+  "evidence": {
+   "credibility": "Peer-reviewed meta-analysis of 435 studies; one author corrects his own earlier, higher number. Studies vary a lot.",
+   "relevancy": "Shows which kind of feedback helps and which kind almost does not.",
+   "impact": "OpenAlex: 2,312 citations."
+  },
+  "license": "CC BY (Frontiers)",
+  "license_evidence": "https://www.frontiersin.org/articles/10.3389/fpsyg.2019.03087/full (copyright statement)",
+  "quotes": [
+   {
+    "text": "Overall results based on a random-effects model indicate a medium effect (d = 0.48) of feedback on student learning",
+    "file": "cache/txt/learnhow-wisniewski-2020/0-article.txt"
+   },
+   {
+    "text": "feedback is more effective, the more information it contains",
+    "file": "cache/txt/learnhow-wisniewski-2020/0-article.txt"
+   }
+  ],
+  "key_points": [
+   "Average effect of feedback: d = 0.48, after very unusual results were removed. The same authors had earlier reported 0.70 and 0.79.",
+   "17 percent of the effects were negative, so feedback can also harm.",
+   "By type: reward or punishment 0.24; right or wrong with the correct answer 0.46; detailed feedback on the task, the method and self-control 0.99 (only 42 effects).",
+   "Useful feedback answers three questions: what is the goal, where am I now, what is the next step.",
+   "Praise of the person (\"you are clever\") carries little information and helps least.",
+   "Controlled studies gave 0.42 and weaker designs 0.63, so the true value is probably at the lower end."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Because they often enhance long-term retention and transfer of to-be-learned information and procedures, they have been labeled desirable difficulties",
+    "file": "cache/txt/learnhow-bjork-2013-self-regulated/0-bjorklab-reading-order.txt"
+   }
+  ],
+  "key_points": [
+   "People often hold a faulty model of how they learn and remember.",
+   "Spacing, interleaving and testing slow progress during study but improve long-term retention: desirable difficulties.",
+   "Current performance and the feeling of fluency can be high for reasons that have nothing to do with learning.",
+   "Many students reread, and believe that rereading works well.",
+   "Learners need a growth mindset: prior knowledge, not a fixed talent, sets what they learn next.",
+   "Lesson: judge a student by a delayed test, not by how smooth the lesson felt."
+  ],
+  "id": "learnhow-bjork-2013-self-regulated",
+  "title": "Self-Regulated Learning: Beliefs, Techniques, and Illusions",
+  "authors": "Robert A. Bjork, John Dunlosky, Nate Kornell",
+  "year": 2013,
+  "type": "paper",
+  "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/07/RBjork_Dunlosky_Kornell_2013.pdf",
+  "access": "open",
+  "serves": [
+   "teach students and tutors how to study",
+   "why a smooth lesson can feel better but teach less"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the part on desirable difficulties, the part on judgments based on fluency and current performance, the survey of study habits, and the concluding questions in the author copy (17,249 words; text order is mixed by two columns).",
+  "credibility": 90,
+  "relevancy": 84,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Annual Review of Psychology, by leading memory researchers.",
+   "relevancy": "Explains why students and parents misjudge learning from how easy a lesson feels.",
+   "impact": "Highly cited review; exact count not checked."
+  },
+  "license": "all rights reserved"
+ },
+ {
+  "free": true,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "Copyright note on the article page (Creative Commons Attribution License)",
+  "quotes": [
+   {
+    "text": "Remember that there is no geek gene",
+    "file": "cache/txt/learnhow-brown-wilson-2018/0-article.txt"
+   }
+  ],
+  "key_points": [
+   "There is no 'geek gene': belief in innate talent harms teaching.",
+   "Use peer instruction, live coding and predictions before running code.",
+   "Use pair programming and worked examples with labelled subgoals.",
+   "Stick to one language and use authentic tasks.",
+   "Novices are not experts: what is obvious to the teacher is not to them."
+  ],
+  "id": "learnhow-brown-wilson-2018-teaching-programming",
+  "title": "Ten quick tips for teaching programming",
+  "authors": "Neil C. C. Brown, Greg Wilson",
+  "year": 2018,
+  "type": "article",
+  "url": "https://doi.org/10.1371/journal.pcbi.1006023",
+  "access": "open",
+  "serves": [
+   "teach coding to new team members",
+   "design coding lessons in a learning app"
+  ],
+  "review": "main parts",
+  "review_note": "Read the introduction and the ten tips with their short explanations on the PLOS page (4,330 words).",
+  "credibility": 78,
+  "relevancy": 62,
+  "impact": 62,
+  "evidence": {
+   "credibility": "Peer-reviewed education article in PLOS Computational Biology that summarizes research.",
+   "relevancy": "Useful for teaching code to staff and for any coding course; less central to school tutoring.",
+   "impact": "Widely read tips paper; count not checked."
+  },
+  "license": "CC BY 4.0"
+ },
+ {
+  "free": true,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "a central memory store limited to 3 to 5 meaningful items in young adults.",
+    "file": "cache/txt/learnhow-cowan-2010/0-pmc.txt"
+   }
+  ],
+  "key_points": [
+   "Working memory holds about 3 to 5 meaningful chunks in young adults, not 7.",
+   "Miller's 'seven plus or minus two' counted items that people could group.",
+   "Chunking: known patterns join several items into one chunk.",
+   "New multi-item chunks can be taught, and then they count as one.",
+   "Lesson: introduce few new ideas at once and build chunks by practice."
+  ],
+  "id": "learnhow-cowan-2010-working-memory",
+  "title": "The Magical Mystery Four: How is Working Memory Capacity Limited, and Why?",
+  "authors": "Nelson Cowan",
+  "year": 2010,
+  "type": "paper",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034/",
+  "access": "open",
+  "serves": [
+   "lesson design: how much new material at once",
+   "exam simulation: item design"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the opening on Miller's seven and the sections on chunking and how to observe the limit in the PubMed Central copy (3,407 words).",
+  "credibility": 90,
+  "relevancy": 74,
+  "impact": 84,
+  "evidence": {
+   "credibility": "Peer-reviewed review by the leading researcher of working memory capacity.",
+   "relevancy": "Sets a practical limit for how many new items a tutor should present at once.",
+   "impact": "Very widely cited; count not checked."
+  },
+  "license": "not checked"
+ },
+ {
+  "free": true,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "The impact of sleep deprivation before learning was associated with Hedges’ g = 0.621, 95% CI [0.473, 0.769].",
+    "file": "cache/txt/learnhow-newbury-2021/0-pmc.txt"
+   }
+  ],
+  "key_points": [
+   "Two meta-analyses of studies from 1970 to 2020 on one or more nights without sleep.",
+   "Sleep loss before learning hurts memory with g = 0.62.",
+   "Sleep loss after learning hurts memory with g = 0.28; effects are larger on immediate tests.",
+   "Both analyses show signs of publication bias, and most studies had low power.",
+   "Lesson: an all-night session before a test costs more than it gives."
+  ],
+  "id": "learnhow-newbury-2021-sleep",
+  "title": "Sleep deprivation and memory: Meta-analytic reviews of studies on sleep deprivation before and after learning",
+  "authors": "Chloe R. Newbury, Rebecca Crowley, Klaus Rastle, Jakke Tamminen",
+  "year": 2021,
+  "type": "paper",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8893218/",
+  "access": "open",
+  "serves": [
+   "advice to families before exams",
+   "schedule lessons with rest in mind"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the public significance statement and the general discussion in the PubMed Central copy (22,866 words).",
+  "credibility": 88,
+  "relevancy": 62,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Peer-reviewed meta-analysis in Psychological Bulletin; the authors note publication bias and low power.",
+   "relevancy": "Supports advice against all-night study before exams.",
+   "impact": "Recent; count not checked."
+  },
+  "license": "CC BY 4.0 (not checked)"
+ },
+ {
+  "free": true,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "MDPI open access article",
+  "quotes": [
+   {
+    "text": "health-related habits typically require 2–5 months to develop, with substantial individual variability ranging from 4 to 335 days.",
+    "file": "cache/txt/learnhow-singh-2024-habit/1-pmc.txt"
+   }
+  ],
+  "key_points": [
+   "20 studies with 2,601 participants on health habits.",
+   "Median times to form a habit were 59 to 66 days; means 106 to 154 days.",
+   "Individual times ranged from 4 to 335 days.",
+   "Morning practice, personal choice and the kind of behaviour mattered.",
+   "Most studies had a high risk of bias, so treat the numbers as rough."
+  ],
+  "id": "learnhow-singh-2024-habit",
+  "title": "Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants",
+  "authors": "Ben Singh, Mary Ann Murphy, Carol Maher and others",
+  "year": 2024,
+  "type": "paper",
+  "url": "https://doi.org/10.3390/healthcare12232488",
+  "access": "open",
+  "serves": [
+   "plan a study routine that lasts",
+   "set expectations of families for steady practice"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the results summary and the conclusions in the PubMed Central copy (9,296 words).",
+  "credibility": 74,
+  "relevancy": 56,
+  "impact": 45,
+  "evidence": {
+   "credibility": "Systematic review in an MDPI journal; 11 of 20 studies had a high risk of bias.",
+   "relevancy": "Gives a realistic time to form a habit, such as a daily practice slot.",
+   "impact": "Recent and much discussed in the media; citations not checked."
+  },
+  "license": "CC BY 4.0"
+ },
+ {
+  "free": true,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Retrieval practice prompts should be focused.",
+    "file": "cache/txt/learnhow-matuschak-prompts/0-article.txt"
+   }
+  ],
+  "key_points": [
+   "A good prompt makes the learner retrieve, not recognize.",
+   "Prompts should be focused on one detail at a time.",
+   "Prompts should be precise, so the answer is not vague.",
+   "Prompts should produce consistent answers, or they cause retrieval-induced forgetting.",
+   "Writing prompts is like translation: find tasks that light the same ideas in the mind."
+  ],
+  "id": "learnhow-matuschak-prompts",
+  "title": "How to write good prompts: using spaced repetition to create understanding",
+  "authors": "Andy Matuschak",
+  "year": 2020,
+  "type": "article",
+  "url": "https://andymatuschak.org/prompts/",
+  "access": "open",
+  "serves": [
+   "write practice questions for a learning app",
+   "flashcards for vocabulary and formulas"
+  ],
+  "review": "main parts",
+  "review_note": "Read the contents, the introduction and the section 'Properties of effective retrieval practice prompts' (13,078 words in all); skimmed the examples.",
+  "credibility": 62,
+  "relevancy": 78,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Essay by a known designer and researcher of learning tools; based on research but not peer-reviewed.",
+   "relevancy": "A practical guide to writing good practice questions, a daily task of a learning platform.",
+   "impact": "Widely read in the spaced repetition community; not measured."
+  },
+  "license": "all rights reserved"
+ },
+ {
+  "free": true,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "When I'm keeping up with my card review, it takes about 15 to 20 minutes per day.",
+    "file": "cache/txt/learnhow-nielsen-ltm/0-article.txt"
+   }
+  ],
+  "key_points": [
+   "The author spends about 15 to 20 minutes a day on card review.",
+   "New cards come back after 1 minute, 10 minutes and 1 day; then the gap grows about 2.4 times per success.",
+   "After about a dozen reviews the gap reaches years, so lifetime recall of a card costs only minutes in total.",
+   "More than 20 minutes a day means cards are added too fast.",
+   "The estimate is rough and depends on the assumptions."
+  ],
+  "id": "learnhow-nielsen-ltm",
+  "title": "Augmenting Long-term Memory",
+  "authors": "Michael Nielsen",
+  "year": 2018,
+  "type": "article",
+  "url": "https://augmentingcognition.com/ltm.html",
+  "access": "open",
+  "serves": [
+   "personal learning method of the team",
+   "cost of spaced repetition in minutes"
+  ],
+  "review": "main parts",
+  "review_note": "Read the opening, the part on daily use and the appendix on Anki study time (16,918 words in all).",
+  "credibility": 60,
+  "relevancy": 66,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Personal essay by a known scientist; numbers come from his own use.",
+   "relevancy": "Shows the time cost of lifelong recall with flashcards; useful for the team's own learning.",
+   "impact": "Widely shared essay; not measured."
+  },
+  "license": "all rights reserved"
+ },
+ {
+  "free": true,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "The speed of learning will depend on the way you formulate the material.",
+    "file": "cache/txt/learnhow-wozniak-20-rules/0-rules.txt"
+   }
+  ],
+  "key_points": [
+   "Do not learn what you do not understand; learn before you memorize.",
+   "Build on the basics.",
+   "Minimum information principle: keep each item as simple as possible.",
+   "Cloze deletion (a sentence with a gap) is easy and effective.",
+   "Use imagery and mnemonic techniques."
+  ],
+  "id": "learnhow-wozniak-20-rules",
+  "title": "Effective learning: Twenty rules of formulating knowledge",
+  "authors": "Piotr Wozniak",
+  "year": 1999,
+  "type": "article",
+  "url": "https://super-memory.com/articles/20rules.htm",
+  "access": "open",
+  "serves": [
+   "write flashcards and practice items"
+  ],
+  "review": "main parts",
+  "review_note": "Read the introduction, the first parts of rules 1 to 5 and the titles of rules 6 to 8 (8,405 words in all, with software steps that were skipped).",
+  "credibility": 58,
+  "relevancy": 70,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Practitioner rules by the creator of SuperMemo, from long experience; not experiments.",
+   "relevancy": "Clear rules for turning lesson content into items a student can review.",
+   "impact": "A classic of the spaced repetition community."
+  },
+  "license": "all rights reserved"
+ },
+ {
+  "free": true,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "The first pass is a quick scan to get a bird’s-eye view of the paper.",
+    "file": "cache/txt/learnhow-keshav-paper/0-stanford-reading-order.txt"
+   }
+  ],
+  "key_points": [
+   "Read a paper in three passes of growing depth.",
+   "First pass (minutes): title, abstract, headings, conclusions; answer the five Cs: category, context, correctness, contributions, clarity.",
+   "Second pass: read with care but skip proofs; note key figures.",
+   "Third pass: re-create the work in your head to understand it fully.",
+   "Use the same passes to survey a field."
+  ],
+  "id": "learnhow-keshav-read-paper",
+  "title": "How to Read a Paper",
+  "authors": "S. Keshav",
+  "year": 2007,
+  "type": "article",
+  "url": "https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf",
+  "access": "open",
+  "serves": [
+   "read research for the team: the three-pass method"
+  ],
+  "review": "full",
+  "review_note": "Read the whole note (1,689 words).",
+  "credibility": 68,
+  "relevancy": 62,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Short note by a computer science professor in ACM SIGCOMM CCR; experience, not experiments.",
+   "relevancy": "A quick method for the team to read papers like those in this table.",
+   "impact": "Very widely assigned in graduate courses."
+  },
+  "license": "all rights reserved"
+ },
+ {
+  "free": true,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Cognitive science principles of learning can have a real impact on rates of learning in the classroom.",
+    "file": "cache/txt/learnhow-eef-cogsci/1-summary-reading-order.txt"
+   }
+  ],
+  "key_points": [
+   "Principles from basic cognitive science include spacing, worked examples or scaffolds, and presenting information verbally and visually.",
+   "Applied evidence supports many of these principles, but in specific contexts.",
+   "Evidence from everyday classroom conditions is limited and less positive than lab results.",
+   "Uncertainty remains about which principles work in which subjects and ages.",
+   "Teachers benefit from a working knowledge of the principles."
+  ],
+  "id": "learnhow-eef-cogsci",
+  "title": "Cognitive science approaches in the classroom: a review of the evidence (summary)",
+  "authors": "Education Endowment Foundation; University of Birmingham review team",
+  "year": 2021,
+  "type": "report",
+  "url": "https://educationendowmentfoundation.org.uk/education-evidence/evidence-reviews/cognitive-science-approaches-in-the-classroom",
+  "access": "open",
+  "serves": [
+   "which learning-science ideas hold in real classrooms",
+   "train tutors with honest evidence"
+  ],
+  "review": "main parts",
+  "review_note": "Read the key terms, the main findings and the implications in the practitioner summary (16,094 words in all).",
+  "credibility": 90,
+  "relevancy": 84,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Systematic review by a university team for an independent evidence charity.",
+   "relevancy": "Says how far spacing, worked examples and dual coding hold outside the lab, which tutors need to know.",
+   "impact": "Widely used by schools in England; not measured."
+  },
+  "license": "all rights reserved (not checked)"
+ },
+ {
+  "free": true,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "License badge and page of https://teachtogether.tech/en/index.html",
+  "quotes": [
+   {
+    "text": "This is called formative assessment because it forms (or shapes) the teaching while it is taking place.",
+    "file": "cache/txt/learnhow-teaching-tech-together/0-home.txt"
+   }
+  ],
+  "key_points": [
+   "Ten rules, the first: be kind; all else is details.",
+   "Formative assessment shapes the teaching while it happens; summative assessment comes at the end.",
+   "Peer instruction clears many misconceptions in little time.",
+   "The book covers lesson design, motivation, inclusivity and teaching online."
+  ],
+  "id": "learnhow-teaching-tech-together",
+  "title": "Teaching Tech Together",
+  "authors": "Greg Wilson",
+  "year": 2019,
+  "type": "book",
+  "url": "https://teachtogether.tech/en/index.html",
+  "access": "open",
+  "serves": [
+   "train tutors and staff to teach",
+   "lesson design and formative assessment"
+  ],
+  "review": "abstract only",
+  "review_note": "Opened the whole book page (82,385 words) but read only the ten rules, the introduction, the table of contents and the passages on formative assessment and peer instruction. Scores provisional.",
+  "credibility": 76,
+  "relevancy": 72,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Book by an experienced teacher trainer with many references; published by CRC Press and free online.",
+   "relevancy": "A practical guide to teaching and lesson design for volunteers and new teachers.",
+   "impact": "Used by teacher-training programmes in tech; not measured."
+  },
+  "license": "CC BY-NC 4.0"
+ },
+ {
+  "free": true,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "The report has recommendations in seven areas and examples of what the strategies might look like in the classroom.",
+    "file": "cache/txt/learnhow-eef-metacognition/0-page.txt"
+   }
+  ],
+  "key_points": [
+   "Second edition published on 13 November 2025.",
+   "The toolkit rates metacognition and self-regulation as high impact and low cost.",
+   "Strategies: plan, monitor and evaluate learning, taught explicitly.",
+   "They work better when embedded in a subject lesson."
+  ],
+  "id": "learnhow-eef-metacognition",
+  "title": "Metacognition and Self-Regulated Learning: guidance report (second edition)",
+  "authors": "Education Endowment Foundation",
+  "year": 2025,
+  "type": "report",
+  "url": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition",
+  "access": "open",
+  "serves": [
+   "teach students to plan, monitor and evaluate their learning"
+  ],
+  "review": "abstract only",
+  "review_note": "Read only the overview page (537 words) with the list of tools; the full report PDF was not opened. Scores provisional.",
+  "credibility": 88,
+  "relevancy": 78,
+  "impact": 66,
+  "evidence": {
+   "credibility": "Guidance of an independent evidence charity based on reviews.",
+   "relevancy": "Tutors can teach planning, monitoring and evaluating as part of each lesson.",
+   "impact": "Used by schools in England; not measured."
+  },
+  "license": "all rights reserved (not checked)"
+ },
+ {
+  "free": true,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "id": "learnhow-hpl2",
+  "title": "How People Learn II: Learners, Contexts, and Cultures",
+  "authors": "National Academies of Sciences, Engineering, and Medicine",
+  "year": 2018,
+  "type": "report",
+  "url": "https://nap.nationalacademies.org/catalog/24783/how-people-learn-ii-learners-contexts-and-cultures",
+  "access": "blocked",
+  "serves": [
+   "foundations of learning science"
+  ],
+  "review": "search results only",
+  "review_note": "All three addresses gave pages with no text (8 words) on 2026-12-16. Scores provisional, based on public information.",
+  "credibility": 95,
+  "relevancy": 74,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Consensus report of the National Academies.",
+   "relevancy": "A full map of learning science for anyone who designs teaching.",
+   "impact": "Major reference report; count not checked."
+  },
+  "license": "free PDF for personal use (not checked)"
+ },
+ {
+  "free": true,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "id": "learnhow-nation-vocabulary",
+  "title": "Learning Vocabulary in Another Language (and related papers by Paul Nation)",
+  "authors": "I. S. P. Nation",
+  "year": 2013,
+  "type": "book",
+  "url": "https://www.wgtn.ac.nz/lals/resources/paul-nations-resources",
+  "access": "blocked",
+  "serves": [
+   "English tutoring: how many words and how to learn them"
+  ],
+  "review": "search results only",
+  "review_note": "The university page with free papers answered 403 on 2026-12-16. Scores provisional, based on public information.",
+  "credibility": 88,
+  "relevancy": 80,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Leading researcher of vocabulary learning.",
+   "relevancy": "Directly useful for English tutoring of school students.",
+   "impact": "Standard reference in language teaching."
+  },
+  "license": "not checked"
+ },
+ {
+  "free": false,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "id": "learnhow-make-it-stick",
+  "title": "Make It Stick: The Science of Successful Learning",
+  "authors": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel",
+  "year": 2014,
+  "type": "book",
+  "url": "https://www.hup.harvard.edu/books/9780674729018",
+  "access": "paid",
+  "serves": [
+   "learning strategies for tutors and parents"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book (Harvard University Press), named from general knowledge; its page was not opened. Provisional scores.",
+  "credibility": 86,
+  "relevancy": 84,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Written with two leading memory researchers.",
+   "relevancy": "Plain-language guide to retrieval, spacing and interleaving.",
+   "impact": "Best-selling book on learning science."
+  },
+  "license": "all rights reserved",
+  "price": "not seen"
+ },
+ {
+  "free": false,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "id": "learnhow-willingham-why-students",
+  "title": "Why Don't Students Like School? (second edition)",
+  "authors": "Daniel T. Willingham",
+  "year": 2021,
+  "type": "book",
+  "url": "https://www.danielwillingham.com/",
+  "access": "paid",
+  "serves": [
+   "how children think and remember; lesson design"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book (Jossey-Bass), named from general knowledge; no page opened. Provisional scores.",
+  "credibility": 84,
+  "relevancy": 82,
+  "impact": 78,
+  "evidence": {
+   "credibility": "Cognitive scientist writing for teachers.",
+   "relevancy": "Explains memory and attention for school-age learners.",
+   "impact": "Widely read by teachers."
+  },
+  "license": "all rights reserved",
+  "price": "not seen"
+ },
+ {
+  "free": false,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "id": "learnhow-hattie-visible-learning",
+  "title": "Visible Learning",
+  "authors": "John Hattie",
+  "year": 2009,
+  "type": "book",
+  "url": "https://www.routledge.com/",
+  "access": "paid",
+  "serves": [
+   "effect sizes of teaching methods"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book (Routledge), named from general knowledge; no page opened. Provisional scores; its method of averaging effect sizes is disputed.",
+  "credibility": 70,
+  "relevancy": 72,
+  "impact": 90,
+  "evidence": {
+   "credibility": "Huge synthesis of meta-analyses, but its averaging is criticized.",
+   "relevancy": "Common reference for which teaching methods work.",
+   "impact": "Among the most cited education books."
+  },
+  "license": "all rights reserved",
+  "price": "not seen"
+ },
+ {
+  "free": false,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "id": "learnhow-dehaene-how-we-learn",
+  "title": "How We Learn: The New Science of Education and the Brain",
+  "authors": "Stanislas Dehaene",
+  "year": 2020,
+  "type": "book",
+  "url": "https://www.penguinrandomhouse.com/",
+  "access": "paid",
+  "serves": [
+   "the four pillars of learning: attention, engagement, feedback, consolidation"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book (Viking), named from general knowledge; no page opened. Provisional scores.",
+  "credibility": 84,
+  "relevancy": 74,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Leading cognitive neuroscientist.",
+   "relevancy": "Gives a clear model of learning for tutors.",
+   "impact": "International best-seller."
+  },
+  "license": "all rights reserved",
+  "price": "not seen"
+ },
+ {
+  "free": false,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "id": "learnhow-ericsson-peak",
+  "title": "Peak: Secrets from the New Science of Expertise",
+  "authors": "Anders Ericsson, Robert Pool",
+  "year": 2016,
+  "type": "book",
+  "url": "https://www.harpercollins.com/",
+  "access": "paid",
+  "serves": [
+   "deliberate practice for skills"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book (Houghton Mifflin Harcourt), named from general knowledge; no page opened. Provisional scores; the size of the practice effect is disputed (see the Macnamara record).",
+  "credibility": 76,
+  "relevancy": 66,
+  "impact": 78,
+  "evidence": {
+   "credibility": "By the founder of deliberate practice research; later meta-analyses found smaller effects.",
+   "relevancy": "Explains designed practice with feedback.",
+   "impact": "Widely read."
+  },
+  "license": "all rights reserved",
+  "price": "not seen"
+ },
+ {
+  "free": false,
+  "area": "learnhow",
+  "raw": [],
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "id": "learnhow-young-ultralearning",
+  "title": "Ultralearning",
+  "authors": "Scott H. Young",
+  "year": 2019,
+  "type": "book",
+  "url": "https://www.scotthyoung.com/",
+  "access": "paid",
+  "serves": [
+   "self-directed learning of the team"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book (Harper Business), named from general knowledge; no page opened. Provisional scores.",
+  "credibility": 55,
+  "relevancy": 58,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Practitioner book based on personal projects and some research.",
+   "relevancy": "Helps adults who must learn new skills fast, such as a founder.",
+   "impact": "Popular self-help book."
+  },
+  "license": "all rights reserved",
+  "price": "not seen"
+ }
+]

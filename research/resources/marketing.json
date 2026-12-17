@@ -1,0 +1,1818 @@
+[
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "because conversion rate is a far noisier metric to work with due to the sparsity of conversions, we resort to CTR.",
+    "file": "cache/txt/marketing-adllama-2025/1-pdf.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "marketing-adllama-2025",
+  "area": "marketing",
+  "title": "Improving Generative Ad Text on Facebook using Reinforcement Learning",
+  "authors": "Daniel R. Jiang, Alex Nikulkov, Yu-Chia Chen, Yang Bai, Zheqing Zhu",
+  "year": 2025,
+  "type": "paper",
+  "url": "https://arxiv.org/abs/2507.21983",
+  "serves": [
+   "let AI draft ad texts"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction, the main A/B test result and the discussion of version 2 of 15 December 2025 (cache/txt/marketing-adllama-2025/1-pdf.txt).",
+  "credibility": 70,
+  "relevancy": 72,
+  "impact": 35,
+  "evidence": {
+   "credibility": "Preprint by Meta staff about a Meta product; large random test.",
+   "relevancy": "Field evidence on ad texts that AI writes.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "key_points": [
+   "A 10-week random test with nearly 35,000 advertisers and 640,000 ad variations.",
+   "The model that learned from ad results got 6.7% more clicks for each view (p = 0.0296).",
+   "It was compared with another AI model, not with texts by people.",
+   "The authors measured clicks, because purchases were too rare and too noisy.",
+   "In the parts I read, I found no test of whether the claims in the texts were true."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "showing a single example loan (instead of four example loans) had the same estimated effect as a 200 basis point reduction in the interest rate.",
+    "file": "cache/txt/marketing-bertrand-ad-content-2010/0-yale.txt"
+   },
+   {
+    "text": "it was difficult to predict which particular types of content would significantly impact demand.",
+    "file": "cache/txt/marketing-bertrand-ad-content-2010/0-yale.txt"
+   },
+   {
+    "text": "Shifting the deadline by two weeks had about the same effect as a 1,000 basis point reduction in the interest rate.",
+    "file": "cache/txt/marketing-bertrand-ad-content-2010/0-yale.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "marketing-bertrand-ad-content-2010",
+  "title": "What's Advertising Content Worth? Evidence from a Consumer Credit Marketing Field Experiment",
+  "authors": "Marianne Bertrand, Dean Karlan, Sendhil Mullainathan, Eldar Shafir, Jonathan Zinman",
+  "year": 2010,
+  "type": "paper",
+  "url": "https://ageconsearch.umn.edu/record/47038/files/cdp968.pdf",
+  "area": "marketing",
+  "serves": [
+   "write offer messages",
+   "choose how many options to show",
+   "set an offer deadline"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction and the results on single content features and on deadlines, in the Yale working paper of January 2009. The journal version (Quarterly Journal of Economics, 2010) was not opened.",
+  "credibility": 93,
+  "relevancy": 84,
+  "impact": 66,
+  "evidence": {
+   "credibility": "Randomized field experiment; later published in the Quarterly Journal of Economics.",
+   "relevancy": "Compares the effect of a message with the effect of a price cut in one real test.",
+   "impact": "720 citations (OpenAlex, 16 Dec 2026)"
+  },
+  "license": "not stated; free working paper",
+  "key_points": [
+   "A lender in South Africa sent letters to 53,000 former clients. Content and interest rate were random.",
+   "An interest rate that was 100 basis points (13%) lower raised take-up by 0.3 percentage points (4%).",
+   "One example loan in place of four had the same estimated effect as a cut of 200 basis points (25%).",
+   "About two more weeks before the deadline raised take-up by about 3 percentage points. The average take-up was 8.5%.",
+   "The authors could not predict which content would work. They warn that 13 content variables can give one false positive by chance.",
+   "Limits: one lender, former clients, letters by post in 2003."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "marketing-binet-field-long-short",
+  "title": "The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies",
+  "authors": "Les Binet, Peter Field",
+  "year": 2013,
+  "type": "book",
+  "url": "https://ipa.co.uk/media/14463/long_and_short_of_it_presentation_final_030424.pdf",
+  "free": false,
+  "area": "marketing",
+  "serves": [
+   "background: budget split"
+  ],
+  "review": "public page only",
+  "review_note": "WebSearch summaries (IPA presentation title, Marketing Week). The URL is a public IPA presentation about the book, seen in search; the book order page was not found. Content not used.",
+  "credibility": 75,
+  "relevancy": 45,
+  "impact": 75,
+  "evidence": {
+   "credibility": "IPA (industry body) meta-analysis; not peer-reviewed.",
+   "relevancy": "Background only for budget split between brand and activation.",
+   "impact": "Widely cited in industry; count not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Public description: meta-analysis of 996 campaigns in the IPA Effectiveness Databank comparing short-term and long-term effects.",
+   "Provisional scores from public information only."
+  ],
+  "access": "paid"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "brand-keyword ads have no measurable short-term benefits.",
+    "file": "cache/txt/marketing-blake-nosko-tadelis-2015/2-author2.txt"
+   },
+   {
+    "text": "This may not be true for small and new entities that have no brand recognition.",
+    "file": "cache/txt/marketing-blake-nosko-tadelis-2015/2-author2.txt"
+   },
+   {
+    "text": "find a ROI of −63%, with a 95% confidence interval of [−124%, −3%]",
+    "file": "cache/txt/marketing-blake-nosko-tadelis-2015/2-author2.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "marketing-blake-nosko-tadelis-2015",
+  "area": "marketing",
+  "title": "Consumer Heterogeneity and Paid Search Effectiveness: A Large-Scale Field Experiment",
+  "authors": "Thomas Blake, Chris Nosko, Steven Tadelis",
+  "year": 2015,
+  "type": "paper",
+  "url": "https://doi.org/10.3982/ECTA12423",
+  "serves": [
+   "find out whether ads cause registrations",
+   "decide whether to buy ads on our own name"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the whole introduction, most of the discussion and key result lines, in the author version of 8 April 2014 at faculty.haas.berkeley.edu/stadelis/Tadelis.pdf.",
+  "credibility": 95,
+  "relevancy": 89,
+  "impact": 62,
+  "evidence": {
+   "credibility": "Peer-reviewed, Econometrica; controlled experiments inside eBay.",
+   "relevancy": "The clearest example of ads that look good and cause almost nothing.",
+   "impact": "461 citations (OpenAlex, 16 Dec 2026); Crossref shows 358"
+  },
+  "license": "not stated; author copy",
+  "key_points": [
+   "eBay stopped ads on its own name on Yahoo and MSN. 99.5% of the lost ad clicks came back through free results.",
+   "eBay stopped all other search ads for a random 30% of US traffic for 60 days. Sales did not change by a measurable amount.",
+   "Ads did bring new users and more purchases from people who had bought only one or two items in the year before.",
+   "Simple reports said the return was over 4,100%, or over 1,400% with controls. The experiment said -63% (95% interval -124% to -3%).",
+   "Limit: eBay is a famous name. The authors say the result may not hold for small and new firms."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "so its development continues here, with fixes for current versions of R and its packages and a roadmap of new methods.",
+    "file": "cache/txt/marketing-causewise/0-readme.txt"
+   }
+  ],
+  "license_evidence": "https://github.com/causewise/causewise (README, section License)",
+  "id": "marketing-causewise",
+  "title": "causewise: geo-experimentation and incrementality measurement (R package)",
+  "authors": "Arturo Esquerra",
+  "year": 2026,
+  "type": "tool",
+  "url": "https://github.com/causewise/causewise",
+  "area": "marketing",
+  "serves": [
+   "test ads in some cities and not in others"
+  ],
+  "review": "main parts",
+  "review_note": "Read nearly all of the README. The package was not run and its documentation site was not opened.",
+  "credibility": 65,
+  "relevancy": 70,
+  "impact": 15,
+  "evidence": {
+   "credibility": "Open source, by the person who created GeoLift at Meta; new project.",
+   "relevancy": "The maintained way to run the GeoLift method.",
+   "impact": "8 GitHub stars on 16 Dec 2026"
+  },
+  "license": "MIT",
+  "key_points": [
+   "It continues GeoLift, which Meta moved to a legacy repository.",
+   "It keeps the same functions and example data, so old scripts still run after one changed line.",
+   "It helps to choose test cities with a power calculation and then estimates the lift, the uncertainty and the return.",
+   "It needs R 4.0.0 or newer."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Unlike the VCG mechanism, GSP generally does not have an equilibrium in dominant strategies, and truth-telling is not an equilibrium of GSP.",
+    "file": "cache/txt/marketing-edelman-gsp-2007/1-author.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "marketing-edelman-gsp-2007",
+  "area": "marketing",
+  "title": "Internet Advertising and the Generalized Second-Price Auction: Selling Billions of Dollars Worth of Keywords",
+  "authors": "Benjamin Edelman, Michael Ostrovsky, Michael Schwarz",
+  "year": 2007,
+  "type": "paper",
+  "url": "https://www.aeaweb.org/articles?id=10.1257/aer.97.1.242",
+  "serves": [
+   "understand how search ads get their price",
+   "set ad bids"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, most of the introduction and the worked example, in the author copy at benedelman.org/publications/gsp-060801.pdf. The proofs were not read.",
+  "credibility": 96,
+  "relevancy": 72,
+  "impact": 74,
+  "evidence": {
+   "credibility": "Peer-reviewed, American Economic Review.",
+   "relevancy": "Explains what an advertiser really pays for a click.",
+   "impact": "1,956 citations (OpenAlex, 16 Dec 2026)"
+  },
+  "license": "Journal article; license not stated in the author copy",
+  "key_points": [
+   "A search engine sells the ad places of one result page in one auction. A higher place gets more clicks.",
+   "In this auction each advertiser pays the next-highest bid for a click, not its own bid.",
+   "Example in the paper: places with 200 and 100 clicks an hour, and three advertisers who value a click at $10, $4 and $2. With honest bids the two winners pay $800 and $200.",
+   "Under the comparison rule (VCG) the first winner pays $600, not $800.",
+   "To bid your true value is not always the best choice.",
+   "Google earned $6.14 billion in 2005, more than 98% of it from such auctions."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "At minimum we recommend having 25 pre-treatment periods of 20 or more geo-units.",
+    "file": "cache/txt/marketing-geolift/8-bestpractices.txt"
+   },
+   {
+    "text": "Meta recommends its advertisers to use people-based experimentation where possible because it is a higher statistical power compared to geo-based experimentation.",
+    "file": "cache/txt/marketing-geolift/9-intro.txt"
+   }
+  ],
+  "license_evidence": "https://raw.githubusercontent.com/facebookincubator/GeoLift-Legacy/main/LICENSE.md",
+  "id": "marketing-geolift",
+  "area": "marketing",
+  "title": "GeoLift: measure the effect of ads by region (now GeoLift-Legacy)",
+  "authors": "Meta (facebookincubator)",
+  "year": 2026,
+  "type": "tool",
+  "url": "https://github.com/facebookincubator/GeoLift-Legacy",
+  "serves": [
+   "test ads in some cities and not in others"
+  ],
+  "review": "main parts",
+  "review_note": "Read the README, the introduction, the best-practice page and the license. The package was not run. The old address (facebookincubator/GeoLift) now returns 404.",
+  "credibility": 82,
+  "relevancy": 72,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Open source from Meta; based on a published method.",
+   "relevancy": "Answers \"do ads add registrations?\" for a business that works city by city.",
+   "impact": "272 GitHub stars on 16 Dec 2026"
+  },
+  "license": "MIT",
+  "key_points": [
+   "Change since the old record: Meta moved GeoLift to a legacy repository. The creator continues it as \"causewise\".",
+   "It compares regions with ads to a weighted mix of regions without ads.",
+   "Minimum advice: 25 periods of data before the test and 20 or more regions.",
+   "Run a test for at least 15 days with daily data, or 4 to 6 weeks with weekly data.",
+   "Keep other local advertising the same in all regions during the test.",
+   "A test by region needs no data about single persons. Meta says that a test by person is stronger when it is possible."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [
+   {
+    "file": "sources/marketing-google-ads-access-levels/access-levels.html",
+    "from": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels",
+    "what": "Access levels and permissible use (Google Ads API)",
+    "selector": ".devsite-article-body"
+   }
+  ],
+  "quotes": [
+   {
+    "text": "Developer tokens were sunset on September 9, 2026, and API access levels are now managed per Google Cloud project.",
+    "file": "cache/txt/marketing-google-ads-access-levels/0-page.txt"
+   },
+   {
+    "text": "The Explorer access level allows your Google Cloud project to execute up to 2,880 operations per day against production accounts.",
+    "file": "cache/txt/marketing-google-ads-access-levels/0-page.txt"
+   }
+  ],
+  "license_evidence": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels (page footer)",
+  "id": "marketing-google-ads-access-levels",
+  "area": "marketing",
+  "title": "Google Ads API: Access levels and permissible use",
+  "authors": "Google",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels",
+  "serves": [
+   "connect our software to Google Ads",
+   "plan the approval time"
+  ],
+  "review": "full",
+  "review_note": "Read the whole page, last updated 14 December 2026. It replaces the old record, which still described developer tokens.",
+  "credibility": 97,
+  "relevancy": 94,
+  "impact": 78,
+  "evidence": {
+   "credibility": "Official documentation of the platform.",
+   "relevancy": "Tells what access we must ask for before any automation can touch a live ad account.",
+   "impact": "Needed by every user of the Google Ads API; number of users not checked"
+  },
+  "license": "CC BY 4.0 (text), Apache 2.0 (code samples)",
+  "key_points": [
+   "Developer tokens ended on 9 September 2026. Access now belongs to a Google Cloud project.",
+   "Four levels: Test (test accounts only), Explorer (2,880 operations a day on live accounts), Basic (15,000 a day) and Standard (no daily limit).",
+   "Google says it reviews and approves Explorer automatically in most cases. Standard needs a manual audit of about 10 business days.",
+   "Explorer cannot use keyword planning, account creation, user management or billing services.",
+   "Basic needs brand verification of the Cloud project first.",
+   "The summary box at the top of the page is out of date: it names three levels and developer tokens."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "marketing-google-ads-python",
+  "title": "google-ads-python: Google Ads API Client Library for Python",
+  "authors": "Google (googleads), maintainers named in README",
+  "year": 2025,
+  "type": "tool",
+  "url": "https://github.com/googleads/google-ads-python",
+  "free": true,
+  "area": "marketing",
+  "serves": [
+   "ad platforms: campaign, ad set and ad levels",
+   "ad platforms: budgets",
+   "ad platforms: measure results",
+   "marketing automation across several ad platforms",
+   "approve an ad before it goes live",
+   "ad rules for special categories and minors",
+   "ad platform APIs: error codes and retries",
+   "choose ad targeting"
+  ],
+  "review": "main parts",
+  "review_note": "Read raw: README.rst, LICENSE, examples/basic_operations/add_campaigns.py, add_ad_groups.py, examples/advanced_operations/add_performance_max_campaign.py and add_responsive_search_ad_full.py (all from https://raw.githubusercontent.com/googleads/google-ads-python/main/). PyPI JSON: package google-ads version 35.2.0, Apache license. The GitHub API was not reachable, so stars were not checked. googleads/google-ads-node returned 404; the npm package 'google-ads-api' (26.1.0, MIT) belongs to Opteo, not Google.",
+  "credibility": 95,
+  "relevancy": 95,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Official SDK of the platform maker; examples are maintained against API v24.",
+   "relevancy": "Directly shows the Google Ads object levels, budget resource and PMax structure that marketing automation needs.",
+   "impact": "Official client of a platform used by millions of advertisers; star count not checked."
+  },
+  "license": "Apache-2.0",
+  "license_evidence": "https://raw.githubusercontent.com/googleads/google-ads-python/main/LICENSE",
+  "raw": [
+   {
+    "file": "sources/marketing-google-ads-python/README.rst",
+    "from": "https://raw.githubusercontent.com/googleads/google-ads-python/main/README.rst",
+    "what": "Google Ads API Client Library for Python (README)"
+   },
+   {
+    "file": "sources/marketing-google-ads-python/LICENSE.txt",
+    "from": "https://raw.githubusercontent.com/googleads/google-ads-python/main/LICENSE",
+    "what": "Apache License 2.0"
+   },
+   {
+    "file": "sources/marketing-google-ads-python/add_campaigns.py.txt",
+    "from": "https://raw.githubusercontent.com/googleads/google-ads-python/main/examples/basic_operations/add_campaigns.py",
+    "what": "Example: create a CampaignBudget and a paused Campaign (saved unchanged, .txt added to the name)"
+   },
+   {
+    "file": "sources/marketing-google-ads-python/add_ad_groups.py.txt",
+    "from": "https://raw.githubusercontent.com/googleads/google-ads-python/main/examples/basic_operations/add_ad_groups.py",
+    "what": "Example: create an AdGroup (saved unchanged, .txt added to the name)"
+   },
+   {
+    "file": "sources/marketing-google-ads-python/add_performance_max_campaign.py.txt",
+    "from": "https://raw.githubusercontent.com/googleads/google-ads-python/main/examples/advanced_operations/add_performance_max_campaign.py",
+    "what": "Example: one atomic mutate that creates a Performance Max campaign with asset groups (saved unchanged, .txt added to the name)"
+   }
+  ],
+  "key_points": [
+   "Levels as the SDK names them: Customer > CampaignBudget (own resource) > Campaign > AdGroup > AdGroupAd (holds an Ad). Each is written with a *Operation in a mutate_* call (for example CampaignBudgetService.mutate_campaign_budgets).",
+   "A budget is a separate resource with amount_micros; 50,000,000 micros = 50 units of the account currency.",
+   "The example creates each new campaign with status PAUSED 'to prevent the ads from serving immediately'.",
+   "Performance Max: advertising_channel_type PERFORMANCE_MAX, no ad groups; the levels are Campaign > AssetGroup > AssetGroupAsset (HEADLINE, LONG_HEADLINE, DESCRIPTION, MARKETING_IMAGE, SQUARE_MARKETING_IMAGE, LOGO, BUSINESS_NAME) plus optional AssetGroupSignal.",
+   "PMax bidding is set on the campaign; the example says only Maximize Conversions and Maximize Conversion Value are supported, and a PMax budget cannot be shared (explicitly_shared = False).",
+   "All PMax parts go in one GoogleAdsService.mutate request; new objects refer to each other by negative temporary IDs (-1 budget, -2 campaign, -3 asset group).",
+   "Each campaign must declare contains_eu_political_advertising. Errors raise GoogleAdsException with a request_id and a list of failure errors (useful for error handling: 'code' and 'nativeMessage')."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "These protections include disabling ads personalization and restricting sensitive ad content and categories for users above the digital age of consent and under 18 years old",
+    "file": "cache/txt/marketing-google-minors-protections/0-page.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "marketing-google-minors-protections",
+  "area": "marketing",
+  "title": "Ad protections for children and teens",
+  "authors": "Google Ads policy help",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://support.google.com/adspolicy/answer/15416897",
+  "serves": [
+   "follow the rules on ads and minors"
+  ],
+  "review": "full",
+  "review_note": "Read the whole article. The linked detailed policies were not opened.",
+  "credibility": 97,
+  "relevancy": 92,
+  "impact": 76,
+  "evidence": {
+   "credibility": "Official policy of the platform.",
+   "relevancy": "Students are minors; this sets what we can do on YouTube and Display.",
+   "impact": "not checked"
+  },
+  "license": "not stated on the page",
+  "key_points": [
+   "Google switches off ad personalisation for users under 18 and blocks sensitive ad categories for them.",
+   "The child and teen rules apply on YouTube, Google Display Ads and Display & Video 360. Google says more products will follow.",
+   "Correction of the old record: this page does not name Search.",
+   "On YouTube videos made for kids, personalised ads and third-party trackers are forbidden.",
+   "Ads in the YouTube Kids app need approval first."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "If you keep text customization selected, Performance Max campaigns may auto-generate assets if Google AI predicts that your campaign performance can be improved.",
+    "file": "cache/txt/marketing-google-pmax-asset-groups/0-build.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "marketing-google-pmax-asset-groups",
+  "area": "marketing",
+  "title": "Performance Max: Build an asset group; How asset groups work",
+  "authors": "Google Ads Help",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://support.google.com/google-ads/answer/10724492",
+  "serves": [
+   "prepare texts and images for automatic campaigns",
+   "control what AI writes in our ads"
+  ],
+  "review": "main parts",
+  "review_note": "Read all of \"Build an asset group\" and the first two thirds of \"How asset groups work\" (answer 10724748).",
+  "credibility": 95,
+  "relevancy": 84,
+  "impact": 74,
+  "evidence": {
+   "credibility": "Official help of the platform.",
+   "relevancy": "Gives the exact inputs that our software must check before a campaign starts.",
+   "impact": "not checked"
+  },
+  "license": "not stated on the page",
+  "key_points": [
+   "An asset group holds texts, images, logos and videos on one theme. Google combines them into ads for Search, YouTube, Gmail, Maps and other places.",
+   "Limits: 3 to 15 headlines (30 characters), 1 to 5 long headlines (90), 2 to 5 descriptions (90), one business name (25), up to 20 images and 5 logos.",
+   "If you give no video, Google may make one from your other material.",
+   "With \"text customization\" on, Google AI may write texts from your website. Google recommends to keep it on.",
+   "Audience signals are suggestions for the system, not a hard limit.",
+   "Inference: a business that must control every claim should switch off text customization and read the asset report."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Making inaccurate claims or claims that entice the user with an improbable result (even if this result is possible) as the likely outcome a user can expect is not allowed.",
+    "file": "cache/txt/marketing-google-unreliable-claims/0-page.txt"
+   },
+   {
+    "text": "Google will issue a warning at least 7 days before suspending your account.",
+    "file": "cache/txt/marketing-google-unreliable-claims/0-page.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "marketing-google-unreliable-claims",
+  "area": "marketing",
+  "title": "Unreliable claims (Misrepresentation policy)",
+  "authors": "Google Ads policy help",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://support.google.com/adspolicy/answer/15936857",
+  "serves": [
+   "write honest ad claims",
+   "avoid a blocked ad account"
+  ],
+  "review": "full",
+  "review_note": "Read the whole article. The other misrepresentation pages were not opened.",
+  "credibility": 97,
+  "relevancy": 86,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Official policy of the platform.",
+   "relevancy": "A promise such as \"sure to pass\" can break this rule.",
+   "impact": "not checked"
+  },
+  "license": "not stated on the page",
+  "key_points": [
+   "An ad must not present an unlikely result as the normal result, even when that result is possible.",
+   "If you guarantee a result, you need a clear and easy refund policy. Google writes this in the section on health claims.",
+   "A testimonial with a specific result needs a visible note that results can vary. This is in the same section.",
+   "Google warns at least 7 days before it suspends an account for this rule.",
+   "Inference: do not promise a school rank or an exam pass. Show what the tutor does and what families said."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "When you add parameters to a URL, you should always use utm_source, utm_medium, and utm_campaign.",
+    "file": "cache/txt/marketing-google-utm-ga4/0-page.txt"
+   },
+   {
+    "text": "Missing UTM parameters will result in (not set) values being present in reporting.",
+    "file": "cache/txt/marketing-google-utm-ga4/0-page.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "marketing-google-utm-ga4",
+  "area": "marketing",
+  "title": "URL builders: Collect campaign data with custom URLs",
+  "authors": "Google Analytics Help",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://support.google.com/analytics/answer/10917952",
+  "serves": [
+   "know which ad a registration came from"
+  ],
+  "review": "full",
+  "review_note": "Read the whole article.",
+  "credibility": 96,
+  "relevancy": 88,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Official documentation of the tool that reads these tags.",
+   "relevancy": "The simplest way to connect an ad to a registration.",
+   "impact": "not checked"
+  },
+  "license": "not stated on the page",
+  "key_points": [
+   "Add tags to the link of each ad: utm_source (platform), utm_medium (type of channel) and utm_campaign (name of the campaign).",
+   "utm_content separates two versions of an ad. utm_id holds the campaign number.",
+   "Values are case-sensitive: \"Meta\" and \"meta\" become two rows. Use lowercase.",
+   "One unique name for each campaign prevents split rows.",
+   "A tag shows where a visitor came from. It does not prove that the ad caused the visit."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "The median RCT lifts are 29%, 18%, and 5% for the upper, middle, and lower funnel outcomes, respectively.",
+    "file": "cache/txt/marketing-gordon-close-enough-2023/0-arxiv.txt"
+   },
+   {
+    "text": "we are unable to reliably estimate an ad campaign’s causal effect.",
+    "file": "cache/txt/marketing-gordon-close-enough-2023/0-arxiv.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "marketing-gordon-close-enough-2023",
+  "title": "Close Enough? A Large-Scale Exploration of Non-Experimental Approaches to Advertising Measurement",
+  "authors": "Brett R. Gordon, Robert Moakler, Florian Zettelmeyer",
+  "year": 2023,
+  "type": "paper",
+  "url": "https://arxiv.org/abs/2201.07055",
+  "area": "marketing",
+  "serves": [
+   "find out whether ads cause registrations",
+   "read the reports of ad platforms with care"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction, the description of randomness in ad exposure and the conclusion of the arXiv version of 2022 (cache/txt/marketing-gordon-close-enough-2023/0-arxiv.txt); the journal version is in Marketing Science, 2023. The detailed method sections were not read.",
+  "credibility": 93,
+  "relevancy": 82,
+  "impact": 52,
+  "evidence": {
+   "credibility": "Published in Marketing Science; one author works at Meta and had the platform data.",
+   "relevancy": "Shows that even rich platform data cannot replace an experiment.",
+   "impact": "160 citations (OpenAlex, 16 Dec 2026)"
+  },
+  "license": "not stated in the text copy",
+  "key_points": [
+   "663 large US experiments on Facebook from November 2019 to March 2020, with about 7.9 billion user-experiment observations.",
+   "True median lift in the experiments: 29% for early steps, 18% for middle steps, 5% for the last step such as a purchase.",
+   "The better statistical method said 83%, 58% and 24%. The second method said 173%, 176% and 64%.",
+   "Both methods had more than 5,000 facts about each user and still failed.",
+   "Median experiment: 30 days and about 7.3 million users. A small business cannot copy this size."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "in half of our studies, the estimated percentage increase in purchase outcomes is off by a factor of three across all methods.",
+    "file": "cache/txt/marketing-gordon-facebook-2019/0-author.txt"
+   },
+   {
+    "text": "The observational methods often fail to produce the same effects as the randomized experiments",
+    "file": "cache/txt/marketing-gordon-facebook-2019/0-author.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "marketing-gordon-facebook-2019",
+  "area": "marketing",
+  "title": "A Comparison of Approaches to Advertising Measurement: Evidence from Big Field Experiments at Facebook",
+  "authors": "Brett R. Gordon, Florian Zettelmeyer, Neha Bhargava, Dan Chapsky",
+  "year": 2019,
+  "type": "paper",
+  "url": "https://doi.org/10.1287/mksc.2018.1135",
+  "serves": [
+   "find out whether ads cause registrations",
+   "read the reports of ad platforms with care"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, most of the introduction and key result lines, in the author version of 12 April 2018 at kellogg.northwestern.edu.",
+  "credibility": 95,
+  "relevancy": 86,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Peer-reviewed, Marketing Science; two authors worked at Facebook, two had no financial interest.",
+   "relevancy": "Shows how far reports without an experiment can be from the truth.",
+   "impact": "473 citations (OpenAlex, 16 Dec 2026)"
+  },
+  "license": "not stated; author copy",
+  "key_points": [
+   "15 US ad experiments at Facebook in 2015, with 500 million user-experiment observations and 1.6 billion ad impressions.",
+   "Methods without an experiment mostly said that ads work better than they do. In some cases they said worse.",
+   "In half of the studies the estimate was wrong by a factor of three with every method.",
+   "In one study the experiment showed a lift of 2.4%. The closest model said 1,306%.",
+   "Six of the 14 studies that measured purchases showed no clear effect at the 5% level.",
+   "Reason: the ad system shows ads to people who would probably buy without them."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "marketing-kohavi-tang-xu-2020",
+  "title": "Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing",
+  "authors": "Ron Kohavi, Diane Tang, Ya Xu",
+  "year": 2020,
+  "type": "book",
+  "url": "https://www.cambridge.org/9781108724265",
+  "free": false,
+  "area": "marketing",
+  "serves": [
+   "test whether ads cause registrations (lift test)",
+   "watch spend against results"
+  ],
+  "review": "public page only",
+  "review_note": "WebSearch of the Cambridge University Press product and excerpt pages. Price not shown in results. Content not used.",
+  "credibility": 88,
+  "relevancy": 70,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Authors led experimentation at Microsoft, Google and LinkedIn; academic publisher.",
+   "relevancy": "Teaches the experiment design behind any lift test of ads.",
+   "impact": "Standard book on A/B testing; citation count not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Public description: a practical guide to running online controlled experiments (A/B tests) at scale.",
+   "Provisional scores from public information only."
+  ],
+  "access": "paid"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [],
+  "license_evidence": "not checked",
+  "id": "marketing-lewis-rao-2015",
+  "area": "marketing",
+  "title": "The Unfavorable Economics of Measuring the Returns to Advertising",
+  "authors": "Randall A. Lewis, Justin M. Rao",
+  "year": 2015,
+  "type": "paper",
+  "url": "https://doi.org/10.1093/qje/qjv023",
+  "serves": [
+   "find out whether ads cause registrations",
+   "plan the size of an ad test"
+  ],
+  "review": "search results only",
+  "review_note": "Blocked: NBER PDF gave 403 and the author site is now a spam site (cache/txt/marketing-lewis-rao-2015, research/sales/next.md 'Refused'). Scores provisional, based on public information; the points come from an earlier search summary and are not confirmed.",
+  "credibility": 95,
+  "relevancy": 82,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Peer-reviewed, Quarterly Journal of Economics.",
+   "relevancy": "Explains why a small advertiser can rarely prove a return.",
+   "impact": "402 citations (OpenAlex, 16 Dec 2026)"
+  },
+  "license": "not checked",
+  "key_points": [
+   "25 large field experiments with US retailers and brokerages, about $2.8 million of ad spend (earlier search summary).",
+   "The median 95% interval of the return is more than 100 percentage points wide (earlier search summary).",
+   "Sales differ much more from person to person than the ad cost for each person. So a precise test can need more than 10 million person-weeks (earlier search summary).",
+   "A random test still gives an honest answer, even when the answer is wide (earlier search summary)."
+  ],
+  "access": "blocked"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "How hard is it to reliably measure advertising effectiveness?",
+    "file": "cache/txt/marketing-lewis-rao-reiley-2013/0-nberpage.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "marketing-lewis-rao-reiley-2013",
+  "title": "Measuring the Effects of Advertising: The Digital Frontier",
+  "authors": "Randall Lewis, Justin M. Rao, David H. Reiley",
+  "year": 2013,
+  "type": "paper",
+  "url": "https://www.nber.org/papers/w19520",
+  "area": "marketing",
+  "serves": [
+   "find out whether ads cause registrations"
+  ],
+  "review": "abstract only",
+  "review_note": "Read the abstract and the disclosures on the NBER page. The NBER PDF returned 403.",
+  "credibility": 86,
+  "relevancy": 66,
+  "impact": 45,
+  "evidence": {
+   "credibility": "NBER working paper; the authors did most of the work while they were at Yahoo! Research, and one then worked at Google. They disclose this.",
+   "relevancy": "Background: it asks how hard it is to measure the effect of ads.",
+   "impact": "123 citations (OpenAlex, 16 Dec 2026)"
+  },
+  "license": "not checked",
+  "key_points": [
+   "Clicks are a popular measure online, but the authors look for the true effect of ads on actions such as purchases.",
+   "The paper sorts questions into three groups: those that we can answer now, those that we can answer in about five years, and those that no amount of data answers.",
+   "The authors worked for companies that earn money from online ads, and they say so."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "marketing-meridian",
+  "title": "Meridian: open-source marketing mix modeling framework",
+  "authors": "Google",
+  "year": 2025,
+  "type": "tool",
+  "url": "https://github.com/google/meridian",
+  "free": true,
+  "area": "marketing",
+  "serves": [
+   "test whether ads cause registrations (lift test)",
+   "watch spend against results"
+  ],
+  "review": "main parts",
+  "review_note": "Read raw: README.md and LICENSE from https://raw.githubusercontent.com/google/meridian/main/. PyPI google-meridian version 2.2.2. Stars not checked.",
+  "credibility": 88,
+  "relevancy": 55,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Official open-source project of Google.",
+   "relevancy": "Background for later measurement; our volumes are probably too small for MMM now.",
+   "impact": "Major public MMM framework; adoption not checked."
+  },
+  "license": "Apache-2.0",
+  "license_evidence": "https://raw.githubusercontent.com/google/meridian/main/LICENSE",
+  "raw": [],
+  "key_points": [
+   "Marketing mix modelling (MMM) estimates each channel's effect from aggregated time series; it needs no user-level data.",
+   "Meridian is Bayesian, supports geo-level data and can be calibrated with experiment results.",
+   "Needs Python 3.11-3.13; a GPU is recommended.",
+   "It replaces Google's earlier LightweightMMM."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "No action is required to opt in to Advantage+ placement, as it is the default setting in the API.",
+    "file": "cache/txt/marketing-meta-advantage-plus-api/0-page.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "marketing-meta-advantage-plus-api",
+  "area": "marketing",
+  "title": "Advantage+ Campaign Experience for Sales, App, and Leads (Marketing API)",
+  "authors": "Meta for Developers",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://developers.facebook.com/docs/marketing-api/advantage-campaigns",
+  "serves": [
+   "use automatic campaigns on Meta",
+   "collect registrations from ads"
+  ],
+  "review": "main parts",
+  "review_note": "Read the warnings, the three creation steps, the state values and the start of the migration section.",
+  "credibility": 96,
+  "relevancy": 84,
+  "impact": 66,
+  "evidence": {
+   "credibility": "Official documentation of the platform.",
+   "relevancy": "Defines what \"automatic\" means on Meta and how to check it.",
+   "impact": "not checked"
+  },
+  "license": "not stated on the page",
+  "key_points": [
+   "A campaign counts as Advantage+ only when three settings are on: campaign budget, audience and placements.",
+   "The field advantage_state_info shows the state. One setting off turns the whole state to DISABLED.",
+   "The goal OUTCOME_LEADS gives the leads version, for example for registrations.",
+   "Since version 25.0 the two older creation routes no longer work.",
+   "Old shopping campaigns with a budget share for existing customers stop at version 26.0."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Have successfully made at least 500 Marketing API calls in the last 15 days.",
+    "file": "cache/txt/marketing-meta-api-access/0-auth.txt"
+   },
+   {
+    "text": "Have made Marketing API calls with an error rate of less than 15% in the last 500 calls.",
+    "file": "cache/txt/marketing-meta-api-access/0-auth.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "marketing-meta-api-access",
+  "area": "marketing",
+  "title": "Meta Marketing API: Authorization and access tiers",
+  "authors": "Meta for Developers",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://developers.facebook.com/docs/marketing-api/get-started/authorization",
+  "serves": [
+   "connect our software to Facebook and Instagram ads",
+   "plan the approval time"
+  ],
+  "review": "full",
+  "review_note": "Read the whole page on 16 December 2026 (its examples use version 27.0).",
+  "credibility": 96,
+  "relevancy": 92,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Official documentation of the platform.",
+   "relevancy": "Tells which permission and tier our software needs.",
+   "impact": "Needed by every Marketing API app; number not checked"
+  },
+  "license": "not stated on the page",
+  "key_points": [
+   "An app that manages only its own ad account can use standard access to ads_read and ads_management. Other accounts need advanced access after App Review.",
+   "The Marketing API tiers have new names: Limited access (default) and Full access.",
+   "Full access needs 500 calls in the last 15 days (before: 1,500) and less than 15% errors in the last 500 calls.",
+   "Limited access has strict rate limits. Meta says it is for development and not for live advertisers.",
+   "Limited access allows 1 system user; Full access allows 10.",
+   "Calls at every level work on real production data."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "marketing-meta-business-sdk",
+  "title": "Facebook Business SDK (Python and Node.js)",
+  "authors": "Meta Platforms",
+  "year": 2025,
+  "type": "tool",
+  "url": "https://github.com/facebook/facebook-python-business-sdk",
+  "free": true,
+  "area": "marketing",
+  "serves": [
+   "ad platforms: campaign, ad set and ad levels",
+   "ad platforms: budgets",
+   "marketing automation across several ad platforms",
+   "approve an ad before it goes live",
+   "ad rules for special categories and minors",
+   "ad platform APIs: error codes and retries",
+   "choose ad targeting"
+  ],
+  "review": "main parts",
+  "review_note": "Read raw: facebook-python-business-sdk README.md, LICENSE, facebook_business/apiconfig.py, adobjects/campaign.py and adobjects/adset.py; facebook-nodejs-business-sdk README.md and LICENSE (from https://raw.githubusercontent.com/facebook/.../main/). npm package facebook-nodejs-business-sdk metadata read. Stars not checked (GitHub API blocked).",
+  "credibility": 95,
+  "relevancy": 93,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Official SDK of the platform maker, generated from the API.",
+   "relevancy": "Names the exact Meta levels and the budget, status and special-category fields that marketing automation needs.",
+   "impact": "Official SDK for the Marketing API; star count not checked."
+  },
+  "license": "Meta platform license (custom; use only with Facebook web services and APIs; not an OSI license)",
+  "license_evidence": "https://raw.githubusercontent.com/facebook/facebook-python-business-sdk/main/LICENSE",
+  "raw": [],
+  "key_points": [
+   "Levels as the SDK names them: AdAccount ('act_<id>') > Campaign > AdSet > Ad (with an AdCreative). AdAccount.create_campaign(fields, params) makes a campaign.",
+   "apiconfig.py pins Graph API v27.0 (SDK v27.0.1) at the time of reading.",
+   "AdSet holds daily_budget or lifetime_budget, bid_strategy (LOWEST_COST_WITHOUT_CAP, COST_CAP, LOWEST_COST_WITH_BID_CAP, LOWEST_COST_WITH_MIN_ROAS) and targeting. Campaign has spend_cap, budget schedule fields and advantage_state_info.",
+   "Campaign.Objective lists the outcome objectives, for example OUTCOME_LEADS, OUTCOME_TRAFFIC, OUTCOME_SALES.",
+   "Campaign.SpecialAdCategories includes EMPLOYMENT. Inference: ads that recruit tutors are employment ads on Meta.",
+   "ExecutionOptions include validate_only, which checks a write without making it.",
+   "README: Marketing API needs a user access token with the ads_management permission."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "All advertisers are required to specify Special Ad Categories in their advertising campaign creations.",
+    "file": "cache/txt/marketing-meta-special-ad-category/0-page.txt"
+   },
+   {
+    "text": "must also pass the Special Ad Category field, but can choose to opt-in or opt-out of audience restrictions.",
+    "file": "cache/txt/marketing-meta-special-ad-category/0-page.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "marketing-meta-special-ad-category",
+  "area": "marketing",
+  "title": "Special Ad Categories (Marketing API)",
+  "authors": "Meta for Developers",
+  "year": 2026,
+  "type": "docs",
+  "url": "https://developers.facebook.com/docs/marketing-api/audiences/special-ad-category",
+  "serves": [
+   "advertise for new tutors within the rules"
+  ],
+  "review": "main parts",
+  "review_note": "Read about the first half, plus the warning on businesses outside the US.",
+  "credibility": 96,
+  "relevancy": 86,
+  "impact": 66,
+  "evidence": {
+   "credibility": "Official documentation of the platform.",
+   "relevancy": "An ad that looks for tutors is an employment ad.",
+   "impact": "Required field for every Meta campaign"
+  },
+  "license": "not stated on the page",
+  "key_points": [
+   "Every campaign must send the field special_ad_categories. The value NONE or an empty list is allowed.",
+   "The categories are housing, employment, financial products and services, and social issues, elections or politics.",
+   "For housing, employment and finance, the age is fixed at 18 to 65+, all genders are included, and lookalike audiences are removed.",
+   "A business outside the US that reaches people outside the US, Canada and Europe must send the field, but it may choose NONE.",
+   "Correction of the old record: an employment label is therefore not compulsory for an ad for tutors that runs only in Indonesia. The field itself is."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Age and location will be the only information about a teen that we’ll use to show them ads.",
+    "file": "cache/txt/marketing-meta-teen-targeting-2023/0-meta.txt"
+   }
+  ],
+  "license_evidence": "not checked",
+  "id": "marketing-meta-teen-targeting-2023",
+  "area": "marketing",
+  "title": "Continuing to Create Age-Appropriate Ad Experiences for Teens",
+  "authors": "Meta",
+  "year": 2023,
+  "type": "article",
+  "url": "https://about.fb.com/news/2023/01/age-appropriate-ads-for-teens/",
+  "serves": [
+   "follow the rules on ads and minors"
+  ],
+  "review": "full",
+  "review_note": "Read Meta's own announcement of 10 January 2023. It replaces the news report in the old record. Later changes to the rule were not checked.",
+  "credibility": 92,
+  "relevancy": 91,
+  "impact": 68,
+  "evidence": {
+   "credibility": "Primary source: the announcement of the platform itself.",
+   "relevancy": "Sets what an advertiser can use to reach students on Facebook and Instagram.",
+   "impact": "not checked"
+  },
+  "license": "not stated on the page",
+  "key_points": [
+   "Since February 2023 advertisers can reach teens only by age and location. Gender was removed.",
+   "Likes, follows and other activity of a teen do not shape the ads that the teen sees.",
+   "Targeting by interests and activities was removed before that.",
+   "Teens can choose to see fewer ads on a topic.",
+   "The rule does not forbid ads to teens."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "marketing-pathmatics-ad-intelligence",
+  "title": "Pathmatics (Sensor Tower) digital ad intelligence",
+  "authors": "Sensor Tower",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://sensortower.com/pathmatics",
+  "free": false,
+  "area": "marketing",
+  "serves": [
+   "background: competitor creative"
+  ],
+  "review": "public page only",
+  "review_note": "WebSearch of vendor pages, G2 and ppc.land. Pricing is custom enterprise. Content not used.",
+  "credibility": 45,
+  "relevancy": 35,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Vendor marketing; spend figures are estimates from panels and crawlers.",
+   "relevancy": "Loosely related: competitor creative and spend, not a spec requirement.",
+   "impact": "Known paid tool in the ad-intelligence niche."
+  },
+  "license": "proprietary",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Public description: estimated impressions, CPM and spend per creative from panel data and crawlers; custom pricing.",
+   "Free alternatives exist: Meta Ad Library and TikTok Creative Center.",
+   "Provisional scores from public information only."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "marketing-robyn",
+  "title": "Robyn: Continuous and Semi-Automated MMM",
+  "authors": "Meta Marketing Science",
+  "year": 2025,
+  "type": "tool",
+  "url": "https://github.com/facebookexperimental/Robyn",
+  "free": true,
+  "area": "marketing",
+  "serves": [
+   "test whether ads cause registrations (lift test)"
+  ],
+  "review": "main parts",
+  "review_note": "Read raw: README.md and LICENSE from https://raw.githubusercontent.com/facebookexperimental/Robyn/main/. CRAN badge seen, version not checked.",
+  "credibility": 85,
+  "relevancy": 50,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Open-source project of Meta Marketing Science; experimental label.",
+   "relevancy": "Background only; MMM needs more spend history than we have.",
+   "impact": "Well-known MMM package on CRAN; downloads not checked."
+  },
+  "license": "MIT",
+  "license_evidence": "https://raw.githubusercontent.com/facebookexperimental/Robyn/main/LICENSE",
+  "raw": [],
+  "key_points": [
+   "Uses ridge regression, evolutionary hyperparameter search (Nevergrad), trend and season decomposition and budget allocation.",
+   "Models adstock (carry-over) and saturation curves for each channel.",
+   "Main version is R; the Python version is a beta translated with LLM help and may have bugs.",
+   "Built for granular data with many variables, typical of digital direct-response advertisers."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "value = benefits received – [price + hassle]",
+    "file": "cache/txt/marketing-saylor-principles-marketing/2-defining.txt"
+   },
+   {
+    "text": "Hassle is the time and effort the consumer puts into the shopping process.",
+    "file": "cache/txt/marketing-saylor-principles-marketing/2-defining.txt"
+   },
+   {
+    "text": "Positioning is how consumers view a product relative to the competition.",
+    "file": "cache/txt/marketing-saylor-principles-marketing/8-positioning.txt"
+   },
+   {
+    "text": "Price is the only marketing variable that generates money for a company.",
+    "file": "cache/txt/marketing-saylor-principles-marketing/12-pricing1.txt"
+   }
+  ],
+  "license_evidence": "https://saylordotorg.github.io/text_principles-of-marketing-v2.0/s00-license.html",
+  "id": "marketing-saylor-principles-marketing",
+  "title": "Principles of Marketing (version 2.0)",
+  "authors": "Original author not named, at their request; adapted by Saylor Academy",
+  "year": 2012,
+  "type": "book",
+  "url": "https://saylordotorg.github.io/text_principles-of-marketing-v2.0/",
+  "area": "marketing",
+  "serves": [
+   "learn what marketing is",
+   "choose which families to serve first",
+   "explain why a family should choose this service",
+   "set prices"
+  ],
+  "review": "main parts",
+  "review_note": "Read: 1.1 (first half), 5.1 (first half), 5.3 (first half), 5.4 positioning (all), 15.1 pricing objectives (nearly all). Other sections not read.",
+  "credibility": 78,
+  "relevancy": 88,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Open college textbook with named sources; examples are from about 2009 to 2011.",
+   "relevancy": "Gives the basic words for needs, segments, position and price.",
+   "impact": "not checked"
+  },
+  "license": "CC BY-NC-SA 3.0",
+  "key_points": [
+   "Marketing has four activities: create an offer of value, communicate it, deliver it, and exchange it for money.",
+   "Value for the buyer = benefits received - (price + hassle). Hassle is the time and effort to buy.",
+   "A target market is the group you decide to sell to. A good one is large enough, growing, not crowded, reachable, within your resources, and fits your mission.",
+   "A small firm can choose one narrow group. This saves money, but all the risk sits in that one group.",
+   "Positioning is how buyers see you next to the alternatives. A map with two axes that buyers care about makes it visible.",
+   "Price is the easiest part of marketing to change and the easiest for a competitor to copy."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "marketing-sharp-how-brands-grow",
+  "title": "How Brands Grow: What Marketers Don't Know",
+  "authors": "Byron Sharp",
+  "year": 2010,
+  "type": "book",
+  "url": "https://global.oup.com/academic/product/how-brands-grow-9780195573565",
+  "free": false,
+  "area": "marketing",
+  "serves": [
+   "background: marketing strategy"
+  ],
+  "review": "public page only",
+  "review_note": "WebSearch summaries only; the publisher (Oxford University Press) and this URL (built from the ISBN) were not confirmed in the results. Content not used.",
+  "credibility": 75,
+  "relevancy": 45,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Ehrenberg-Bass Institute author; empirical marketing laws, some contested.",
+   "relevancy": "Background only: reach versus targeting, loosely relevant to the choice of ad targeting.",
+   "impact": "Very influential marketing book; citation count not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Public description: argues for broad reach and distinctive brand assets over narrow targeting and differentiation.",
+   "Provisional scores from public information only."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "marketing-tiktok-business-sdk",
+  "title": "TikTok Business API SDK",
+  "authors": "TikTok Pte. Ltd.",
+  "year": 2023,
+  "type": "tool",
+  "url": "https://github.com/tiktok/tiktok-business-api-sdk",
+  "free": true,
+  "area": "marketing",
+  "serves": [
+   "ad platforms: campaign, ad set and ad levels",
+   "ad platforms: budgets",
+   "ad platform APIs: error codes and retries",
+   "ad platforms: approval of API access"
+  ],
+  "review": "main parts",
+  "review_note": "Read raw: README.md, LICENSE.md, python_sdk/business_api_client/__init__.py and api/__init__.py, models/campaign_create_body.py, models/adgroup_create_body.py (constructor) from https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/. Stars and last commit not checked (GitHub API blocked).",
+  "credibility": 88,
+  "relevancy": 85,
+  "impact": 45,
+  "evidence": {
+   "credibility": "Official SDK of the platform maker, but generated (Swagger) and README says API version 1.0.1.",
+   "relevancy": "Names the TikTok levels and shows a request_id field for safe retries.",
+   "impact": "Small uptake: niche official SDK; star count not checked."
+  },
+  "license": "MIT",
+  "license_evidence": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/LICENSE.md",
+  "raw": [],
+  "key_points": [
+   "Levels as the SDK names them: CampaignCreationApi (campaign) > AdgroupApi (adgroup, one word) > AdApi / AdAcoApi (ad; ACO = automated creative optimization).",
+   "Setup steps: TikTok for Business account, register as developer, create a developer app, get advertiser authorization, get an access token.",
+   "CampaignCreateBody has objective_type, budget, budget_mode (for example BUDGET_MODE_TOTAL), operation_status and special_industries.",
+   "CampaignCreateBody and AdgroupCreateBody both have a request_id field. Inference: an idempotency key for create calls (an agent hub); the SDK gives no description, so verify.",
+   "AdgroupCreateBody has age_groups, location_ids, audience_type, smart_audience_enabled and budget fields.",
+   "No Smart+ API class appears in the SDK's API list; Smart+ needs the newer API endpoints."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [],
+  "license_evidence": "not checked",
+  "id": "marketing-tiktok-smart-plus",
+  "area": "marketing",
+  "title": "About Smart+ Campaigns",
+  "authors": "TikTok for Business",
+  "year": 2025,
+  "type": "docs",
+  "url": "https://ads.tiktok.com/resources/help/article/about-smart-plus-campaign?lang=en",
+  "serves": [
+   "use automatic campaigns on TikTok"
+  ],
+  "review": "search results only",
+  "review_note": "Not reachable from the research sandbox (network closed) on 2026-12-17; the TikTok help pages were never saved, and the earlier laptop blocked TikTok hosts. Scores provisional, based on public information.",
+  "credibility": 75,
+  "relevancy": 78,
+  "impact": 55,
+  "evidence": {
+   "credibility": "The platform's own help pages; partly promotional.",
+   "relevancy": "Describes the automatic campaign type of TikTok.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "key_points": [
+   "Smart+ chooses audience, bid, budget and creative; the advertiser gives the goal and the material (search summary).",
+   "The advertiser can set place, age and language (search summary).",
+   "Limits of up to 30 ad groups for each campaign and 50 creatives for each asset group were reported; check the live page.",
+   "Nobody in this project has opened the page yet."
+  ],
+  "access": "blocked"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [],
+  "license_evidence": "not checked",
+  "id": "marketing-tiktok-under-18",
+  "area": "marketing",
+  "title": "About TikTok advertising restrictions for people under the age of 18",
+  "authors": "TikTok for Business Help Center",
+  "year": 2025,
+  "type": "docs",
+  "url": "https://ads.tiktok.com/resources/help/article/about-advertising-to-people-under-the-age-of-18",
+  "serves": [
+   "follow the rules on ads and minors"
+  ],
+  "review": "search results only",
+  "review_note": "Not reachable from the research sandbox (network closed) on 2026-12-17; the TikTok help pages were never saved, and the earlier laptop blocked TikTok hosts. Scores provisional, based on public information.",
+  "credibility": 95,
+  "relevancy": 88,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Official policy of the platform.",
+   "relevancy": "Students are minors, and the summary names Indonesia.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "key_points": [
+   "For people under 18, interest, behaviour, gender and income targeting are not available (search summary).",
+   "Age, language and country or city stay available (search summary).",
+   "The summary puts Indonesia in the strictest group, with only non-personalised ads for people under 18. Confirm this on the live page before use.",
+   "Nobody in this project has opened the page yet."
+  ],
+  "access": "blocked"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "In total, the archive includes 32,487 experiments, 150,817 experiment arms, and 538,272,878 participant assignments.",
+    "file": "cache/txt/marketing-upworthy-archive/0-nature.txt"
+   },
+   {
+    "text": "A total of 7,004 A/B tests or 22% of experiments may have been affected.",
+    "file": "cache/txt/marketing-upworthy-archive/1-correction.txt"
+   },
+   {
+    "text": "we encourage researchers to treat these tests as not randomized.",
+    "file": "cache/txt/marketing-upworthy-archive/1-correction.txt"
+   }
+  ],
+  "license_evidence": "https://www.nature.com/articles/s41597-021-00934-7 (section Data Records)",
+  "id": "marketing-upworthy-archive",
+  "title": "The Upworthy Research Archive, a time series of 32,487 experiments in U.S. media",
+  "authors": "J. Nathan Matias, Kevin Munger, Marianne Aubin Le Quere, Charles Ebersole",
+  "year": 2021,
+  "type": "dataset",
+  "url": "https://www.nature.com/articles/s41597-021-00934-7",
+  "area": "marketing",
+  "serves": [
+   "practise the analysis of message tests",
+   "write headlines"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, background, methods and the start of the data description, and the whole author correction of July 2024. The data files were not opened.",
+  "credibility": 90,
+  "relevancy": 72,
+  "impact": 48,
+  "evidence": {
+   "credibility": "Peer-reviewed data paper in Scientific Data, with an open correction by the authors.",
+   "relevancy": "Free real data to learn how to compare versions of a message.",
+   "impact": "58 citations (OpenAlex, 16 Dec 2026)"
+  },
+  "license": "CC BY 4.0 (dataset)",
+  "key_points": [
+   "A news site tested each article with several headlines and images, on average 5 versions for each test, from January 2013 to April 2015.",
+   "The result is clicks. The data contain no sales.",
+   "Correction of 2024: 7,004 tests (22%) between 25 June 2013 and 10 January 2014 were probably not random. The authors advise to leave them out.",
+   "A column named \"problem\" marks these tests.",
+   "Editors watched the results and decided when to stop a test."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [],
+  "license_evidence": "not checked",
+  "id": "marketing-uu-pdp-2022",
+  "area": "marketing",
+  "title": "Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi",
+  "authors": "Republik Indonesia",
+  "year": 2022,
+  "type": "law",
+  "url": "https://jdih.komdigi.go.id/produk_hukum/view/id/832/t/undangundang+nomor+27+tahun+2022",
+  "serves": [
+   "keep student and parent data safe",
+   "decide whether we can send a contact list to an ad platform"
+  ],
+  "review": "public page only",
+  "review_note": "This copy of UU 27/2022 is on jdih.komdigi.go.id, whose robots.txt forbids AI crawlers. Its content is not used. The same law was read from a permitted copy: see law-uu-27-2022-pdp. Scores provisional.",
+  "credibility": 98,
+  "relevancy": 86,
+  "impact": 84,
+  "evidence": {
+   "credibility": "The text of the law on the site of the ministry.",
+   "relevancy": "Covers every use of student and parent data in marketing.",
+   "impact": "National law; applies to every controller of personal data"
+  },
+  "license": "Text of a law; license not checked",
+  "key_points": [
+   "The content of this rule is not summarised here: the site that holds the text does not permit AI tools. Read it yourself."
+  ],
+  "access": "human"
+ },
+ {
+  "free": true,
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Google actually ranks the ads by the product of a measurement of ad quality and advertiser bid, rather than just the bid alone",
+    "file": "cache/txt/marketing-varian-position-auctions-2007/0-author.txt"
+   }
+  ],
+  "license_evidence": "https://people.ischool.berkeley.edu/~hal/Papers/2006/position.pdf (first page)",
+  "id": "marketing-varian-position-auctions-2007",
+  "area": "marketing",
+  "title": "Position auctions",
+  "authors": "Hal R. Varian",
+  "year": 2007,
+  "type": "paper",
+  "url": "https://doi.org/10.1016/j.ijindorg.2006.10.002",
+  "serves": [
+   "understand how search ads get their price"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, section 1, the start of section 2 and the passage on ad quality, in the author copy at people.ischool.berkeley.edu/~hal/Papers/2006/position.pdf. The proofs were not read.",
+  "credibility": 94,
+  "relevancy": 62,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Peer-reviewed, International Journal of Industrial Organization; tested on private Google data.",
+   "relevancy": "Adds ad quality to the auction model.",
+   "impact": "1,212 citations (OpenAlex, 16 Dec 2026)"
+  },
+  "license": "(c) 2006 Elsevier B.V., all rights reserved",
+  "key_points": [
+   "Net profit of an ad place = (value of a click - price of a click) x clicks.",
+   "To move up you must beat the bid of the advertiser above you. To move down you must beat only the price that the advertiser below pays.",
+   "Google ranks ads by ad quality times bid, not by the bid alone.",
+   "The model describes the prices in Google data \"reasonably accurately\", in the words of the abstract."
+  ],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "marketing",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "we show that the 7-day trial to all consumers is the best uniform policy, with a 5.59% increase in subscriptions.",
+    "file": "cache/txt/marketing-free-trials-2023/0-abs.txt"
+   }
+  ],
+  "license": "arXiv non-exclusive license",
+  "license_evidence": "not checked",
+  "id": "marketing-free-trials-2023",
+  "title": "Design and Evaluation of Personalized Free Trials",
+  "authors": "Hema Yoganarasimhan, Ebrahim Barzegary, Abhishek Pani",
+  "year": 2020,
+  "type": "paper",
+  "url": "https://arxiv.org/abs/2006.13420",
+  "serves": [
+   "choose the length of a free or cheap trial lesson",
+   "decide whether to personalise an offer"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the experiment design and the main findings on uniform and personalised policies (cache/txt/marketing-free-trials-2023/0-abs.txt and 1-pdf.txt).",
+  "credibility": 86,
+  "relevancy": 76,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Large field experiment by a software firm; arXiv version of 2020 read (a journal version exists, venue not checked here).",
+   "relevancy": "A trial lesson is a free trial; the result says shorter can sell more.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "New users were randomly given 7, 14 or 30 days of free trial.",
+   "The 7-day trial for everyone was the best single policy: 5.59% more subscriptions.",
+   "A personalised policy based on lasso did best, followed by XGBoost.",
+   "Some flexible methods (causal trees and forests) did worse than simple ones.",
+   "Inference: a short trial can push a decision while interest is high; test it before you assume longer is better."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "marketing",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "in the zero‐price condition, the proportion of participants choosing the less attractive chocolate dramatically increases",
+    "file": "cache/txt/marketing-zero-price-2007/0-bostonfed.txt"
+   }
+  ],
+  "license": "all rights reserved (working paper)",
+  "license_evidence": "not checked",
+  "id": "marketing-zero-price-2007",
+  "title": "How Small is Zero Price? The True Value of Free Products",
+  "authors": "Kristina Shampan'er, Dan Ariely",
+  "year": 2006,
+  "type": "paper",
+  "url": "https://www.bostonfed.org/economic/wp/wp2006/wp0616.pdf",
+  "serves": [
+   "decide whether the first lesson should be free or cheap",
+   "price promotions"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction and the first experiment with chocolates (cache/txt/marketing-zero-price-2007/0-bostonfed.txt, Federal Reserve Bank of Boston working paper 06-16). The 2007 Marketing Science version adds Nina Mazar; it was not read.",
+  "credibility": 84,
+  "relevancy": 66,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Working paper of a central bank research department; the experiments were later published in Marketing Science (2007); samples were small.",
+   "relevancy": "A free first lesson draws more demand than its money value suggests.",
+   "impact": "Widely cited; count not checked."
+  },
+  "key_points": [
+   "A standard view says people choose the option with the largest benefit minus cost, also at price zero.",
+   "Experiments kept the price difference equal but made the cheaper chocolate free.",
+   "At zero, far more people chose the cheaper, less attractive chocolate.",
+   "People act as if 'free' adds value beyond the price cut."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "marketing",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Don’t ask for reviews only from customers you think will leave positive ones.",
+    "file": "cache/txt/marketing-ftc-reviews/0-guide.txt"
+   }
+  ],
+  "license": "public domain (US government work)",
+  "license_evidence": "not stated on the page",
+  "id": "marketing-ftc-reviews",
+  "title": "Soliciting and Paying for Online Reviews: A Guide for Marketers",
+  "authors": "U.S. Federal Trade Commission",
+  "year": 2022,
+  "type": "docs",
+  "url": "https://www.ftc.gov/business-guidance/resources/soliciting-paying-online-reviews-guide-marketers",
+  "serves": [
+   "ask parents for honest reviews",
+   "avoid fake or paid reviews"
+  ],
+  "review": "full",
+  "review_note": "Read the whole guide (cache/txt/marketing-ftc-reviews/0-guide.txt).",
+  "credibility": 90,
+  "relevancy": 80,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Official guidance of a consumer protection regulator (US law, but the ethics carry over).",
+   "relevancy": "Reviews from parents and students drive tutor choice; the rules prevent deception.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Know the rules of each review platform before you ask for reviews.",
+   "Do not ask people who have not used the service.",
+   "Staff, family and friends must disclose their connection.",
+   "Do not ask only happy customers.",
+   "An incentive must never depend on a positive review, and the review should disclose it."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "marketing",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "The big-picture point is that the ultimate responsibility for clearly and conspicuously disclosing a material connection rests with the influencer and the brand – not the platform.",
+    "file": "cache/txt/marketing-ftc-endorsements/0-faq.txt"
+   }
+  ],
+  "license": "public domain (US government work)",
+  "license_evidence": "not stated on the page",
+  "id": "marketing-ftc-endorsements",
+  "title": "FTC's Endorsement Guides: What People Are Asking",
+  "authors": "U.S. Federal Trade Commission",
+  "year": 2023,
+  "type": "docs",
+  "url": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking",
+  "serves": [
+   "work with tutors or parents who promote the service",
+   "disclose paid promotion"
+  ],
+  "review": "main parts",
+  "review_note": "Read the introduction and the answers on material connections, influencers and platform disclosure tools (cache/txt/marketing-ftc-endorsements/0-faq.txt).",
+  "credibility": 90,
+  "relevancy": 68,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Official regulator guidance; US law.",
+   "relevancy": "If tutors or parents post about the service for a reward, the link must be clear.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "A material connection (payment, free service, family tie) must be disclosed clearly.",
+   "A platform's built-in disclosure tool may not be enough.",
+   "The brand can be liable for endorsers it hires who do not disclose.",
+   "Endorsements must reflect honest opinions of real users."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "marketing",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "While there were some interesting cultural nuances, the basic factors used to weigh site trustworthiness were the same, regardless of location and culture.",
+    "file": "cache/txt/marketing-nng-trust/0-trust.txt"
+   }
+  ],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "marketing-nng-trust",
+  "title": "Trustworthiness in Web Design: 4 Credibility Factors",
+  "authors": "Aurora Harley (Nielsen Norman Group)",
+  "year": 2016,
+  "type": "article",
+  "url": "https://www.nngroup.com/articles/trustworthy-design/",
+  "serves": [
+   "make the website trusted by parents",
+   "design the tutor profile page"
+  ],
+  "review": "full",
+  "review_note": "Read the whole article (cache/txt/marketing-nng-trust/0-trust.txt).",
+  "credibility": 70,
+  "relevancy": 78,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Usability firm; study in Singapore plus earlier work; small qualitative samples.",
+   "relevancy": "Parents pay before they meet the tutor; the site must earn trust, also in an Asian market.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Four factors of trust: design quality, up-front disclosure, comprehensive and current content, connection to the rest of the web.",
+   "A study in Singapore found the same factors in Western and Asian users.",
+   "Show prices and fees early; hidden costs destroy trust.",
+   "Outdated content and errors make a site look abandoned."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "marketing",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Google's automated ranking systems are designed to prioritize helpful, reliable information that's created to benefit people, and not content that's created to manipulate search engine rankings.",
+    "file": "cache/txt/marketing-google-helpful-content/0-guide.txt"
+   }
+  ],
+  "license": "CC BY 4.0 (Google developer documentation; not checked on this page)",
+  "license_evidence": "not checked",
+  "id": "marketing-google-helpful-content",
+  "title": "Creating helpful, reliable, people-first content",
+  "authors": "Google Search Central",
+  "year": 2025,
+  "type": "docs",
+  "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+  "serves": [
+   "write blog and service pages that rank and help parents"
+  ],
+  "review": "full",
+  "review_note": "Read the whole page (cache/txt/marketing-google-helpful-content/0-guide.txt).",
+  "credibility": 85,
+  "relevancy": 72,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Official documentation of the search engine; states its own aims.",
+   "relevancy": "Search is a main channel for parents who look for a tutor.",
+   "impact": "Guides content of very many websites; not counted."
+  },
+  "key_points": [
+   "Write for people first, not to manipulate ranking.",
+   "Self-check: original information, complete description, insight beyond the obvious.",
+   "Show who wrote the content and how (also when AI helped).",
+   "Ask unaffiliated people for an honest assessment of your pages."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "marketing",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "SEO—short for search engine optimization—is about helping search engines understand your content, and helping users find your site and make a decision about whether they should visit your site through a search engine.",
+    "file": "cache/txt/marketing-google-seo-starter/1-guide.txt"
+   }
+  ],
+  "license": "CC BY 4.0 (Google developer documentation; not checked on this page)",
+  "license_evidence": "not checked",
+  "id": "marketing-google-seo-starter",
+  "title": "Search Engine Optimization (SEO) Starter Guide",
+  "authors": "Google Search Central",
+  "year": 2025,
+  "type": "docs",
+  "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+  "serves": [
+   "make the marketplace website easy to find by search"
+  ],
+  "review": "main parts",
+  "review_note": "Read the introduction and the main sections on how search works, titles, descriptions, links and content (cache/txt/marketing-google-seo-starter/1-guide.txt).",
+  "credibility": 86,
+  "relevancy": 76,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Official guide of the search engine.",
+   "relevancy": "The basic, trustworthy source for search visibility of a small website.",
+   "impact": "Standard reference; not counted."
+  },
+  "key_points": [
+   "SEO helps search engines understand the content and helps users decide to visit.",
+   "Nothing guarantees a place in results.",
+   "Use clear titles and descriptions and descriptive URLs.",
+   "Link pages with meaningful anchor text.",
+   "Useful, original content matters more than tricks."
+  ]
+ },
+ {
+  "free": true,
+  "access": "blocked",
+  "area": "marketing",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "marketing-ascarza-retention-2018",
+  "title": "Retention Futility: Targeting High-Risk Customers Might Be Ineffective",
+  "authors": "Eva Ascarza",
+  "year": 2018,
+  "type": "paper",
+  "url": "https://doi.org/10.1509/jmr.16.0163",
+  "review": "search results only",
+  "serves": [
+   "choose which families to target with retention offers"
+  ],
+  "review_note": "Blocked: the author PDF returned 404 (cache/log.tsv; research/sales/next.md 'Refused'). Scores provisional, based on public information.",
+  "credibility": 90,
+  "relevancy": 78,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Peer-reviewed in the Journal of Marketing Research, with field experiments.",
+   "relevancy": "Target families who respond to a retention offer, not those most likely to leave.",
+   "impact": "Well cited; count not checked."
+  },
+  "key_points": [
+   "Not read; provisional record."
+  ]
+ },
+ {
+  "free": true,
+  "access": "blocked",
+  "area": "marketing",
+  "raw": [],
+  "quotes": [],
+  "license": "Open Government Licence (not checked)",
+  "license_evidence": "not checked",
+  "id": "marketing-ico-direct-marketing",
+  "title": "Direct marketing and privacy and electronic communications (guidance)",
+  "authors": "UK Information Commissioner's Office",
+  "year": 2024,
+  "type": "docs",
+  "url": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/",
+  "review": "search results only",
+  "serves": [
+   "send marketing messages to parents with consent"
+  ],
+  "review_note": "Blocked: ico.org.uk returned 403 (cache/log.tsv). Scores provisional, based on public information.",
+  "credibility": 88,
+  "relevancy": 60,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Official regulator guidance (UK law).",
+   "relevancy": "Good model for consent rules in direct messages; Indonesian law differs.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Not read; provisional record."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "marketing",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "marketing-paid-hacking-growth",
+  "title": "Hacking Growth",
+  "authors": "Sean Ellis, Morgan Brown",
+  "year": 2017,
+  "type": "book",
+  "url": "https://www.penguinrandomhouse.com/",
+  "review": "search results only",
+  "serves": [
+   "run fast growth experiments"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 50,
+  "relevancy": 68,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Practitioner book.",
+   "relevancy": "Growth experiments and the 'very disappointed' test come from Ellis.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "marketing",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "marketing-paid-kotler-keller",
+  "title": "Marketing Management",
+  "authors": "Philip Kotler, Kevin Lane Keller",
+  "year": 2021,
+  "type": "book",
+  "url": "https://www.pearson.com/",
+  "review": "search results only",
+  "serves": [
+   "learn marketing from a standard textbook"
+  ],
+  "review_note": "Paid textbook, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 75,
+  "relevancy": 60,
+  "impact": 90,
+  "evidence": {
+   "credibility": "Standard university textbook.",
+   "relevancy": "Broad background; the free Saylor text covers the basics.",
+   "impact": "One of the most used marketing textbooks; not checked."
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ }
+]

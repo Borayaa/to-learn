@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "mobile-android-app-fundamentals",
+    "title": "Application fundamentals",
+    "authors": "Android Developers (Google)",
+    "year": null,
+    "type": "docs",
+    "url": "https://developer.android.com/guide/components/fundamentals",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "stack: Android app (mobile/)",
+      "learning app: publish to an app store test track"
+    ],
+    "review": "main parts",
+    "review_note": "Downloaded https://developer.android.com/guide/components/fundamentals with curl (341 kB HTML, too large to save), extracted the text, read the sections on APK/AAB, the security sandbox, the four component types and the manifest.",
+    "credibility": 95,
+    "relevancy": 80,
+    "impact": 90,
+    "evidence": {
+      "credibility": "Official Android documentation by the platform maker.",
+      "relevancy": "Explains what an Android app is (package, sandbox, components); background for every app task.",
+      "impact": "Core page of the official docs used by all Android developers; usage numbers not checked."
+    },
+    "license": "CC BY 2.5 (text); Apache-2.0 (code samples)",
+    "license_evidence": "https://developer.android.com/license (read: content CC BY 2.5, code Apache 2.0); page footer points to it",
+    "raw": [],
+    "key_points": [
+      "The SDK tools compile code, data and resources into an APK (installable) or an Android App Bundle (.aab), a publishing format that Google Play turns into device-specific APKs.",
+      "Each app runs in its own Linux process with its own user ID, so other apps cannot read its files (principle of least privilege).",
+      "An app has four component types: activities (one screen), services (background work), broadcast receivers and content providers; each is an entry point with its own lifecycle.",
+      "The manifest declares the components and the permissions; the user must grant sensitive permissions such as location and camera."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-android-architecture",
+    "title": "Guide to app architecture",
+    "authors": "Android Developers (Google)",
+    "year": null,
+    "type": "docs",
+    "url": "https://developer.android.com/topic/architecture",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "stack: mobile/ module layout (core, feature)",
+      "matching: tutor app screens for offers",
+      "teacher-offers: Permintaan guru screen"
+    ],
+    "review": "main parts",
+    "review_note": "Downloaded https://developer.android.com/topic/architecture (326 kB HTML, too large to save) and read the extracted text: principles, UI layer, data layer, optional domain layer, dependency management.",
+    "credibility": 95,
+    "relevancy": 90,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Official architecture guidance.",
+      "relevancy": "The app follows this layering (feature modules with ViewModels, core data modules).",
+      "impact": "The reference architecture for Android since 2017; numbers not checked."
+    },
+    "license": "CC BY 2.5 (text); Apache-2.0 (code samples)",
+    "license_evidence": "https://developer.android.com/license",
+    "raw": [],
+    "key_points": [
+      "Principles: separation of concerns, drive the UI from data models, a single source of truth for each data type, unidirectional data flow.",
+      "Recommended layers: UI layer (UI elements plus state holders such as ViewModel) and data layer (repositories with data sources); an optional domain layer holds use cases.",
+      "Dependencies point one way: UI depends on data, never the reverse.",
+      "The guide recommends dependency injection and Jetpack libraries for repeated work."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-android-basics-compose",
+    "title": "Android Basics with Compose (free course by Google)",
+    "authors": "Android Developers (Google)",
+    "year": null,
+    "type": "course",
+    "url": "https://developer.android.com/courses/android-basics-compose/course",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "stack: Kotlin and Jetpack Compose",
+      "learn to build an Android app from zero"
+    ],
+    "review": "main parts",
+    "review_note": "Read the course page (units 1 to 3 in detail, length of all eight units) and the part of the codelab \"Create your first Android app\" on composable functions. The other codelabs were not opened.",
+    "credibility": 95,
+    "relevancy": 92,
+    "impact": 86,
+    "evidence": {
+      "credibility": "Official course of the maker of Android.",
+      "relevancy": "The shortest complete way from no knowledge to a small app with the tools of this stack.",
+      "impact": "number of learners not checked"
+    },
+    "license": "Creative Commons Attribution 2.5 for the text, Apache 2.0 for the code",
+    "license_evidence": "https://developer.android.com/license",
+    "quotes": [
+      {
+        "text": "The annotation tells the Kotlin compiler that this function is used by Jetpack Compose to generate the UI.",
+        "file": "cache/txt/mobile-android-basics-compose/1-codelab-first-app.txt"
+      },
+      {
+        "text": "Learn programming basics and create your first Android app.",
+        "file": "cache/txt/mobile-android-basics-compose/0-course.txt"
+      }
+    ],
+    "key_points": [
+      "The course has eight units with a planned time of 100 hours: 10, 21, 15, 28, 9, 10, 3 and 4 hours.",
+      "Unit 1 teaches the first ideas of programming. It starts with a first Kotlin program and ends with a business card app.",
+      "Later units teach lists, navigation, data from the internet, storage on the phone and work in the background.",
+      "A screen part is a function with the mark @Composable. It takes data and describes what the screen shows.",
+      "Each pathway has short videos, exercises (codelabs) and a quiz."
+    ],
+    "raw": [
+      {
+        "file": "sources/mobile-android-basics-compose/course.html",
+        "from": "https://developer.android.com/courses/android-basics-compose/course",
+        "what": "Android Basics with Compose: course page",
+        "selector": ".devsite-article-body"
+      },
+      {
+        "file": "sources/mobile-android-basics-compose/codelab-first-app.html",
+        "from": "https://developer.android.com/codelabs/basic-android-kotlin-compose-first-app",
+        "what": "Codelab: Create your first Android app",
+        "selector": "google-codelab"
+      }
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-android-offline-first",
+    "title": "Build an offline-first app",
+    "authors": "Android Developers (Google)",
+    "year": null,
+    "type": "docs",
+    "url": "https://developer.android.com/topic/architecture/data-layer/offline-first",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "learning app: keep answers offline and send them later",
+      "learning app: games that work offline",
+      "teacher-offers: push student_match (push-based sync)"
+    ],
+    "review": "main parts",
+    "review_note": "Downloaded https://developer.android.com/topic/architecture/data-layer/offline-first (397 kB HTML, too large to save) and read the extracted text: data model, reads, writes and queues, pull and push synchronization, conflict resolution, WorkManager.",
+    "credibility": 95,
+    "relevancy": 93,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Official architecture guidance.",
+      "relevancy": "An exam app must keep answers offline and send them later, and games should work offline. This page gives the pattern.",
+      "impact": "Official pattern, newer and less cited than the main guide; numbers not checked."
+    },
+    "license": "CC BY 2.5 (text); Apache-2.0 (code samples)",
+    "license_evidence": "https://developer.android.com/license",
+    "raw": [],
+    "key_points": [
+      "An offline-first repository has at least two data sources: a local one (the canonical source of truth for the app) and a network one.",
+      "Reads come from the local source; the network only updates the local source.",
+      "Writes go to the local source first, then into a queue that drains with exponential backoff when the device is online; WorkManager runs this persistent work.",
+      "Pull-based sync fetches on demand; push-based sync uses a server signal (for example an FCM data message that enqueues a WorkManager job).",
+      "Conflicts need versioning; the common mobile strategy is 'last write wins'."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-android-testing-fundamentals",
+    "title": "Fundamentals of testing Android apps",
+    "authors": "Android Developers (Google)",
+    "year": null,
+    "type": "docs",
+    "url": "https://developer.android.com/training/testing/fundamentals",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "matching: tutor app screens for offers",
+      "stack: JUnit 5, compose-ui-test"
+    ],
+    "review": "main parts",
+    "review_note": "Downloaded https://developer.android.com/training/testing/fundamentals (277 kB HTML, too large to save) and read the extracted text: why test, test types by subject and by size, local versus instrumented tests.",
+    "credibility": 95,
+    "relevancy": 85,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Official Android documentation.",
+      "relevancy": "Every change to a tutor or family app needs tests; this is the official starting point.",
+      "impact": "Official testing entry page; numbers not checked."
+    },
+    "license": "CC BY 2.5 (text); Apache-2.0 (code samples)",
+    "license_evidence": "https://developer.android.com/license",
+    "raw": [],
+    "key_points": [
+      "Manual testing scales poorly and misses regressions; automated tests are faster and repeatable.",
+      "Tests differ by subject (functional, performance, accessibility, compatibility) and by size (small unit tests to big end-to-end tests).",
+      "Local tests run on the development machine JVM; instrumented tests run on a device or emulator.",
+      "A testable architecture lets most logic run in small, fast local tests."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-atomic-kotlin",
+    "title": "Atomic Kotlin",
+    "authors": "Bruce Eckel, Svetlana Isakova",
+    "year": 2021,
+    "type": "book",
+    "url": "https://leanpub.com/AtomicKotlin",
+    "free": false,
+    "area": "mobile",
+    "serves": [
+      "stack: Kotlin (beginner path)"
+    ],
+    "review": "public page only",
+    "review_note": "WebSearch only (Leanpub page, Goodreads, kotlinlang.org books page). Content not read.",
+    "credibility": 85,
+    "relevancy": 72,
+    "impact": 65,
+    "evidence": {
+      "credibility": "Known authors (Eckel; Isakova of JetBrains); listed as recommended on kotlinlang.org books page (search summary).",
+      "relevancy": "A beginner-first Kotlin book, one concept per chapter; Kotlin 1.5 era.",
+      "impact": "Known in the Kotlin niche; sales not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "One small concept ('atom') per chapter, with exercises; solutions in a companion course.",
+      "First printing January 2021; second printing November 2021 with Kotlin 1.5 adjustments.",
+      "Paid; provisional scores from public information only."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "mobile-compose-internals",
+    "title": "Jetpack Compose Internals",
+    "authors": "Jorge Castillo",
+    "year": 2022,
+    "type": "book",
+    "url": "https://leanpub.com/composeinternals",
+    "free": false,
+    "area": "mobile",
+    "serves": [
+      "stack: Jetpack Compose (recomposition, compiler, runtime)"
+    ],
+    "review": "public page only",
+    "review_note": "WebSearch only (Leanpub listing, Goodreads). Content not read.",
+    "credibility": 75,
+    "relevancy": 60,
+    "impact": 55,
+    "evidence": {
+      "credibility": "Google Developer Expert author; self-published, not endorsed by Google.",
+      "relevancy": "Advanced: how the compiler and runtime work; not needed for daily screen work.",
+      "impact": "Known in the Compose niche; mixed reader reviews."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Explains the Compose compiler and runtime and how to build a client library on them (listing).",
+      "English edition marked complete, last update 2022-11-20; one listing shows a minimum price of USD 34.99 (search summary).",
+      "Paid; provisional scores from public information only."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "mobile-compose-mental-model",
+    "title": "Thinking in Compose",
+    "authors": "Android Developers (Google)",
+    "year": null,
+    "type": "docs",
+    "url": "https://developer.android.com/develop/ui/compose/mental-model",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "stack: Jetpack Compose (BOM 2024.12.01)",
+      "matching: tutor app screens for offers"
+    ],
+    "review": "main parts",
+    "review_note": "Downloaded https://developer.android.com/develop/ui/compose/mental-model (396 kB HTML, too large to save) and read the extracted text: declarative paradigm, recomposition, the rules for composables.",
+    "credibility": 95,
+    "relevancy": 90,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Official Jetpack Compose documentation.",
+      "relevancy": "Every screen of a modern Android app is Compose; the mental model comes first.",
+      "impact": "Compose is the recommended Android UI toolkit; numbers not checked."
+    },
+    "license": "CC BY 2.5 (text); Apache-2.0 (code samples)",
+    "license_evidence": "https://developer.android.com/license",
+    "raw": [],
+    "key_points": [
+      "Declarative UI: a composable function describes the screen for the current data; it does not change widgets by hand.",
+      "When the data changes, Compose calls the function again (recomposition) and skips functions whose inputs did not change.",
+      "Composable functions can run in any order, in parallel, and very often; Compose can cancel a recomposition.",
+      "So a composable must be fast, idempotent and free of side effects; start side effects from callbacks."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-compose-state",
+    "title": "State and Jetpack Compose",
+    "authors": "Android Developers (Google)",
+    "year": null,
+    "type": "docs",
+    "url": "https://developer.android.com/develop/ui/compose/state",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "stack: Jetpack Compose, lifecycle-runtime-compose 2.8.7",
+      "matching: tutor app screens for offers",
+      "learning app: keep answers offline and send them later"
+    ],
+    "review": "main parts",
+    "review_note": "Downloaded https://developer.android.com/develop/ui/compose/state (444 kB HTML, too large to save) and read the extracted text: remember, rememberSaveable, other state types, state hoisting, unidirectional data flow.",
+    "credibility": 95,
+    "relevancy": 92,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Official Jetpack Compose documentation.",
+      "relevancy": "State, hoisting and collectAsStateWithLifecycle are used in every screen, for example a confirm dialog for a tutor offer.",
+      "impact": "Core Compose concept page; numbers not checked."
+    },
+    "license": "CC BY 2.5 (text); Apache-2.0 (code samples)",
+    "license_evidence": "https://developer.android.com/license",
+    "raw": [],
+    "key_points": [
+      "remember { mutableStateOf(x) } keeps a value across recompositions; a change to it schedules a recomposition.",
+      "remember does not survive a configuration change (for example a rotation); rememberSaveable does.",
+      "A Flow becomes Compose state with collectAsStateWithLifecycle(), which stops collection when the screen is not visible.",
+      "State hoisting moves state to the caller, so the composable gets a value and an event callback: state goes down, events go up (unidirectional data flow).",
+      "Hoist state at least to the lowest common parent of all readers and to the highest level that changes it."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-fcm-android",
+    "title": "Receive messages in Android apps (Firebase Cloud Messaging)",
+    "authors": "Firebase (Google)",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://firebase.google.com/docs/cloud-messaging/android/receive-messages",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "tell a tutor about a new student on the phone",
+      "stack: push messages"
+    ],
+    "review": "main parts",
+    "review_note": "Read the overview, the table of app states, the manifest part, the callback part and the part on deleted messages.",
+    "credibility": 95,
+    "relevancy": 85,
+    "impact": 86,
+    "evidence": {
+      "credibility": "Official manual of the service.",
+      "relevancy": "Explains when a push message reaches the code of the app and when only the phone shows it.",
+      "impact": "not checked"
+    },
+    "license": "not checked",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "The onMessageReceived callback has a short execution window.",
+        "file": "cache/txt/mobile-fcm-android/0-receive.txt"
+      },
+      {
+        "text": "When the app instance receives this callback, it should perform a full sync with your app server.",
+        "file": "cache/txt/mobile-fcm-android/0-receive.txt"
+      }
+    ],
+    "key_points": [
+      "If the app is open, the code receives every message.",
+      "If the app is in the background, a notification message goes to the tray of the phone and the code does not run. A data message still reaches the code.",
+      "The code has only a short time, some seconds. Longer work must go to WorkManager.",
+      "The service can drop messages: if more than 100 wait for one phone, or if the phone was offline for more than one month. Then the app must load everything again from the server.",
+      "New in the page: a second configuration (AndroidConfigV2) with a callback onNotificationReceived for messages that a person sees.",
+      "Inference: a push is only a hint. The truth stays in the database of the server."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "mobile-gdquest-godot4-course",
+    "title": "Learn 2D Gamedev with Godot 4 (GDQuest school)",
+    "authors": "GDQuest",
+    "year": 2024,
+    "type": "course",
+    "url": "https://school.gdquest.com/products/learn_2d_gamedev_godot_4",
+    "free": false,
+    "area": "mobile",
+    "serves": [
+      "learning app: list of games as data",
+      "learning app: test that a game runs to its end"
+    ],
+    "review": "public page only",
+    "review_note": "WebSearch only (school.gdquest.com listing, cached prices). Content not read.",
+    "credibility": 70,
+    "relevancy": 70,
+    "impact": 55,
+    "evidence": {
+      "credibility": "Known Godot educator; vendor page.",
+      "relevancy": "A guided path to 2D games in Godot 4, the stack of the learning platform.",
+      "impact": "Known in the Godot niche; sales not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "A cached listing shows USD 84 (list USD 99.95); module count 15 or 19 by source; 60-day refund on the bundle page (search summary).",
+      "Its free module is Learn GDScript From Zero (see mobile-learn-gdscript-gdquest).",
+      "Paid; provisional scores from public information only."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "mobile-gdscript-reference",
+    "title": "GDScript reference",
+    "authors": "Godot community",
+    "year": null,
+    "type": "docs",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "learning app: games defined as data",
+      "learning app: test that a game runs to its end",
+      "accountable-code-workflow (GDScript named as a coming language)"
+    ],
+    "review": "main parts",
+    "review_note": "Read sections of the raw source https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/scripting/gdscript/gdscript_basics.rst (115 kB): introduction, identifiers, keywords, operators, literals. Not all of it.",
+    "credibility": 95,
+    "relevancy": 88,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Official language reference.",
+      "relevancy": "A Godot learning app and its tests are written in GDScript; this is its official reference.",
+      "impact": "The main language of Godot; numbers not checked."
+    },
+    "license": "CC BY 3.0",
+    "license_evidence": "https://raw.githubusercontent.com/godotengine/godot-docs/master/LICENSE.txt",
+    "raw": [
+      {
+        "file": "sources/mobile-gdscript-reference/gdscript_basics.rst",
+        "from": "https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/scripting/gdscript/gdscript_basics.rst",
+        "what": "GDScript reference"
+      },
+      {
+        "file": "sources/mobile-gdscript-reference/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/godotengine/godot-docs/master/LICENSE.txt",
+        "what": "CC BY 3.0 Unported"
+      }
+    ],
+    "key_points": [
+      "GDScript is a high-level, object-oriented, imperative and gradually typed language built for Godot.",
+      "It uses indentation like Python but is independent of Python.",
+      "Gradual typing means you may add static types to variables and functions where you want checks.",
+      "Numbers may use underscores for readability (1_000_000)."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-godot-export-android",
+    "title": "Exporting for Android (Godot docs)",
+    "authors": "Godot community",
+    "year": null,
+    "type": "docs",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "learning app: exam in a web browser",
+      "learning-platform rollout (internal test track)",
+      "learning app: web content inside the game app"
+    ],
+    "review": "full",
+    "review_note": "Read the full raw source https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/export/exporting_for_android.rst (10 kB, master branch).",
+    "credibility": 95,
+    "relevancy": 85,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Official engine documentation.",
+      "relevancy": "The Godot app ships to Android first; this page gives the SDK, keystore and AAB steps.",
+      "impact": "Standard path for every Godot Android game; numbers not checked."
+    },
+    "license": "CC BY 3.0",
+    "license_evidence": "https://raw.githubusercontent.com/godotengine/godot-docs/master/LICENSE.txt",
+    "raw": [
+      {
+        "file": "sources/mobile-godot-export-android/exporting_for_android.rst",
+        "from": "https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/export/exporting_for_android.rst",
+        "what": "Exporting for Android"
+      },
+      {
+        "file": "sources/mobile-godot-export-android/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/godotengine/godot-docs/master/LICENSE.txt",
+        "what": "CC BY 3.0 Unported"
+      }
+    ],
+    "key_points": [
+      "Export needs OpenJDK 17 and the Android SDK; the master docs say the editor can set both up from Godot 4.8 on.",
+      "Google Play needs an AAB for new apps since August 2021; a Godot AAB needs the Gradle build option.",
+      "A Play upload needs a non-debug keystore made with keytool; the keystore and key password must be the same (current limitation).",
+      "C# projects export to Android from Godot 4.2, as experimental."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-godot-getting-started",
+    "title": "Godot docs: Introduction, Nodes and scenes, Creating your first script",
+    "authors": "Juan Linietsky, Ariel Manzur and the Godot community",
+    "year": null,
+    "type": "docs",
+    "url": "https://docs.godotengine.org/en/stable/getting_started/introduction/introduction_to_godot.html",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "learning app: list of games as data",
+      "learning app: games defined as data",
+      "learning app: publish to an app store test track"
+    ],
+    "review": "full",
+    "review_note": "Read the three full sources from the master branch: getting_started/introduction/introduction_to_godot.rst, getting_started/step_by_step/nodes_and_scenes.rst and scripting_first_script.rst at https://raw.githubusercontent.com/godotengine/godot-docs/master/. docs.godotengine.org is blocked. Master may be ahead of the stable release.",
+    "credibility": 95,
+    "relevancy": 88,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Official engine documentation.",
+      "relevancy": "A learning app with games can be built in Godot; scenes and nodes are its building blocks.",
+      "impact": "Godot is the most used open-source game engine; numbers not checked."
+    },
+    "license": "CC BY 3.0",
+    "license_evidence": "https://raw.githubusercontent.com/godotengine/godot-docs/master/LICENSE.txt",
+    "raw": [
+      {
+        "file": "sources/mobile-godot-getting-started/introduction_to_godot.rst",
+        "from": "https://raw.githubusercontent.com/godotengine/godot-docs/master/getting_started/introduction/introduction_to_godot.rst",
+        "what": "Introduction to Godot"
+      },
+      {
+        "file": "sources/mobile-godot-getting-started/nodes_and_scenes.rst",
+        "from": "https://raw.githubusercontent.com/godotengine/godot-docs/master/getting_started/step_by_step/nodes_and_scenes.rst",
+        "what": "Nodes and Scenes"
+      },
+      {
+        "file": "sources/mobile-godot-getting-started/scripting_first_script.rst",
+        "from": "https://raw.githubusercontent.com/godotengine/godot-docs/master/getting_started/step_by_step/scripting_first_script.rst",
+        "what": "Creating your first script"
+      },
+      {
+        "file": "sources/mobile-godot-getting-started/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/godotengine/godot-docs/master/LICENSE.txt",
+        "what": "CC BY 3.0 Unported"
+      }
+    ],
+    "key_points": [
+      "Godot is a general-purpose 2D and 3D engine; development started in 2001 at a studio in Argentina, and it has been open source since 2014.",
+      "Nodes are the building blocks; nodes form a tree, and a saved tree of nodes is a scene.",
+      "A game is a tree of scenes; a scene instance appears as one node with its internals hidden.",
+      "A script attaches to a node; the virtual function _process(delta) runs every frame, and delta is the time since the last frame."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-gradle-version-catalogs",
+    "title": "Migrate your build to version catalogs (Android) and Gradle compatibility matrix",
+    "authors": "Android Developers (Google); Gradle Inc.",
+    "year": null,
+    "type": "docs",
+    "url": "https://developer.android.com/build/migrate-to-catalogs",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "stack: Gradle, AGP 8.7.3, gradle/libs.versions.toml, build-logic convention plugins"
+    ],
+    "review": "main parts",
+    "review_note": "Read the extracted text of https://developer.android.com/build/migrate-to-catalogs (293 kB, not saved) and raw https://raw.githubusercontent.com/gradle/gradle/master/platforms/documentation/docs/src/docs/userguide/releases/compatibility.adoc. docs.gradle.org is blocked; the Gradle user guide paths for basics could not be found without the GitHub API.",
+    "credibility": 93,
+    "relevancy": 85,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official docs of Android and of Gradle.",
+      "relevancy": "The app keeps every version in gradle/libs.versions.toml and reads it in build-logic.",
+      "impact": "Gradle builds nearly every Android app; numbers not checked."
+    },
+    "license": "CC BY 2.5 (Android text); Apache-2.0 (Gradle repository)",
+    "license_evidence": "https://developer.android.com/license ; https://raw.githubusercontent.com/gradle/gradle/master/LICENSE",
+    "raw": [],
+    "key_points": [
+      "A version catalog (gradle/libs.versions.toml) has [versions], [libraries] and [plugins] sections; build files refer to libs.<alias>.",
+      "One catalog keeps versions in one place for all modules and gives type-safe accessors.",
+      "Gradle's compatibility matrix lists which Java and Kotlin versions each Gradle version supports; check it before an upgrade."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-islp",
+    "title": "An Introduction to Statistical Learning (R and Python editions)",
+    "authors": "Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani, Jonathan Taylor",
+    "year": 2023,
+    "type": "book",
+    "url": "https://www.statlearning.com/",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "market model: fit a line through few data points",
+      "stack: Python and R"
+    ],
+    "review": "main parts",
+    "review_note": "Read the book home page (cache/txt/mobile-islp/0-home.txt) and the chapter 3 lab notebook 'Linear Regression' from the ISLP_labs repository in full (3-ch03-lab.txt: simple and multiple regression on the Boston data with ModelSpec, OLS, summarize, anova_lm), plus the labs license (BSD 2-Clause). The book PDF was refused (403).",
+    "credibility": 92,
+    "relevancy": 70,
+    "impact": 97,
+    "evidence": {
+      "credibility": "Textbook by professors of statistics, printed by Springer.",
+      "relevancy": "Standard book for the methods behind a price and demand model; deeper than a first step.",
+      "impact": "14,935 citations in OpenAlex for the first edition, 9,352 in Crossref (16 Dec 2026)"
+    },
+    "license": "all rights reserved; free PDF from the authors; code of the labs BSD-2-Clause",
+    "license_evidence": "https://github.com/intro-stat-learning/ISLP_labs",
+    "quotes": [
+      {
+        "text": "Throughout this lab we will introduce new functions and libraries.",
+        "file": "cache/txt/mobile-islp/3-ch03-lab.txt"
+      }
+    ],
+    "key_points": [
+      "The book exists with examples in R (2013, second edition 2021) and in Python (2023).",
+      "It covers regression, classification, testing a model with new data, trees, deep learning and more.",
+      "Each chapter ends with a practical lab in R or Python.",
+      "The authors offer the PDF for free on their page.",
+      "Inference: read chapter 3 (linear regression) when you build the price model, not before."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "mobile-kotlin-basic-syntax",
+    "title": "Basic syntax (Kotlin documentation)",
+    "authors": "JetBrains (Kotlin documentation team)",
+    "year": null,
+    "type": "docs",
+    "url": "https://kotlinlang.org/docs/basic-syntax.html",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "stack: Kotlin 2.0.21"
+    ],
+    "review": "full",
+    "review_note": "Read the full source file https://raw.githubusercontent.com/JetBrains/kotlin-web-site/master/docs/topics/basic-syntax.md (16 kB).",
+    "credibility": 95,
+    "relevancy": 85,
+    "impact": 90,
+    "evidence": {
+      "credibility": "Official language documentation by the maker of Kotlin.",
+      "relevancy": "The app in mobile/ is Kotlin 2.0.21 (gradle/libs.versions.toml); this is the entry page to the language.",
+      "impact": "Official reference of a language used for most new Android apps; numbers not checked."
+    },
+    "license": "Apache-2.0",
+    "license_evidence": "https://raw.githubusercontent.com/JetBrains/kotlin-web-site/master/LICENSE",
+    "raw": [
+      {
+        "file": "sources/mobile-kotlin-basic-syntax/basic-syntax.md",
+        "from": "https://raw.githubusercontent.com/JetBrains/kotlin-web-site/master/docs/topics/basic-syntax.md",
+        "what": "Basic syntax"
+      },
+      {
+        "file": "sources/mobile-kotlin-basic-syntax/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/JetBrains/kotlin-web-site/master/LICENSE",
+        "what": "Apache License 2.0 of the kotlin-web-site repository"
+      }
+    ],
+    "key_points": [
+      "A program starts at fun main(); functions declare parameter and return types after a colon.",
+      "val declares a read-only variable and var a mutable one; the compiler infers types where it can.",
+      "Kotlin has string templates, if and when as expressions, ranges, for loops over collections, and classes with primary constructors.",
+      "Each topic links to a longer page; the page is a tour, not a full course."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-kotlin-coroutines-basics",
+    "title": "Coroutines basics (kotlinx.coroutines guide)",
+    "authors": "JetBrains (kotlinx.coroutines team)",
+    "year": null,
+    "type": "docs",
+    "url": "https://kotlinlang.org/docs/coroutines-basics.html",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "stack: kotlinx.coroutines 1.9.0",
+      "learning app: keep answers offline and send them later"
+    ],
+    "review": "full",
+    "review_note": "Read the full source https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/master/docs/topics/coroutines-basics.md (26 kB) and the guide index coroutines-guide.md.",
+    "credibility": 95,
+    "relevancy": 90,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Official guide by the library maker.",
+      "relevancy": "Every network and database call in the app is a suspend function in a coroutine; version 1.9.0 in libs.versions.toml.",
+      "impact": "Standard concurrency library for Kotlin and Android; numbers not checked."
+    },
+    "license": "Apache-2.0",
+    "license_evidence": "https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/master/LICENSE.txt",
+    "raw": [
+      {
+        "file": "sources/mobile-kotlin-coroutines-basics/coroutines-basics.md",
+        "from": "https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/master/docs/topics/coroutines-basics.md",
+        "what": "Coroutines basics"
+      },
+      {
+        "file": "sources/mobile-kotlin-coroutines-basics/coroutines-guide.md",
+        "from": "https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/master/docs/topics/coroutines-guide.md",
+        "what": "Coroutines guide (table of contents)"
+      },
+      {
+        "file": "sources/mobile-kotlin-coroutines-basics/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/master/LICENSE.txt",
+        "what": "Apache License 2.0"
+      }
+    ],
+    "key_points": [
+      "A suspending function can pause without blocking its thread; it can be called only from a coroutine or another suspending function.",
+      "Structured concurrency: a coroutine starts only inside a CoroutineScope, and the scope waits for and cancels its children.",
+      "Builders: launch starts work with no result, async returns a Deferred result, runBlocking bridges to blocking code (mainly for main functions and tests).",
+      "Dispatchers decide which threads run a coroutine.",
+      "A JVM thread needs a few megabytes of memory, so a JVM handles a few thousand; coroutines are light enough to run millions in one process."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-kotlin-flow",
+    "title": "Asynchronous Flow (kotlinx.coroutines guide)",
+    "authors": "JetBrains (kotlinx.coroutines team)",
+    "year": null,
+    "type": "docs",
+    "url": "https://kotlinlang.org/docs/coroutines-flow.html",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "stack: kotlinx.coroutines 1.9.0, Turbine 1.2.0",
+      "learning app: keep answers offline and send them later"
+    ],
+    "review": "main parts",
+    "review_note": "Read the rendered page https://kotlinlang.org/docs/coroutines-flow.html (extracted text, about 6,800 words: cold and hot flows, operators, flowOn, exceptions) and saved its source https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/master/docs/topics/coroutines-flow.md.",
+    "credibility": 95,
+    "relevancy": 88,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official guide by the library maker.",
+      "relevancy": "Repositories in the app expose data as Flow and the UI collects it; Turbine (in the catalog) tests flows.",
+      "impact": "Flow is the standard stream type in modern Android data layers; numbers not checked."
+    },
+    "license": "Apache-2.0",
+    "license_evidence": "https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/master/LICENSE.txt",
+    "raw": [
+      {
+        "file": "sources/mobile-kotlin-flow/coroutines-flow.md",
+        "from": "https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/master/docs/topics/coroutines-flow.md",
+        "what": "Asynchronous Flow"
+      },
+      {
+        "file": "sources/mobile-kotlin-flow/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/master/LICENSE.txt",
+        "what": "Apache License 2.0"
+      }
+    ],
+    "key_points": [
+      "A Flow emits many values over time from an emitter (upstream) to a collector (downstream).",
+      "A cold flow is lazy, like a recipe: its block runs only when collected, and each collector starts a new run.",
+      "A hot flow (for example StateFlow) emits whether or not anyone collects, and all collectors share it.",
+      "Intermediate operators (map, filter) return a new cold flow; flowOn changes the context of the upstream part.",
+      "An exception not handled in collection goes to the caller of collect(); the page names Turbine for testing flows."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-kotlin-in-action-2e",
+    "title": "Kotlin in Action, Second Edition",
+    "authors": "Sebastian Aigner, Roman Elizarov, Svetlana Isakova, Dmitry Jemerov",
+    "year": 2024,
+    "type": "book",
+    "url": "https://www.manning.com/books/kotlin-in-action-second-edition",
+    "free": false,
+    "area": "mobile",
+    "serves": [
+      "stack: Kotlin 2.0.21, coroutines, Flow"
+    ],
+    "review": "public page only",
+    "review_note": "WebSearch only (manning.com, O'Reilly and bookshop listings). Content not read.",
+    "credibility": 88,
+    "relevancy": 78,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Written by Kotlin team members at JetBrains; Manning edited.",
+      "relevancy": "Deep Kotlin text; the new edition adds coroutines and flows chapters (listing).",
+      "impact": "First edition is a standard Kotlin book; sales not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Published in 2024 by Manning (listings give May or June 2024); 496 to 560 pages by listing.",
+      "Adds chapters on coroutines, flows and concurrency to the first edition (listing).",
+      "Paid; provisional scores from public information only."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "mobile-kotlin-null-safety",
+    "title": "Null safety (Kotlin documentation)",
+    "authors": "JetBrains (Kotlin documentation team)",
+    "year": null,
+    "type": "docs",
+    "url": "https://kotlinlang.org/docs/null-safety.html",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "stack: Kotlin 2.0.21",
+      "matching: tutor app screens for offers"
+    ],
+    "review": "full",
+    "review_note": "Read the full source https://raw.githubusercontent.com/JetBrains/kotlin-web-site/master/docs/topics/null-safety.md (17 kB).",
+    "credibility": 95,
+    "relevancy": 88,
+    "impact": 90,
+    "evidence": {
+      "credibility": "Official language documentation.",
+      "relevancy": "Nullable types appear in every API model of the app (optional server fields); a beginner must master this first.",
+      "impact": "Null safety is a defining feature of Kotlin; numbers not checked."
+    },
+    "license": "Apache-2.0",
+    "license_evidence": "https://raw.githubusercontent.com/JetBrains/kotlin-web-site/master/LICENSE",
+    "raw": [
+      {
+        "file": "sources/mobile-kotlin-null-safety/null-safety.md",
+        "from": "https://raw.githubusercontent.com/JetBrains/kotlin-web-site/master/docs/topics/null-safety.md",
+        "what": "Null safety"
+      },
+      {
+        "file": "sources/mobile-kotlin-null-safety/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/JetBrains/kotlin-web-site/master/LICENSE",
+        "what": "Apache License 2.0"
+      }
+    ],
+    "key_points": [
+      "A type is non-nullable by default (String); a nullable type carries a question mark (String?).",
+      "The compiler refuses a direct member call on a nullable value; you must check it first.",
+      "Tools: an if check (smart cast), the safe call ?. (gives null instead of a crash), the Elvis operator ?: (gives a default), and the not-null assertion !! (throws a NullPointerException if null).",
+      "Safe calls chain, for example a?.b?.c; the Elvis operator can also return or throw early."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-kotlinx-serialization",
+    "title": "Kotlin serialization (overview and get started)",
+    "authors": "JetBrains (kotlinx.serialization team)",
+    "year": null,
+    "type": "docs",
+    "url": "https://kotlinlang.org/docs/serialization.html",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "stack: kotlinx.serialization 1.7.3",
+      "learning app: list of games as data"
+    ],
+    "review": "full",
+    "review_note": "Read both full sources https://raw.githubusercontent.com/Kotlin/kotlinx.serialization/master/docs-website/topics/serialization.md and serialization-get-started.md. The old docs/basic-serialization.md now only points to these.",
+    "credibility": 95,
+    "relevancy": 88,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Official documentation by the library maker.",
+      "relevancy": "All API models of the app are @Serializable classes (1.7.3 in the catalog).",
+      "impact": "Standard Kotlin serialization library; numbers not checked."
+    },
+    "license": "Apache-2.0",
+    "license_evidence": "https://raw.githubusercontent.com/Kotlin/kotlinx.serialization/master/LICENSE.txt",
+    "raw": [
+      {
+        "file": "sources/mobile-kotlinx-serialization/serialization.md",
+        "from": "https://raw.githubusercontent.com/Kotlin/kotlinx.serialization/master/docs-website/topics/serialization.md",
+        "what": "Serialization overview"
+      },
+      {
+        "file": "sources/mobile-kotlinx-serialization/serialization-get-started.md",
+        "from": "https://raw.githubusercontent.com/Kotlin/kotlinx.serialization/master/docs-website/topics/serialization-get-started.md",
+        "what": "Get started with Kotlin serialization"
+      },
+      {
+        "file": "sources/mobile-kotlinx-serialization/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/Kotlin/kotlinx.serialization/master/LICENSE.txt",
+        "what": "Apache License 2.0"
+      }
+    ],
+    "key_points": [
+      "Serialization turns an object into a transferable format (for example JSON) and deserialization turns it back.",
+      "kotlinx.serialization needs a compiler plugin plus a format library; it works on every Kotlin platform.",
+      "Mark a class with @Serializable, then call Json.encodeToString and Json.decodeFromString.",
+      "Only the JSON format is stable; Protocol Buffers, CBOR, HOCON and Properties are experimental."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-ktor-client",
+    "title": "Ktor client documentation (create, requests, content negotiation)",
+    "authors": "JetBrains (Ktor team)",
+    "year": null,
+    "type": "docs",
+    "url": "https://ktor.io/docs/client-create-and-configure.html",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "stack: Ktor client 3.0.3 (OkHttp engine), ktor-client-mock"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw https://raw.githubusercontent.com/ktorio/ktor-documentation/main/topics/client-create-and-configure.md, client-serialization.md and client-requests.md. ktor.io itself is blocked here.",
+    "credibility": 95,
+    "relevancy": 90,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Official documentation by the library maker.",
+      "relevancy": "The app calls the Worker API with Ktor 3.0.3 and tests with ktor-client-mock (libs.versions.toml).",
+      "impact": "Widely used Kotlin HTTP library, smaller than OkHttp/Retrofit; stars not checked."
+    },
+    "license": "Apache-2.0",
+    "license_evidence": "https://raw.githubusercontent.com/ktorio/ktor-documentation/main/LICENSE.txt",
+    "raw": [
+      {
+        "file": "sources/mobile-ktor-client/client-create-and-configure.md",
+        "from": "https://raw.githubusercontent.com/ktorio/ktor-documentation/main/topics/client-create-and-configure.md",
+        "what": "Creating and configuring a client"
+      },
+      {
+        "file": "sources/mobile-ktor-client/client-requests.md",
+        "from": "https://raw.githubusercontent.com/ktorio/ktor-documentation/main/topics/client-requests.md",
+        "what": "Making requests"
+      },
+      {
+        "file": "sources/mobile-ktor-client/client-serialization.md",
+        "from": "https://raw.githubusercontent.com/ktorio/ktor-documentation/main/topics/client-serialization.md",
+        "what": "Content negotiation and serialization"
+      },
+      {
+        "file": "sources/mobile-ktor-client/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/ktorio/ktor-documentation/main/LICENSE.txt",
+        "what": "Apache License 2.0"
+      }
+    ],
+    "key_points": [
+      "An HttpClient takes an engine (CIO, OkHttp and others); without one, Ktor picks the engine from the dependencies.",
+      "Plugins add behavior through install { }, for example Logging and ContentNegotiation.",
+      "ContentNegotiation with kotlinx.serialization JSON turns request and response bodies into Kotlin classes.",
+      "Requests are suspend calls (get, post) that you configure with a builder; close the client when it is no longer needed."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-learn-gdscript-gdquest",
+    "title": "Learn GDScript From Zero (free app)",
+    "authors": "GDQuest and contributors",
+    "year": 2026,
+    "type": "course",
+    "url": "https://gdquest.github.io/learn-gdscript/",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "learning platform: first steps for educational games"
+    ],
+    "review": "main parts",
+    "review_note": "Read the GitHub README in full (cache/txt/mobile-learn-gdscript-gdquest/1-readme.txt). The web app page saved only 59 words; the lessons were not taken.",
+    "credibility": 70,
+    "relevancy": 62,
+    "impact": 55,
+    "evidence": {
+      "credibility": "Known teacher in the Godot community; not an official Godot source.",
+      "relevancy": "A gentle start only if the team builds games with Godot.",
+      "impact": "2,841 stars on GitHub (16 Dec 2026)"
+    },
+    "license": "MIT for the code, CC BY 4.0 for the art (from the first pass)",
+    "license_evidence": "https://raw.githubusercontent.com/GDQuest/learn-gdscript/main/LICENSE",
+    "quotes": [
+      {
+        "text": "Learn GDScript From Zero is a free and open-source app for absolute beginners to learn to program with Godot's GDScript language.",
+        "file": "cache/txt/mobile-learn-gdscript-gdquest/1-readme.txt"
+      }
+    ],
+    "key_points": [
+      "A free app for people who never wrote code. It runs in the browser.",
+      "The folders of 27 lessons (numbered up to 28) go from \"what code is like\" over variables, loops and functions to arrays and value types.",
+      "It teaches the first steps only, not a full course.",
+      "It exists in several languages.",
+      "The makers sell a longer course."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "mobile-nowinandroid",
+    "title": "Now in Android: architecture and modularization learning journeys",
+    "authors": "Android team (Google)",
+    "year": 2026,
+    "type": "tool",
+    "url": "https://github.com/android/nowinandroid",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "stack: Android app structure",
+      "read a good example app"
+    ],
+    "review": "main parts",
+    "review_note": "Read the goals, the overview and the first steps of docs/ArchitectureLearningJourney.md and the module types in docs/ModularizationLearningJourney.md. The code was not read.",
+    "credibility": 93,
+    "relevancy": 80,
+    "impact": 76,
+    "evidence": {
+      "credibility": "Sample app by the maker of Android.",
+      "relevancy": "A complete, real example of the structure that the official guide recommends.",
+      "impact": "22,207 stars on GitHub (16 Dec 2026)"
+    },
+    "license": "Apache-2.0",
+    "license_evidence": "https://github.com/android/nowinandroid",
+    "quotes": [
+      {
+        "text": "Higher layers react to changes in lower layers.",
+        "file": "cache/txt/mobile-nowinandroid/0-architecture.txt"
+      }
+    ],
+    "key_points": [
+      "The app has three layers: data, domain and user interface.",
+      "Data flows up and events flow down. Higher layers react to changes in lower layers.",
+      "The screen reads from storage on the phone. A background job brings new data from the server.",
+      "The code is cut into modules: app, feature and core modules. Core modules never depend on features.",
+      "Each feature has a small public part (api) and a hidden part (impl)."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "mobile-openintro-stats",
+    "title": "OpenIntro Statistics, chapter 8: Introduction to linear regression",
+    "authors": "David Diez, Mine Cetinkaya-Rundel, Christopher Barr",
+    "year": 2019,
+    "type": "book",
+    "url": "https://www.openintro.org/book/os/",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "market model: fit a straight line",
+      "market model: low-to-high range of an estimate"
+    ],
+    "review": "main parts",
+    "review_note": "Read the raw LaTeX source https://raw.githubusercontent.com/OpenIntroStat/openintro-statistics/master/ch_regr_simple_linear/TeX/ch_regr_simple_linear.tex (78 kB): residuals, least squares criterion, conditions, the formulas for b1 and b0, extrapolation, R-squared. openintro.org is blocked.",
+    "credibility": 85,
+    "relevancy": 90,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Peer-used open textbook from academic authors.",
+      "relevancy": "Gives the exact least-squares formulas and conditions that a straight-line market model and its checks need.",
+      "impact": "Widely adopted free intro statistics text; adoption numbers not checked."
+    },
+    "license": "CC BY-SA 3.0",
+    "license_evidence": "https://raw.githubusercontent.com/OpenIntroStat/openintro-statistics/master/LICENSE.md",
+    "raw": [],
+    "key_points": [
+      "A residual is the observed y minus the predicted y; points above the line have positive residuals.",
+      "The least squares line minimizes the sum of squared residuals; squaring makes one residual twice as large count more than twice as bad.",
+      "Slope b1 = (s_y / s_x) * R and intercept b0 = mean(y) - b1 * mean(x).",
+      "Conditions: linearity, nearly normal residuals, constant variability, independent observations.",
+      "R-squared is the share of the variation in y that the line explains; extrapolation beyond the data range is treacherous."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-pandas-10min",
+    "title": "10 minutes to pandas",
+    "authors": "pandas development team",
+    "year": null,
+    "type": "docs",
+    "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "market model: load and check a small data table",
+      "market model: fit a straight line"
+    ],
+    "review": "full",
+    "review_note": "Read the full raw source https://raw.githubusercontent.com/pandas-dev/pandas/main/doc/source/user_guide/10min.rst (19 kB).",
+    "credibility": 92,
+    "relevancy": 80,
+    "impact": 92,
+    "evidence": {
+      "credibility": "Official pandas documentation.",
+      "relevancy": "The data of a small market model is a table; pandas loads and checks it before the fit.",
+      "impact": "pandas is the standard data frame library in Python, used by millions; numbers not checked."
+    },
+    "license": "BSD-3-Clause",
+    "license_evidence": "https://raw.githubusercontent.com/pandas-dev/pandas/main/LICENSE",
+    "raw": [],
+    "key_points": [
+      "pandas has two main types: Series (one labeled column) and DataFrame (a table of columns).",
+      "Sections: object creation, viewing, selection by label (.loc) and by position (.iloc), missing data, operations, merge and concat, grouping, reshaping, pivot tables, time series, categoricals, plotting, CSV input and output.",
+      "Missing values are NaN; dropna and fillna handle them."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-pdsh",
+    "title": "Python Data Science Handbook (In Depth: Linear Regression)",
+    "authors": "Jake VanderPlas",
+    "year": 2016,
+    "type": "book",
+    "url": "https://jakevdp.github.io/PythonDataScienceHandbook/",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "market model: fit a straight line",
+      "market model: chart of the fit"
+    ],
+    "review": "main parts",
+    "review_note": "Read the raw README and the markdown cells of notebooks/05.06-Linear-Regression.ipynb at https://raw.githubusercontent.com/jakevdp/PythonDataScienceHandbook/master/. Other chapters not opened.",
+    "credibility": 82,
+    "relevancy": 80,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Known expert author, edited O'Reilly book.",
+      "relevancy": "Shows a straight-line fit with scikit-learn (slope, intercept) and its chart, as a small market model needs.",
+      "impact": "Widely used free data science text; citation count not checked."
+    },
+    "license": "Text CC BY-NC-ND 3.0 US (no derivatives, non-commercial); code MIT",
+    "license_evidence": "https://raw.githubusercontent.com/jakevdp/PythonDataScienceHandbook/master/LICENSE-TEXT ; LICENSE-CODE",
+    "raw": [],
+    "key_points": [
+      "The whole book is free as Jupyter notebooks; it covers IPython, NumPy, pandas, Matplotlib and scikit-learn.",
+      "A straight-line model is y = ax + b, with slope a and intercept b.",
+      "scikit-learn LinearRegression fits it; the results are in coef_ and intercept_ (fit parameters end in an underscore).",
+      "The same estimator fits planes and higher-dimensional models, and basis functions (polynomial, Gaussian) fit curves with a linear model.",
+      "The book was written for Python 3.5, so some code is old."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-play-publish",
+    "title": "Publish your app (overview) and Play Console testing tracks",
+    "authors": "Android Developers; Google Play Console Help",
+    "year": null,
+    "type": "docs",
+    "url": "https://developer.android.com/studio/publish",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "learning-platform rollout (internal test track first)",
+      "learning app: publish to an app store test track"
+    ],
+    "review": "main parts",
+    "review_note": "Read the extracted text of https://developer.android.com/studio/publish (305 kB, not saved). Play Console Help (support.google.com) is blocked: the testing-track limits come from a WebSearch summary of https://support.google.com/googleplay/android-developer/answer/9845334.",
+    "credibility": 92,
+    "relevancy": 82,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official Android and Play documentation.",
+      "relevancy": "A new learning app goes first to an internal test track of Google Play; this page explains the tracks.",
+      "impact": "Required path for every Play app; numbers not checked."
+    },
+    "license": "CC BY 2.5 (Android text); Play Help not checked",
+    "license_evidence": "https://developer.android.com/license",
+    "raw": [],
+    "key_points": [
+      "Publishing has two steps: prepare a release build (debuggable false, no logging, signed) and release it to users.",
+      "Since August 2021 new apps on Google Play must use the Android App Bundle format.",
+      "Test the release build on at least one phone and one tablet before distribution.",
+      "Internal testing allows up to 100 testers; closed testing uses email lists (up to 2,000 users each); open testing lets anyone join (search summary).",
+      "Google recommends an internal test first, then a small closed test (search summary)."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-pyda-3e",
+    "title": "Python for Data Analysis, 3rd Edition (print)",
+    "authors": "Wes McKinney",
+    "year": 2022,
+    "type": "book",
+    "url": "https://www.oreilly.com/library/view/python-for-data/9781098104023/",
+    "free": false,
+    "area": "mobile",
+    "serves": [
+      "market model: load and check a small data table",
+      "market model: fit a straight line"
+    ],
+    "review": "public page only",
+    "review_note": "WebSearch only. Note: the author hosts a free open-access online edition at wesmckinney.com/book (search summary); the print and ebook are paid.",
+    "credibility": 90,
+    "relevancy": 75,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Written by the creator of pandas; O'Reilly edited.",
+      "relevancy": "pandas data wrangling for the market data file; little on regression.",
+      "impact": "The standard pandas book; sales not checked."
+    },
+    "license": "all rights reserved (code samples MIT per the author's repository, search summary)",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Published August 2022 by O'Reilly; covers pandas, NumPy and Jupyter for data wrangling.",
+      "A free online edition exists on the author's site; buy print only if a paper copy is wanted.",
+      "Paid; provisional scores from public information only."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "mobile-r4ds",
+    "title": "R for Data Science (2nd edition)",
+    "authors": "Hadley Wickham, Mine Cetinkaya-Rundel, Garrett Grolemund",
+    "year": 2023,
+    "type": "book",
+    "url": "https://r4ds.hadley.nz/",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "market model: chart of the fit",
+      "market model: fit a straight line"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw https://raw.githubusercontent.com/hadley/r4ds/main/index.qmd, intro.qmd (headings) and data-visualize.qmd (the ggplot2 chapter, 42 kB). Other chapters not opened.",
+    "credibility": 88,
+    "relevancy": 78,
+    "impact": 90,
+    "evidence": {
+      "credibility": "Written by the author of the tidyverse; edited O'Reilly book.",
+      "relevancy": "Teaches data frames and ggplot2 charts (demand, supply, capital lines) for the market report; R is one of two options.",
+      "impact": "The standard tidyverse text; citation count not checked."
+    },
+    "license": "CC BY-NC-ND 3.0 US (no derivatives, non-commercial)",
+    "license_evidence": "https://raw.githubusercontent.com/hadley/r4ds/main/LICENSE",
+    "raw": [],
+    "key_points": [
+      "The website is free; the book uses the tidyverse packages.",
+      "ggplot2 implements the grammar of graphics: data, aesthetic mappings (aes) and geometric objects (geom_point, geom_smooth) as layers.",
+      "The first chapter builds a scatterplot of penguin body mass against flipper length with a best-fit line, step by step.",
+      "geom_smooth(method = \"lm\") draws a least-squares line on a plot."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-robolectric",
+    "title": "Robolectric documentation and the Android guide to Robolectric",
+    "authors": "Robolectric project (Google-maintained); Android Developers",
+    "year": null,
+    "type": "docs",
+    "url": "https://robolectric.org/",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "stack: Robolectric 4.14.1",
+      "matching: tutor app screens for offers"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw https://raw.githubusercontent.com/robolectric/robolectric.github.io/main/docs/index.md, https://raw.githubusercontent.com/robolectric/robolectric/master/README.md, and the extracted text of https://developer.android.com/training/testing/local-tests/robolectric (272 kB, not saved). robolectric.org itself is blocked here.",
+    "credibility": 90,
+    "relevancy": 88,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Maker's own docs plus the official Android page.",
+      "relevancy": "The app's Compose screen tests and Roborazzi screenshots run on Robolectric 4.14.1.",
+      "impact": "Android page says most Google apps rely heavily on it; stars not checked."
+    },
+    "license": "MIT (code); docs site license not stated in the docs repo",
+    "license_evidence": "https://raw.githubusercontent.com/robolectric/robolectric/master/LICENSE (MIT); no LICENSE file found at robolectric.github.io main",
+    "raw": [],
+    "key_points": [
+      "Robolectric runs Android tests inside the JVM in seconds, with no emulator.",
+      "It simulates enough of Android for unit tests and most UI tests, but it has no real screen and some APIs are partial.",
+      "Its fakes of Android classes are called shadows.",
+      "The Android guide advises: use Robolectric for unit tests only as a last resort; refactor code so it runs without it where possible."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-roborazzi",
+    "title": "Roborazzi README (screenshot testing on the JVM)",
+    "authors": "Takahiro Menju (takahirom) and contributors",
+    "year": null,
+    "type": "tool",
+    "url": "https://github.com/takahirom/roborazzi",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "stack: Roborazzi 1.46.1 (feature/teacher/screenshots)"
+    ],
+    "review": "main parts",
+    "review_note": "Read the raw README https://raw.githubusercontent.com/takahirom/roborazzi/main/README.md (95 kB): why, setup, Gradle tasks, RoborazziRule, comparison with Paparazzi.",
+    "credibility": 85,
+    "relevancy": 92,
+    "impact": 65,
+    "evidence": {
+      "credibility": "The maker's own documentation; a single maintainer project with many contributors.",
+      "relevancy": "The app's screenshot tests use Roborazzi 1.46.1 pinned to AGP 8.7.3 (libs.versions.toml comment).",
+      "impact": "Known in the Android niche (used in the DroidKaigi app); stars not checked."
+    },
+    "license": "Apache-2.0",
+    "license_evidence": "https://raw.githubusercontent.com/takahirom/roborazzi/main/LICENSE",
+    "raw": [],
+    "key_points": [
+      "Roborazzi captures screenshots of Compose or View UI in JVM tests with Robolectric Native Graphics (from Robolectric 4.10).",
+      "Its Gradle plugin adds record, verify and compare tasks, for example recordRoborazziDebug and compareRoborazziDebug.",
+      "Record mode writes the reference images; verify mode fails the test when a new image differs.",
+      "A screenshot test catches visual regressions that assertion tests miss."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-room",
+    "title": "Save data in a local database using Room",
+    "authors": "Android Developers (Google)",
+    "year": null,
+    "type": "docs",
+    "url": "https://developer.android.com/training/data-storage/room",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "stack: Room 2.6.1 (KSP)",
+      "learning app: keep answers offline and send them later",
+      "learning app: games that work offline"
+    ],
+    "review": "main parts",
+    "review_note": "Downloaded https://developer.android.com/training/data-storage/room (291 kB HTML, too large to save) and read the extracted text: purpose, setup, the three components. The page now shows Room 3.0 (androidx.room3) setup; many apps still use Room 2.6.1.",
+    "credibility": 95,
+    "relevancy": 85,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official Jetpack documentation.",
+      "relevancy": "Room is the local source of truth of an Android app; an offline queue of exam answers would sit in it.",
+      "impact": "Recommended SQLite layer on Android; numbers not checked."
+    },
+    "license": "CC BY 2.5 (text); Apache-2.0 (code samples)",
+    "license_evidence": "https://developer.android.com/license",
+    "raw": [],
+    "key_points": [
+      "Room is an abstraction layer over SQLite with compile-time checks of SQL queries and annotations that remove boilerplate.",
+      "Three parts: the database class, data entities (tables) and data access objects (DAOs, the query methods).",
+      "Google recommends Room over the raw SQLite APIs.",
+      "Room is for on-device data; for sync with a backend, pair it with WorkManager and a custom backend.",
+      "Note: the current page documents Room 3.0 (package androidx.room3, KSP only); the app pins Room 2.6.1, so check the version of each example."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "mobile-statsmodels-ols",
+    "title": "statsmodels: Linear Regression (OLS, WLS, GLS)",
+    "authors": "statsmodels developers",
+    "year": null,
+    "type": "docs",
+    "url": "https://www.statsmodels.org/stable/regression.html",
+    "free": true,
+    "area": "mobile",
+    "serves": [
+      "market model: fit a straight line",
+      "market model: chart of the fit",
+      "market model: low-to-high range of an estimate"
+    ],
+    "review": "full",
+    "review_note": "Read the full raw source https://raw.githubusercontent.com/statsmodels/statsmodels/main/docs/source/regression.rst (7 kB). The OLS example notebook was not opened.",
+    "credibility": 90,
+    "relevancy": 85,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official documentation of a peer-used statistics library.",
+      "relevancy": "OLS gives slope, intercept, standard errors and R-squared, which the report of a market model and its low-to-high range need.",
+      "impact": "Standard Python statistics library; numbers not checked."
+    },
+    "license": "BSD-3-Clause",
+    "license_evidence": "https://raw.githubusercontent.com/statsmodels/statsmodels/main/LICENSE.txt",
+    "raw": [],
+    "key_points": [
+      "The module fits Y = X beta + epsilon by ordinary, weighted, generalized and feasible generalized least squares.",
+      "OLS assumes independent errors with equal variance; WLS handles unequal variances; GLSAR handles autocorrelated errors.",
+      "You add the intercept column yourself with sm.add_constant, then call sm.OLS(y, X).fit().",
+      "All regression classes share the same methods and result structure."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "mobile",
+    "id": "mobile-kotlin-tour",
+    "title": "Kotlin tour (kotlinlang.org): Hello world, null safety, classes",
+    "authors": "JetBrains and the Kotlin team",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://kotlinlang.org/docs/kotlin-tour-welcome.html",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: Kotlin"
+    ],
+    "review": "main parts",
+    "review_note": "Read the tour chapters Hello world, Null safety and Classes in full and the repository license (cache/txt/mobile-kotlin-tour/). Basic types, collections, control flow and functions chapters were not opened.",
+    "credibility": 95,
+    "relevancy": 86,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official Kotlin documentation (JetBrains/kotlin-web-site).",
+      "relevancy": "The shortest official start in the language of the Android apps.",
+      "impact": "Official tour of a language used by most Android developers; numbers not checked."
+    },
+    "license": "Apache-2.0",
+    "license_evidence": "cache/txt/mobile-kotlin-tour/4-license.txt",
+    "quotes": [
+      {
+        "text": "Null safety detects potential problems with null values at compile time, rather than at run time.",
+        "file": "cache/txt/mobile-kotlin-tour/2-null-safety.txt"
+      }
+    ],
+    "key_points": [
+      "println() prints a line; a function is a named set of instructions.",
+      "val declares a read-only variable; var a mutable one; prefer val.",
+      "Null safety: a type allows null only when declared with ?, and the compiler checks it.",
+      "Use safe calls (?.) and the Elvis operator (?:) to handle missing values.",
+      "A class declares properties; class Contact(val id: Int, var email: String) creates objects with those properties."
+    ]
+  },
+  {
+    "area": "mobile",
+    "id": "mobile-compose-tutorial",
+    "title": "Jetpack Compose tutorial and the codelab 'Jetpack Compose basics'",
+    "authors": "Android Developers (Google)",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://developer.android.com/develop/ui/compose/tutorial",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: Android",
+      "stack: Jetpack Compose"
+    ],
+    "review": "main parts",
+    "review_note": "Read the Compose tutorial page in full (composable functions, layouts, Material Design, lists and animations) and the first half of the codelab 'Jetpack Compose basics' (composables, layouts, state) in cache/txt/mobile-compose-tutorial/.",
+    "credibility": 95,
+    "relevancy": 86,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official Android documentation.",
+      "relevancy": "The hands-on start for the screens of a tutor or family app.",
+      "impact": "Official tutorial of the main Android UI toolkit; numbers not checked."
+    },
+    "license": "Apache-2.0 (Android documentation, unless noted)",
+    "license_evidence": "cache/txt/license-pages/0-android.txt",
+    "quotes": [
+      {
+        "text": "Jetpack Compose is built around composable functions.",
+        "file": "cache/txt/mobile-compose-tutorial/0-tutorial.txt"
+      }
+    ],
+    "key_points": [
+      "Compose builds Android UI with Kotlin functions instead of XML layouts.",
+      "A composable is a function marked @Composable that can call other composables.",
+      "setContent defines the layout of an activity; Text, Row, Column and Image are basic composables.",
+      "Small reusable composables form a library of UI parts, each responsible for one part of the screen."
+    ]
+  },
+  {
+    "area": "mobile",
+    "id": "mobile-python-tutorial",
+    "title": "The Python Tutorial (docs.python.org)",
+    "authors": "Python Software Foundation",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://docs.python.org/3/tutorial/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: Python for data work"
+    ],
+    "review": "main parts",
+    "review_note": "Read the index, 'An Informal Introduction to Python', 'More Control Flow Tools' and 'Data Structures' (openings and main parts), and the license page (cache/txt/mobile-python-tutorial/).",
+    "credibility": 95,
+    "relevancy": 62,
+    "impact": 90,
+    "evidence": {
+      "credibility": "Official Python documentation.",
+      "relevancy": "Python is useful for data analysis of a market model, not for the app itself.",
+      "impact": "Official tutorial of a top language; numbers not checked."
+    },
+    "license": "PSF License (documentation)",
+    "license_evidence": "cache/txt/mobile-python-tutorial/3-license.txt",
+    "quotes": [
+      {
+        "text": "Comments in Python start with the hash character, #, and extend to the end of the physical line.",
+        "file": "cache/txt/mobile-python-tutorial/1-introduction.txt"
+      }
+    ],
+    "key_points": [
+      "Python can be tried at the interactive prompt; comments start with #.",
+      "Numbers, strings and lists are the first data types.",
+      "Control flow: if, for over sequences, range(), functions with def.",
+      "Data structures: lists, tuples, sets and dictionaries."
+    ]
+  },
+  {
+    "area": "mobile",
+    "id": "mobile-think-python",
+    "title": "Think Python, 3rd edition",
+    "authors": "Allen B. Downey",
+    "year": 2024,
+    "type": "book",
+    "url": "https://allendowney.github.io/ThinkPython/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: Python for data work",
+      "learning to learn"
+    ],
+    "review": "main parts",
+    "review_note": "Read the home page and chapter 1 'Programming as a way of thinking' (cache/txt/mobile-think-python/); the README was 107 words.",
+    "credibility": 85,
+    "relevancy": 60,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Known textbook author; published by O'Reilly.",
+      "relevancy": "A gentle first programming book; background for data scripts.",
+      "impact": "Widely used free textbook; numbers not checked."
+    },
+    "license": "Creative Commons (badge on the home page; exact variant not confirmed in the saved text)",
+    "license_evidence": "cache/txt/mobile-think-python/0-home.txt",
+    "quotes": [
+      {
+        "text": "The first goal of this book is to teach you how to program in Python.",
+        "file": "cache/txt/mobile-think-python/1-ch1.txt"
+      }
+    ],
+    "key_points": [
+      "Two goals: learn Python and learn to think like a computer scientist.",
+      "Chapter 1 introduces arithmetic, values and types.",
+      "Free to read online under a Creative Commons license."
+    ]
+  },
+  {
+    "area": "mobile",
+    "id": "mobile-automate-boring-stuff",
+    "title": "Automate the Boring Stuff with Python, 3rd edition",
+    "authors": "Al Sweigart",
+    "year": 2025,
+    "type": "book",
+    "url": "https://automatetheboringstuff.com/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: Python for data work",
+      "operations: automate office tasks"
+    ],
+    "review": "main parts",
+    "review_note": "Read the home page, the Introduction and chapter 1 'Python Basics' (cache/txt/mobile-automate-boring-stuff/).",
+    "credibility": 78,
+    "relevancy": 62,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Popular practitioner book from No Starch Press.",
+      "relevancy": "Small scripts can automate files and spreadsheets of a small team.",
+      "impact": "Over 500,000 copies sold (stated on the home page)."
+    },
+    "license": "Creative Commons (free to read online)",
+    "license_evidence": "cache/txt/mobile-automate-boring-stuff/0-home.txt",
+    "quotes": [
+      {
+        "text": "By Al Sweigart. Over 500,000 copies sold. Free to read under a Creative Commons license.",
+        "file": "cache/txt/mobile-automate-boring-stuff/0-home.txt"
+      }
+    ],
+    "key_points": [
+      "Programming for office workers: automate repetitive tasks with short Python programs.",
+      "Chapter 1 covers expressions, data types, variables and the first program.",
+      "Over 500,000 copies sold; free to read online."
+    ]
+  },
+  {
+    "area": "mobile",
+    "id": "mobile-cs50p",
+    "title": "CS50's Introduction to Programming with Python",
+    "authors": "David J. Malan (Harvard)",
+    "year": 2024,
+    "type": "course",
+    "url": "https://cs50.harvard.edu/python/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: Python for data work"
+    ],
+    "review": "main parts",
+    "review_note": "Read the course home, the full notes of lecture 0 'Functions, Variables' and the license (cache/txt/mobile-cs50p/).",
+    "credibility": 88,
+    "relevancy": 60,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Harvard course with full notes.",
+      "relevancy": "A structured first course in Python.",
+      "impact": "CS50 reaches millions of learners; numbers for this course not checked."
+    },
+    "license": "CC BY-NC-SA 4.0",
+    "license_evidence": "cache/txt/mobile-cs50p/2-license.txt",
+    "quotes": [
+      {
+        "text": "This is a famous canonical program that nearly all coders write during their learning process.",
+        "file": "cache/txt/mobile-cs50p/1-notes0.txt"
+      }
+    ],
+    "key_points": [
+      "Lecture 0 starts with print('hello, world') in an editor and the terminal.",
+      "Functions take arguments and can return values; variables hold values.",
+      "Strings, integers and floats with their methods."
+    ]
+  },
+  {
+    "area": "mobile",
+    "id": "mobile-hopr",
+    "title": "Hands-On Programming with R",
+    "authors": "Garrett Grolemund",
+    "year": 2014,
+    "type": "book",
+    "url": "https://rstudio-education.github.io/hopr/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: R for data work"
+    ],
+    "review": "main parts",
+    "review_note": "Read the home page, the preface, the license, the chapter 'The Very Basics' (main parts) and the short dice project page (cache/txt/mobile-hopr/).",
+    "credibility": 80,
+    "relevancy": 55,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Book by an RStudio educator, published by O'Reilly.",
+      "relevancy": "R is an option for statistics of a market model; not part of the app stack.",
+      "impact": "Known free R book; numbers not checked."
+    },
+    "license": "CC BY-NC-ND 4.0",
+    "license_evidence": "cache/txt/mobile-hopr/0-home.txt",
+    "quotes": [
+      {
+        "text": "The chapters in the book are arranged according to three practical projects",
+        "file": "cache/txt/mobile-hopr/4-preface.txt"
+      }
+    ],
+    "key_points": [
+      "Three practical projects teach R, spanning several chapters each.",
+      "The basics: the R console, objects, functions and writing your own function.",
+      "The projects teach the logistics of data science: store, retrieve and change data."
+    ]
+  },
+  {
+    "area": "mobile",
+    "id": "mobile-r-intro",
+    "title": "An Introduction to R (R manuals)",
+    "authors": "W. N. Venables, D. M. Smith and the R Core Team",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://cran.r-project.org/doc/manuals/r-release/R-intro.html",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "stack: R for data work"
+    ],
+    "review": "main parts",
+    "review_note": "Read the table of contents and the first chapters (introduction, simple manipulations, index vectors) of the HTML manual (cache/txt/mobile-r-intro/0-intro.txt, about 39,500 words in total; the rest skimmed).",
+    "credibility": 95,
+    "relevancy": 55,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official manual of the R project.",
+      "relevancy": "Reference for R if a person chooses R for statistics; background only.",
+      "impact": "Official R manual; numbers not checked."
+    },
+    "license": "Permission to copy and distribute (GNU-style manual notice)",
+    "license_evidence": "cache/txt/mobile-r-intro/0-intro.txt",
+    "quotes": [
+      {
+        "text": "Executing commands from or diverting output to a file",
+        "file": "cache/txt/mobile-r-intro/0-intro.txt"
+      }
+    ],
+    "key_points": [
+      "R is an environment for data manipulation, calculation and graphics.",
+      "Vectors are the basic data; index vectors select and change subsets of a data set.",
+      "The manual is long and terse; a beginner book is easier first."
+    ]
+  }
+]

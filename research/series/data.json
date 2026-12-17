@@ -1,0 +1,3950 @@
+[
+ {
+  "series_id": "idn-se-prm-enrl",
+  "title": "Pupils enrolled in primary education (SD + MI)",
+  "unit": "pupils",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-education",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_prm_enrl--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_prm_enrl--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 28508964.0
+   },
+   {
+    "x": "2001",
+    "y": 28690132.0
+   },
+   {
+    "x": "2002",
+    "y": 28926376.0
+   },
+   {
+    "x": "2003",
+    "y": 29050834.0
+   },
+   {
+    "x": "2004",
+    "y": 29142092.0
+   },
+   {
+    "x": "2005",
+    "y": 29149746.0
+   },
+   {
+    "x": "2006",
+    "y": 28982708.0
+   },
+   {
+    "x": "2007",
+    "y": 29796704.0
+   },
+   {
+    "x": "2008",
+    "y": 29498266.0
+   },
+   {
+    "x": "2009",
+    "y": 29901052.0
+   },
+   {
+    "x": "2010",
+    "y": 30341821.0
+   },
+   {
+    "x": "2011",
+    "y": 30662441.0
+   },
+   {
+    "x": "2012",
+    "y": 30784378.0
+   },
+   {
+    "x": "2013",
+    "y": 30039450.0
+   },
+   {
+    "x": "2014",
+    "y": 29794400.0
+   },
+   {
+    "x": "2015",
+    "y": 29699771.0
+   },
+   {
+    "x": "2016",
+    "y": 29438773.0
+   },
+   {
+    "x": "2017",
+    "y": 29339177.0
+   },
+   {
+    "x": "2018",
+    "y": 29367137.0
+   },
+   {
+    "x": "2019",
+    "y": 29120793.0
+   },
+   {
+    "x": "2020",
+    "y": 29329969.0
+   },
+   {
+    "x": "2021",
+    "y": 29241826.0
+   },
+   {
+    "x": "2022",
+    "y": 28829725.0
+   },
+   {
+    "x": "2023",
+    "y": 28619329.0
+   },
+   {
+    "x": "2024",
+    "y": 28994990.0
+   },
+   {
+    "x": "2025",
+    "y": 28684389.0
+   }
+  ],
+  "note": "World Bank WDI indicator SE.PRM.ENRL mirrored by open-numbers (Gapminder). UIS count. Includes madrasah (MI) under the religious affairs ministry, so it is higher than the Dapodik count of SD only."
+ },
+ {
+  "series_id": "idn-se-sec-enrl",
+  "title": "Pupils enrolled in secondary education (SMP, SMA, SMK and madrasah)",
+  "unit": "pupils",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-education",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_sec_enrl--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_sec_enrl--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 14720390.0
+   },
+   {
+    "x": "2001",
+    "y": 14828085.0
+   },
+   {
+    "x": "2002",
+    "y": 15140713.0
+   },
+   {
+    "x": "2003",
+    "y": 15872535.0
+   },
+   {
+    "x": "2004",
+    "y": 16353933.0
+   },
+   {
+    "x": "2005",
+    "y": 15993187.0
+   },
+   {
+    "x": "2006",
+    "y": 16797808.0
+   },
+   {
+    "x": "2007",
+    "y": 18716928.0
+   },
+   {
+    "x": "2008",
+    "y": 18314900.0
+   },
+   {
+    "x": "2009",
+    "y": 19520704.0
+   },
+   {
+    "x": "2010",
+    "y": 19975916.0
+   },
+   {
+    "x": "2011",
+    "y": 20777856.0
+   },
+   {
+    "x": "2012",
+    "y": 21445796.0
+   },
+   {
+    "x": "2013",
+    "y": 21986770.0
+   },
+   {
+    "x": "2014",
+    "y": 22434701.0
+   },
+   {
+    "x": "2015",
+    "y": 23554344.0
+   },
+   {
+    "x": "2016",
+    "y": 23472188.0
+   },
+   {
+    "x": "2017",
+    "y": 24209786.0
+   },
+   {
+    "x": "2018",
+    "y": 24696648.0
+   },
+   {
+    "x": "2019",
+    "y": 25438313.0
+   },
+   {
+    "x": "2020",
+    "y": 26230892.0
+   },
+   {
+    "x": "2021",
+    "y": 26806366.0
+   },
+   {
+    "x": "2022",
+    "y": 27084200.0
+   },
+   {
+    "x": "2023",
+    "y": 26883110.0
+   },
+   {
+    "x": "2024",
+    "y": 27995517.0
+   },
+   {
+    "x": "2025",
+    "y": 27835491.0
+   }
+  ],
+  "note": "World Bank WDI indicator SE.SEC.ENRL mirrored by open-numbers (Gapminder). Lower plus upper secondary (SMP/MTs + SMA/SMK/MA). The source does not split SMA from SMK here."
+ },
+ {
+  "series_id": "idn-se-sec-enrl-vo",
+  "title": "Pupils in vocational secondary programmes (mostly SMK)",
+  "unit": "pupils",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-education",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_sec_enrl_vo--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_sec_enrl_vo--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 1882061.0
+   },
+   {
+    "x": "2001",
+    "y": 1933937.0
+   },
+   {
+    "x": "2002",
+    "y": 2027464.0
+   },
+   {
+    "x": "2003",
+    "y": 2099753.0
+   },
+   {
+    "x": "2004",
+    "y": 2198443.0
+   },
+   {
+    "x": "2005",
+    "y": 2164068.0
+   },
+   {
+    "x": "2006",
+    "y": 2231927.0
+   },
+   {
+    "x": "2007",
+    "y": 2401732.0
+   },
+   {
+    "x": "2008",
+    "y": 2738962.0
+   },
+   {
+    "x": "2009",
+    "y": 3095704.0
+   },
+   {
+    "x": "2010",
+    "y": 3319068.0
+   },
+   {
+    "x": "2011",
+    "y": 3737158.0
+   },
+   {
+    "x": "2012",
+    "y": 4019157.0
+   },
+   {
+    "x": "2013",
+    "y": 4189519.0
+   },
+   {
+    "x": "2014",
+    "y": 4199657.0
+   },
+   {
+    "x": "2015",
+    "y": 4211245.0
+   },
+   {
+    "x": "2016",
+    "y": 4334987.0
+   },
+   {
+    "x": "2017",
+    "y": 4682913.0
+   },
+   {
+    "x": "2018",
+    "y": 4904031.0
+   }
+  ],
+  "note": "World Bank WDI indicator SE.SEC.ENRL.VO mirrored by open-numbers (Gapminder). Series stops at 2018 in this mirror."
+ },
+ {
+  "series_id": "idn-se-prm-enrr",
+  "title": "Gross enrolment ratio, primary",
+  "unit": "% of official age group",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-education",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_prm_enrr--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_prm_enrr--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 108.9936
+   },
+   {
+    "x": "2001",
+    "y": 109.4304
+   },
+   {
+    "x": "2002",
+    "y": 110.1169
+   },
+   {
+    "x": "2003",
+    "y": 110.1767
+   },
+   {
+    "x": "2004",
+    "y": 109.6788
+   },
+   {
+    "x": "2005",
+    "y": 109.0171
+   },
+   {
+    "x": "2006",
+    "y": 107.6725
+   },
+   {
+    "x": "2007",
+    "y": 110.4217
+   },
+   {
+    "x": "2008",
+    "y": 109.3337
+   },
+   {
+    "x": "2009",
+    "y": 110.9923
+   },
+   {
+    "x": "2010",
+    "y": 113.0108
+   },
+   {
+    "x": "2011",
+    "y": 114.6841
+   },
+   {
+    "x": "2012",
+    "y": 115.2011
+   },
+   {
+    "x": "2013",
+    "y": 111.6567
+   },
+   {
+    "x": "2014",
+    "y": 109.6596
+   },
+   {
+    "x": "2015",
+    "y": 107.9835
+   },
+   {
+    "x": "2016",
+    "y": 105.9224
+   },
+   {
+    "x": "2017",
+    "y": 104.3825
+   },
+   {
+    "x": "2018",
+    "y": 103.2995
+   },
+   {
+    "x": "2019",
+    "y": 101.2647
+   },
+   {
+    "x": "2020",
+    "y": 100.9519
+   },
+   {
+    "x": "2021",
+    "y": 100.3097
+   },
+   {
+    "x": "2022",
+    "y": 98.7009
+   },
+   {
+    "x": "2023",
+    "y": 98.1566
+   },
+   {
+    "x": "2024",
+    "y": 100.0363
+   },
+   {
+    "x": "2025",
+    "y": 100.3714
+   }
+  ],
+  "note": "World Bank WDI indicator SE.PRM.ENRR mirrored by open-numbers (Gapminder). Gross ratio can pass 100 % because over-age and under-age pupils count."
+ },
+ {
+  "series_id": "idn-se-sec-enrr",
+  "title": "Gross enrolment ratio, secondary",
+  "unit": "% of official age group",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-education",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_sec_enrr--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_sec_enrr--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 55.5976
+   },
+   {
+    "x": "2001",
+    "y": 56.2273
+   },
+   {
+    "x": "2002",
+    "y": 57.6466
+   },
+   {
+    "x": "2003",
+    "y": 60.7245
+   },
+   {
+    "x": "2004",
+    "y": 62.9759
+   },
+   {
+    "x": "2005",
+    "y": 61.6383
+   },
+   {
+    "x": "2006",
+    "y": 64.6422
+   },
+   {
+    "x": "2007",
+    "y": 71.8545
+   },
+   {
+    "x": "2008",
+    "y": 70.1684
+   },
+   {
+    "x": "2009",
+    "y": 74.5036
+   },
+   {
+    "x": "2010",
+    "y": 75.6519
+   },
+   {
+    "x": "2011",
+    "y": 78.1331
+   },
+   {
+    "x": "2012",
+    "y": 80.0927
+   },
+   {
+    "x": "2013",
+    "y": 81.8897
+   },
+   {
+    "x": "2014",
+    "y": 83.556
+   },
+   {
+    "x": "2015",
+    "y": 87.8423
+   },
+   {
+    "x": "2016",
+    "y": 87.8192
+   },
+   {
+    "x": "2017",
+    "y": 90.9455
+   },
+   {
+    "x": "2018",
+    "y": 92.8121
+   },
+   {
+    "x": "2019",
+    "y": 94.9467
+   },
+   {
+    "x": "2020",
+    "y": 96.9346
+   },
+   {
+    "x": "2021",
+    "y": 97.8441
+   },
+   {
+    "x": "2022",
+    "y": 97.8168
+   },
+   {
+    "x": "2023",
+    "y": 96.0002
+   },
+   {
+    "x": "2024",
+    "y": 98.8364
+   },
+   {
+    "x": "2025",
+    "y": 97.1702
+   }
+  ],
+  "note": "World Bank WDI indicator SE.SEC.ENRR mirrored by open-numbers (Gapminder)."
+ },
+ {
+  "series_id": "idn-se-ter-enrr",
+  "title": "Gross enrolment ratio, tertiary",
+  "unit": "% of official age group",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-education",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_ter_enrr--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_ter_enrr--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 14.8106
+   },
+   {
+    "x": "2001",
+    "y": 14.123
+   },
+   {
+    "x": "2002",
+    "y": 14.6825
+   },
+   {
+    "x": "2003",
+    "y": 15.7723
+   },
+   {
+    "x": "2004",
+    "y": 16.1766
+   },
+   {
+    "x": "2005",
+    "y": 16.6967
+   },
+   {
+    "x": "2006",
+    "y": 16.7672
+   },
+   {
+    "x": "2007",
+    "y": 17.5766
+   },
+   {
+    "x": "2008",
+    "y": 20.5209
+   },
+   {
+    "x": "2009",
+    "y": 22.6933
+   },
+   {
+    "x": "2010",
+    "y": 23.4159
+   },
+   {
+    "x": "2011",
+    "y": 25.0274
+   },
+   {
+    "x": "2012",
+    "y": 29.0425
+   },
+   {
+    "x": "2013",
+    "y": 29.8945
+   },
+   {
+    "x": "2014",
+    "y": 29.9905
+   },
+   {
+    "x": "2015",
+    "y": 32.459
+   },
+   {
+    "x": "2016",
+    "y": 34.8307
+   },
+   {
+    "x": "2017",
+    "y": 35.967
+   },
+   {
+    "x": "2018",
+    "y": 36.1495
+   },
+   {
+    "x": "2019",
+    "y": 37.3231
+   },
+   {
+    "x": "2020",
+    "y": 38.1651
+   },
+   {
+    "x": "2021",
+    "y": 40.6293
+   },
+   {
+    "x": "2022",
+    "y": 42.326
+   },
+   {
+    "x": "2023",
+    "y": 44.8813
+   }
+  ],
+  "note": "World Bank WDI indicator SE.TER.ENRR mirrored by open-numbers (Gapminder)."
+ },
+ {
+  "series_id": "idn-se-prm-nenr",
+  "title": "Net enrolment rate, primary",
+  "unit": "% of official age group",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-education",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_prm_nenr--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_prm_nenr--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2001",
+    "y": 91.9432
+   },
+   {
+    "x": "2002",
+    "y": 91.3272
+   },
+   {
+    "x": "2003",
+    "y": 90.6413
+   },
+   {
+    "x": "2004",
+    "y": 89.7371
+   },
+   {
+    "x": "2005",
+    "y": 88.9308
+   },
+   {
+    "x": "2006",
+    "y": 91.7917
+   },
+   {
+    "x": "2007",
+    "y": 93.8158
+   },
+   {
+    "x": "2008",
+    "y": 93.1342
+   },
+   {
+    "x": "2009",
+    "y": 93.7611
+   },
+   {
+    "x": "2010",
+    "y": 94.2295
+   },
+   {
+    "x": "2011",
+    "y": 93.7381
+   },
+   {
+    "x": "2012",
+    "y": 92.8532
+   },
+   {
+    "x": "2013",
+    "y": 90.5756
+   },
+   {
+    "x": "2014",
+    "y": 90.0006
+   },
+   {
+    "x": "2016",
+    "y": 92.7727
+   },
+   {
+    "x": "2017",
+    "y": 94.0978
+   },
+   {
+    "x": "2018",
+    "y": 93.4963
+   }
+  ],
+  "note": "World Bank WDI indicator SE.PRM.NENR mirrored by open-numbers (Gapminder)."
+ },
+ {
+  "series_id": "idn-se-sec-nenr",
+  "title": "Net enrolment rate, secondary",
+  "unit": "% of official age group",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-education",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_sec_nenr--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_sec_nenr--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2001",
+    "y": 49.59
+   },
+   {
+    "x": "2002",
+    "y": 50.8015
+   },
+   {
+    "x": "2003",
+    "y": 53.4656
+   },
+   {
+    "x": "2004",
+    "y": 54.8974
+   },
+   {
+    "x": "2005",
+    "y": 53.3964
+   },
+   {
+    "x": "2006",
+    "y": 57.5779
+   },
+   {
+    "x": "2007",
+    "y": 64.8416
+   },
+   {
+    "x": "2008",
+    "y": 64.0263
+   },
+   {
+    "x": "2009",
+    "y": 64.7655
+   },
+   {
+    "x": "2010",
+    "y": 66.649
+   },
+   {
+    "x": "2011",
+    "y": 72.9192
+   },
+   {
+    "x": "2012",
+    "y": 74.177
+   },
+   {
+    "x": "2013",
+    "y": 75.3603
+   },
+   {
+    "x": "2014",
+    "y": 75.2127
+   },
+   {
+    "x": "2015",
+    "y": 75.7719
+   },
+   {
+    "x": "2018",
+    "y": 78.7311
+   }
+  ],
+  "note": "World Bank WDI indicator SE.SEC.NENR mirrored by open-numbers (Gapminder)."
+ },
+ {
+  "series_id": "idn-se-prm-tchr",
+  "title": "Teachers in primary education",
+  "unit": "teachers",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-education",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_prm_tchr--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_prm_tchr--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 1288965.0
+   },
+   {
+    "x": "2001",
+    "y": 1289720.0
+   },
+   {
+    "x": "2002",
+    "y": 1383914.0
+   },
+   {
+    "x": "2003",
+    "y": 1431486.0
+   },
+   {
+    "x": "2004",
+    "y": 1447984.0
+   },
+   {
+    "x": "2005",
+    "y": 1427974.0
+   },
+   {
+    "x": "2006",
+    "y": 1525400.0
+   },
+   {
+    "x": "2007",
+    "y": 1583589.0
+   },
+   {
+    "x": "2008",
+    "y": 1425828.0
+   },
+   {
+    "x": "2009",
+    "y": 1511977.0
+   },
+   {
+    "x": "2010",
+    "y": 1595955.0
+   },
+   {
+    "x": "2011",
+    "y": 1615479.0
+   },
+   {
+    "x": "2012",
+    "y": 1655764.0
+   },
+   {
+    "x": "2013",
+    "y": 1870834.0
+   },
+   {
+    "x": "2014",
+    "y": 1801909.0
+   },
+   {
+    "x": "2016",
+    "y": 2106887.0
+   },
+   {
+    "x": "2017",
+    "y": 1827213.0
+   },
+   {
+    "x": "2018",
+    "y": 1727377.0
+   },
+   {
+    "x": "2019",
+    "y": 1771614.0
+   },
+   {
+    "x": "2020",
+    "y": 1445912.0
+   },
+   {
+    "x": "2021",
+    "y": 1506717.0
+   },
+   {
+    "x": "2022",
+    "y": 1446837.0
+   },
+   {
+    "x": "2023",
+    "y": 1464336.0
+   },
+   {
+    "x": "2024",
+    "y": 1485262.0
+   },
+   {
+    "x": "2025",
+    "y": 1509890.0
+   }
+  ],
+  "note": "World Bank WDI indicator SE.PRM.TCHR mirrored by open-numbers (Gapminder). Head count; definitions changed in some years (2013, 2016, 2020 jumps)."
+ },
+ {
+  "series_id": "idn-se-sec-tchr",
+  "title": "Teachers in secondary education",
+  "unit": "teachers",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-education",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_sec_tchr--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_sec_tchr--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 1010196.0
+   },
+   {
+    "x": "2001",
+    "y": 1040081.0
+   },
+   {
+    "x": "2002",
+    "y": 1114798.0
+   },
+   {
+    "x": "2003",
+    "y": 1115098.0
+   },
+   {
+    "x": "2004",
+    "y": 1151624.0
+   },
+   {
+    "x": "2005",
+    "y": 1281677.0
+   },
+   {
+    "x": "2006",
+    "y": 1369424.0
+   },
+   {
+    "x": "2007",
+    "y": 1434874.0
+   },
+   {
+    "x": "2008",
+    "y": 1531383.0
+   },
+   {
+    "x": "2009",
+    "y": 1550054.0
+   },
+   {
+    "x": "2010",
+    "y": 1640533.0
+   },
+   {
+    "x": "2011",
+    "y": 1407035.0
+   },
+   {
+    "x": "2012",
+    "y": 1290585.0
+   },
+   {
+    "x": "2013",
+    "y": 1451842.0
+   },
+   {
+    "x": "2014",
+    "y": 1459756.0
+   },
+   {
+    "x": "2016",
+    "y": 1674317.0
+   },
+   {
+    "x": "2017",
+    "y": 1586484.0
+   },
+   {
+    "x": "2018",
+    "y": 1636970.0
+   },
+   {
+    "x": "2019",
+    "y": 1246401.0
+   },
+   {
+    "x": "2020",
+    "y": 1287874.0
+   },
+   {
+    "x": "2021",
+    "y": 1318658.0
+   },
+   {
+    "x": "2022",
+    "y": 1308952.0
+   },
+   {
+    "x": "2023",
+    "y": 1329636.0
+   },
+   {
+    "x": "2024",
+    "y": 1344174.0
+   },
+   {
+    "x": "2025",
+    "y": 1353459.0
+   }
+  ],
+  "note": "World Bank WDI indicator SE.SEC.TCHR mirrored by open-numbers (Gapminder). Head count; large jumps in 2011 and 2019 show definition changes."
+ },
+ {
+  "series_id": "idn-se-prm-enrl-tc-zs",
+  "title": "Pupil-teacher ratio, primary",
+  "unit": "pupils per teacher",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-education",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_prm_enrl_tc_zs--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_prm_enrl_tc_zs--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 22.1177
+   },
+   {
+    "x": "2001",
+    "y": 22.2452
+   },
+   {
+    "x": "2002",
+    "y": 20.9019
+   },
+   {
+    "x": "2003",
+    "y": 20.2942
+   },
+   {
+    "x": "2004",
+    "y": 20.126
+   },
+   {
+    "x": "2005",
+    "y": 20.4134
+   },
+   {
+    "x": "2006",
+    "y": 19.0001
+   },
+   {
+    "x": "2007",
+    "y": 18.8159
+   },
+   {
+    "x": "2008",
+    "y": 20.6885
+   },
+   {
+    "x": "2009",
+    "y": 19.7761
+   },
+   {
+    "x": "2010",
+    "y": 19.0117
+   },
+   {
+    "x": "2011",
+    "y": 18.9804
+   },
+   {
+    "x": "2012",
+    "y": 18.5922
+   },
+   {
+    "x": "2013",
+    "y": 16.0941
+   },
+   {
+    "x": "2014",
+    "y": 16.5593
+   },
+   {
+    "x": "2016",
+    "y": 13.9781
+   },
+   {
+    "x": "2017",
+    "y": 16.0637
+   },
+   {
+    "x": "2018",
+    "y": 17.0349
+   }
+  ],
+  "note": "World Bank WDI indicator SE.PRM.ENRL.TC.ZS mirrored by open-numbers (Gapminder)."
+ },
+ {
+  "series_id": "idn-se-sec-enrl-tc-zs",
+  "title": "Pupil-teacher ratio, secondary",
+  "unit": "pupils per teacher",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-education",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_sec_enrl_tc_zs--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_sec_enrl_tc_zs--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 14.5718
+   },
+   {
+    "x": "2001",
+    "y": 14.2567
+   },
+   {
+    "x": "2002",
+    "y": 13.5816
+   },
+   {
+    "x": "2003",
+    "y": 14.2342
+   },
+   {
+    "x": "2004",
+    "y": 14.2008
+   },
+   {
+    "x": "2005",
+    "y": 12.4783
+   },
+   {
+    "x": "2006",
+    "y": 12.2663
+   },
+   {
+    "x": "2007",
+    "y": 13.0443
+   },
+   {
+    "x": "2008",
+    "y": 11.9597
+   },
+   {
+    "x": "2009",
+    "y": 12.5936
+   },
+   {
+    "x": "2010",
+    "y": 12.1765
+   },
+   {
+    "x": "2011",
+    "y": 14.7671
+   },
+   {
+    "x": "2012",
+    "y": 16.6171
+   },
+   {
+    "x": "2013",
+    "y": 15.3753
+   },
+   {
+    "x": "2014",
+    "y": 15.4731
+   },
+   {
+    "x": "2016",
+    "y": 14.1149
+   },
+   {
+    "x": "2017",
+    "y": 15.3284
+   },
+   {
+    "x": "2018",
+    "y": 15.2071
+   }
+  ],
+  "note": "World Bank WDI indicator SE.SEC.ENRL.TC.ZS mirrored by open-numbers (Gapminder)."
+ },
+ {
+  "series_id": "idn-se-prm-tcaq-zs",
+  "title": "Trained teachers in primary education",
+  "unit": "% of primary teachers",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-education",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_prm_tcaq_zs--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_prm_tcaq_zs--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2023",
+    "y": 34.8669
+   },
+   {
+    "x": "2024",
+    "y": 33.5103
+   },
+   {
+    "x": "2025",
+    "y": 34.6902
+   }
+  ],
+  "note": "World Bank WDI indicator SE.PRM.TCAQ.ZS mirrored by open-numbers (Gapminder). \"Trained\" is the UIS definition (minimum pedagogical training), not the Indonesian teacher certification (sertifikasi)."
+ },
+ {
+  "series_id": "idn-se-sec-priv-zs",
+  "title": "Secondary enrolment in private institutions",
+  "unit": "% of total secondary",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-education",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_sec_priv_zs--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_sec_priv_zs--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2001",
+    "y": 42.7036
+   },
+   {
+    "x": "2002",
+    "y": 42.7212
+   },
+   {
+    "x": "2003",
+    "y": 42.9379
+   },
+   {
+    "x": "2004",
+    "y": 42.9423
+   },
+   {
+    "x": "2005",
+    "y": 44.1694
+   },
+   {
+    "x": "2006",
+    "y": 43.4885
+   },
+   {
+    "x": "2007",
+    "y": 47.1135
+   },
+   {
+    "x": "2008",
+    "y": 42.8854
+   },
+   {
+    "x": "2009",
+    "y": 43.2708
+   },
+   {
+    "x": "2010",
+    "y": 41.8304
+   },
+   {
+    "x": "2011",
+    "y": 41.4453
+   },
+   {
+    "x": "2012",
+    "y": 41.7128
+   },
+   {
+    "x": "2013",
+    "y": 40.9134
+   },
+   {
+    "x": "2014",
+    "y": 43.3557
+   },
+   {
+    "x": "2015",
+    "y": 41.1864
+   },
+   {
+    "x": "2016",
+    "y": 42.159
+   },
+   {
+    "x": "2017",
+    "y": 41.4908
+   },
+   {
+    "x": "2018",
+    "y": 42.1405
+   }
+  ],
+  "note": "World Bank WDI indicator SE.SEC.PRIV.ZS mirrored by open-numbers (Gapminder)."
+ },
+ {
+  "series_id": "idn-se-xpd-totl-gd-zs",
+  "title": "Government expenditure on education",
+  "unit": "% of GDP",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-education",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_xpd_totl_gd_zs--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_xpd_totl_gd_zs--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2001",
+    "y": 2.46
+   },
+   {
+    "x": "2002",
+    "y": 2.6457
+   },
+   {
+    "x": "2003",
+    "y": 3.218
+   },
+   {
+    "x": "2004",
+    "y": 2.7485
+   },
+   {
+    "x": "2005",
+    "y": 2.8728
+   },
+   {
+    "x": "2007",
+    "y": 3.0443
+   },
+   {
+    "x": "2008",
+    "y": 2.9019
+   },
+   {
+    "x": "2009",
+    "y": 3.5251
+   },
+   {
+    "x": "2010",
+    "y": 2.8123
+   },
+   {
+    "x": "2011",
+    "y": 3.1894
+   },
+   {
+    "x": "2012",
+    "y": 3.4075
+   },
+   {
+    "x": "2013",
+    "y": 3.359
+   },
+   {
+    "x": "2014",
+    "y": 3.288
+   },
+   {
+    "x": "2015",
+    "y": 3.5836
+   },
+   {
+    "x": "2016",
+    "y": 1.2102
+   },
+   {
+    "x": "2017",
+    "y": 1.0532
+   },
+   {
+    "x": "2018",
+    "y": 0.9944
+   },
+   {
+    "x": "2019",
+    "y": 0.9644
+   },
+   {
+    "x": "2020",
+    "y": 1.0159
+   },
+   {
+    "x": "2021",
+    "y": 1.0322
+   },
+   {
+    "x": "2022",
+    "y": 0.8639
+   },
+   {
+    "x": "2023",
+    "y": 1.2752
+   }
+  ],
+  "note": "World Bank WDI indicator SE.XPD.TOTL.GD.ZS mirrored by open-numbers (Gapminder). Break in 2016: the value falls from 3.58 to 1.21. Inference: a change of coverage (central government only), not a real cut. Do not chart across the break without a note."
+ },
+ {
+  "series_id": "idn-se-xpd-totl-gb-zs",
+  "title": "Government expenditure on education",
+  "unit": "% of government expenditure",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-education",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_xpd_totl_gb_zs--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--se_xpd_totl_gb_zs--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2001",
+    "y": 11.5939
+   },
+   {
+    "x": "2002",
+    "y": 14.369
+   },
+   {
+    "x": "2003",
+    "y": 16.2782
+   },
+   {
+    "x": "2004",
+    "y": 14.1703
+   },
+   {
+    "x": "2005",
+    "y": 15.1821
+   },
+   {
+    "x": "2007",
+    "y": 14.9399
+   },
+   {
+    "x": "2008",
+    "y": 13.6747
+   },
+   {
+    "x": "2009",
+    "y": 19.3081
+   },
+   {
+    "x": "2010",
+    "y": 16.6539
+   },
+   {
+    "x": "2011",
+    "y": 18.0055
+   },
+   {
+    "x": "2012",
+    "y": 18.0904
+   },
+   {
+    "x": "2013",
+    "y": 17.8483
+   },
+   {
+    "x": "2014",
+    "y": 17.9039
+   },
+   {
+    "x": "2015",
+    "y": 20.3589
+   },
+   {
+    "x": "2016",
+    "y": 11.3228
+   },
+   {
+    "x": "2017",
+    "y": 10.8804
+   },
+   {
+    "x": "2018",
+    "y": 10.1453
+   },
+   {
+    "x": "2019",
+    "y": 9.3426
+   },
+   {
+    "x": "2020",
+    "y": 9.3196
+   },
+   {
+    "x": "2021",
+    "y": 8.9656
+   },
+   {
+    "x": "2022",
+    "y": 8.7028
+   },
+   {
+    "x": "2025",
+    "y": 10.5571
+   }
+  ],
+  "note": "World Bank WDI indicator SE.XPD.TOTL.GB.ZS mirrored by open-numbers (Gapminder). Same break in 2016 as the % of GDP series."
+ },
+ {
+  "series_id": "idn-it-net-user-zs",
+  "title": "Individuals using the Internet",
+  "unit": "% of population",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-ict",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--it_net_user_zs--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--it_net_user_zs--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 0.9256
+   },
+   {
+    "x": "2001",
+    "y": 2.0186
+   },
+   {
+    "x": "2002",
+    "y": 2.1341
+   },
+   {
+    "x": "2003",
+    "y": 2.387
+   },
+   {
+    "x": "2004",
+    "y": 2.6003
+   },
+   {
+    "x": "2005",
+    "y": 3.602
+   },
+   {
+    "x": "2006",
+    "y": 4.7648
+   },
+   {
+    "x": "2007",
+    "y": 5.7863
+   },
+   {
+    "x": "2008",
+    "y": 7.9175
+   },
+   {
+    "x": "2009",
+    "y": 6.92
+   },
+   {
+    "x": "2010",
+    "y": 10.92
+   },
+   {
+    "x": "2011",
+    "y": 12.28
+   },
+   {
+    "x": "2012",
+    "y": 14.52
+   },
+   {
+    "x": "2013",
+    "y": 14.94
+   },
+   {
+    "x": "2014",
+    "y": 17.1432
+   },
+   {
+    "x": "2015",
+    "y": 22.0627
+   },
+   {
+    "x": "2016",
+    "y": 25.4474
+   },
+   {
+    "x": "2017",
+    "y": 32.3358
+   },
+   {
+    "x": "2018",
+    "y": 39.9046
+   },
+   {
+    "x": "2019",
+    "y": 47.6906
+   },
+   {
+    "x": "2020",
+    "y": 53.7265
+   },
+   {
+    "x": "2021",
+    "y": 62.1045
+   },
+   {
+    "x": "2022",
+    "y": 66.4846
+   },
+   {
+    "x": "2023",
+    "y": 69.2084
+   },
+   {
+    "x": "2024",
+    "y": 72.7808
+   }
+  ],
+  "note": "World Bank WDI indicator IT.NET.USER.ZS mirrored by open-numbers (Gapminder). ITU estimate; a share of all persons, not of households."
+ },
+ {
+  "series_id": "idn-it-cel-sets-p2",
+  "title": "Mobile cellular subscriptions",
+  "unit": "per 100 people",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-ict",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--it_cel_sets_p2--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--it_cel_sets_p2--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 1.6982
+   },
+   {
+    "x": "2001",
+    "y": 2.9763
+   },
+   {
+    "x": "2002",
+    "y": 5.2682
+   },
+   {
+    "x": "2003",
+    "y": 8.2184
+   },
+   {
+    "x": "2004",
+    "y": 13.3098
+   },
+   {
+    "x": "2005",
+    "y": 20.3186
+   },
+   {
+    "x": "2006",
+    "y": 27.2719
+   },
+   {
+    "x": "2007",
+    "y": 39.3934
+   },
+   {
+    "x": "2008",
+    "y": 58.5358
+   },
+   {
+    "x": "2009",
+    "y": 67.2958
+   },
+   {
+    "x": "2010",
+    "y": 85.7839
+   },
+   {
+    "x": "2011",
+    "y": 100.1345
+   },
+   {
+    "x": "2012",
+    "y": 111.5811
+   },
+   {
+    "x": "2013",
+    "y": 122.4248
+   },
+   {
+    "x": "2014",
+    "y": 125.7672
+   },
+   {
+    "x": "2015",
+    "y": 129.4688
+   },
+   {
+    "x": "2016",
+    "y": 145.7043
+   },
+   {
+    "x": "2017",
+    "y": 162.7825
+   },
+   {
+    "x": "2018",
+    "y": 118.3302
+   },
+   {
+    "x": "2019",
+    "y": 125.2443
+   },
+   {
+    "x": "2020",
+    "y": 129.4036
+   },
+   {
+    "x": "2021",
+    "y": 132.1994
+   },
+   {
+    "x": "2022",
+    "y": 122.873
+   },
+   {
+    "x": "2023",
+    "y": 125.2382
+   },
+   {
+    "x": "2024",
+    "y": 122.5149
+   }
+  ],
+  "note": "World Bank WDI indicator IT.CEL.SETS.P2 mirrored by open-numbers (Gapminder). SIM subscriptions, not people; one person can have more than one SIM."
+ },
+ {
+  "series_id": "idn-ny-gdp-pcap-cn",
+  "title": "GDP per capita, current local currency",
+  "unit": "IDR per person per year (current prices)",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-macro",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--ny_gdp_pcap_cn--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--ny_gdp_pcap_cn--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 6431803.5648
+   },
+   {
+    "x": "2001",
+    "y": 7514092.9464
+   },
+   {
+    "x": "2002",
+    "y": 8203186.7522
+   },
+   {
+    "x": "2003",
+    "y": 8947755.7162
+   },
+   {
+    "x": "2004",
+    "y": 10072653.6808
+   },
+   {
+    "x": "2005",
+    "y": 12016551.6208
+   },
+   {
+    "x": "2006",
+    "y": 14273106.3083
+   },
+   {
+    "x": "2007",
+    "y": 16666051.8495
+   },
+   {
+    "x": "2008",
+    "y": 20605977.7147
+   },
+   {
+    "x": "2009",
+    "y": 23049924.8432
+   },
+   {
+    "x": "2010",
+    "y": 27868391.3294
+   },
+   {
+    "x": "2011",
+    "y": 31393454.1043
+   },
+   {
+    "x": "2012",
+    "y": 34094795.3693
+   },
+   {
+    "x": "2013",
+    "y": 37311088.3469
+   },
+   {
+    "x": "2014",
+    "y": 40828999.9082
+   },
+   {
+    "x": "2015",
+    "y": 44027371.5224
+   },
+   {
+    "x": "2016",
+    "y": 46864866.0586
+   },
+   {
+    "x": "2017",
+    "y": 50832225.8511
+   },
+   {
+    "x": "2018",
+    "y": 54968159.0249
+   },
+   {
+    "x": "2019",
+    "y": 58103758.5461
+   },
+   {
+    "x": "2020",
+    "y": 56195479.6143
+   },
+   {
+    "x": "2021",
+    "y": 61341490.2149
+   },
+   {
+    "x": "2022",
+    "y": 70252206.4935
+   },
+   {
+    "x": "2023",
+    "y": 74299609.9503
+   },
+   {
+    "x": "2024",
+    "y": 78095002.9227
+   },
+   {
+    "x": "2025",
+    "y": 83371834.4967
+   }
+  ],
+  "note": "World Bank WDI indicator NY.GDP.PCAP.CN mirrored by open-numbers (Gapminder). Nominal. Deflate with the CPI series before you compare years."
+ },
+ {
+  "series_id": "idn-ny-gdp-pcap-cd",
+  "title": "GDP per capita, current US$",
+  "unit": "USD per person per year (current prices)",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-macro",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--ny_gdp_pcap_cd--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--ny_gdp_pcap_cd--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 763.7111
+   },
+   {
+    "x": "2001",
+    "y": 732.3071
+   },
+   {
+    "x": "2002",
+    "y": 881.0029
+   },
+   {
+    "x": "2003",
+    "y": 1043.2106
+   },
+   {
+    "x": "2004",
+    "y": 1126.84
+   },
+   {
+    "x": "2005",
+    "y": 1238.2145
+   },
+   {
+    "x": "2006",
+    "y": 1558.3156
+   },
+   {
+    "x": "2007",
+    "y": 1823.2198
+   },
+   {
+    "x": "2008",
+    "y": 2124.5548
+   },
+   {
+    "x": "2009",
+    "y": 2218.4854
+   },
+   {
+    "x": "2010",
+    "y": 3065.6835
+   },
+   {
+    "x": "2011",
+    "y": 3579.4644
+   },
+   {
+    "x": "2012",
+    "y": 3632.2725
+   },
+   {
+    "x": "2013",
+    "y": 3566.6029
+   },
+   {
+    "x": "2014",
+    "y": 3441.0681
+   },
+   {
+    "x": "2015",
+    "y": 3288.2227
+   },
+   {
+    "x": "2016",
+    "y": 3521.4694
+   },
+   {
+    "x": "2017",
+    "y": 3798.8833
+   },
+   {
+    "x": "2018",
+    "y": 3860.9535
+   },
+   {
+    "x": "2019",
+    "y": 4106.9486
+   },
+   {
+    "x": "2020",
+    "y": 3853.7029
+   },
+   {
+    "x": "2021",
+    "y": 4287.1731
+   },
+   {
+    "x": "2022",
+    "y": 4730.8349
+   },
+   {
+    "x": "2023",
+    "y": 4876.2993
+   },
+   {
+    "x": "2024",
+    "y": 4925.4365
+   },
+   {
+    "x": "2025",
+    "y": 5059.626
+   }
+  ],
+  "note": "World Bank WDI indicator NY.GDP.PCAP.CD mirrored by open-numbers (Gapminder)."
+ },
+ {
+  "series_id": "idn-fp-cpi-totl-zg",
+  "title": "Inflation, consumer prices",
+  "unit": "% change per year",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-macro",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--fp_cpi_totl_zg--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--fp_cpi_totl_zg--by--geo--time.csv (filter geo=idn, year >= 1990)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "1990",
+    "y": 7.8192
+   },
+   {
+    "x": "1991",
+    "y": 9.4191
+   },
+   {
+    "x": "1992",
+    "y": 7.5235
+   },
+   {
+    "x": "1993",
+    "y": 9.6719
+   },
+   {
+    "x": "1994",
+    "y": 8.532
+   },
+   {
+    "x": "1995",
+    "y": 9.4203
+   },
+   {
+    "x": "1996",
+    "y": 7.9733
+   },
+   {
+    "x": "1997",
+    "y": 6.2261
+   },
+   {
+    "x": "1998",
+    "y": 58.451
+   },
+   {
+    "x": "1999",
+    "y": 20.4778
+   },
+   {
+    "x": "2000",
+    "y": 3.6886
+   },
+   {
+    "x": "2001",
+    "y": 11.5001
+   },
+   {
+    "x": "2002",
+    "y": 11.9001
+   },
+   {
+    "x": "2003",
+    "y": 6.7573
+   },
+   {
+    "x": "2004",
+    "y": 6.0641
+   },
+   {
+    "x": "2005",
+    "y": 10.4532
+   },
+   {
+    "x": "2006",
+    "y": 13.1087
+   },
+   {
+    "x": "2007",
+    "y": 6.4066
+   },
+   {
+    "x": "2008",
+    "y": 10.2267
+   },
+   {
+    "x": "2009",
+    "y": 4.3864
+   },
+   {
+    "x": "2010",
+    "y": 5.1342
+   },
+   {
+    "x": "2011",
+    "y": 5.356
+   },
+   {
+    "x": "2012",
+    "y": 4.2795
+   },
+   {
+    "x": "2013",
+    "y": 6.4125
+   },
+   {
+    "x": "2014",
+    "y": 6.3949
+   },
+   {
+    "x": "2015",
+    "y": 6.3631
+   },
+   {
+    "x": "2016",
+    "y": 3.5258
+   },
+   {
+    "x": "2017",
+    "y": 3.8088
+   },
+   {
+    "x": "2018",
+    "y": 3.1984
+   },
+   {
+    "x": "2019",
+    "y": 3.0306
+   },
+   {
+    "x": "2020",
+    "y": 1.9198
+   },
+   {
+    "x": "2021",
+    "y": 1.5601
+   },
+   {
+    "x": "2022",
+    "y": 4.2095
+   },
+   {
+    "x": "2023",
+    "y": 3.6694
+   },
+   {
+    "x": "2024",
+    "y": 2.1815
+   },
+   {
+    "x": "2025",
+    "y": 1.9133
+   }
+  ],
+  "note": "World Bank WDI indicator FP.CPI.TOTL.ZG mirrored by open-numbers (Gapminder). National CPI, annual average. Not tutoring prices."
+ },
+ {
+  "series_id": "idn-fp-cpi-totl",
+  "title": "Consumer price index",
+  "unit": "index, 2010 = 100",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-macro",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--fp_cpi_totl--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--fp_cpi_totl--by--geo--time.csv (filter geo=idn, year >= 1990)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "1990",
+    "y": 12.6527
+   },
+   {
+    "x": "1991",
+    "y": 13.8444
+   },
+   {
+    "x": "1992",
+    "y": 14.886
+   },
+   {
+    "x": "1993",
+    "y": 16.3258
+   },
+   {
+    "x": "1994",
+    "y": 17.7187
+   },
+   {
+    "x": "1995",
+    "y": 19.3879
+   },
+   {
+    "x": "1996",
+    "y": 20.9337
+   },
+   {
+    "x": "1997",
+    "y": 22.2371
+   },
+   {
+    "x": "1998",
+    "y": 35.2349
+   },
+   {
+    "x": "1999",
+    "y": 42.4502
+   },
+   {
+    "x": "2000",
+    "y": 44.016
+   },
+   {
+    "x": "2001",
+    "y": 49.0779
+   },
+   {
+    "x": "2002",
+    "y": 54.9183
+   },
+   {
+    "x": "2003",
+    "y": 58.6293
+   },
+   {
+    "x": "2004",
+    "y": 62.1846
+   },
+   {
+    "x": "2005",
+    "y": 68.6849
+   },
+   {
+    "x": "2006",
+    "y": 77.6885
+   },
+   {
+    "x": "2007",
+    "y": 82.6657
+   },
+   {
+    "x": "2008",
+    "y": 91.1196
+   },
+   {
+    "x": "2009",
+    "y": 95.1165
+   },
+   {
+    "x": "2010",
+    "y": 100.0
+   },
+   {
+    "x": "2011",
+    "y": 105.356
+   },
+   {
+    "x": "2012",
+    "y": 109.8648
+   },
+   {
+    "x": "2013",
+    "y": 116.9099
+   },
+   {
+    "x": "2014",
+    "y": 124.3862
+   },
+   {
+    "x": "2015",
+    "y": 132.301
+   },
+   {
+    "x": "2016",
+    "y": 136.9657
+   },
+   {
+    "x": "2017",
+    "y": 142.1824
+   },
+   {
+    "x": "2018",
+    "y": 146.7299
+   },
+   {
+    "x": "2019",
+    "y": 151.1767
+   },
+   {
+    "x": "2020",
+    "y": 154.079
+   },
+   {
+    "x": "2021",
+    "y": 156.4828
+   },
+   {
+    "x": "2022",
+    "y": 163.0699
+   },
+   {
+    "x": "2023",
+    "y": 169.0535
+   },
+   {
+    "x": "2024",
+    "y": 172.7414
+   },
+   {
+    "x": "2025",
+    "y": 176.0466
+   }
+  ],
+  "note": "World Bank WDI indicator FP.CPI.TOTL mirrored by open-numbers (Gapminder). Extended back to 1990 on 2026-12-17 from the same raw file; the 1998 jump (+58 percent) is the Asian financial crisis."
+ },
+ {
+  "series_id": "idn-pa-nus-fcrf",
+  "title": "Official exchange rate",
+  "unit": "IDR per USD, period average",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-macro",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--pa_nus_fcrf--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--pa_nus_fcrf--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 8421.775
+   },
+   {
+    "x": "2001",
+    "y": 10260.85
+   },
+   {
+    "x": "2002",
+    "y": 9311.1917
+   },
+   {
+    "x": "2003",
+    "y": 8577.1333
+   },
+   {
+    "x": "2004",
+    "y": 8938.85
+   },
+   {
+    "x": "2005",
+    "y": 9704.7417
+   },
+   {
+    "x": "2006",
+    "y": 9159.3167
+   },
+   {
+    "x": "2007",
+    "y": 9141.0
+   },
+   {
+    "x": "2008",
+    "y": 9698.9625
+   },
+   {
+    "x": "2009",
+    "y": 10389.9375
+   },
+   {
+    "x": "2010",
+    "y": 9090.4333
+   },
+   {
+    "x": "2011",
+    "y": 8770.4333
+   },
+   {
+    "x": "2012",
+    "y": 9386.6292
+   },
+   {
+    "x": "2013",
+    "y": 10461.24
+   },
+   {
+    "x": "2014",
+    "y": 11865.2113
+   },
+   {
+    "x": "2015",
+    "y": 13389.4129
+   },
+   {
+    "x": "2016",
+    "y": 13308.3268
+   },
+   {
+    "x": "2017",
+    "y": 13380.8339
+   },
+   {
+    "x": "2018",
+    "y": 14236.9388
+   },
+   {
+    "x": "2019",
+    "y": 14147.6714
+   },
+   {
+    "x": "2020",
+    "y": 14582.2035
+   },
+   {
+    "x": "2021",
+    "y": 14308.1439
+   },
+   {
+    "x": "2022",
+    "y": 14849.8539
+   },
+   {
+    "x": "2023",
+    "y": 15236.8847
+   },
+   {
+    "x": "2024",
+    "y": 15855.4483
+   },
+   {
+    "x": "2025",
+    "y": 16477.8652
+   }
+  ],
+  "note": "World Bank WDI indicator PA.NUS.FCRF mirrored by open-numbers (Gapminder)."
+ },
+ {
+  "series_id": "idn-sp-pop-0014-to",
+  "title": "Population aged 0-14",
+  "unit": "persons",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-population",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--sp_pop_0014_to--by--geo--time.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--sp_pop_0014_to--by--geo--time.csv (filter geo=idn, year >= 2000)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 66558474.0
+   },
+   {
+    "x": "2001",
+    "y": 66623663.0
+   },
+   {
+    "x": "2002",
+    "y": 66733047.0
+   },
+   {
+    "x": "2003",
+    "y": 66820563.0
+   },
+   {
+    "x": "2004",
+    "y": 66891551.0
+   },
+   {
+    "x": "2005",
+    "y": 67076309.0
+   },
+   {
+    "x": "2006",
+    "y": 67372694.0
+   },
+   {
+    "x": "2007",
+    "y": 67726805.0
+   },
+   {
+    "x": "2008",
+    "y": 68099411.0
+   },
+   {
+    "x": "2009",
+    "y": 68432588.0
+   },
+   {
+    "x": "2010",
+    "y": 68774870.0
+   },
+   {
+    "x": "2011",
+    "y": 69163831.0
+   },
+   {
+    "x": "2012",
+    "y": 69584136.0
+   },
+   {
+    "x": "2013",
+    "y": 69958145.0
+   },
+   {
+    "x": "2014",
+    "y": 70288432.0
+   },
+   {
+    "x": "2015",
+    "y": 70595903.0
+   },
+   {
+    "x": "2016",
+    "y": 70850388.0
+   },
+   {
+    "x": "2017",
+    "y": 71016041.0
+   },
+   {
+    "x": "2018",
+    "y": 71091658.0
+   },
+   {
+    "x": "2019",
+    "y": 71097803.0
+   },
+   {
+    "x": "2020",
+    "y": 70996836.0
+   },
+   {
+    "x": "2021",
+    "y": 70781296.0
+   },
+   {
+    "x": "2022",
+    "y": 70471815.0
+   },
+   {
+    "x": "2023",
+    "y": 70113728.0
+   },
+   {
+    "x": "2024",
+    "y": 69731786.0
+   },
+   {
+    "x": "2025",
+    "y": 69279544.0
+   }
+  ],
+  "note": "World Bank WDI indicator SP.POP.0014.TO mirrored by open-numbers (Gapminder). The mirror has no count for ages 5-19. Ages 0-14 is the nearest whole series."
+ },
+ {
+  "series_id": "pisa-math-idn",
+  "title": "PISA mean score, mathematics",
+  "unit": "PISA score points",
+  "place": "Indonesia",
+  "resource_id": "data-pisa-trend-2025",
+  "source_url": "https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv (filter iso3=IDN, domain=math)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2003",
+    "y": 360.2
+   },
+   {
+    "x": "2006",
+    "y": 391.0
+   },
+   {
+    "x": "2009",
+    "y": 371.3
+   },
+   {
+    "x": "2012",
+    "y": 375.1
+   },
+   {
+    "x": "2015",
+    "y": 386.1
+   },
+   {
+    "x": "2018",
+    "y": 378.7
+   },
+   {
+    "x": "2022",
+    "y": 365.5
+   },
+   {
+    "x": "2025",
+    "y": 363.9
+   }
+  ],
+  "note": "Copied by a third-party replication repo from OECD PISA 2025 annex tables (Table I.B1.2a.36-38). Cycles without a trend-scale value are absent (for example Indonesia mathematics 2000)."
+ },
+ {
+  "series_id": "pisa-math-oecd_a23",
+  "title": "PISA mean score, mathematics",
+  "unit": "PISA score points",
+  "place": "OECD average-23 (23 countries with all cycles)",
+  "resource_id": "data-pisa-trend-2025",
+  "source_url": "https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv (filter iso3=OECD_A23, domain=math)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2003",
+    "y": 502.1
+   },
+   {
+    "x": "2006",
+    "y": 501.1
+   },
+   {
+    "x": "2009",
+    "y": 501.7
+   },
+   {
+    "x": "2012",
+    "y": 498.7
+   },
+   {
+    "x": "2015",
+    "y": 495.5
+   },
+   {
+    "x": "2018",
+    "y": 496.4
+   },
+   {
+    "x": "2022",
+    "y": 480.3
+   },
+   {
+    "x": "2025",
+    "y": 469.4
+   }
+  ],
+  "note": "Copied by a third-party replication repo from OECD PISA 2025 annex tables (Table I.B1.2a.36-38). Cycles without a trend-scale value are absent (for example Indonesia mathematics 2000). The OECD-23 average keeps the same 23 countries in each cycle, so its trend is comparable."
+ },
+ {
+  "series_id": "pisa-math-oecd",
+  "title": "PISA mean score, mathematics",
+  "unit": "PISA score points",
+  "place": "OECD average (all members of that cycle)",
+  "resource_id": "data-pisa-trend-2025",
+  "source_url": "https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv (filter iso3=OECD, domain=math)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2012",
+    "y": 488.2
+   },
+   {
+    "x": "2015",
+    "y": 484.9
+   },
+   {
+    "x": "2025",
+    "y": 463.0
+   }
+  ],
+  "note": "Copied by a third-party replication repo from OECD PISA 2025 annex tables (Table I.B1.2a.36-38). Cycles without a trend-scale value are absent (for example Indonesia mathematics 2000). The plain OECD average is present only for 2012, 2015 and 2025 in this file."
+ },
+ {
+  "series_id": "pisa-reading-idn",
+  "title": "PISA mean score, reading",
+  "unit": "PISA score points",
+  "place": "Indonesia",
+  "resource_id": "data-pisa-trend-2025",
+  "source_url": "https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv (filter iso3=IDN, domain=reading)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 370.6
+   },
+   {
+    "x": "2003",
+    "y": 381.6
+   },
+   {
+    "x": "2006",
+    "y": 392.9
+   },
+   {
+    "x": "2009",
+    "y": 401.7
+   },
+   {
+    "x": "2012",
+    "y": 396.1
+   },
+   {
+    "x": "2015",
+    "y": 397.3
+   },
+   {
+    "x": "2018",
+    "y": 371.0
+   },
+   {
+    "x": "2022",
+    "y": 358.6
+   },
+   {
+    "x": "2025",
+    "y": 365.2
+   }
+  ],
+  "note": "Copied by a third-party replication repo from OECD PISA 2025 annex tables (Table I.B1.2a.36-38). Cycles without a trend-scale value are absent (for example Indonesia mathematics 2000)."
+ },
+ {
+  "series_id": "pisa-reading-oecd_a23",
+  "title": "PISA mean score, reading",
+  "unit": "PISA score points",
+  "place": "OECD average-23 (23 countries with all cycles)",
+  "resource_id": "data-pisa-trend-2025",
+  "source_url": "https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv (filter iso3=OECD_A23, domain=reading)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 499.5
+   },
+   {
+    "x": "2003",
+    "y": 497.4
+   },
+   {
+    "x": "2006",
+    "y": 495.5
+   },
+   {
+    "x": "2009",
+    "y": 499.4
+   },
+   {
+    "x": "2012",
+    "y": 501.4
+   },
+   {
+    "x": "2015",
+    "y": 497.2
+   },
+   {
+    "x": "2018",
+    "y": 492.8
+   },
+   {
+    "x": "2022",
+    "y": 481.9
+   },
+   {
+    "x": "2025",
+    "y": 465.8
+   }
+  ],
+  "note": "Copied by a third-party replication repo from OECD PISA 2025 annex tables (Table I.B1.2a.36-38). Cycles without a trend-scale value are absent (for example Indonesia mathematics 2000). The OECD-23 average keeps the same 23 countries in each cycle, so its trend is comparable."
+ },
+ {
+  "series_id": "pisa-reading-oecd",
+  "title": "PISA mean score, reading",
+  "unit": "PISA score points",
+  "place": "OECD average (all members of that cycle)",
+  "resource_id": "data-pisa-trend-2025",
+  "source_url": "https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv (filter iso3=OECD, domain=reading)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2012",
+    "y": 491.8
+   },
+   {
+    "x": "2015",
+    "y": 488.5
+   },
+   {
+    "x": "2025",
+    "y": 460.9
+   }
+  ],
+  "note": "Copied by a third-party replication repo from OECD PISA 2025 annex tables (Table I.B1.2a.36-38). Cycles without a trend-scale value are absent (for example Indonesia mathematics 2000). The plain OECD average is present only for 2012, 2015 and 2025 in this file."
+ },
+ {
+  "series_id": "pisa-science-idn",
+  "title": "PISA mean score, science",
+  "unit": "PISA score points",
+  "place": "Indonesia",
+  "resource_id": "data-pisa-trend-2025",
+  "source_url": "https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv (filter iso3=IDN, domain=science)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2006",
+    "y": 393.5
+   },
+   {
+    "x": "2009",
+    "y": 382.6
+   },
+   {
+    "x": "2012",
+    "y": 381.9
+   },
+   {
+    "x": "2015",
+    "y": 403.1
+   },
+   {
+    "x": "2018",
+    "y": 396.1
+   },
+   {
+    "x": "2022",
+    "y": 382.9
+   },
+   {
+    "x": "2025",
+    "y": 388.7
+   }
+  ],
+  "note": "Copied by a third-party replication repo from OECD PISA 2025 annex tables (Table I.B1.2a.36-38). Cycles without a trend-scale value are absent (for example Indonesia mathematics 2000)."
+ },
+ {
+  "series_id": "pisa-science-oecd_a23",
+  "title": "PISA mean score, science",
+  "unit": "PISA score points",
+  "place": "OECD average-23 (23 countries with all cycles)",
+  "resource_id": "data-pisa-trend-2025",
+  "source_url": "https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv (filter iso3=OECD_A23, domain=science)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2006",
+    "y": 502.7
+   },
+   {
+    "x": "2009",
+    "y": 505.7
+   },
+   {
+    "x": "2012",
+    "y": 504.7
+   },
+   {
+    "x": "2015",
+    "y": 497.0
+   },
+   {
+    "x": "2018",
+    "y": 493.5
+   },
+   {
+    "x": "2022",
+    "y": 490.9
+   },
+   {
+    "x": "2025",
+    "y": 485.9
+   }
+  ],
+  "note": "Copied by a third-party replication repo from OECD PISA 2025 annex tables (Table I.B1.2a.36-38). Cycles without a trend-scale value are absent (for example Indonesia mathematics 2000). The OECD-23 average keeps the same 23 countries in each cycle, so its trend is comparable."
+ },
+ {
+  "series_id": "pisa-science-oecd",
+  "title": "PISA mean score, science",
+  "unit": "PISA score points",
+  "place": "OECD average (all members of that cycle)",
+  "resource_id": "data-pisa-trend-2025",
+  "source_url": "https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv (filter iso3=OECD, domain=science)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2012",
+    "y": 496.4
+   },
+   {
+    "x": "2015",
+    "y": 488.8
+   },
+   {
+    "x": "2025",
+    "y": 481.9
+   }
+  ],
+  "note": "Copied by a third-party replication repo from OECD PISA 2025 annex tables (Table I.B1.2a.36-38). Cycles without a trend-scale value are absent (for example Indonesia mathematics 2000). The plain OECD average is present only for 2012, 2015 and 2025 in this file."
+ },
+ {
+  "series_id": "dapodik-2026-students-indonesia",
+  "title": "Students by school level, Dapodik snapshot 2026",
+  "unit": "students",
+  "place": "Indonesia",
+  "resource_id": "data-dapodik-scrape-2026",
+  "source_url": "https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv; filter bentuk_pendidikan in SD/SMP/SMA/SMK, provinsi != Luar Negeri, area as named; sum per level",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "SD",
+    "y": 23835536
+   },
+   {
+    "x": "SMP",
+    "y": 10059616
+   },
+   {
+    "x": "SMA",
+    "y": 5369450
+   },
+   {
+    "x": "SMK",
+    "y": 4989495
+   }
+  ],
+  "note": "x is the school level, not a year. Snapshot from a scrape of the public Dapodik portal; 99 % of schools last synced in 2026. Excludes madrasah (MI, MTs, MA) and SLB."
+ },
+ {
+  "series_id": "dapodik-2026-schools-indonesia",
+  "title": "Schools by school level, Dapodik snapshot 2026",
+  "unit": "schools",
+  "place": "Indonesia",
+  "resource_id": "data-dapodik-scrape-2026",
+  "source_url": "https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv; filter bentuk_pendidikan in SD/SMP/SMA/SMK, provinsi != Luar Negeri, area as named; sum per level",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "SD",
+    "y": 149638
+   },
+   {
+    "x": "SMP",
+    "y": 44056
+   },
+   {
+    "x": "SMA",
+    "y": 15119
+   },
+   {
+    "x": "SMK",
+    "y": 14431
+   }
+  ],
+  "note": "x is the school level, not a year. Snapshot from a scrape of the public Dapodik portal; 99 % of schools last synced in 2026. Excludes madrasah (MI, MTs, MA) and SLB."
+ },
+ {
+  "series_id": "dapodik-2026-persons-indonesia",
+  "title": "Teachers and education staff (PTK) by school level, Dapodik snapshot 2026",
+  "unit": "persons",
+  "place": "Indonesia",
+  "resource_id": "data-dapodik-scrape-2026",
+  "source_url": "https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv; filter bentuk_pendidikan in SD/SMP/SMA/SMK, provinsi != Luar Negeri, area as named; sum per level",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "SD",
+    "y": 1500040
+   },
+   {
+    "x": "SMP",
+    "y": 681228
+   },
+   {
+    "x": "SMA",
+    "y": 348857
+   },
+   {
+    "x": "SMK",
+    "y": 331942
+   }
+  ],
+  "note": "x is the school level, not a year. Snapshot from a scrape of the public Dapodik portal; 99 % of schools last synced in 2026. Excludes madrasah (MI, MTs, MA) and SLB."
+ },
+ {
+  "series_id": "dapodik-2026-students-dki-jakarta",
+  "title": "Students by school level, Dapodik snapshot 2026",
+  "unit": "students",
+  "place": "D.K.I. Jakarta",
+  "resource_id": "data-dapodik-scrape-2026",
+  "source_url": "https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv; filter bentuk_pendidikan in SD/SMP/SMA/SMK, provinsi != Luar Negeri, area as named; sum per level",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "SD",
+    "y": 716791
+   },
+   {
+    "x": "SMP",
+    "y": 351680
+   },
+   {
+    "x": "SMA",
+    "y": 178491
+   },
+   {
+    "x": "SMK",
+    "y": 192646
+   }
+  ],
+  "note": "x is the school level, not a year. Snapshot from a scrape of the public Dapodik portal; 99 % of schools last synced in 2026. Excludes madrasah (MI, MTs, MA) and SLB."
+ },
+ {
+  "series_id": "dapodik-2026-schools-dki-jakarta",
+  "title": "Schools by school level, Dapodik snapshot 2026",
+  "unit": "schools",
+  "place": "D.K.I. Jakarta",
+  "resource_id": "data-dapodik-scrape-2026",
+  "source_url": "https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv; filter bentuk_pendidikan in SD/SMP/SMA/SMK, provinsi != Luar Negeri, area as named; sum per level",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "SD",
+    "y": 2165
+   },
+   {
+    "x": "SMP",
+    "y": 1022
+   },
+   {
+    "x": "SMA",
+    "y": 473
+   },
+   {
+    "x": "SMK",
+    "y": 559
+   }
+  ],
+  "note": "x is the school level, not a year. Snapshot from a scrape of the public Dapodik portal; 99 % of schools last synced in 2026. Excludes madrasah (MI, MTs, MA) and SLB."
+ },
+ {
+  "series_id": "dapodik-2026-persons-dki-jakarta",
+  "title": "Teachers and education staff (PTK) by school level, Dapodik snapshot 2026",
+  "unit": "persons",
+  "place": "D.K.I. Jakarta",
+  "resource_id": "data-dapodik-scrape-2026",
+  "source_url": "https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv; filter bentuk_pendidikan in SD/SMP/SMA/SMK, provinsi != Luar Negeri, area as named; sum per level",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "SD",
+    "y": 35070
+   },
+   {
+    "x": "SMP",
+    "y": 17081
+   },
+   {
+    "x": "SMA",
+    "y": 10713
+   },
+   {
+    "x": "SMK",
+    "y": 11002
+   }
+  ],
+  "note": "x is the school level, not a year. Snapshot from a scrape of the public Dapodik portal; 99 % of schools last synced in 2026. Excludes madrasah (MI, MTs, MA) and SLB."
+ },
+ {
+  "series_id": "dapodik-2026-students-jawa-tengah",
+  "title": "Students by school level, Dapodik snapshot 2026",
+  "unit": "students",
+  "place": "Jawa Tengah",
+  "resource_id": "data-dapodik-scrape-2026",
+  "source_url": "https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv; filter bentuk_pendidikan in SD/SMP/SMA/SMK, provinsi != Luar Negeri, area as named; sum per level",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "SD",
+    "y": 2585976
+   },
+   {
+    "x": "SMP",
+    "y": 1214630
+   },
+   {
+    "x": "SMA",
+    "y": 470544
+   },
+   {
+    "x": "SMK",
+    "y": 833601
+   }
+  ],
+  "note": "x is the school level, not a year. Snapshot from a scrape of the public Dapodik portal; 99 % of schools last synced in 2026. Excludes madrasah (MI, MTs, MA) and SLB."
+ },
+ {
+  "series_id": "dapodik-2026-schools-jawa-tengah",
+  "title": "Schools by school level, Dapodik snapshot 2026",
+  "unit": "schools",
+  "place": "Jawa Tengah",
+  "resource_id": "data-dapodik-scrape-2026",
+  "source_url": "https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv; filter bentuk_pendidikan in SD/SMP/SMA/SMK, provinsi != Luar Negeri, area as named; sum per level",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "SD",
+    "y": 18638
+   },
+   {
+    "x": "SMP",
+    "y": 3507
+   },
+   {
+    "x": "SMA",
+    "y": 901
+   },
+   {
+    "x": "SMK",
+    "y": 1563
+   }
+  ],
+  "note": "x is the school level, not a year. Snapshot from a scrape of the public Dapodik portal; 99 % of schools last synced in 2026. Excludes madrasah (MI, MTs, MA) and SLB."
+ },
+ {
+  "series_id": "dapodik-2026-persons-jawa-tengah",
+  "title": "Teachers and education staff (PTK) by school level, Dapodik snapshot 2026",
+  "unit": "persons",
+  "place": "Jawa Tengah",
+  "resource_id": "data-dapodik-scrape-2026",
+  "source_url": "https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv; filter bentuk_pendidikan in SD/SMP/SMA/SMK, provinsi != Luar Negeri, area as named; sum per level",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "SD",
+    "y": 152137
+   },
+   {
+    "x": "SMP",
+    "y": 66294
+   },
+   {
+    "x": "SMA",
+    "y": 26461
+   },
+   {
+    "x": "SMK",
+    "y": 45640
+   }
+  ],
+  "note": "x is the school level, not a year. Snapshot from a scrape of the public Dapodik portal; 99 % of schools last synced in 2026. Excludes madrasah (MI, MTs, MA) and SLB."
+ },
+ {
+  "series_id": "ump-history-dki-jakarta",
+  "title": "Provincial minimum wage (UMP), monthly",
+  "unit": "IDR per month (nominal)",
+  "place": "DKI Jakarta",
+  "resource_id": "data-ump-history-mirror",
+  "source_url": "https://raw.githubusercontent.com/tifaniyy/ump-dashboard/HEAD/SALARY_bersih.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/tifaniyy/ump-dashboard/HEAD/SALARY_bersih.csv (filter PROVINCE=DKI JAKARTA, YEAR >= 2010)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2010",
+    "y": 1118009
+   },
+   {
+    "x": "2011",
+    "y": 1290000
+   },
+   {
+    "x": "2012",
+    "y": 1529150
+   },
+   {
+    "x": "2013",
+    "y": 2200000
+   },
+   {
+    "x": "2014",
+    "y": 2441000
+   },
+   {
+    "x": "2015",
+    "y": 2700000
+   },
+   {
+    "x": "2016",
+    "y": 3100000
+   },
+   {
+    "x": "2017",
+    "y": 3355750
+   },
+   {
+    "x": "2018",
+    "y": 3648036
+   },
+   {
+    "x": "2019",
+    "y": 3940973
+   },
+   {
+    "x": "2020",
+    "y": 4276350
+   },
+   {
+    "x": "2021",
+    "y": 4416186
+   },
+   {
+    "x": "2022",
+    "y": 4452724
+   },
+   {
+    "x": "2023",
+    "y": 4901798
+   },
+   {
+    "x": "2024",
+    "y": 5067381
+   },
+   {
+    "x": "2025",
+    "y": 5396761
+   }
+  ],
+  "note": "Unlicensed student mirror; no upstream named. Values for 2015-2016 look wrong (Jawa Tengah 2016 = 2015; Jawa Barat 2016 = 2,250,000). Values for 2018-2025 agree within rounding with the Kemnaker-sourced xlsx, except DKI 2022 (4,452,724 here vs 4,641,854 there). Prefer data-ump-2018-2025-xlsx for 2018-2025."
+ },
+ {
+  "series_id": "ump-history-jawa-tengah",
+  "title": "Provincial minimum wage (UMP), monthly",
+  "unit": "IDR per month (nominal)",
+  "place": "Jawa Tengah",
+  "resource_id": "data-ump-history-mirror",
+  "source_url": "https://raw.githubusercontent.com/tifaniyy/ump-dashboard/HEAD/SALARY_bersih.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/tifaniyy/ump-dashboard/HEAD/SALARY_bersih.csv (filter PROVINCE=JAWA TENGAH, YEAR >= 2010)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2010",
+    "y": 660000
+   },
+   {
+    "x": "2011",
+    "y": 675000
+   },
+   {
+    "x": "2012",
+    "y": 765000
+   },
+   {
+    "x": "2013",
+    "y": 830000
+   },
+   {
+    "x": "2014",
+    "y": 910000
+   },
+   {
+    "x": "2015",
+    "y": 910000
+   },
+   {
+    "x": "2016",
+    "y": 910000
+   },
+   {
+    "x": "2017",
+    "y": 1367000
+   },
+   {
+    "x": "2018",
+    "y": 1486065
+   },
+   {
+    "x": "2019",
+    "y": 1605396
+   },
+   {
+    "x": "2020",
+    "y": 1742015
+   },
+   {
+    "x": "2021",
+    "y": 1798979
+   },
+   {
+    "x": "2022",
+    "y": 1813011
+   },
+   {
+    "x": "2023",
+    "y": 1958169
+   },
+   {
+    "x": "2024",
+    "y": 2036947
+   },
+   {
+    "x": "2025",
+    "y": 2169349
+   }
+  ],
+  "note": "Unlicensed student mirror; no upstream named. Values for 2015-2016 look wrong (Jawa Tengah 2016 = 2015; Jawa Barat 2016 = 2,250,000). Values for 2018-2025 agree within rounding with the Kemnaker-sourced xlsx, except DKI 2022 (4,452,724 here vs 4,641,854 there). Prefer data-ump-2018-2025-xlsx for 2018-2025."
+ },
+ {
+  "series_id": "ump-dki-jakarta",
+  "title": "Provincial minimum wage (UMP), monthly",
+  "unit": "IDR per month (nominal)",
+  "place": "DKI Jakarta",
+  "resource_id": "data-ump-2018-2025-xlsx",
+  "source_url": "https://raw.githubusercontent.com/DhimasFauzi11/Analisis-Upah-Minimum-Provinsi--UMP--Indonesia/HEAD/UMP%20Indonesia%202018%20-%202025.xlsx",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/DhimasFauzi11/Analisis-Upah-Minimum-Provinsi--UMP--Indonesia/HEAD/UMP%20Indonesia%202018%20-%202025.xlsx (sheet 1, row Provinsi=DKI Jakarta)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2018",
+    "y": 3648035.82
+   },
+   {
+    "x": "2019",
+    "y": 3940973.096
+   },
+   {
+    "x": "2020",
+    "y": 4276349.91
+   },
+   {
+    "x": "2021",
+    "y": 4416186.55
+   },
+   {
+    "x": "2022",
+    "y": 4641854.0
+   },
+   {
+    "x": "2023",
+    "y": 4901798.0
+   },
+   {
+    "x": "2024",
+    "y": 5067381.0
+   },
+   {
+    "x": "2025",
+    "y": 5396761.0
+   }
+  ],
+  "note": "Student repo; README names Kemnaker as the source. Nominal rupiah; deflate with CPI to compare years."
+ },
+ {
+  "series_id": "ump-jawa-barat",
+  "title": "Provincial minimum wage (UMP), monthly",
+  "unit": "IDR per month (nominal)",
+  "place": "Jawa Barat",
+  "resource_id": "data-ump-2018-2025-xlsx",
+  "source_url": "https://raw.githubusercontent.com/DhimasFauzi11/Analisis-Upah-Minimum-Provinsi--UMP--Indonesia/HEAD/UMP%20Indonesia%202018%20-%202025.xlsx",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/DhimasFauzi11/Analisis-Upah-Minimum-Provinsi--UMP--Indonesia/HEAD/UMP%20Indonesia%202018%20-%202025.xlsx (sheet 1, row Provinsi=Jawa Barat)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2018",
+    "y": 1544360.67
+   },
+   {
+    "x": "2019",
+    "y": 1668372.83
+   },
+   {
+    "x": "2020",
+    "y": 1810351.36
+   },
+   {
+    "x": "2021",
+    "y": 1810351.36
+   },
+   {
+    "x": "2022",
+    "y": 1841487.31
+   },
+   {
+    "x": "2023",
+    "y": 1986670.17
+   },
+   {
+    "x": "2024",
+    "y": 2057495.0
+   },
+   {
+    "x": "2025",
+    "y": 2191232.18
+   }
+  ],
+  "note": "Student repo; README names Kemnaker as the source. Nominal rupiah; deflate with CPI to compare years."
+ },
+ {
+  "series_id": "ump-jawa-tengah",
+  "title": "Provincial minimum wage (UMP), monthly",
+  "unit": "IDR per month (nominal)",
+  "place": "Jawa Tengah",
+  "resource_id": "data-ump-2018-2025-xlsx",
+  "source_url": "https://raw.githubusercontent.com/DhimasFauzi11/Analisis-Upah-Minimum-Provinsi--UMP--Indonesia/HEAD/UMP%20Indonesia%202018%20-%202025.xlsx",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/DhimasFauzi11/Analisis-Upah-Minimum-Provinsi--UMP--Indonesia/HEAD/UMP%20Indonesia%202018%20-%202025.xlsx (sheet 1, row Provinsi=Jawa Tengah)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2018",
+    "y": 1486065.0
+   },
+   {
+    "x": "2019",
+    "y": 1605396.02
+   },
+   {
+    "x": "2020",
+    "y": 1742015.22
+   },
+   {
+    "x": "2021",
+    "y": 1798979.12
+   },
+   {
+    "x": "2022",
+    "y": 1812935.43
+   },
+   {
+    "x": "2023",
+    "y": 1958169.69
+   },
+   {
+    "x": "2024",
+    "y": 2036947.0
+   },
+   {
+    "x": "2025",
+    "y": 2169349.0
+   }
+  ],
+  "note": "Student repo; README names Kemnaker as the source. Nominal rupiah; deflate with CPI to compare years."
+ },
+ {
+  "series_id": "susenas-2025-09-urban-exp-dki-jakarta",
+  "title": "Monthly consumption expenditure per capita, urban areas, September 2025",
+  "unit": "IDR per person per month",
+  "place": "DKI Jakarta",
+  "resource_id": "data-susenas-urban-expenditure-2025",
+  "source_url": "https://raw.githubusercontent.com/raafiandyghani/city-value-index-indonesia/HEAD/data/raw/bps_urban_expenditure_september_2025.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/raafiandyghani/city-value-index-indonesia/HEAD/data/raw/bps_urban_expenditure_september_2025.csv (filter province_name=DKI Jakarta, first row)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "food",
+    "y": 1185299
+   },
+   {
+    "x": "non-food",
+    "y": 1739497
+   },
+   {
+    "x": "total",
+    "y": 2924796
+   }
+  ],
+  "note": "x is the expenditure group, not a year. Transcribed by a third-party repo from BPS, Pengeluaran untuk Konsumsi Penduduk Indonesia September 2025, Table 2.4 (https://www.bps.go.id/id/publication/2026/05/29/057b21b35bc236c5ede9d160/pengeluaran-untuk-konsumsi-penduduk-indonesia-september-2025.html). Education is inside non-food; this file has no education line."
+ },
+ {
+  "series_id": "susenas-2025-09-urban-exp-jawa-tengah",
+  "title": "Monthly consumption expenditure per capita, urban areas, September 2025",
+  "unit": "IDR per person per month",
+  "place": "Jawa Tengah",
+  "resource_id": "data-susenas-urban-expenditure-2025",
+  "source_url": "https://raw.githubusercontent.com/raafiandyghani/city-value-index-indonesia/HEAD/data/raw/bps_urban_expenditure_september_2025.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/raafiandyghani/city-value-index-indonesia/HEAD/data/raw/bps_urban_expenditure_september_2025.csv (filter province_name=Jawa Tengah, first row)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "food",
+    "y": 725038
+   },
+   {
+    "x": "non-food",
+    "y": 768746
+   },
+   {
+    "x": "total",
+    "y": 1493785
+   }
+  ],
+  "note": "x is the expenditure group, not a year. Transcribed by a third-party repo from BPS, Pengeluaran untuk Konsumsi Penduduk Indonesia September 2025, Table 2.4 (https://www.bps.go.id/id/publication/2026/05/29/057b21b35bc236c5ede9d160/pengeluaran-untuk-konsumsi-penduduk-indonesia-september-2025.html). Education is inside non-food; this file has no education line."
+ },
+ {
+  "series_id": "fuel-2026-08-jakarta",
+  "title": "Retail fuel price, Pertalite and Pertamax",
+  "unit": "IDR per litre",
+  "place": "Jakarta",
+  "resource_id": "data-fuel-price-2026",
+  "source_url": "https://raw.githubusercontent.com/raafiandyghani/city-value-index-indonesia/HEAD/data/processed/fuel_options_2026-08-20.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/raafiandyghani/city-value-index-indonesia/HEAD/data/processed/fuel_options_2026-08-20.csv (filter city=Jakarta)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "Pertalite",
+    "y": 10000
+   },
+   {
+    "x": "Pertamax",
+    "y": 15950
+   }
+  ],
+  "note": "Prices valid from 2026-08-01 per the RRI article the file cites (https://rri.co.id/nasional/2618346/simak-harga-bbm-pertamina-terbaru-di-seluruh-indonesia-per-1-agustus-2026). x is the fuel grade. One date only; no history found."
+ },
+ {
+  "series_id": "fuel-2026-08-semarang",
+  "title": "Retail fuel price, Pertalite and Pertamax",
+  "unit": "IDR per litre",
+  "place": "Semarang",
+  "resource_id": "data-fuel-price-2026",
+  "source_url": "https://raw.githubusercontent.com/raafiandyghani/city-value-index-indonesia/HEAD/data/processed/fuel_options_2026-08-20.csv",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw file https://raw.githubusercontent.com/raafiandyghani/city-value-index-indonesia/HEAD/data/processed/fuel_options_2026-08-20.csv (filter city=Semarang)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "Pertalite",
+    "y": 10000
+   },
+   {
+    "x": "Pertamax",
+    "y": 15950
+   }
+  ],
+  "note": "Prices valid from 2026-08-01 per the RRI article the file cites (https://rri.co.id/nasional/2618346/simak-harga-bbm-pertamina-terbaru-di-seluruh-indonesia-per-1-agustus-2026). x is the fuel grade. One date only; no history found."
+ },
+ {
+  "series_id": "hlo-idn",
+  "title": "Harmonised learning outcome score, average 2005-2015",
+  "unit": "HLO points (TIMSS-like scale, 300 = minimum, 625 = advanced)",
+  "place": "Indonesia",
+  "resource_id": "data-owid-harmonised-learning-outcomes",
+  "access_date": "2026-12-16",
+  "source_url": "https://raw.githubusercontent.com/owid/owid-datasets/master/datasets/Average%20harmonised%20learning%20outcome%20score%20%282005-2015%29%20-%20Altinok%2C%20Angrist%2C%20and%20Patrinos%20%282018%29/Average%20harmonised%20learning%20outcome%20score%20%282005-2015%29%20-%20Altinok%2C%20Angrist%2C%20and%20Patrinos%20%282018%29.csv",
+  "how_obtained": "raw file (URL in source_url), filter Entity=Indonesia",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2005-2015",
+    "y": 396.70999
+   }
+  ],
+  "note": "One averaged value; the latest test year in the average is 2015. The scale band explanation (300/625) is from the Altinok et al. paper, not from this file."
+ },
+ {
+  "series_id": "lays-idn",
+  "title": "Learning-adjusted years of schooling",
+  "unit": "years",
+  "place": "Indonesia",
+  "resource_id": "data-owid-lays",
+  "access_date": "2026-12-16",
+  "source_url": "https://raw.githubusercontent.com/owid/owid-datasets/master/datasets/Learning-Adjusted%20Years%20of%20Schooling%20-%20World%20Bank%20%282018%29/Learning-Adjusted%20Years%20of%20Schooling%20-%20World%20Bank%20%282018%29.csv",
+  "how_obtained": "raw file (URL in source_url), filter Entity=Indonesia",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2018",
+    "y": 7.9
+   }
+  ],
+  "note": "One value (World Bank Human Capital Index 2018)."
+ },
+ {
+  "series_id": "susenas-2024-share-courses",
+  "title": "Share of learners who attend or attended a course, training, tutoring (bimbel) or skills education",
+  "unit": "% of learners",
+  "place": "Indonesia",
+  "resource_id": "data-bps-statistik-penunjang-pendidikan-2024",
+  "access_date": "2026-12-16",
+  "source_url": "https://www.bps.go.id/id/publication/2025/05/28/1d3b07ea55c4e8d8ce5d5859/statistik-penunjang-pendidikan-2024.htm",
+  "how_obtained": "search result summary",
+  "verified_raw": false,
+  "points": [
+   {
+    "x": "2024",
+    "y": 16.06
+   }
+  ],
+  "note": "Figure seen in a GoodStats summary that cites BPS Statistik Penunjang Pendidikan 2024 (Susenas MSBP 2024). The category is wider than tutoring alone. Not read raw."
+ },
+ {
+  "series_id": "idn-sp-pop-totl",
+  "title": "Population of Indonesia, total",
+  "unit": "persons",
+  "place": "Indonesia",
+  "resource_id": "data-wdi-population",
+  "source_url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--sp_pop_0014_to--by--geo--time.csv",
+  "access_date": "2026-12-17",
+  "how_obtained": "raw file https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--sp_pop_totl--by--geo--time.csv (filter geo=idn, year >= 2000), read on 2026-12-17",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "2000",
+    "y": 216077790.0
+   },
+   {
+    "x": "2001",
+    "y": 219097902.0
+   },
+   {
+    "x": "2002",
+    "y": 222088495.0
+   },
+   {
+    "x": "2003",
+    "y": 225048008.0
+   },
+   {
+    "x": "2004",
+    "y": 227926649.0
+   },
+   {
+    "x": "2005",
+    "y": 230871650.0
+   },
+   {
+    "x": "2006",
+    "y": 233951652.0
+   },
+   {
+    "x": "2007",
+    "y": 237062337.0
+   },
+   {
+    "x": "2008",
+    "y": 240157903.0
+   },
+   {
+    "x": "2009",
+    "y": 243220028.0
+   },
+   {
+    "x": "2010",
+    "y": 246305322.0
+   },
+   {
+    "x": "2011",
+    "y": 249470032.0
+   },
+   {
+    "x": "2012",
+    "y": 252698525.0
+   },
+   {
+    "x": "2013",
+    "y": 255852467.0
+   },
+   {
+    "x": "2014",
+    "y": 258877399.0
+   },
+   {
+    "x": "2015",
+    "y": 261799249.0
+   },
+   {
+    "x": "2016",
+    "y": 264627418.0
+   },
+   {
+    "x": "2017",
+    "y": 267346658.0
+   },
+   {
+    "x": "2018",
+    "y": 269951846.0
+   },
+   {
+    "x": "2019",
+    "y": 272489381.0
+   },
+   {
+    "x": "2020",
+    "y": 274814866.0
+   },
+   {
+    "x": "2021",
+    "y": 276758053.0
+   },
+   {
+    "x": "2022",
+    "y": 278830529.0
+   },
+   {
+    "x": "2023",
+    "y": 281190067.0
+   },
+   {
+    "x": "2024",
+    "y": 283487931.0
+   },
+   {
+    "x": "2025",
+    "y": 285721236.0
+   }
+  ],
+  "note": "World Bank WDI indicator SP.POP.TOTL through the open-numbers mirror. Mid-year estimates."
+ },
+ {
+  "series_id": "idn-inflation-imf-1980",
+  "title": "Inflation of Indonesia, average consumer prices, 1980 to 2025",
+  "unit": "% change per year",
+  "place": "Indonesia",
+  "resource_id": "data-imf-datamapper",
+  "source_url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO/IDN",
+  "access_date": "2026-12-16",
+  "how_obtained": "raw JSON of the IMF DataMapper API, indicator PCPIPCH (cache/raw/data-imf-datamapper/0-pcpipch-idn.json), key IDN; values 1980 to 2025 only",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "1980",
+    "y": 18
+   },
+   {
+    "x": "1981",
+    "y": 12.2
+   },
+   {
+    "x": "1982",
+    "y": 9.5
+   },
+   {
+    "x": "1983",
+    "y": 11.8
+   },
+   {
+    "x": "1984",
+    "y": 10.5
+   },
+   {
+    "x": "1985",
+    "y": 4.7
+   },
+   {
+    "x": "1986",
+    "y": 5.8
+   },
+   {
+    "x": "1987",
+    "y": 9.3
+   },
+   {
+    "x": "1988",
+    "y": 8.1
+   },
+   {
+    "x": "1989",
+    "y": 6.4
+   },
+   {
+    "x": "1990",
+    "y": 7.8
+   },
+   {
+    "x": "1991",
+    "y": 9.4
+   },
+   {
+    "x": "1992",
+    "y": 7.5
+   },
+   {
+    "x": "1993",
+    "y": 9.7
+   },
+   {
+    "x": "1994",
+    "y": 8.5
+   },
+   {
+    "x": "1995",
+    "y": 9.4
+   },
+   {
+    "x": "1996",
+    "y": 8
+   },
+   {
+    "x": "1997",
+    "y": 6.2
+   },
+   {
+    "x": "1998",
+    "y": 58.4
+   },
+   {
+    "x": "1999",
+    "y": 20.5
+   },
+   {
+    "x": "2000",
+    "y": 3.7
+   },
+   {
+    "x": "2001",
+    "y": 11.5
+   },
+   {
+    "x": "2002",
+    "y": 11.9
+   },
+   {
+    "x": "2003",
+    "y": 6.8
+   },
+   {
+    "x": "2004",
+    "y": 6.1
+   },
+   {
+    "x": "2005",
+    "y": 10.5
+   },
+   {
+    "x": "2006",
+    "y": 13.1
+   },
+   {
+    "x": "2007",
+    "y": 6.3
+   },
+   {
+    "x": "2008",
+    "y": 9.9
+   },
+   {
+    "x": "2009",
+    "y": 4.8
+   },
+   {
+    "x": "2010",
+    "y": 5.1
+   },
+   {
+    "x": "2011",
+    "y": 5.3
+   },
+   {
+    "x": "2012",
+    "y": 4
+   },
+   {
+    "x": "2013",
+    "y": 6.4
+   },
+   {
+    "x": "2014",
+    "y": 6.4
+   },
+   {
+    "x": "2015",
+    "y": 6.4
+   },
+   {
+    "x": "2016",
+    "y": 3.5
+   },
+   {
+    "x": "2017",
+    "y": 3.8
+   },
+   {
+    "x": "2018",
+    "y": 3.3
+   },
+   {
+    "x": "2019",
+    "y": 2.8
+   },
+   {
+    "x": "2020",
+    "y": 2
+   },
+   {
+    "x": "2021",
+    "y": 1.6
+   },
+   {
+    "x": "2022",
+    "y": 4.1
+   },
+   {
+    "x": "2023",
+    "y": 3.7
+   },
+   {
+    "x": "2024",
+    "y": 2.3
+   },
+   {
+    "x": "2025",
+    "y": 1.9
+   }
+  ],
+  "note": "IMF World Economic Outlook data. The API also gives projections from 2026 (3.3, 2.8, then 2.5 percent), left out here. Values differ slightly from the World Bank series, which uses the BPS index directly."
+ }
+]

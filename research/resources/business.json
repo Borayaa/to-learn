@@ -1,0 +1,1603 @@
+[
+ {
+  "id": "business-anderson-mckenzie-outsourcing-2021",
+  "title": "Improving Business Practices and the Boundary of the Entrepreneur: A Randomized Experiment Comparing Training, Consulting, Insourcing and Outsourcing",
+  "authors": "Stephen J. Anderson, David McKenzie",
+  "year": 2020,
+  "type": "paper",
+  "url": "https://hdl.handle.net/10986/34979",
+  "serves": [
+   "decide: learn a skill, hire for it, or buy the service",
+   "marketing and bookkeeping for a small team"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the design of the four treatments and their costs, the main results and the comparison with earlier training studies (cache/txt/business-anderson-mckenzie-outsourcing-2021/0-wps9502.txt).",
+  "credibility": 87,
+  "relevancy": 80,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Randomized experiment with 753 firms, registered in advance; later in a leading peer-reviewed journal.",
+   "relevancy": "Answers a common question of a small team: do it ourselves or pay a specialist.",
+   "impact": "OpenAlex: 98 citations; Crossref: 68."
+  },
+  "license": "CC BY 3.0 IGO (working paper)",
+  "license_evidence": "https://hdl.handle.net/10986/34979",
+  "quotes": [
+   {
+    "text": "Thus, insourcing and outsourcing both dominate business training, and do at least as well as consulting at one-half of the cost.",
+    "file": "cache/txt/business-anderson-mckenzie-outsourcing-2021/0-wps9502.txt"
+   }
+  ],
+  "key_points": [
+   "753 firms in Nigeria with 2 to 15 workers were put at random into a control group and four help groups.",
+   "Training the firm owner (25 hours online and 12 days in class, 2,000 US dollars) had no significant effect on practices or growth.",
+   "Help to hire a specialist, or to buy the service outside, improved practices more than training for the same cost.",
+   "After two years the outsourcing group had higher profits and sales (0.23 standard deviations). The gains for hiring (0.12) and consulting (0.18) were not statistically significant.",
+   "Most firms chose marketing help first.",
+   "About one third still paid for the service more than one year after the subsidy ended."
+  ],
+  "free": true,
+  "area": "business",
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "business-astashkina-leakage-2023",
+  "title": "A Disquieting Lack of Evidence for Disintermediation in a Home-Cleaning Platform",
+  "authors": "Ekaterina Astashkina, Robert L. Bray, Ruslan Momot, Marat Salikhov",
+  "year": 2023,
+  "type": "paper",
+  "url": "https://www.kellogg.northwestern.edu/faculty/bray/doc/disintermediation/disintermediation.pdf",
+  "serves": [
+   "estimate how many deals move outside the platform",
+   "choose which data shows leakage, with respect for privacy"
+  ],
+  "review": "main parts",
+  "review_note": "Author copy dated 28 August 2023 (about 8,300 words). Read the abstract, introduction, literature review, setting and the start of the data section. Did not read the statistical tests or the conclusion.",
+  "credibility": 76,
+  "relevancy": 87,
+  "impact": 36,
+  "evidence": {
+   "credibility": "Known researchers with very detailed data, independent of the firm; a working paper for one platform in one city.",
+   "relevancy": "Closest case that I found to home tutors: workers who visit homes and can easily agree outside the app.",
+   "impact": "OpenAlex: 4 citations (10.2139/ssrn.4244111)."
+  },
+  "license": "not stated in the copy",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "no more than one in 83 relationships formed on the app will end in disintermediation",
+    "file": "cache/txt/business-astashkina-leakage-2023/0-kellogg.txt"
+   }
+  ],
+  "key_points": [
+   "The data cover 320,383 cleanings, 5,391 cleaners and 95,633 homes between 2014 and 2017.",
+   "The platform took 20, 30 or 40 percent of each job, so there was a strong reason to leave it.",
+   "The authors used distances between cleaner and home to look for hidden visits and found none.",
+   "90 percent of the cleaner and home pairs met only once, so few relations existed to move outside. Tutoring has long relations, so the result may not carry over.",
+   "The paper cites another study of a European cleaning platform that estimates 24 percent more cleanings without leakage.",
+   "The paper also cites an experiment on a freelance site: more trust raised hiring of good freelancers, and above a level it also raised leakage."
+  ],
+  "free": true,
+  "area": "business",
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "business-bloom-interventions-last-2020",
+  "title": "Do Management Interventions Last? Evidence from India",
+  "authors": "Nicholas Bloom, Aprajit Mahajan, David McKenzie, John Roberts",
+  "year": 2018,
+  "type": "paper",
+  "url": "https://hdl.handle.net/10986/29373",
+  "serves": [
+   "keep good routines alive when people leave",
+   "plan handover of key tasks"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction and the conclusions of the World Bank working paper 8339 (cache/txt/business-bloom-interventions-last-2020/0-wps8339.txt).",
+  "credibility": 88,
+  "relevancy": 66,
+  "impact": 56,
+  "evidence": {
+   "credibility": "Follow-up of a randomized experiment after eight years; later peer reviewed. Still 28 plants only.",
+   "relevancy": "Shows that routines fade when a key person leaves.",
+   "impact": "OpenAlex: 146 citations."
+  },
+  "license": "CC BY 3.0 IGO (working paper)",
+  "license_evidence": "https://hdl.handle.net/10986/29373",
+  "quotes": [
+   {
+    "text": "a significant fraction of the induced improvements were dropped, especially if the plant manager changed, the directors were short of time, or if the practices were not common before the intervention.",
+    "file": "cache/txt/business-bloom-interventions-last-2020/0-wps8339.txt"
+   }
+  ],
+  "key_points": [
+   "The authors returned in 2017 to the plants that got consulting in 2008 to 2010.",
+   "About half of the adopted practices had been dropped.",
+   "A gap of 20 percentage points in practices between treated and control plants remained.",
+   "Worker productivity was still 35 percent higher in treated firms.",
+   "Practices were dropped more often when the plant manager changed or when the directors were busy."
+  ],
+  "free": true,
+  "area": "business",
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "business-bloom-management-india-2013",
+  "title": "Does Management Matter? Evidence from India",
+  "authors": "Nicholas Bloom, Benn Eifert, Aprajit Mahajan, David McKenzie, John Roberts",
+  "year": 2010,
+  "type": "paper",
+  "url": "https://researchonline.lse.ac.uk/id/eprint/36366/1/Does_management_matter.pdf",
+  "serves": [
+   "see why daily routines and records matter",
+   "delegate with good information"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction, the description of the firms and the conclusions of the LSE copy (cache/txt/business-bloom-management-india-2013/0-lse.txt). The same study has the record management-bloom-india-2013.",
+  "credibility": 91,
+  "relevancy": 68,
+  "impact": 76,
+  "evidence": {
+   "credibility": "First randomized experiment on management in large firms; small sample (28 plants, 17 firms); later in a top peer-reviewed journal.",
+   "relevancy": "Large textile firms, so the lesson for a small service team is indirect.",
+   "impact": "OpenAlex: 1,913 citations (10.1093/qje/qjs044)."
+  },
+  "license": "not stated in the copy",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "The result was an increase in productivity of 11 per cent and an increase in annual profitability of about $230,000.",
+    "file": "cache/txt/business-bloom-management-india-2013/0-lse.txt"
+   }
+  ],
+  "key_points": [
+   "Treatment plants got five months of free consulting; control plants got only one month of diagnosis.",
+   "Productivity rose by 11 percent in this version of the paper, through better quality and less stock.",
+   "Owners delegated more, because better data let them see what plant managers did.",
+   "Firms had not used these methods before mainly because they did not know them or did not believe that they would help."
+  ],
+  "free": true,
+  "area": "business",
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "business-campos-personal-initiative-2017",
+  "title": "Teaching personal initiative beats traditional training in boosting small business in West Africa",
+  "authors": "Francisco Campos, Michael Frese, Markus Goldstein, Leonardo Iacovone, Hillary C. Johnson, David McKenzie, Mona Mensmann",
+  "year": 2017,
+  "type": "paper",
+  "url": "https://doi.org/10.1126/science.aan5329",
+  "free": true,
+  "area": "business",
+  "serves": [
+   "coach tutors to find their own students and solve problems",
+   "train the small team to act before it is told",
+   "choose a course for a business owner"
+  ],
+  "review": "full",
+  "review_note": "Read the complete accepted version (main text, tables 1 and 2, notes) on the World Bank documents site. Did not read the online supplement.",
+  "credibility": 86,
+  "relevancy": 74,
+  "impact": 68,
+  "evidence": {
+   "credibility": "Randomized experiment with 1,500 firms and a registered plan, in Science. Later trials of the same method in Ethiopia and Jamaica did not repeat the profit gain (see business-mckenzie-training-2021).",
+   "relevancy": "Shows that a proactive habit can be taught and can matter more than bookkeeping lessons.",
+   "impact": "OpenAlex: 588 citations."
+  },
+  "license": "Author version posted by permission of the AAAS for personal use, not for redistribution",
+  "license_evidence": "http://documents.worldbank.org/curated/en/194801511500825414/pdf/121461-JRN-PUBLIC-Teaching-personal-initiative-beats.pdf",
+  "quotes": [
+   {
+    "text": "Personal initiative is defined as a self-starting, future-oriented, and persistent proactive mindset",
+    "file": "cache/txt/business-campos-personal-initiative-2017/0-science.txt"
+   }
+  ],
+  "key_points": [
+   "1,500 micro firms in Lome, Togo, were put at random into three groups of 500: no training, classic training, personal initiative training.",
+   "Personal initiative training raised monthly profit by 30 percent (about 60 US dollars) over about two and a half years. Classic training gave 11 percent, which is not statistically significant.",
+   "Sales rose by 17 percent with personal initiative training.",
+   "Both groups adopted about the same number of extra business practices (5 to 6 percentage points). The personal initiative group made more new products and more investments.",
+   "The course took 36 class hours plus four monthly visits of three hours. It cost 756 US dollars for each person invited and paid back in about one year.",
+   "At the start only 37 percent of the firms kept account books and 4.7 percent had a written budget."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "business-camuffo-scientific-2024",
+  "title": "A Scientific Approach to Entrepreneurial Decision-Making: Large-Scale Replication and Extension",
+  "authors": "Arnaldo Camuffo, Alfonso Gambardella, Danilo Messinese, Elena Novelli, Emilio Paolucci, Chiara Spina",
+  "year": 2024,
+  "type": "paper",
+  "url": "https://doi.org/10.1002/smj.3580",
+  "serves": [
+   "test an idea before you build it",
+   "decide when to stop a project",
+   "write a hypothesis for a new feature or city"
+  ],
+  "review": "main parts",
+  "review_note": "Open copy in the City, University of London repository. Read sections 1 to 3, section 5.5 (what the course taught), parts of 5.6 and 5.7, section 6.1 and the result on revenue (table 6). Did not read the theory discussion or the online appendix.",
+  "credibility": 88,
+  "relevancy": 85,
+  "impact": 62,
+  "evidence": {
+   "credibility": "Four randomized trials with 759 firms, peer reviewed; repeats and extends an earlier trial.",
+   "relevancy": "Gives a clear method to test ideas: theory, hypothesis, test, evaluation.",
+   "impact": "OpenAlex: 137 citations; the first study of 2020 has 622."
+  },
+  "license": "CC BY (the article says \"Creative Commons Attribution License\")",
+  "license_evidence": "https://openaccess.city.ac.uk/id/eprint/32437/",
+  "quotes": [
+   {
+    "text": "the intervention raises the probability of termination by 9.8 percentage points",
+    "file": "cache/txt/business-camuffo-scientific-2024/0-smj.txt"
+   },
+   {
+    "text": "treated firms earned EUR 6999.327 more than control firms",
+    "file": "cache/txt/business-camuffo-scientific-2024/0-smj.txt"
+   }
+  ],
+  "key_points": [
+   "Both groups learned the same tools, such as the business model canvas, interviews, surveys and A/B tests.",
+   "Only the treated group had to write a theory, derive testable hypotheses, test them and judge the result.",
+   "Treated founders were 9.8 percentage points more likely to stop their project, and they stopped earlier.",
+   "They changed direction once or twice, instead of never or again and again.",
+   "On average they earned 6,999 euros more (p = 0.030). Many firms earned nothing, so a few large values matter.",
+   "The four trials took place in Milan (2016 and 2017), Turin (2018) and London (2019)."
+  ],
+  "free": true,
+  "area": "business",
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "business-dalton-indonesia-retailers-2021",
+  "title": "Learning to Grow from Peers: Experimental Evidence from Small Retailers in Indonesia (journal title: Curating Local Knowledge)",
+  "authors": "Patricio S. Dalton, Julius Rüschenpöhler, Burak Uras, Bilal Zia",
+  "year": 2019,
+  "type": "paper",
+  "url": "https://hdl.handle.net/10986/32053",
+  "free": true,
+  "area": "business",
+  "serves": [
+   "improve daily business habits in an Indonesian small firm",
+   "train tutors: guide plus two short visits",
+   "keep records and plan stock or slots"
+  ],
+  "review": "main parts",
+  "review_note": "World Bank working paper 8933 (July 2019): read the abstract, sections I and II up to the design of the handbook, the cost lines and the conclusion. Did not read the regression tables in detail. The journal version (JEEA 2021, 10.1093/jeea/jvab007) refused the download.",
+  "credibility": 85,
+  "relevancy": 84,
+  "impact": 52,
+  "evidence": {
+   "credibility": "Randomized experiment with 1,301 shops; a later version passed peer review in the Journal of the European Economic Association.",
+   "relevancy": "One of the few experiments on better business habits in Indonesia itself.",
+   "impact": "OpenAlex: 49 citations for the journal version; Crossref: 27."
+  },
+  "license": "CC BY 3.0 IGO (working paper)",
+  "license_evidence": "https://hdl.handle.net/10986/32053",
+  "quotes": [
+   {
+    "text": "pure information alone does not have an impact on the",
+    "file": "cache/txt/business-dalton-indonesia-retailers-2021/3-wps8933.txt"
+   },
+   {
+    "text": "the cost per firm of the Handbook intervention is approximately USD 100",
+    "file": "cache/txt/business-dalton-indonesia-retailers-2021/3-wps8933.txt"
+   }
+  ],
+  "key_points": [
+   "1,301 small shops (warung and toko kelontong) in Jakarta took part; 1,040 got a handbook of the best habits of successful local shops.",
+   "The handbook alone changed nothing.",
+   "The handbook plus two visits of 30 minutes raised profit by 35 percent and sales by 16.7 percent in the working paper (average of 6 and 18 months).",
+   "A later version, as cited by the 2020 review of the field, reports 21 percent more profit and 16 percent more sales for the groups with visits.",
+   "The habits that changed: list income and costs, plan needs, compare sales with a target, stock what earns most, ask customers, decide together.",
+   "The handbook cost about 100 US dollars for each firm and the visits 25 dollars more."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "business-gurley-marketplaces",
+  "title": "All Markets Are Not Created Equal: 10 Factors To Consider When Evaluating Digital Marketplaces",
+  "authors": "Bill Gurley",
+  "year": 2012,
+  "type": "article",
+  "url": "https://abovethecrowd.com/2012/11/13/all-markets-are-not-created-equal-10-factors-to-consider-when-evaluating-digital-marketplaces/",
+  "serves": [
+   "judge the strength of a tutoring marketplace",
+   "choose which side to grow first",
+   "decide whether payments go through the platform"
+  ],
+  "review": "main parts",
+  "review_note": "Read all ten factors and the closing part. About 1,000 characters of the opening were not shown to me.",
+  "credibility": 62,
+  "relevancy": 88,
+  "impact": 62,
+  "evidence": {
+   "credibility": "Named investor with long marketplace experience; opinion with examples, no data test.",
+   "relevancy": "A checklist for the business model, with two points that fit tutoring closely: frequency and payment flow.",
+   "impact": "not checked"
+  },
+  "license": "All rights reserved",
+  "license_evidence": "https://abovethecrowd.com/2012/11/13/all-markets-are-not-created-equal-10-factors-to-consider-when-evaluating-digital-marketplaces/",
+  "quotes": [
+   {
+    "text": "supplier aggregation is the easy part. Aggregating demand is much harder and more critical",
+    "file": "cache/txt/business-gurley-marketplaces/0-ten-factors.txt"
+   }
+  ],
+  "key_points": [
+   "The ten factors: new experience, economic advantage, use of technology, fragmentation, ease of supplier sign-up, market size, growth of the market, frequency, payment flow, network effects.",
+   "Suppliers are easier to collect than customers, in the author's view.",
+   "A market is weaker when one good match ends the need to come back. The essay names pediatricians; a tutor who stays with one family is a similar case.",
+   "It is better to be inside the payment flow: the supplier then gets money net of the fee, and does not see the fee as a bill.",
+   "Network effect test: does customer n+1000 get a better experience than customer n because of the extra people?",
+   "A score of 7 or 8 out of 10 is a good sign; execution still decides."
+  ],
+  "free": true,
+  "area": "business",
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "business-gurley-rake",
+  "title": "A Rake Too Far: Optimal Platform Pricing Strategy",
+  "authors": "Bill Gurley",
+  "year": 2013,
+  "type": "article",
+  "url": "https://abovethecrowd.com/2013/04/18/a-rake-too-far-optimal-platformpricing-strategy/",
+  "serves": [
+   "set the share that the marketplace keeps (take rate)",
+   "keep tutors on the platform",
+   "set prices"
+  ],
+  "review": "full",
+  "review_note": "Read the complete essay. The table of take rates is a picture and was not read.",
+  "credibility": 62,
+  "relevancy": 92,
+  "impact": 62,
+  "evidence": {
+   "credibility": "Named investor with long marketplace experience; he names his own investments, and the essay gives cases, not data tests.",
+   "relevancy": "Speaks directly to the main price decision of a marketplace: its commission.",
+   "impact": "not checked"
+  },
+  "license": "All rights reserved",
+  "license_evidence": "https://abovethecrowd.com/2013/04/18/a-rake-too-far-optimal-platformpricing-strategy/",
+  "quotes": [
+   {
+    "text": "High volume combined with a modest rake is the perfect formula for a true organic marketplace and a sustainable competitive advantage.",
+    "file": "cache/txt/business-gurley-rake/0-rake.txt"
+   }
+  ],
+  "key_points": [
+   "The rake (take rate) is the share of each sale that the marketplace keeps.",
+   "A high rake raises the final price and gives suppliers a reason to leave.",
+   "Example in the essay: eBay kept just under 10 percent of sales in 2011.",
+   "oDesk cut its commission from 30 to 10 percent and, by the author's account, passed its nearest rival by 2009.",
+   "Booking.com entered Europe with a 10 percent commission against rivals that kept well over 30 percent.",
+   "One option: start low, then let suppliers who want more visibility choose to pay more."
+  ],
+  "free": true,
+  "area": "business",
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "business-hagiu-wright-leakage-2024",
+  "title": "Marketplace Leakage",
+  "authors": "Andrei Hagiu, Julian Wright",
+  "year": 2023,
+  "type": "paper",
+  "url": "https://www.andreihagiu.com/Leakage%20Final.pdf",
+  "serves": [
+   "reduce deals outside the platform",
+   "choose between a commission and a fee for each introduction",
+   "set the take rate"
+  ],
+  "review": "main parts",
+  "review_note": "Author copy of March 2023 (about 24,000 words). Read the abstract, introduction, literature review, assumptions and first part of the discussion of the model, section 6 (managerial implications) in full and section 7. Did not read the formal analysis (sections 4 and 5) or the proofs.",
+  "credibility": 84,
+  "relevancy": 93,
+  "impact": 52,
+  "evidence": {
+   "credibility": "Formal model by two leading platform economists; the copy thanks three referees. It is theory, not a measurement.",
+   "relevancy": "Names tutoring and coaching marketplaces (Preply, CoachUp) and compares six ways to limit leakage.",
+   "impact": "not checked"
+  },
+  "license": "not stated in the copy",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "providing transaction benefits beyond discovery should be the first and main priority",
+    "file": "cache/txt/business-hagiu-wright-leakage-2024/0-author.txt"
+   },
+   {
+    "text": "Leakage, the phenomenon of platform participants meeting via a platform but taking their transactions off the platform",
+    "file": "cache/txt/business-hagiu-wright-leakage-2024/0-author.txt"
+   }
+  ],
+  "key_points": [
+   "Leakage: the two sides meet on the platform and then deal outside it to avoid the fee.",
+   "Three conditions raise the risk: repeated deals with the same person, work that must be discussed before it has a price, and meetings in person. The paper names tutors as an example of the first.",
+   "In the model the best fee always leaves some leakage. A higher fee leads to a bigger discount outside.",
+   "First priority: give benefits beyond finding each other, such as safe payment.",
+   "Limits on contact work only up to a point, and they can cause anger and more leakage.",
+   "Where leakage is very easy and other tools fail, a fee for each introduction can replace the commission.",
+   "Leakage looks small while a platform grows fast, because most matches are new. It becomes serious later, so plan for it from the start."
+  ],
+  "free": true,
+  "area": "business",
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "business-mckenzie-paffhausen-death-2019",
+  "title": "Small Firm Death in Developing Countries",
+  "authors": "David McKenzie, Anna Luisa Paffhausen",
+  "year": 2017,
+  "type": "paper",
+  "url": "https://hdl.handle.net/10986/28855",
+  "free": true,
+  "area": "business",
+  "serves": [
+   "plan for risk: how long small firms live",
+   "expect tutors and partners to stop",
+   "market model: exit rate"
+  ],
+  "review": "main parts",
+  "review_note": "World Bank working paper 8236 (November 2017). Read the abstract, section 1, most of section 2, the parts of sections 4 to 6 on half-life, firm age and cause of death, table 5, table A.3, and table A.2 (checked on the page image). The journal version (Review of Economics and Statistics, 2019) was not opened.",
+  "credibility": 89,
+  "relevancy": 78,
+  "impact": 58,
+  "evidence": {
+   "credibility": "16 firm panels from 12 countries, more than 14,000 firms; later peer reviewed. Missing firms are shown as a range.",
+   "relevancy": "Gives real closing rates and causes for small firms, with a row for Indonesia.",
+   "impact": "OpenAlex: 98 citations for the journal version."
+  },
+  "license": "CC BY according to OpenAlex (10.1596/1813-9450-8236); the World Bank record page did not load as text",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "firms in a developing country likely to die within the next six years",
+    "file": "cache/txt/business-mckenzie-paffhausen-death-2019/0-wps8236.txt"
+   }
+  ],
+  "key_points": [
+   "Small firms close at about 8.3 percent a year in the first five years that they are followed. Half are gone in about six years.",
+   "A firm in its first year has a 26.6 percent chance to close in the next year. At five years the chance is 13.7 percent, and at ten years 11.5 percent.",
+   "Indonesia (household businesses in the Indonesian Family Life Survey, 2,462 firms): 53 percent closed after 7 years, 56 percent after 8 and 76 percent after 15. The range for missing firms is wide: 37 to 67 percent at 7 years.",
+   "Main cause that owners give: the firm made a loss (41 percent). Then sickness or family (26 percent) and a better job or idea (11 percent).",
+   "Among women owners, sickness and family together (34 percent) are almost as common as a loss (35.5 percent).",
+   "One in five owners who close already runs another firm within the same year."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "business-mckenzie-training-2021",
+  "title": "Small Business Training to Improve Management Practices in Developing Countries: Reassessing the Evidence for 'Training Doesn't Work'",
+  "authors": "David McKenzie",
+  "year": 2020,
+  "type": "paper",
+  "url": "https://openknowledge.worldbank.org/handle/10986/34506",
+  "free": true,
+  "area": "business",
+  "serves": [
+   "decide how to train tutors and staff",
+   "judge whether a business course is worth its price",
+   "read evidence: averages and confidence intervals"
+  ],
+  "review": "main parts",
+  "review_note": "World Bank working paper 9408 (September 2020). Read most of section 1, the second half of section 2, sections 3 and 4, and the first part of section 5 (scaling up). Not read: about 1,200 words between sections 1 and 2, the end of section 5, the conclusion and the references. The journal version (Oxford Review of Economic Policy, 2021) was not opened.",
+  "credibility": 91,
+  "relevancy": 82,
+  "impact": 66,
+  "evidence": {
+   "credibility": "Meta-analysis of randomized experiments by a leading author in the field; later published in a peer-reviewed journal.",
+   "relevancy": "Tells a small firm what training can and cannot do, and which forms work better.",
+   "impact": "OpenAlex: 238 citations for the journal version (10.1093/oxrep/grab002), 59 for the working paper."
+  },
+  "license": "CC BY 3.0 IGO",
+  "license_evidence": "https://openknowledge.worldbank.org/handle/10986/34506",
+  "quotes": [
+   {
+    "text": "small firms in developing countries die at an average rate of 8.2 percent per year",
+    "file": "cache/txt/business-mckenzie-training-2021/0-wps9408.txt"
+   },
+   {
+    "text": "on average firms invited to training only implement one additional practice",
+    "file": "cache/txt/business-mckenzie-training-2021/0-wps9408.txt"
+   }
+  ],
+  "key_points": [
+   "Traditional classroom training raises profit by 10.1 percent on average (95 percent confidence interval 4.1 to 16.1) and sales by 4.7 percent (0.2 to 9.2).",
+   "Newer forms of training (psychology, simple rules, local advice, mentors, kaizen) raise profit by 14.8 percent and sales by 11.3 percent on average. The intervals overlap with classic training, so the difference is not certain.",
+   "Most single studies are too small to see a gain of 5 percent. \"Not significant\" does not mean \"no effect\".",
+   "For every 20 practices that a course teaches, a firm adopts about one more practice.",
+   "A typical course costs 150 to 1,500 US dollars for each firm. A gain of 4 to 5 percent in profit is a realistic, already optimistic, target for a short course.",
+   "Demand falls fast with price: in Jamaica 76 percent attend when the course is free and 11 percent at full cost.",
+   "Before-and-after stories mislead: in Sri Lanka 68.8 percent of women without training also started a business within two years."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "business-mckenzie-woodruff-practices-2017",
+  "title": "Business Practices in Small Firms in Developing Countries",
+  "authors": "David McKenzie, Christopher Woodruff",
+  "year": 2015,
+  "type": "paper",
+  "url": "https://hdl.handle.net/10986/22662",
+  "serves": [
+   "check the daily habits of a small firm (26 yes/no questions)",
+   "keep records, budget and targets",
+   "market model: which habits go with survival and growth"
+  ],
+  "review": "main parts",
+  "review_note": "World Bank working paper 7405 (August 2015). Read the abstract, section 1, most of section 2 and appendix 1 (the list of 26 practices) in full. Read the results of section 3 only as found lines, not as full text. The journal version (Management Science) was not opened.",
+  "credibility": 88,
+  "relevancy": 86,
+  "impact": 63,
+  "evidence": {
+   "credibility": "More than 20,000 small firms in seven countries, with an audit of the answers; later in a peer-reviewed journal. It shows a link, not proof of cause.",
+   "relevancy": "Gives a ready list of habits that a small team can check today. Rescored on 2026-12-17: useful, but not the first thing to learn.",
+   "impact": "OpenAlex: 494 citations for the journal version (10.1287/mnsc.2016.2492)."
+  },
+  "license": "CC BY 3.0 IGO (working paper)",
+  "license_evidence": "https://hdl.handle.net/10986/22662",
+  "quotes": [
+   {
+    "text": "The least frequently used practices are preparing a balance sheet (5%), cash flow statement (7%)",
+    "file": "cache/txt/business-mckenzie-woodruff-practices-2017/0-wps7405.txt"
+   },
+   {
+    "text": "M4: Talked with at least one former customer to find out why former customers have stopped",
+    "file": "cache/txt/business-mckenzie-woodruff-practices-2017/0-wps7405.txt"
+   }
+  ],
+  "key_points": [
+   "The authors ask 26 yes/no questions: 7 on marketing, 3 on buying and stock, 8 on costs and records, 8 on financial planning. The score is the share answered yes.",
+   "The average small firm uses 39 percent of the 26 practices.",
+   "Most used: know which goods earn the most for each item (83 percent), do not run out of stock often (70), work out the cost of each main product (66), ask suppliers for a lower price (58).",
+   "Least used: balance sheet (5 percent), cash flow statement (7), income and expenditure statement (16), advertising (17).",
+   "A score that is one standard deviation higher goes with 35 percent higher labor productivity.",
+   "It also goes with a 1.3 percentage point higher chance to survive one year, and with 7 percent higher sales growth over one year.",
+   "Auditors who visited 335 firms gave scores close to the owners' own answers (correlation 0.74)."
+  ],
+  "free": true,
+  "area": "business",
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Aim to recover your CAC in < 12 months, otherwise your business will require too much capital to grow.",
+    "file": "cache/txt/business-skok-unit-economics/1-killer.txt"
+   },
+   {
+    "text": "It doesn’t take a genius to understand that business model failure comes when CAC (the cost to acquire customers) exceeds LTV (the ability to monetize those customers.",
+    "file": "cache/txt/business-skok-unit-economics/1-killer.txt"
+   }
+  ],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "business-skok-unit-economics",
+  "title": "SaaS Metrics 2.0 and Startup Killer: the cost of customer acquisition",
+  "authors": "David Skok",
+  "year": 2013,
+  "type": "article",
+  "url": "https://www.forentrepreneurs.com/startup-killer/",
+  "serves": [
+   "unit economics: cost to acquire a family versus its lifetime value",
+   "decide when to spend more on ads"
+  ],
+  "review": "main parts",
+  "review_note": "Read 'Startup Killer' in full and the overview, the LTV:CAC and months-to-recover-CAC parts and the conclusion of 'SaaS Metrics 2.0' (cache/txt/business-skok-unit-economics/1-killer.txt and 0-metrics2.txt).",
+  "credibility": 62,
+  "relevancy": 86,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Practitioner and venture investor with worked numbers; rules of thumb, not research.",
+   "relevancy": "The two rules (LTV well above CAC; recover CAC fast) are the first test of whether a marketplace can grow.",
+   "impact": "Widely used in start-up teaching; not measured."
+  },
+  "key_points": [
+   "Two numbers decide viability: the cost to acquire a customer (CAC) and the lifetime value (LTV), measured as gross margin over the relationship.",
+   "Rule of thumb for subscription firms: LTV at least about 3 times CAC.",
+   "Recover CAC in less than 12 months, or growth needs too much capital.",
+   "Keeping customers comes first: without retention, new customers fill a leaky bucket.",
+   "Example (invented): a family package gives Rp 35.000 margin per hour, 40 hours a year, two years: LTV Rp 2.800.000; CAC must stay well under about Rp 930.000."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Lifetime value is the net present value of the profit stream of a customer.",
+    "file": "cache/txt/business-gurley-ltv/0-ltv.txt"
+   },
+   {
+    "text": "Organic users typically have a higher NPV, a higher conversion rate, a lower churn, and more satisfied than customers acquired through marketing spend.",
+    "file": "cache/txt/business-gurley-ltv/0-ltv.txt"
+   }
+  ],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "business-gurley-ltv",
+  "title": "The Dangerous Seduction of the Lifetime Value (LTV) Formula",
+  "authors": "Bill Gurley",
+  "year": 2012,
+  "type": "article",
+  "url": "https://abovethecrowd.com/2012/09/04/the-dangerous-seduction-of-the-lifetime-value-ltv-formula/",
+  "serves": [
+   "use lifetime value with care",
+   "avoid overspending on ads"
+  ],
+  "review": "full",
+  "review_note": "Read the whole post (cache/txt/business-gurley-ltv/0-ltv.txt).",
+  "credibility": 62,
+  "relevancy": 80,
+  "impact": 62,
+  "evidence": {
+   "credibility": "Known venture investor; argument with examples, no data set.",
+   "relevancy": "The counterweight to LTV rules: wrong churn or cost assumptions can justify ruinous ad spend.",
+   "impact": "Often cited in start-up circles; not measured."
+  },
+  "key_points": [
+   "LTV uses revenue per user, customer lifetime (1 divided by churn), cost of capital and costs to serve.",
+   "Small errors in churn or lifetime change the result a lot.",
+   "Customers bought with ads usually churn more than organic customers.",
+   "Heavy marketing spend can hide true churn; cutting it later can reveal the problem.",
+   "Use LTV to compare channels tactically, not to justify burning cash."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "we find no evidence of network e↵ects in matching: doubling the number of buyers and sellers only doubles the number of matches.",
+    "file": "cache/txt/business-cullen-farronato-2021/1-dash.txt"
+   }
+  ],
+  "license": "author accepted manuscript in the Harvard repository (terms of the repository)",
+  "license_evidence": "not checked",
+  "id": "business-cullen-farronato-2021",
+  "title": "Outsourcing Tasks Online: Matching Supply and Demand on Peer-to-Peer Internet Platforms",
+  "authors": "Zoë Cullen, Chiara Farronato",
+  "year": 2021,
+  "type": "paper",
+  "url": "https://doi.org/10.1287/mnsc.2020.3730",
+  "serves": [
+   "market model: how supply of tutors reacts to demand",
+   "decide where to launch: dense areas first",
+   "matching: thickness and travel distance"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction, the results on supply elasticity and on matching returns to scale, and the section on long-run growth across cities (cache/txt/business-cullen-farronato-2021/1-dash.txt, Harvard repository copy).",
+  "credibility": 90,
+  "relevancy": 88,
+  "impact": 62,
+  "evidence": {
+   "credibility": "Peer-reviewed in Management Science with TaskRabbit data.",
+   "relevancy": "A local services marketplace like home tutoring: shows that density, not network effects, drives growth.",
+   "impact": "Well cited in platform research; count not checked."
+  },
+  "key_points": [
+   "Data: TaskRabbit, a marketplace for domestic tasks, across many US cities.",
+   "Supply is very elastic: when demand doubles, sellers do almost twice as many tasks and prices hardly rise.",
+   "So growth depends on attracting buyers faster than sellers.",
+   "No network effect in matching: double both sides and matches only double.",
+   "Cities where buyers and sellers live close together and tasks are similar match better and grow faster."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "The most common unscalable thing founders have to do at the start is to recruit users manually.",
+    "file": "cache/txt/business-pg/0-ds.txt"
+   }
+  ],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "business-pg",
+  "title": "Do Things that Don't Scale",
+  "authors": "Paul Graham",
+  "year": 2013,
+  "type": "article",
+  "url": "https://www.paulgraham.com/ds.html",
+  "serves": [
+   "find the first families and tutors by hand",
+   "start a marketplace"
+  ],
+  "review": "full",
+  "review_note": "Read the whole essay (cache/txt/business-pg/0-ds.txt).",
+  "credibility": 58,
+  "relevancy": 82,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Essay by an experienced start-up investor; examples, no data.",
+   "relevancy": "The first months of a tutoring marketplace are manual: recruit tutors and families one by one.",
+   "impact": "One of the most read start-up essays; not measured."
+  },
+  "key_points": [
+   "Start-ups do not take off by themselves; founders must push them.",
+   "Recruit the first users by hand; Airbnb founders went door to door in New York.",
+   "Delight early users with extraordinary attention.",
+   "Doing things by hand first teaches what to automate later.",
+   "A narrow first market can be enough to start."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "A startup is a company designed to grow fast.",
+    "file": "cache/txt/business-pg-growth/0-growth.txt"
+   }
+  ],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "business-pg-growth",
+  "title": "Startup = Growth; and The Hardware Renaissance / Default Alive or Default Dead?",
+  "authors": "Paul Graham",
+  "year": 2012,
+  "type": "article",
+  "url": "https://www.paulgraham.com/growth.html",
+  "serves": [
+   "set a weekly growth target",
+   "check whether the firm can reach profit before cash runs out"
+  ],
+  "review": "full",
+  "review_note": "Read the essays 'Startup = Growth' and 'Default Alive or Default Dead?' (cache/txt/business-pg-growth/0-growth.txt and 1-default-alive.txt).",
+  "credibility": 56,
+  "relevancy": 70,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Essays by an investor; reasoning and examples.",
+   "relevancy": "Growth rate and 'default alive' are simple checks for a small firm that spends its own cash.",
+   "impact": "Widely read; not measured."
+  },
+  "key_points": [
+   "A start-up is a company designed to grow fast; growth is the essential thing.",
+   "A good growth rate during the programme is 5 to 7% a week.",
+   "Measure growth weekly on one key number, such as revenue.",
+   "Default alive: with current costs and growth, the firm reaches profit on the money it has.",
+   "Ask that question early; many founders do not know the answer."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Product/market fit means being in a good market with a product that can satisfy that market.",
+    "file": "cache/txt/business-andreessen-pmf/0-pmf.txt"
+   }
+  ],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "business-andreessen-pmf",
+  "title": "The only thing that matters (product/market fit)",
+  "authors": "Marc Andreessen",
+  "year": 2007,
+  "type": "article",
+  "url": "https://pmarchive.com/guide_to_startups_part4.html",
+  "serves": [
+   "decide whether the marketplace has product/market fit"
+  ],
+  "review": "full",
+  "review_note": "Read the whole post (cache/txt/business-andreessen-pmf/0-pmf.txt).",
+  "credibility": 55,
+  "relevancy": 72,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Essay by a founder and investor; opinion.",
+   "relevancy": "Defines product/market fit, the goal of the first phase.",
+   "impact": "Origin of the common use of the term; not measured."
+  },
+  "key_points": [
+   "Team, product and market vary a lot between start-ups; the market matters most.",
+   "Product/market fit means a good market and a product that satisfies it.",
+   "Before fit, do whatever is needed to reach it.",
+   "You can feel when fit is missing: slow word of mouth, long sales cycles, low usage."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "After benchmarking nearly a hundred startups with his customer development survey, Ellis found that the magic number was 40%.",
+    "file": "cache/txt/business-superhuman-pmf/0-article.txt"
+   }
+  ],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "business-superhuman-pmf",
+  "title": "How Superhuman Built an Engine to Find Product/Market Fit",
+  "authors": "Rahul Vohra (First Round Review)",
+  "year": 2018,
+  "type": "article",
+  "url": "https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/",
+  "serves": [
+   "measure product/market fit with a short survey of families"
+  ],
+  "review": "main parts",
+  "review_note": "Read the introduction, the 40% 'very disappointed' test and the four steps of the engine (cache/txt/business-superhuman-pmf/0-article.txt).",
+  "credibility": 50,
+  "relevancy": 74,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Founder's own account; the 40% benchmark comes from Sean Ellis's survey of about a hundred start-ups, not a study.",
+   "relevancy": "A cheap, repeatable measure for a small marketplace.",
+   "impact": "Widely copied survey; not measured."
+  },
+  "key_points": [
+   "Ask users: 'How would you feel if you could no longer use the product?'",
+   "Measure the share who answer 'very disappointed'.",
+   "About 40% or more suggested strong traction in Ellis's benchmark.",
+   "Segment the users who love the product and learn what they value.",
+   "Re-run the survey regularly to track progress."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "a startup is a temporary classification designed to hunt for a repeatable and scalable business model.",
+    "file": "cache/txt/business-steveblank/0-first-principles.txt"
+   }
+  ],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "business-steveblank",
+  "title": "What's A Startup? First Principles",
+  "authors": "Steve Blank",
+  "year": 2010,
+  "type": "article",
+  "url": "https://steveblank.com/2010/01/25/whats-a-startup-first-principles/",
+  "serves": [
+   "search for a business model before you scale"
+  ],
+  "review": "full",
+  "review_note": "Read the whole post (cache/txt/business-steveblank/0-first-principles.txt).",
+  "credibility": 62,
+  "relevancy": 70,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Known teacher of entrepreneurship; essay.",
+   "relevancy": "Separates searching for a model from executing one; a small marketplace is still searching.",
+   "impact": "His customer development method is widely taught; not measured."
+  },
+  "key_points": [
+   "A start-up is a temporary organisation that searches for a repeatable, scalable business model.",
+   "Large firms execute a known model; start-ups must find one first.",
+   "Tools for execution (business plan, fixed forecasts) mislead in the search phase.",
+   "Get out of the building: test guesses with customers."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Users and customers will keep you honest. They are the only stakeholders actually paying you anything.",
+    "file": "cache/txt/business-yc-talk-to-users/1-talk-extracted.txt"
+   }
+  ],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "business-yc-talk-to-users",
+  "title": "How to talk to users (Y Combinator talks, with transcripts)",
+  "authors": "Gustaf Alströmer; Emmett Shear (Y Combinator)",
+  "year": 2022,
+  "type": "video",
+  "url": "https://www.ycombinator.com/library/Iq-how-to-talk-to-users",
+  "serves": [
+   "interview parents and tutors before building features",
+   "find early users"
+  ],
+  "review": "main parts",
+  "review_note": "Read about the first half of the transcript of Alströmer's talk (2022) and skimmed Shear's talk (2014) (cache/txt/business-yc-talk-to-users/1-talk-extracted.txt and 2-shear-extracted.txt).",
+  "credibility": 58,
+  "relevancy": 82,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Practitioner talks by investors; advice, not research.",
+   "relevancy": "Talking to families and tutors is the first research a small marketplace can do.",
+   "impact": "The page data show about 356,000 and 221,000 views."
+  },
+  "key_points": [
+   "Talk to users before and throughout the life of the company.",
+   "Friends answer most often but less honestly; also reach strangers in communities.",
+   "Ask for a short call (about 20 minutes) with a brief, plain message.",
+   "Ask about the problem and past behaviour first; features come later.",
+   "Example: Airbnb's founder stayed with 50 hosts to hear their problems."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "To succeed, platforms in industries such as software, portals and media, payment systems and the Internet, must “get both sides of the market on board ”.",
+    "file": "cache/txt/business-rochet-tirole-2003/0-paper.txt"
+   }
+  ],
+  "license": "all rights reserved (author copy)",
+  "license_evidence": "not checked",
+  "id": "business-rochet-tirole-2003",
+  "title": "Platform Competition in Two-Sided Markets",
+  "authors": "Jean-Charles Rochet, Jean Tirole",
+  "year": 2003,
+  "type": "paper",
+  "url": "https://doi.org/10.1162/154247603322493212",
+  "serves": [
+   "set prices for both sides of the marketplace",
+   "market model: two-sided platform"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction with its examples and the summary of results (cache/txt/business-rochet-tirole-2003/0-paper.txt, author copy).",
+  "credibility": 95,
+  "relevancy": 80,
+  "impact": 95,
+  "evidence": {
+   "credibility": "Foundational paper by a later Nobel laureate, Journal of the European Economic Association.",
+   "relevancy": "A tutoring marketplace is two-sided: who pays and how much decides whether both sides join.",
+   "impact": "Many thousands of citations; one of the most cited papers on platforms (exact count not checked)."
+  },
+  "key_points": [
+   "Many markets with network effects are two-sided: a platform must get both sides on board.",
+   "The price structure (how the total price is split between the sides) matters, not only the price level.",
+   "The side that values the other side more usually pays more.",
+   "Profit-making platforms and not-for-profit joint platforms set different price structures."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "to break even (have no profit or loss), total sales revenue must exactly equal all your expenses (both variable and fixed).",
+    "file": "cache/txt/business-saylor-exploring-business/9-s14-06-breakeven-analysis.txt"
+   }
+  ],
+  "license": "CC BY-NC-SA 3.0",
+  "license_evidence": "cache/txt/business-saylor-exploring-business/1-s00-license.txt",
+  "id": "business-saylor-exploring-business",
+  "title": "Exploring Business (v2.0)",
+  "authors": "Karen Collins (adapted by Saylor Academy)",
+  "year": 2016,
+  "type": "book",
+  "url": "https://saylordotorg.github.io/text_exploring-business-v2.0/",
+  "serves": [
+   "learn business from the start",
+   "break-even analysis",
+   "read financial statements",
+   "start a small business"
+  ],
+  "review": "main parts",
+  "review_note": "Read the license page and sections 1.2 (getting down to business), 5.1, 5.5 and 5.7 (entrepreneurs, starting and managing a business), 9.3 (pricing), 10.3, 10.5 and 10.6 (opportunities, forecasting demand, breakeven analysis), 12.1 to 12.3 (accounting) and 13.6 (financing) from the saved pages (cache/txt/business-saylor-exploring-business/).",
+  "credibility": 72,
+  "relevancy": 78,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Open introductory textbook; edited, with worked examples.",
+   "relevancy": "Gives a beginner the full set of business terms and a worked break-even example.",
+   "impact": "Used in open courses; not checked."
+  },
+  "key_points": [
+   "Break-even: total revenue equals total fixed plus variable costs.",
+   "Break-even units = fixed costs divided by (price minus variable cost per unit).",
+   "Fixed costs do not change with volume; variable costs change in total but not per unit.",
+   "Worked example in the book: fixed costs of $300,000 for a shoe business.",
+   "Example (invented): fixed costs Rp 30.000.000 a month, price Rp 100.000 and tutor fee Rp 65.000 per hour; break-even = 30.000.000 / 35.000 = about 858 hours a month."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Cash flow is the lifeblood of a business’s operation.",
+    "file": "cache/txt/business-saylor-small-business/7-s13-02-financial-accounting-statement.txt"
+   },
+   {
+    "text": "there is only one appropriate word: confusion.",
+    "file": "cache/txt/business-saylor-small-business/2-s05-02-success-and-failure-in-small-b.txt"
+   }
+  ],
+  "license": "CC BY-NC-SA 3.0",
+  "license_evidence": "cache/txt/business-saylor-small-business/1-s00-license.txt",
+  "id": "business-saylor-small-business",
+  "title": "Small Business Management in the 21st Century",
+  "authors": "Saylor Academy (original author not named)",
+  "year": 2012,
+  "type": "book",
+  "url": "https://saylordotorg.github.io/text_small-business-management-in-the-21st-century/",
+  "serves": [
+   "manage cash flow",
+   "plan a small business",
+   "know why small firms fail"
+  ],
+  "review": "main parts",
+  "review_note": "Read section 1.2 (success and failure), 9.2 (financial statements and the cash-flow projection example), 10.3 (breakeven analysis and leverage) and the key takeaways of chapters 9 and 10, from the saved pages (cache/txt/business-saylor-small-business/) and the GitHub repository saylordotorg/text_small-business-management-in-the-21st-century.",
+  "credibility": 70,
+  "relevancy": 84,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Open textbook with references; some failure numbers it quotes are from weak sources, as the book itself says.",
+   "relevancy": "Cash flow, break-even and causes of failure are core for a small marketplace that runs on its own money.",
+   "impact": "Used in open courses; not checked."
+  },
+  "key_points": [
+   "There can be a big difference between profit and cash flow; a profitable firm can run out of cash.",
+   "A cash-flow projection shows future months with negative cash flow, so you can borrow or delay a purchase in time.",
+   "Cash flow has three parts: operations, investing and financing.",
+   "Failure statistics conflict because 'failure' has many meanings; one BLS figure quoted: 66% of new establishments survive two years and 44% four years.",
+   "Three groups of causes of failure: weak management, weak finance (too little capital, poor cash management), and outside conditions."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "The break-even point can be described either in units or in sales dollars.",
+    "file": "cache/txt/business-saylor-managerial-accounting/4-s10-01-cost-volume-profit-analysis-fo.txt"
+   }
+  ],
+  "license": "CC BY-NC-SA 3.0",
+  "license_evidence": "cache/txt/business-saylor-managerial-accounting/1-s00-license.txt",
+  "id": "business-saylor-managerial-accounting",
+  "title": "Managerial Accounting",
+  "authors": "Saylor Academy (original author not named)",
+  "year": 2012,
+  "type": "book",
+  "url": "https://saylordotorg.github.io/text_managerial-accounting/",
+  "serves": [
+   "cost-volume-profit analysis of tutoring packages",
+   "contribution margin"
+  ],
+  "review": "main parts",
+  "review_note": "Read sections 5.1 and 5.3 (cost behaviour, contribution margin income statement) and 6.1 to 6.3 (cost-volume-profit analysis) from the saved pages (cache/txt/business-saylor-managerial-accounting/).",
+  "credibility": 74,
+  "relevancy": 80,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Open accounting textbook with exercises.",
+   "relevancy": "Contribution margin and break-even are the core numbers of the market model.",
+   "impact": "Used in open courses; not checked."
+  },
+  "key_points": [
+   "Contribution margin per unit = price minus variable cost per unit.",
+   "Break-even in units = fixed costs divided by contribution margin per unit.",
+   "Break-even in sales = fixed costs divided by the contribution margin ratio.",
+   "Target profit: add the profit you want to fixed costs, then divide.",
+   "Cost behaviour (fixed, variable, mixed) must be known before any of these numbers."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "The break-even point is the point at which total cost and total revenue are equal, meaning there is no loss or gain for your small business.",
+    "file": "cache/txt/business-sba-plan/0-plan.txt"
+   },
+   {
+    "text": "Fixed Costs ÷ (Price – Variable Costs) = Break-Even Point in Units",
+    "file": "cache/txt/business-sba-plan/0-plan.txt"
+   }
+  ],
+  "license": "public domain (US government work)",
+  "license_evidence": "not stated on the page",
+  "id": "business-sba-plan",
+  "title": "Plan your business (market research, business plan, startup costs, break-even)",
+  "authors": "U.S. Small Business Administration",
+  "year": 2025,
+  "type": "website",
+  "url": "https://www.sba.gov/business-guide/plan-your-business",
+  "serves": [
+   "write a simple business plan",
+   "calculate start-up costs and break-even point"
+  ],
+  "review": "main parts",
+  "review_note": "Read the 'Plan your business' guide page (cache/txt/business-sba-plan/0-plan.txt): market research, business plan, startup costs and break-even. The same page text was saved under four ids (business-sba-breakeven, -market-research, -startup-costs, -plan), so it has one record.",
+  "credibility": 85,
+  "relevancy": 76,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Official guidance of a government agency for small firms.",
+   "relevancy": "Plain steps for the plan, start-up costs and break-even of a new small firm.",
+   "impact": "Used by many US small businesses; not counted."
+  },
+  "key_points": [
+   "Market research checks demand, market size, location, prices and competitors.",
+   "A business plan can be traditional (long) or lean (one page).",
+   "Start-up costs help estimate profits, do a break-even analysis and get loans.",
+   "Break-even units = fixed costs divided by (price minus variable cost).",
+   "Lenders and investors usually ask for a break-even analysis."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Maintaining proper bookkeeping can help keep your business running smoothly.",
+    "file": "cache/txt/business-sba-finances/0-finances.txt"
+   }
+  ],
+  "license": "public domain (US government work)",
+  "license_evidence": "not stated on the page",
+  "id": "business-sba-finances",
+  "title": "Manage your business (finances, payroll, marketing and sales)",
+  "authors": "U.S. Small Business Administration",
+  "year": 2025,
+  "type": "website",
+  "url": "https://www.sba.gov/business-guide/manage-your-business",
+  "serves": [
+   "keep the books of a small firm",
+   "set up payroll"
+  ],
+  "review": "main parts",
+  "review_note": "Read the overview list and the parts on business finances (bookkeeping, statements) and on hiring and payroll of the 'Manage your business' guide page (cache/txt/business-sba-finances/0-finances.txt). The same text was saved under management-sba-hire and marketing-sba-marketing-sales, so it has one record.",
+  "credibility": 85,
+  "relevancy": 62,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Official government guidance.",
+   "relevancy": "Basic bookkeeping and payroll steps; US law parts do not apply in Indonesia.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Keep proper books and know the basic financial statements.",
+   "Track accounts receivable, accounts payable and available cash; reconcile the bank account.",
+   "Set up payroll step by step, in-house or with a service.",
+   "A marketing plan should be part of managing the business."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "A balance sheet shows a snapshot of a company’s assets, liabilities and shareholders’ equity at the end of the reporting period.",
+    "file": "cache/txt/business-sec-fin-statements/0-guide.txt"
+   }
+  ],
+  "license": "public domain (US government work)",
+  "license_evidence": "not stated on the page",
+  "id": "business-sec-fin-statements",
+  "title": "Beginners' Guide to Financial Statements",
+  "authors": "U.S. Securities and Exchange Commission",
+  "year": 2007,
+  "type": "website",
+  "url": "https://www.sec.gov/reportspubs/investor-publications/investorpubsbegfinstmtguidehtm.html",
+  "serves": [
+   "read a balance sheet, income statement and cash flow statement"
+  ],
+  "review": "full",
+  "review_note": "Read the whole guide (cache/txt/business-sec-fin-statements/0-*.txt).",
+  "credibility": 90,
+  "relevancy": 66,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Official guide of a market regulator.",
+   "relevancy": "The founder must read the three statements of the marketplace.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Four main statements: balance sheet, income statement, cash flow statement, statement of shareholders' equity.",
+   "Balance sheet: assets = liabilities + shareholders' equity, at one date.",
+   "Income statement: revenue minus expenses over a period gives net income.",
+   "Cash flow statement: cash in and out from operating, investing and financing.",
+   "Read the notes; they explain the numbers."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "The BED age series tracks cohorts of new business establishments to measure how many survive from year to year.",
+    "file": "cache/txt/business-bls-survival/0-page.txt"
+   }
+  ],
+  "license": "public domain (US government work)",
+  "license_evidence": "not stated on the page",
+  "id": "business-bls-survival",
+  "title": "Entrepreneurship and the U.S. Economy (Business Employment Dynamics)",
+  "authors": "U.S. Bureau of Labor Statistics",
+  "year": 2016,
+  "type": "dataset",
+  "url": "https://www.bls.gov/bdm/entrepreneurship/entrepreneurship.htm",
+  "serves": [
+   "plan for risk: how long new firms survive"
+  ],
+  "review": "full",
+  "review_note": "Read the whole page (cache/txt/business-bls-survival/0-*.txt); the survival numbers are in charts that were not saved as text.",
+  "credibility": 92,
+  "relevancy": 52,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Official statistics agency.",
+   "relevancy": "US background on survival of new firms; not Indonesian data.",
+   "impact": "Standard source for US firm survival; not counted."
+  },
+  "key_points": [
+   "New establishments rise and fall with the business cycle.",
+   "Jobs created by establishments under one year old fell from 4.1 million (1994) to 3 million (2015).",
+   "Survival curves look alike for every birth year.",
+   "Survival differs by industry: health care and social assistance high, construction low."
+  ]
+ },
+ {
+  "free": true,
+  "access": "open",
+  "area": "business",
+  "raw": [],
+  "quotes": [
+   {
+    "text": "Describe how your business creates, delivers, and captures value on one page.",
+    "file": "cache/txt/business-strategyzer-bmc/0-bmc.txt"
+   }
+  ],
+  "license": "tool free to download; page all rights reserved",
+  "license_evidence": "not checked",
+  "id": "business-strategyzer-bmc",
+  "title": "The Business Model Canvas",
+  "authors": "Strategyzer (Alexander Osterwalder)",
+  "year": 2025,
+  "type": "tool",
+  "url": "https://www.strategyzer.com/library/the-business-model-canvas",
+  "serves": [
+   "describe the business model of the marketplace on one page"
+  ],
+  "review": "full",
+  "review_note": "Read the whole public page (cache/txt/business-strategyzer-bmc/0-*.txt); it is a vendor page that sells playbooks.",
+  "credibility": 45,
+  "relevancy": 62,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Vendor page of the tool's creators; marketing claims.",
+   "relevancy": "A one-page model is a quick way to write down how the marketplace makes money.",
+   "impact": "The page claims 200,000+ companies guided; vendor figure, not checked."
+  },
+  "key_points": [
+   "The canvas shows on one page how a business creates, delivers and captures value.",
+   "Use it to challenge and compare alternative models.",
+   "The vendor sells playbooks at $299 a year; the canvas itself can be downloaded.",
+   "A filled-in canvas is not a decision; test its guesses."
+  ]
+ },
+ {
+  "free": true,
+  "access": "blocked",
+  "area": "business",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "business-evans-schmalensee-critical-mass-2010",
+  "title": "Failure to Launch: Critical Mass in Platform Businesses",
+  "authors": "David S. Evans, Richard Schmalensee",
+  "year": 2010,
+  "type": "paper",
+  "url": "https://doi.org/10.2202/1446-9022.1256",
+  "review": "search results only",
+  "serves": [
+   "start a two-sided marketplace: reach critical mass"
+  ],
+  "review_note": "Blocked: dspace.mit.edu returned 429 and the author site served only a profile page (cache/log.tsv; research/business/next.md 'Refused'). Scores provisional, based on public information.",
+  "credibility": 86,
+  "relevancy": 86,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Peer-reviewed (Review of Network Economics) by leading platform economists.",
+   "relevancy": "Explains why platforms must pass a critical mass of both sides early.",
+   "impact": "About 475 citations (seen in the earlier research notes)."
+  },
+  "key_points": [
+   "Not read; provisional record."
+  ]
+ },
+ {
+  "free": true,
+  "access": "blocked",
+  "area": "business",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "business-gu-zhu-disintermediation-2021",
+  "title": "Trust and Disintermediation: Evidence from an Online Freelance Marketplace",
+  "authors": "Grace Gu, Feng Zhu",
+  "year": 2021,
+  "type": "paper",
+  "url": "https://doi.org/10.1287/mnsc.2020.3583",
+  "review": "search results only",
+  "serves": [
+   "estimate how many deals move off the platform",
+   "design trust features"
+  ],
+  "review_note": "Blocked: HBS returned 403 and 404 (cache/log.tsv; research/sales/next.md 'Refused'). Scores provisional, based on public information.",
+  "credibility": 90,
+  "relevancy": 88,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Peer-reviewed in Management Science.",
+   "relevancy": "Leakage is the main risk of a tutoring marketplace; this shows trust can raise it.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Not read; provisional record. Known from public summaries: when trust between the two sides grew, more pairs left the platform."
+  ]
+ },
+ {
+  "free": true,
+  "access": "blocked",
+  "area": "business",
+  "raw": [],
+  "quotes": [],
+  "license": "open license (not checked)",
+  "license_evidence": "not checked",
+  "id": "business-swanson-plan",
+  "title": "Business Plan Development Guide",
+  "authors": "Lee A. Swanson",
+  "year": 2020,
+  "type": "book",
+  "url": "https://openpress.usask.ca/businessplandevelopmentguide/",
+  "review": "search results only",
+  "serves": [
+   "write a business plan"
+  ],
+  "review_note": "Blocked: openpress.usask.ca returned 403 (cache/log.tsv). Scores provisional, based on public information (open textbook).",
+  "credibility": 70,
+  "relevancy": 68,
+  "impact": 40,
+  "evidence": {
+   "credibility": "Open textbook by a university teacher.",
+   "relevancy": "Step guide to a business plan.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Not read; provisional record."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "business",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "business-paid-lean-startup",
+  "title": "The Lean Startup",
+  "authors": "Eric Ries",
+  "year": 2011,
+  "type": "book",
+  "url": "https://theleanstartup.com/book",
+  "review": "search results only",
+  "serves": [
+   "test the business with small experiments"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 55,
+  "relevancy": 72,
+  "impact": 90,
+  "evidence": {
+   "credibility": "Practitioner method book; no controlled evidence.",
+   "relevancy": "Build-measure-learn loop for a small marketplace.",
+   "impact": "Very widely used; not checked."
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "business",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "business-paid-mom-test",
+  "title": "The Mom Test",
+  "authors": "Rob Fitzpatrick",
+  "year": 2013,
+  "type": "book",
+  "url": "https://www.momtestbook.com/",
+  "review": "search results only",
+  "serves": [
+   "interview parents without leading questions"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 50,
+  "relevancy": 78,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Practitioner book.",
+   "relevancy": "How to ask customers about past behaviour, not opinions; fits parent interviews.",
+   "impact": "Popular among founders; not checked."
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "business",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "business-paid-platform-revolution",
+  "title": "Platform Revolution",
+  "authors": "Geoffrey G. Parker, Marshall W. Van Alstyne, Sangeet Paul Choudary",
+  "year": 2016,
+  "type": "book",
+  "url": "https://wwnorton.com/books/Platform-Revolution/",
+  "review": "search results only",
+  "serves": [
+   "design a two-sided marketplace"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 70,
+  "relevancy": 76,
+  "impact": 75,
+  "evidence": {
+   "credibility": "By platform researchers; popular book form.",
+   "relevancy": "Platform design, pricing and launch problems.",
+   "impact": "Widely read; not checked."
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "business",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "business-paid-cold-start",
+  "title": "The Cold Start Problem",
+  "authors": "Andrew Chen",
+  "year": 2021,
+  "type": "book",
+  "url": "https://www.coldstart.com/",
+  "review": "search results only",
+  "serves": [
+   "launch a marketplace in one area"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 50,
+  "relevancy": 74,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Practitioner book from a venture investor.",
+   "relevancy": "How networks start small, in 'atomic networks'.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "business",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "business-paid-business-model-generation",
+  "title": "Business Model Generation",
+  "authors": "Alexander Osterwalder, Yves Pigneur",
+  "year": 2010,
+  "type": "book",
+  "url": "https://www.strategyzer.com/library/business-model-generation",
+  "review": "search results only",
+  "serves": [
+   "describe and test the business model"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 55,
+  "relevancy": 62,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Practitioner book built from a doctoral thesis.",
+   "relevancy": "Source of the business model canvas.",
+   "impact": "The vendor page calls it a top 10 most cited business book (Financial Times); not checked."
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ },
+ {
+  "free": false,
+  "access": "paid",
+  "area": "business",
+  "raw": [],
+  "quotes": [],
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "id": "business-paid-financial-intelligence",
+  "title": "Financial Intelligence for Entrepreneurs",
+  "authors": "Karen Berman, Joe Knight",
+  "year": 2008,
+  "type": "book",
+  "url": "https://www.harpercollins.com/",
+  "review": "search results only",
+  "serves": [
+   "understand profit, cash and the balance sheet as a founder"
+  ],
+  "review_note": "Paid book, not read. Named from general knowledge; review 'search results only'. Scores provisional.",
+  "credibility": 55,
+  "relevancy": 66,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Practitioner book by finance trainers.",
+   "relevancy": "Profit versus cash for owners without finance training.",
+   "impact": "not checked"
+  },
+  "key_points": [
+   "Not read; paid."
+  ]
+ }
+]

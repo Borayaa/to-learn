@@ -1,0 +1,1976 @@
+[
+ {
+  "id": "economy-akresh-2022",
+  "title": "Long-Term and Intergenerational Effects of Education: Evidence from School Construction in Indonesia",
+  "authors": "Richard Akresh, Daniel Halim, Marieke Kleemans",
+  "year": 2021,
+  "type": "paper",
+  "url": "https://doi.org/10.1596/1813-9450-9559",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "value of schooling: what education is worth"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction, the cost-benefit summary (internal rates of return) and the conclusion (section 8) of World Bank working paper 9559. Not read: the data section and the detailed results tables.",
+  "credibility": 85,
+  "relevancy": 52,
+  "impact": 45,
+  "evidence": {
+   "credibility": "World Bank working paper, later in The Economic Journal (peer-reviewed).",
+   "relevancy": "Follows the same school program 43 years later; background on why parents pay for education.",
+   "impact": "136 citations (OpenAlex)"
+  },
+  "license": "CC BY (as listed by OpenAlex for the World Bank copy)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "offset construction costs within 30",
+    "file": "cache/txt/economy-akresh-2022/0-paper-flow.txt"
+   },
+   {
+    "text": "Improvements in household outcomes are due to mother’s, rather than father’s, program exposure.",
+    "file": "cache/txt/economy-akresh-2022/0-paper.txt"
+   }
+  ],
+  "key_points": [
+   "Between 1973 and 1979 the government built over 61,000 primary schools, about two for each 1,000 children of primary age.",
+   "The authors use 2016 survey data, 43 years after the program, with a difference-in-differences design across birth cohorts and districts.",
+   "Men who could use the new schools are more often formal workers and work outside agriculture more often.",
+   "Children of exposed mothers (not fathers) got more education; the chance to complete university rose by about 13 percent.",
+   "Under most assumptions the program pays for itself through extra tax revenue; one scenario gives a tax internal rate of return of 8.1 percent."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-becker-human-capital",
+  "title": "Human Capital (The Concise Encyclopedia of Economics)",
+  "authors": "Gary S. Becker",
+  "year": 2008,
+  "type": "article",
+  "url": "https://www.econlib.org/library/Enc/HumanCapital.html",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "value of schooling: what education is worth",
+   "tutor training"
+  ],
+  "review": "full",
+  "review_note": "Read the whole article text. The notes and the reading list were not read. The year of this edition was not checked on the page.",
+  "credibility": 85,
+  "relevancy": 66,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Encyclopedia article by the Nobel laureate who developed the theory; the figures are for the United States and old.",
+   "relevancy": "Defines education and training as an investment, the reason behind tutoring demand.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Schooling, a computer training course, expenditures on medical care, and lectures on the virtues of punctuality and honesty are also capital.",
+    "file": "cache/txt/economy-becker-human-capital/0-page.txt"
+   }
+  ],
+  "key_points": [
+   "Human capital is the knowledge, skill and health of a person that raise earnings over a long time.",
+   "It cannot be separated from the person, unlike money or machines.",
+   "For most American students, three fourths of the private cost of college is the income they give up.",
+   "Families influence the knowledge, values and habits of their children strongly.",
+   "Workers also learn on the job, from an hour to several years."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-bi-indicators",
+  "title": "Bank Indonesia: BI-Rate, inflation data and press releases (November and December 2026)",
+  "authors": "Bank Indonesia",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://www.bi.go.id/en/statistik/indikator/bi-rate.aspx",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "plan next year",
+   "set prices each year",
+   "cost of a loan"
+  ],
+  "review": "main parts",
+  "review_note": "Read the BI-Rate table (March to November 2026), the inflation table (February to November 2026), the Consumer Survey release of 8 December 2026 in full and the first half of the BI-Rate release of 18 November 2026.",
+  "credibility": 96,
+  "relevancy": 74,
+  "impact": 75,
+  "evidence": {
+   "credibility": "The central bank; its inflation table uses BPS data.",
+   "relevancy": "The official monthly place to see inflation, the policy rate and consumer confidence.",
+   "impact": "not checked; official national series"
+  },
+  "license": "(c) Bank Indonesia (terms not checked)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "decided to raise the BI-Rate by 25 bps to 6.00%",
+    "file": "cache/txt/economy-bi-rate/1-rate-nov-plain.txt"
+   },
+   {
+    "text": "expanded by 5.47% (yoy) in the third quarter of 2026",
+    "file": "cache/txt/economy-bi-rate/1-rate-nov-plain.txt"
+   },
+   {
+    "text": "Consumer Confidence Index (CCI) of 119.7 in November 2026",
+    "file": "cache/txt/economy-bi-consumer/1-consumer-survey-plain.txt"
+   }
+  ],
+  "key_points": [
+   "Inflation was 3.01 percent in November 2026 (year on year). The target is 2.5 percent plus or minus 1.",
+   "The BI-Rate went from 4.75 percent in April 2026 to 6.00 percent on 18 November 2026.",
+   "The economy grew 5.47 percent in the third quarter of 2026.",
+   "Consumer confidence was 119.7 in November 2026; a number above 100 means optimism."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-core-econ",
+  "title": "The Economy 2.0: Microeconomics (CORE Econ)",
+  "authors": "CORE Econ team",
+  "year": 2023,
+  "type": "book",
+  "url": "https://books.core-econ.org/the-economy/microeconomics/0-3-contents.html",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "market model: demand, supply, equilibrium",
+   "set prices",
+   "market model: cost and profit",
+   "matching: hidden quality of a tutor"
+  ],
+  "review": "main parts",
+  "review_note": "Read sections 2.2 (incl. both formulas), 7.5 (first half), 7.6 (profit, markup, fixed costs), 8.2 (first two thirds), 8.5 (surplus), 10.10 (hidden attributes), 6.13 (minimum wage) and the copyright page. Not read: the other sections and the Macroeconomics volume.",
+  "credibility": 90,
+  "relevancy": 93,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Open textbook by a named international team of economists, with a reference list in each unit.",
+   "relevancy": "Teaches the exact chain of the market model: willingness to pay, elasticity, revenue, cost, profit-maximising price, surplus.",
+   "impact": "not checked (the number of universities that use it was not verified)"
+  },
+  "license": "CC BY-NC-ND 4.0 (unedited copies only, not commercial)",
+  "license_evidence": "https://books.core-econ.org/the-economy/microeconomics/0-2-copyright.html",
+  "quotes": [
+   {
+    "text": "What you lose when you choose one action rather than the next best alternative.",
+    "file": "cache/txt/economy-core-econ/3-s2-2.txt"
+   },
+   {
+    "text": "The percentage change in demand that would occur in response to a 1% increase in price.",
+    "file": "cache/txt/economy-core-econ/4-s7-5.txt"
+   },
+   {
+    "text": "if the fixed costs changed, the profit-maximizing choice would not.",
+    "file": "cache/txt/economy-core-econ/5-s7-6.txt"
+   },
+   {
+    "text": "occurs when some characteristic of a product or service being exchanged is not known to the other parties.",
+    "file": "cache/txt/economy-core-econ/8-s10-10.txt"
+   }
+  ],
+  "key_points": [
+   "Economic cost = direct cost + opportunity cost. Economic rent = net benefit of the chosen option minus net benefit of the next best option.",
+   "Elasticity = -(% change in quantity) / (% change in price) = -(P/Q) x (1/slope). On one straight demand line the elasticity changes: 4.00 at a high price, 1.50 in the middle, 0.43 at a low price.",
+   "If demand is elastic (above 1), a higher price lowers revenue. If it is inelastic (below 1), a higher price raises revenue.",
+   "Profit = Q(P - c) - F. At the best price, (P - c)/P = 1/elasticity. A change of the fixed cost F does not change the best price.",
+   "In competitive equilibrium the total surplus (buyers plus sellers) is at its maximum in this model.",
+   "Hidden quality can make a market shrink: in the ten-car example the best sellers leave first, day after day, until only the worthless car is left.",
+   "Studies of minimum wages found a much bigger effect on wages than on jobs; a high enough minimum can still make a firm close or fire workers."
+  ],
+  "raw": [
+   {
+    "file": "sources/economy-core-econ/02-technology-incentives-02-economic-decisions.html",
+    "from": "https://books.core-econ.org/the-economy/microeconomics/02-technology-incentives-02-economic-decisions.html",
+    "what": "2.2 Economic decisions: Opportunity costs, economic rents, and incentives",
+    "selector": "div.content"
+   },
+   {
+    "file": "sources/economy-core-econ/07-firm-and-customers-05-demand-elasticity-revenue.html",
+    "from": "https://books.core-econ.org/the-economy/microeconomics/07-firm-and-customers-05-demand-elasticity-revenue.html",
+    "what": "7.5 Demand, elasticity, and revenue",
+    "selector": "div.content"
+   },
+   {
+    "file": "sources/economy-core-econ/07-firm-and-customers-06-maximize-profit.html",
+    "from": "https://books.core-econ.org/the-economy/microeconomics/07-firm-and-customers-06-maximize-profit.html",
+    "what": "7.6 Setting price and quantity to maximize profit",
+    "selector": "div.content"
+   },
+   {
+    "file": "sources/economy-core-econ/08-supply-demand-05-gains-from-trade.html",
+    "from": "https://books.core-econ.org/the-economy/microeconomics/08-supply-demand-05-gains-from-trade.html",
+    "what": "8.5 Gains from trade in competitive equilibrium",
+    "selector": "div.content"
+   },
+   {
+    "file": "sources/economy-core-econ/10-market-successes-failures-10-hidden-attributes.html",
+    "from": "https://books.core-econ.org/the-economy/microeconomics/10-market-successes-failures-10-hidden-attributes.html",
+    "what": "10.10 Asymmetric information: Hidden attributes and adverse selection",
+    "selector": "div.content"
+   }
+  ],
+  "access": "open"
+ },
+ {
+  "id": "economy-demand-tutoring-idn-2017",
+  "title": "Household characteristics and demand for private tutoring in Indonesia",
+  "authors": "W. Wahyuni, H. Susanti (Universitas Indonesia)",
+  "year": 2017,
+  "type": "paper",
+  "url": "https://doi.org/10.1201/9781315225227-36",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "market model: who buys tutoring",
+   "set prices",
+   "marketing: which families"
+  ],
+  "review": "full",
+  "review_note": "Read the whole chapter (pages 321 to 329) except the reference list.",
+  "credibility": 62,
+  "relevancy": 94,
+  "impact": 15,
+  "evidence": {
+   "credibility": "Conference chapter by university economists with a national survey (Susenas 2012); light review, weak model fit (pseudo R-squared 0.0475).",
+   "relevancy": "The only source found that measures demand for private tutoring in Indonesia, with an income elasticity.",
+   "impact": "2 citations (OpenAlex)"
+  },
+  "license": "CC BY-NC-ND (as listed by OpenAlex; not checked on the publisher page)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "The result shows that household demand for private tutoring is inelastic on the change of household permanent income.",
+    "file": "cache/txt/economy-demand-tutoring-idn-2017/0-paper-flow.txt"
+   },
+   {
+    "text": "are generally hard to obtain.",
+    "file": "cache/txt/economy-demand-tutoring-idn-2017/0-paper-flow.txt"
+   }
+  ],
+  "key_points": [
+   "Data: 66,234 observations from the national survey Susenas 2012 (households with children at school). Only 4,815 of them, about 7 percent, had spending on private tutoring.",
+   "Income elasticity 0.41 for households that already buy, and 0.17 over all households: 10 percent more total spending goes with about 4 percent more tutoring spending.",
+   "Most buyers spend 1 to 5 percent of their household spending on tutoring. The richest fifth is 35.8 percent of the buyers, the poorest fifth 12.4 percent.",
+   "Urban households spend 63.4 percent more; demand is highest at senior high school, then junior high school.",
+   "More family members means less tutoring spending. Families with a child in a public school spend about 28.7 percent more.",
+   "The study has no tutoring price. It uses the number of tutoring agencies in the area instead, so it gives no price elasticity."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-duflo-2001",
+  "title": "Schooling and Labor Market Consequences of School Construction in Indonesia: Evidence from an Unusual Policy Experiment",
+  "authors": "Esther Duflo",
+  "year": 2001,
+  "type": "paper",
+  "url": "https://doi.org/10.1257/aer.91.4.795",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "value of schooling: what education is worth",
+   "judge evidence: natural experiments"
+  ],
+  "review": "abstract only",
+  "review_note": "Read the abstract on the AEA page. The full text refused the download (NBER 403, MIT DSpace 429), and the network of the sandbox was closed on 2026-12-17. The results come from the abstract and from the comment economy-roodman-2022, which was read. Scores provisional.",
+  "credibility": 85,
+  "relevancy": 60,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Peer-reviewed (American Economic Review) by a Nobel laureate, but a later re-analysis found data errors and weaker results.",
+   "relevancy": "The best known measurement of what a year of school is worth in Indonesia; background for the value of education.",
+   "impact": "2,691 citations (OpenAlex)"
+  },
+  "license": "all rights reserved (AEA)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "led to an average increase of 0.12 to 0.19 years of education, as well as a 1.5 to 2.7 percent increase in wages",
+    "file": "cache/txt/economy-duflo-2001/3-aea-landing.txt"
+   }
+  ],
+  "key_points": [
+   "Indonesia built one of the largest numbers of primary schools on record between 1973 and 1978.",
+   "The study compares regions with many and few new schools, and children who were young enough or too old to use them.",
+   "One more school per 1,000 children gave 0.12 to 0.19 more years of school and 1.5 to 2.7 percent higher wages.",
+   "This implies a return of 6.8 to 10.6 percent for each year of school.",
+   "Read it together with economy-roodman-2022, which corrects the data and finds weaker results."
+  ],
+  "raw": [],
+  "access": "blocked"
+ },
+ {
+  "id": "economy-imf-article-iv-2026",
+  "title": "Indonesia: 2025 Article IV Consultation, Staff Report",
+  "authors": "International Monetary Fund",
+  "year": 2026,
+  "type": "report",
+  "url": "https://www.imf.org/en/publications/cr/issues/2026/01/21/indonesia-2025-article-iv-consultation-press-release-staff-report-and-statement-by-the-573330",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "know the families: middle class",
+   "plan next year"
+  ],
+  "review": "main parts",
+  "review_note": "Read the summary page, paragraphs 1 to 6, paragraph 34 and Box 3 (The Evolution of the Middle Class) in the PDF. Not read: fiscal, monetary and financial sections and the annexes.",
+  "credibility": 93,
+  "relevancy": 72,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Official IMF country report of January 2026.",
+   "relevancy": "Box 3 explains why the group that can pay for tutoring became smaller.",
+   "impact": "not checked"
+  },
+  "license": "IMF terms: personal, noncommercial use; no redistribution of substantial parts",
+  "license_evidence": "https://www.imf.org/en/about/copyright-and-terms",
+  "quotes": [
+   {
+    "text": "The middle class is the only group experiencing a steady decline in formal employment",
+    "file": "cache/txt/economy-imf-article-iv-2026/2-pdf-flow.txt"
+   }
+  ],
+  "key_points": [
+   "The share of the middle class fell 5.4 percentage points from its 2018 peak; the aspiring middle class and the vulnerable group grew.",
+   "Unemployment in the middle class is about 3 percent, but 22.6 percent work fewer than 35 hours a week (20 percent before the pandemic).",
+   "More than half of middle-class jobs in 2016-24 were blue-collar; fewer than 20 percent were white-collar.",
+   "The IMF expected growth of 5.0 percent for 2025. The inflation target is 2.5 percent plus or minus 1.",
+   "The IMF asks for training, better education outcomes and fewer barriers to formal jobs."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-imf-idn",
+  "title": "Indonesia and the IMF (country page)",
+  "authors": "International Monetary Fund",
+  "year": 2026,
+  "type": "website",
+  "url": "https://www.imf.org/en/Countries/IDN",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "plan next year"
+  ],
+  "review": "full",
+  "review_note": "Read the whole short page.",
+  "credibility": 92,
+  "relevancy": 48,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Official IMF page.",
+   "relevancy": "One place with the newest IMF growth and price projection.",
+   "impact": "not checked"
+  },
+  "license": "IMF terms: personal, noncommercial use; no redistribution of substantial parts",
+  "license_evidence": "https://www.imf.org/en/about/copyright-and-terms",
+  "quotes": [
+   {
+    "text": "2026 Projected Real GDP (% Change) : 5.0*",
+    "file": "cache/txt/economy-imf-idn/0-page.txt"
+   }
+  ],
+  "key_points": [
+   "IMF projection for 2026: real growth 5.0 percent and consumer prices 3.0 percent (update of July 2026).",
+   "Population used by the IMF: 287.198 million.",
+   "The page links to the newest country report.",
+   "The projection is older than the World Bank report of December 2026, which says 5.3 percent."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-imf-inflation",
+  "title": "Inflation: Prices on the Rise (IMF Back to Basics)",
+  "authors": "Ceyda Oner",
+  "year": 2019,
+  "type": "article",
+  "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Inflation",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "set prices each year",
+   "read the economic news"
+  ],
+  "review": "main parts",
+  "review_note": "Read the summary page that the IMF serves to automated readers, in full. The original article (PDF) is downloaded and not read yet.",
+  "credibility": 90,
+  "relevancy": 68,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Published by the IMF with a named author.",
+   "relevancy": "Explains inflation, real income and real interest, which a price plan needs.",
+   "impact": "not checked"
+  },
+  "license": "IMF terms: personal, noncommercial use; no redistribution of substantial parts",
+  "license_evidence": "https://www.imf.org/en/about/copyright-and-terms",
+  "quotes": [
+   {
+    "text": "Inflation is the rate of increase in prices over a given period of time",
+    "file": "cache/txt/economy-imf-inflation/0-page.txt"
+   }
+  ],
+  "key_points": [
+   "Inflation is the rate at which prices rise over a period, usually one year.",
+   "The consumer price index (CPI) follows the cost of a fixed basket. From 100 to 110 is 10 percent inflation.",
+   "If income rises more slowly than prices, real income falls.",
+   "Causes: too much money, higher costs, more demand, and what people expect.",
+   "A central bank raises interest rates to slow demand."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-imf-weo-2026",
+  "title": "World Economic Outlook, October 2026: Resilience Under Strain, Urgent Choices",
+  "authors": "International Monetary Fund",
+  "year": 2026,
+  "type": "report",
+  "url": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "plan next year"
+  ],
+  "review": "main parts",
+  "review_note": "Read the IMF summary page in full, the opening sections of chapter 1 (sources of resilience, oil supply) and the rows for the world, emerging Asia and Indonesia in statistical table A (growth and consumer prices). Not read: the rest of chapter 1 and the other tables.",
+  "credibility": 94,
+  "relevancy": 42,
+  "impact": 88,
+  "evidence": {
+   "credibility": "Official IMF flagship report.",
+   "relevancy": "World background only; the Indonesian reports are closer to the task.",
+   "impact": "not checked; used by governments and media worldwide"
+  },
+  "license": "IMF terms: personal, noncommercial use; no redistribution of substantial parts",
+  "license_evidence": "https://www.imf.org/en/about/copyright-and-terms",
+  "quotes": [
+   {
+    "text": "projects global growth to slow to 3.1 percent in 2026 and rebound to 3.4 percent in 2027",
+    "file": "cache/txt/economy-imf-weo-2026/0-page.txt"
+   },
+   {
+    "text": "Energy usage per dollar of global GDP has fallen by 32 percent over the past two decades.",
+    "file": "cache/txt/economy-imf-weo-2026/1-ch1.txt"
+   }
+  ],
+  "key_points": [
+   "World growth 3.1 percent in 2026 and 3.4 percent in 2027 (projection).",
+   "World inflation 4.7 percent in 2026 and 4.1 percent in 2027 (projection).",
+   "Indonesia real GDP growth in table A: 5.0 percent (2023), 5.0 (2024), 5.1 (2025), 5.1 projected for 2026 and 2027; average 5.6 percent in 2008 to 2017.",
+   "About 20 million barrels of oil a day passed the Strait of Hormuz before the war, about a quarter of the world's sea trade in oil.",
+   "Measures that hold prices down cost 3 to 22 times more public money than short, targeted payments to poor households."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-kkt-1991",
+  "title": "Anomalies: The Endowment Effect, Loss Aversion, and Status Quo Bias",
+  "authors": "Daniel Kahneman, Jack L. Knetsch, Richard H. Thaler",
+  "year": 1991,
+  "type": "paper",
+  "url": "https://www.aeaweb.org/articles?id=10.1257/jep.5.1.193",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "write to families: changes, renewals, defaults"
+  ],
+  "review": "abstract only",
+  "review_note": "The AEA article page was read earlier (abstract only). Both PDF copies refused the download (AEA 403, Princeton 403). Scores provisional, based on public information.",
+  "credibility": 92,
+  "relevancy": 62,
+  "impact": 86,
+  "evidence": {
+   "credibility": "Journal of Economic Perspectives; two of the authors are Nobel laureates.",
+   "relevancy": "Explains why families keep the current tutor or package.",
+   "impact": "6,772 citations (OpenAlex); 3,677 (Crossref)"
+  },
+  "license": "all rights reserved (AEA); the page marks the PDF as complimentary",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "the fact that people often demand much more to give up an object than they would be willing to pay to acquire it",
+    "file": "cache/txt/economy-jep-kkt/0-landing.txt"
+   }
+  ],
+  "key_points": [
+   "Endowment effect: people ask more to give up a thing than they would pay to get it.",
+   "Status quo bias: people prefer the current state.",
+   "Both come from loss aversion: a loss weighs more than an equal gain."
+  ],
+  "raw": [],
+  "access": "blocked"
+ },
+ {
+  "id": "economy-loss-aversion-meta",
+  "title": "Meta-Analysis of Empirical Estimates of Loss Aversion",
+  "authors": "Alexander L. Brown, Taisuke Imai, Ferdinand M. Vieider, Colin F. Camerer",
+  "year": 2022,
+  "type": "paper",
+  "url": "https://doi.org/10.31222/osf.io/hnefr",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "set prices",
+   "write to families: fees, discounts, packages"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the summary of the data (607 estimates from 150 articles) and the discussion (section 5) in full. Not read: the detailed meta-regression tables and the appendix.",
+  "credibility": 85,
+  "relevancy": 64,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Large meta-analysis by known behavioural economists with public data and code; preprint version read.",
+   "relevancy": "Gives a number for how much stronger a loss feels than an equal gain, useful for fees and discounts.",
+   "impact": "25 citations for one preprint copy (Crossref); journal version not checked"
+  },
+  "license": "CC BY 4.0 (Crossref record of the preprint)",
+  "license_evidence": "https://api.crossref.org/works/10.31222/osf.io/hnefr",
+  "quotes": [
+   {
+    "text": "Loss aversion is one of the most widely used concepts in behavioral economics.",
+    "file": "cache/txt/economy-loss-aversion-meta/0-paper.txt"
+   }
+  ],
+  "key_points": [
+   "607 estimates of the loss aversion coefficient from 150 articles published 1992 to 2017.",
+   "Mean coefficient 1.955, with a 95 percent credible interval of 1.820 to 2.105: a loss weighs about twice as much as an equal gain.",
+   "The early estimate of 2.25 (Tversky and Kahneman 1992) seems a bit too high; 1 (no loss aversion) is clearly excluded.",
+   "No single study feature changes the estimate much; field experiments and non-student samples give slightly higher values.",
+   "Unpublished papers are about 0.25 lower, so readers worried about publication bias may use 1.73 to 1.74."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-mcafee-iea",
+  "title": "Introduction to Economic Analysis (Saylor Academy edition)",
+  "authors": "Adapted by Saylor Academy without author names; the original is known as a book by R. Preston McAfee (not checked on the page)",
+  "year": 2012,
+  "type": "book",
+  "url": "https://saylordotorg.github.io/text_introduction-to-economic-analysis/",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "market model: formulas",
+   "set prices: peak prices",
+   "matching: search and hidden quality"
+  ],
+  "review": "main parts",
+  "review_note": "Read the table of contents (index.html) and four sections in full from the book's GitHub copy: 15.4 Price Discrimination, 15.7 Peak-load Pricing, 18.1 Market for Lemons, 18.3 Signaling; and the license page. Not read: the other chapters.",
+  "credibility": 78,
+  "relevancy": 68,
+  "impact": 50,
+  "evidence": {
+   "credibility": "College textbook with more mathematics.",
+   "relevancy": "Has sections on peak-load pricing, search, signaling, agency and auctions, which a marketplace needs.",
+   "impact": "not checked"
+  },
+  "license": "CC BY-NC-SA 3.0",
+  "license_evidence": "https://raw.githubusercontent.com/saylordotorg/text_introduction-to-economic-analysis/master/s00-license.html",
+  "quotes": [
+   {
+    "text": "under a Creative Commons Attribution-NonCommercial-ShareAlike 3.0 License",
+    "file": "cache/txt/economy-mcafee-license/0-license.txt"
+   },
+   {
+    "text": "In order for a seller to price discriminate, the seller must be able to identify (approximately) the demand of groups of customers, and prevent arbitrage.",
+    "file": "sources/economy-mcafee-iea/s16-04-price-discrimination.html"
+   },
+   {
+    "text": "Inspections, warranties, and certification mitigate the lemons problem.",
+    "file": "sources/economy-mcafee-iea/s19-01-market-for-lemons.html"
+   }
+  ],
+  "key_points": [
+   "A seller charges a higher markup to buyers with less elastic demand: p = (e/(e-1)) times marginal cost, for e > 1.",
+   "Price discrimination needs two things: the seller can tell groups apart, and can stop resale (arbitrage) from the low-price group.",
+   "Student and senior discounts are price discrimination because these groups have more elastic demand.",
+   "In the market for lemons, sellers know quality and buyers do not; at any price only the worse cars are offered, and the market can collapse.",
+   "Inspections, warranties and certification reduce the lemons problem, and their cost shows that the problem is real."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-mit-1401",
+  "title": "14.01 Principles of Microeconomics, Fall 2023 (MIT OpenCourseWare)",
+  "authors": "Jonathan Gruber",
+  "year": 2023,
+  "type": "course",
+  "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "market model: demand, supply, cost",
+   "set prices"
+  ],
+  "review": "main parts",
+  "review_note": "Read the course home page, the syllabus, the lecture list and, in the full lecture summaries (about 7,800 words), the parts on lecture 1 (introduction), lecture 4 (elasticity), lecture 6 (from production to costs), lectures 11 and 12 (monopoly) and lecture 21 (asymmetric information). Not read: the other summaries, videos and problem sets.",
+  "credibility": 90,
+  "relevancy": 76,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Course of a well-known MIT professor.",
+   "relevancy": "A complete free course on the concepts of the market model, with problem sets and solutions.",
+   "impact": "not checked"
+  },
+  "license": "Creative Commons (the page links to a license; the exact type was not checked)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Sunk costs cannot be recovered and should not afect future production decisions.",
+    "file": "cache/txt/economy-mit-1401/7-summaries-full.txt"
+   }
+  ],
+  "key_points": [
+   "26 lectures from consumer theory to behavioural economics, with written summaries, problem sets with solutions and exams.",
+   "Price elasticity e = (dQ/Q)/(dP/P); if quantity falls 2 percent for each 1 percent rise in price, e = -2.",
+   "Total cost C = F + VC; marginal cost MC = change in C / change in q; sunk costs should not affect future decisions.",
+   "Economic profit counts opportunity costs that are not paid in cash; accounting profit does not.",
+   "A monopolist sets MR = MC; its markup (P - MC)/P = -1/e, so less elastic demand allows a higher markup.",
+   "With asymmetric information, adverse selection can make a market collapse; moral hazard follows once people are insured."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-mit-1402",
+  "title": "14.02 Principles of Macroeconomics, Spring 2023 (MIT OpenCourseWare)",
+  "authors": "Ricardo Caballero",
+  "year": 2023,
+  "type": "course",
+  "url": "https://ocw.mit.edu/courses/14-02-principles-of-macroeconomics-spring-2023/",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "read the economic news"
+  ],
+  "review": "public page only",
+  "review_note": "Read the course home page and the list of topics. The lecture notes were not downloaded, and ocw.mit.edu was not reachable from the research sandbox (network closed) on 2026-12-17. Scores provisional, based on public information.",
+  "credibility": 90,
+  "relevancy": 55,
+  "impact": 78,
+  "evidence": {
+   "credibility": "Course of an MIT professor.",
+   "relevancy": "Explains recessions, inflation, unemployment and exchange rates; background for planning.",
+   "impact": "not checked"
+  },
+  "license": "Creative Commons (the page links to a license; the exact type was not checked)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "The course is organized around four major themes",
+    "file": "cache/txt/economy-mit-1402/0-course.txt"
+   }
+  ],
+  "key_points": [
+   "Four themes: short-run ups and downs, long-run growth, government policy, and the main parts of the economy.",
+   "It has lecture videos, problem sets with solutions and quizzes."
+  ],
+  "raw": [],
+  "access": "blocked"
+ },
+ {
+  "id": "economy-mru-micro",
+  "title": "Principles of Microeconomics (Marginal Revolution University)",
+  "authors": "Tyler Cowen, Alex Tabarrok, Joana Girante",
+  "year": null,
+  "type": "video",
+  "url": "https://mru.org/courses/principles-economics-microeconomics",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "market model: demand, supply, elasticity",
+   "set prices: price discrimination"
+  ],
+  "review": "public page only",
+  "review_note": "Read the course page with its list of sections. The lessons are videos on YouTube, which does not open from the research sandbox, and the site was closed to the sandbox on 2026-12-17; no transcript was reachable. Scores provisional.",
+  "credibility": 80,
+  "relevancy": 74,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Made by professors of economics at George Mason University and Arizona State University.",
+   "relevancy": "Short videos with practice questions for a beginner.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "be exposed to the economic way of thinking",
+    "file": "cache/txt/economy-mru-micro/0-course.txt"
+   }
+  ],
+  "key_points": [
+   "The page lists 95 lessons, 89 quizzes and 16 interactive exercises, free of charge.",
+   "Sections include supply and demand, elasticity, taxes, price floors, trade, externalities, costs, price discrimination, labour markets and asymmetric information."
+  ],
+  "raw": [],
+  "access": "blocked"
+ },
+ {
+  "id": "economy-nobel-2001",
+  "title": "Markets with Asymmetric Information (information for the public, Prize in Economic Sciences 2001)",
+  "authors": "The Royal Swedish Academy of Sciences",
+  "year": 2001,
+  "type": "article",
+  "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/popular-information/",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "matching: hidden quality of a tutor",
+   "trust: checks, guarantees, trial lessons"
+  ],
+  "review": "main parts",
+  "review_note": "Read the page except its last paragraphs (end of the part on Stiglitz).",
+  "credibility": 90,
+  "relevancy": 80,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Written by the academy that gives the prize.",
+   "relevancy": "A family cannot see the quality of a tutor before the lesson; the page explains the problem and the known answers.",
+   "impact": "not checked for the page; the paper it explains (Akerlof 1970) has 33,228 citations (OpenAlex)"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "agents on one side of the market have much better information than those on the other side",
+    "file": "cache/txt/economy-nobel-2001/0-popular.txt"
+   },
+   {
+    "text": "Akerlof argues that many market institutions may be regarded as emerging from attempts to resolve problems due to asymmetric information.",
+    "file": "cache/txt/economy-nobel-2001/0-popular.txt"
+   }
+  ],
+  "key_points": [
+   "Adverse selection: when buyers cannot see quality, sellers of low quality push good sellers out.",
+   "Signaling: the informed side takes a visible and costly step that a weaker seller would not take.",
+   "Screening: the uninformed side offers a menu of choices, and the choice shows the hidden information.",
+   "Guarantees, brands and contracts exist partly to solve this problem."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-nobel-thaler-2017",
+  "title": "Easy money or a golden pension? Integrating economics and psychology (popular science background, Prize in Economic Sciences 2017)",
+  "authors": "The Royal Swedish Academy of Sciences",
+  "year": 2017,
+  "type": "article",
+  "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2017.pdf",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "set prices",
+   "write to families: fees, discounts, defaults"
+  ],
+  "review": "main parts",
+  "review_note": "Read about five of the six pages (to the paragraph on nudging). Not read: the last part.",
+  "credibility": 90,
+  "relevancy": 74,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Written by the academy that gives the prize.",
+   "relevancy": "Plain explanation of reference prices, fairness and defaults for a beginner.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "We normally want more money for selling something we own than we are prepared to pay in",
+    "file": "cache/txt/economy-thaler-popular/0-pdf.txt"
+   }
+  ],
+  "key_points": [
+   "Three human traits change economic decisions: limited attention, ideas about fairness, and weak self-control.",
+   "Mental accounting: people split money into separate accounts in their mind and judge each one alone.",
+   "A reference point decides if a price feels good: the price paid before, or the lowest price seen.",
+   "People react badly when a seller raises the price because of a sudden need, for example umbrellas in rain.",
+   "The default option is the result when a person chooses nothing, so its design matters."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-psacharopoulos-2018",
+  "title": "Returns to Investment in Education: A Decennial Review of the Global Literature",
+  "authors": "George Psacharopoulos, Harry Antony Patrinos",
+  "year": 2018,
+  "type": "paper",
+  "url": "https://doi.org/10.1596/1813-9450-8402",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "value of schooling: what education is worth"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, introduction, the concept of the rate of return, and the rows of the region and income tables (found by search). Not read: the rest of the results text.",
+  "credibility": 85,
+  "relevancy": 60,
+  "impact": 78,
+  "evidence": {
+   "credibility": "World Bank review, also in the journal Education Economics.",
+   "relevancy": "Gives the average gain from one more year of school, the reason why families invest.",
+   "impact": "1,765 citations for the journal version (OpenAlex)"
+  },
+  "license": "CC BY (as listed by OpenAlex for the World Bank copy)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "rate of return to one extra year of schooling is about 9 percent a year and very stable over decades",
+    "file": "cache/txt/economy-psacharopoulos-2018/0-paper-flow.txt"
+   }
+  ],
+  "key_points": [
+   "1,120 estimates from 139 countries.",
+   "One more year of school goes with about 9 percent higher earnings on average (8.8 in the table; 8.7 for East Asia and Pacific).",
+   "The cost for the person includes the earnings that he or she gives up while at school.",
+   "Returns are higher for women than for men and higher in low-income countries.",
+   "Inference: many of these estimates compare people with different schooling, so they show a link and not always a cause."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-roodman-2022",
+  "title": "Schooling and Labor Market Consequences of School Construction in Indonesia: Comment",
+  "authors": "David Roodman",
+  "year": 2022,
+  "type": "paper",
+  "url": "https://arxiv.org/abs/2207.09036",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "judge evidence: can a famous result be repeated"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the whole introduction and the conclusion (section 7). Not read: sections 1 to 6 in detail, tables and figures.",
+  "credibility": 80,
+  "relevancy": 55,
+  "impact": 40,
+  "evidence": {
+   "credibility": "Re-analysis with public code; also published in the Journal of Comments and Replications in Economics; the original author gave data and comments.",
+   "relevancy": "Shows how to treat a strong claim about education with care.",
+   "impact": "6 citations (OpenAlex)"
+  },
+  "license": "CC BY for the journal version (as listed by OpenAlex); arXiv version not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Headline estimates from the original, 1995 follow-up are generally not robust to the revisions.",
+    "file": "cache/txt/economy-roodman-2022/0-arxiv.txt"
+   },
+   {
+    "text": "The best explanation, though weakened, is causation from the schooling expansion to individual schooling attainment to wages.",
+    "file": "cache/txt/economy-roodman-2022/0-arxiv.txt"
+   },
+   {
+    "text": "And the returns to schooling appear almost impossible to measure with any precision.",
+    "file": "cache/txt/economy-roodman-2022/1-paper.txt"
+   }
+  ],
+  "key_points": [
+   "The author rebuilds the data of Duflo (2001) and corrects entry errors in the baseline data.",
+   "Four changes are hard to dispute: corrected data, standard errors clustered by district, later follow-ups, and inference that is robust to weak instruments.",
+   "With these changes many headline estimates are no longer significant at 0.05, but the breaks in schooling, employment and wages are almost all positive.",
+   "His reading: school building still best explains the results, but his certainty is low.",
+   "The return to one more year of schooling cannot be measured with any precision from this program."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-saylor-principles",
+  "title": "Principles of Economics v2.0 (Saylor Academy edition)",
+  "authors": "Author names left out at the request of the original creator or licensor; adapted by Saylor Academy",
+  "year": 2012,
+  "type": "book",
+  "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "market model: demand, supply, cost",
+   "read the economic news"
+  ],
+  "review": "main parts",
+  "review_note": "Read the table of contents, the license page, and in five sections the key takeaways in full: 3.1 demand, 3.3 equilibrium, 5.1 price elasticity (with the worked arc-elasticity example of transit rides), 8.1 production and cost, 12.2 labor supply. Not read: the other five downloaded sections and the rest of the book.",
+  "credibility": 76,
+  "relevancy": 80,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Full college textbook; author names are not shown, as the license page explains.",
+   "relevancy": "A free book that covers both the market model and the whole economy.",
+   "impact": "not checked"
+  },
+  "license": "CC BY-NC-SA 3.0",
+  "license_evidence": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s00-license.html",
+  "quotes": [
+   {
+    "text": "under a Creative Commons Attribution-NonCommercial-ShareAlike 3.0 License",
+    "file": "cache/txt/economy-saylor-license/0-license.txt"
+   },
+   {
+    "text": "When demand is price inelastic, total revenue moves in the direction of a price change.",
+    "file": "cache/txt/economy-saylor-principles/6-s5-1-elasticity.txt"
+   },
+   {
+    "text": "The price elasticity of demand between points A and B is thus 40%/(−13.33%) = −3.00.",
+    "file": "cache/txt/economy-saylor-principles/6-s5-1-elasticity.txt"
+   }
+  ],
+  "key_points": [
+   "34 chapters: 1 to 19 on markets and firms, 20 to 32 on the whole economy, 33 on development.",
+   "Quantity demanded falls when price rises, all other things unchanged; a change in price moves along the demand curve, a change in income or tastes shifts it.",
+   "Price elasticity of demand = percentage change in quantity / percentage change in price. Worked example: price falls from $0.80 to $0.70, rides rise from 40,000 to 60,000 a day: 40 % / -13.33 % = -3.00 (arc method, average values as base).",
+   "If demand is price inelastic (|e| < 1), total revenue moves with the price; if elastic (|e| > 1), revenue moves with quantity.",
+   "Demand is more elastic when substitutes exist, when the good is a big share of the budget, and when buyers have more time to adjust.",
+   "Short-run cost: TC = TVC + TFC; ATC = TC/Q; MC = change in TC / change in Q; marginal cost crosses average cost at its lowest point.",
+   "A higher wage has a substitution effect (more work) and an income effect (less work); market labor supply curves are generally upward sloping."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-wb-aspiring-2019",
+  "title": "Aspiring Indonesia: Expanding the Middle Class",
+  "authors": "World Bank",
+  "year": 2019,
+  "type": "report",
+  "url": "http://documents.worldbank.org/curated/en/519991580138621024/pdf/Aspiring-Indonesia-Expanding-the-Middle-Class.pdf",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "know the families: income and spending",
+   "marketing: which families"
+  ],
+  "review": "main parts",
+  "review_note": "Read the foreword in full, the table of contents, and the executive summary passages on the size and income range of the middle class, spending by class (page 15) and education (page 36). Not read: chapters 1 to 10 in detail.",
+  "credibility": 90,
+  "relevancy": 70,
+  "impact": 60,
+  "evidence": {
+   "credibility": "World Bank report with Susenas data for 2002 to 2016.",
+   "relevancy": "Shows how the spending pattern changes when a family gets richer.",
+   "impact": "not checked"
+  },
+  "license": "World Bank copyright; copying for non-commercial purposes permitted with full attribution",
+  "license_evidence": "stated inside the report, page \"Rights and Permissions\"",
+  "quotes": [
+   {
+    "text": "Food represents 60 to 62 percent of all",
+    "file": "cache/txt/economy-wb-aspiring-2019/0-report.txt"
+   },
+   {
+    "text": "115 million Indonesians – 45 percent of the",
+    "file": "cache/txt/economy-wb-aspiring-2019/0-report.txt"
+   }
+  ],
+  "key_points": [
+   "About 52 million people (one in five) were middle class in 2016; they made close to half of household consumption.",
+   "The middle class lives on Rp 1.2 million to Rp 6.0 million per person per month (2016 prices) and grew about 10 percent a year.",
+   "The aspiring middle class held 115 million people, 45 percent of the population, no longer poor or vulnerable but not yet middle class.",
+   "The middle class makes 43 percent of business owners; more of its members use private schools and private health care.",
+   "Poor and vulnerable families spend 60 to 62 percent on food; most middle-class families 44 percent.",
+   "These figures are from 2016. The share is smaller now, see economy-wb-iep-2026."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-wb-data",
+  "title": "World Development Indicators: Indonesia (World Bank open data API)",
+  "authors": "World Bank",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://data.worldbank.org/country/indonesia",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "market model: number of children, income, prices",
+   "plan next year",
+   "charts for the reading"
+  ],
+  "review": "main parts",
+  "review_note": "Downloaded 15 indicators for Indonesia from api.worldbank.org (last update 11 November 2026) and read the yearly values. The metadata notes were not read.",
+  "credibility": 94,
+  "relevancy": 77,
+  "impact": 92,
+  "evidence": {
+   "credibility": "Official international database; many series come from national offices, some are model estimates.",
+   "relevancy": "Free yearly figures for growth, prices, income, children and the exchange rate, ready for a chart.",
+   "impact": "not checked; the standard world database for development"
+  },
+  "license": "not checked (the World Bank normally uses CC BY 4.0 for this data)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "GDP growth (annual %)",
+    "file": "cache/txt/economy-wb-data/0-gdp-growth.txt"
+   },
+   {
+    "text": "Population ages 0-14, total",
+    "file": "cache/txt/economy-wb-data/10-pop014.txt"
+   }
+  ],
+  "key_points": [
+   "Growth was 5.11 percent in 2025 and 5.03 percent in 2024.",
+   "Average inflation was 1.91 percent in 2025 and 4.21 percent in 2022.",
+   "Children aged 0 to 14: 71.10 million in 2019 and 69.28 million in 2025. The group becomes smaller each year.",
+   "GDP per person was US$5,060 in 2025. Household consumption was 55.2 percent of GDP.",
+   "Consumption per person grew 4.16 percent in 2025 after inflation.",
+   "The education spending series falls from 3.58 percent of GDP in 2015 to 1.21 percent in 2016. That jump looks like a change of definition, so do not draw a trend over it."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-wb-growth-jobs-2026",
+  "title": "Running Faster, for Longer: Indonesia Country Growth and Jobs Report",
+  "authors": "World Bank",
+  "year": 2026,
+  "type": "report",
+  "url": "https://documents.worldbank.org/curated/en/099012326005030218/pdf/P180900-719ea266-fcef-4269-8fcb-4fb184482031.pdf",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "know the families: good jobs",
+   "know the tutors: other job options"
+  ],
+  "review": "main parts",
+  "review_note": "Read the executive summary in full and the first three pages of the overview. Not read: chapters 1 to 6.",
+  "credibility": 91,
+  "relevancy": 55,
+  "impact": 45,
+  "evidence": {
+   "credibility": "Official World Bank report of January 2026.",
+   "relevancy": "Explains why few jobs pay a middle-class income.",
+   "impact": "not checked"
+  },
+  "license": "World Bank copyright; copying for noncommercial purposes permitted with full attribution",
+  "license_evidence": "stated inside the report, page \"Rights and Permissions\"",
+  "quotes": [
+   {
+    "text": "the share of middle-class jobs declined from 14 percent in 2019 to just 8.4 percent in 2023",
+    "file": "cache/txt/economy-wb-growth-jobs-2026/0-report.txt"
+   }
+  ],
+  "key_points": [
+   "Growth must be above 6 percent a year to reach high income by 2045; it was about 5 percent.",
+   "Jobs that can support a family of four at a middle-class standard fell from 14 percent (2019) to 8.4 percent (2023).",
+   "Poverty fell from 19 to 9 percent between 2000 and 2024 (national line).",
+   "About 70 percent of investment goes to sectors with low value."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-wb-iep-2026",
+  "title": "Indonesia Economic Prospects, December 2026: Growing Better",
+  "authors": "World Bank",
+  "year": 2026,
+  "type": "report",
+  "url": "https://openknowledge.worldbank.org/bitstreams/16e4721c-9608-44e2-8988-40d5a700963d/download",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "know the families: income and spending",
+   "know the tutors: wages and other job options",
+   "set prices",
+   "plan next year"
+  ],
+  "review": "main parts",
+  "review_note": "Read the executive summary of part I, the growth text on household consumption, the section on households and jobs (Figures A.6 to A.11; page 11 also checked as an image), section A.4 on policy and Table A.3. Not read: part II on food.",
+  "credibility": 92,
+  "relevancy": 86,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Official World Bank report; uses BPS survey data (Susenas, Sakernas) and names the source under each figure.",
+   "relevancy": "Shows how many families have a middle-class income now, how their spending grows, and what education graduates (likely tutors) earn.",
+   "impact": "not checked; flagship World Bank series on Indonesia"
+  },
+  "license": "World Bank copyright; copying for noncommercial purposes permitted with full attribution",
+  "license_evidence": "stated inside the report, page \"Rights and Permissions\"",
+  "quotes": [
+   {
+    "text": "the middle-class share fell to 16.6 percent of the population in 2025, down 0.5 pp from 2024",
+    "file": "cache/txt/economy-wb-iep-2026/0-report-flow.txt"
+   },
+   {
+    "text": "graduates in education earning the least (Figure A.11)",
+    "file": "cache/txt/economy-wb-iep-2026/0-report-flow.txt"
+   },
+   {
+    "text": "Across the whole economy, real median wages grew by 2.1 percent over the same period",
+    "file": "cache/txt/economy-wb-iep-2026/0-report-flow.txt"
+   }
+  ],
+  "key_points": [
+   "GDP grew 5.5 percent year on year in the third quarter of 2026; household consumption grew 5.2 percent.",
+   "Household spending on health and education grew 5.0 percent in that quarter, from 4.2 percent in 2025, partly because of the new school year.",
+   "The middle class was 16.6 percent of the population in 2025, down 0.5 percentage points. The fall began in 2018.",
+   "Average real monthly wage by field of study, August 2025: education graduates Rp1,520,104 (lowest), engineering Rp3,182,159 (highest).",
+   "Only 55 percent of workers with tertiary education earn more than Rp2.5 million a month. 59.4 percent of all workers are informal.",
+   "More than two thirds of surveyed households said since April 2026 that prices rise too fast.",
+   "Projection: growth 5.3 percent in 2026 and 5.2 percent in 2027; average inflation 3.3 and 3.4 percent."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-wb-indonesia",
+  "title": "The World Bank in Indonesia (country overview)",
+  "authors": "World Bank",
+  "year": 2026,
+  "type": "website",
+  "url": "https://www.worldbank.org/en/country/indonesia/overview",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "know the families: income"
+  ],
+  "review": "main parts",
+  "review_note": "Read the overview text (about, economy, development). Some of the text is older than the newest report that the same page links to.",
+  "credibility": 86,
+  "relevancy": 42,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Official World Bank page.",
+   "relevancy": "Short background and a link to the newest report.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Annual growth is projected to remain steady, at 4.8 percent, through 2027",
+    "file": "cache/txt/economy-wb-indonesia/0-overview.txt"
+   }
+  ],
+  "key_points": [
+   "Poverty was 8.5 percent in March 2025, about 23.9 million people.",
+   "The labour force is about 143 million people; about 55 percent of women and 83 percent of men take part.",
+   "Most workers have informal jobs.",
+   "Its growth projection of 4.8 percent is older than the December 2026 report, which says 5.2 to 5.3 percent."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-wb-per-2020",
+  "title": "Indonesia Public Expenditure Review 2020: Spending for Better Results (chapter 6, Education)",
+  "authors": "World Bank",
+  "year": 2020,
+  "type": "report",
+  "url": "http://documents.worldbank.org/curated/en/611541588612447572/pdf/Main-Report.pdf",
+  "free": true,
+  "area": "economy",
+  "serves": [
+   "value of schooling: quality of schools",
+   "tutor pay: does a certificate help"
+  ],
+  "review": "main parts",
+  "review_note": "Read in chapter 6 (Education) the key messages, the summary of recommendations, the context section and the passages on certified teachers and PISA. The rest of the report (other sectors) was only searched; this record covers chapter 6.",
+  "credibility": 90,
+  "relevancy": 62,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Official World Bank review of the state budget.",
+   "relevancy": "Shows that more money and more certificates did not bring much more learning, a reason for demand for tutoring.",
+   "impact": "not checked"
+  },
+  "license": "World Bank copyright; copying for noncommercial purposes permitted with full attribution",
+  "license_evidence": "stated inside the report, page \"Rights and Permissions\"",
+  "quotes": [
+   {
+    "text": "Increases in the number of certified teachers have not led to significant improvements in student learning",
+    "file": "cache/txt/economy-wb-per-2020/0-ch6-flow.txt"
+   },
+   {
+    "text": "Increases in the number of certified teachers have not led to significant improvements in student learning",
+    "file": "cache/txt/economy-wb-per-2020/0-ch6-flow.txt"
+   }
+  ],
+  "key_points": [
+   "The law orders 20 percent of the state budget for education.",
+   "A child can expect 12.3 years of school. Adjusted for what the child learns, this equals 7.9 years, a gap of 4.4 years.",
+   "Indonesia scored 382 points on average in PISA 2018; the OECD average was 488.",
+   "More certified teachers did not lead to significantly better student learning.",
+   "Figures are from 2018 and 2019; newer tests exist."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "economy-bls-cpi-faq",
+  "title": "Consumer Price Index: Frequently Asked Questions",
+  "authors": "U.S. Bureau of Labor Statistics",
+  "year": 2024,
+  "type": "docs",
+  "url": "https://www.bls.gov/cpi/questions-and-answers.htm",
+  "free": true,
+  "access": "open",
+  "area": "economy",
+  "serves": [
+   "read the economic news",
+   "set prices each year: what a price index measures"
+  ],
+  "review": "main parts",
+  "review_note": "Read the questions on what the CPI is, whose buying habits it reflects, how the basket and weights are set, and how to use the CPI to adjust a value for inflation. Not read: the questions on special indexes and methods detail.",
+  "credibility": 95,
+  "relevancy": 66,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Official statistics agency of the United States.",
+   "relevancy": "Explains the idea of a consumer price index, which the reading uses for Indonesia; the US numbers are not used.",
+   "impact": "not checked; the CPI is the most cited US price measure"
+  },
+  "license": "public domain (US federal government work)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "The Consumer Price Index (CPI) is a measure of the average change over time in the prices paid by consumers for a market basket of consumer goods and services.",
+    "file": "cache/txt/economy-bls-cpi-faq/0-faq.txt"
+   }
+  ],
+  "key_points": [
+   "A CPI measures the average change over time in the prices that consumers pay for a fixed basket of goods and services.",
+   "The basket and its weights come from what households really buy, from a spending survey.",
+   "The main US index covers over 90 percent of the population (all urban consumers); rural farm households are not covered.",
+   "To compare a sum of money across years, divide by the index of its year and multiply by the index of the later year.",
+   "One index is an average: a single family with a different basket (for example more school fees) can see a different rate."
+  ],
+  "raw": []
+ },
+ {
+  "id": "economy-fed-what-is-inflation",
+  "title": "What is inflation, and how does the Federal Reserve evaluate changes in the rate of inflation?",
+  "authors": "Board of Governors of the Federal Reserve System",
+  "year": 2024,
+  "type": "article",
+  "url": "https://www.federalreserve.gov/faqs/economy_14419.htm",
+  "free": true,
+  "access": "open",
+  "area": "economy",
+  "serves": [
+   "read the economic news"
+  ],
+  "review": "full",
+  "review_note": "Read the FAQ answer in full.",
+  "credibility": 92,
+  "relevancy": 55,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Central bank of the United States.",
+   "relevancy": "A short, clear definition of inflation; background only.",
+   "impact": "not checked"
+  },
+  "license": "public domain (US federal government work)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Inflation is the increase in the prices of goods and services over time.",
+    "file": "cache/txt/economy-fed-what-is-inflation/0-faq.txt"
+   }
+  ],
+  "key_points": [
+   "Inflation is a general rise of the overall price level, not the rise of one or a few prices.",
+   "A price index measures the change in the price of a group of goods and services.",
+   "The Fed watches several indexes because they cover different goods and are computed differently.",
+   "Its long-run goal is 2 percent a year in the PCE price index; Bank Indonesia sets its own target band.",
+   "Low and stable expected inflation helps households and firms decide on saving, borrowing and investing."
+  ],
+  "raw": []
+ },
+ {
+  "id": "economy-imf-gdp",
+  "title": "Gross Domestic Product: An Economy’s All (Back to Basics)",
+  "authors": "Tim Callen (IMF, Finance & Development)",
+  "year": 2019,
+  "type": "article",
+  "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/gross-domestic-product-GDP",
+  "free": true,
+  "access": "open",
+  "area": "economy",
+  "serves": [
+   "read the economic news",
+   "market model: income of families"
+  ],
+  "review": "full",
+  "review_note": "Read the IMF summary page and the PDF of the article in full.",
+  "credibility": 90,
+  "relevancy": 60,
+  "impact": 65,
+  "evidence": {
+   "credibility": "IMF teaching series, signed author.",
+   "relevancy": "Defines GDP, real and nominal; background for the chapter on Indonesia in numbers.",
+   "impact": "not checked"
+  },
+  "license": "IMF terms: personal, noncommercial use",
+  "license_evidence": "https://www.imf.org/en/about/copyright-and-terms",
+  "quotes": [
+   {
+    "text": "GDP measures the monetary value of final goods and services produced in a country in a given period of time",
+    "file": "cache/txt/economy-imf-gdp/0-page.txt"
+   }
+  ],
+  "key_points": [
+   "GDP is the market value of final goods and services produced inside a country in a period.",
+   "Three ways to measure it: production (value added), spending (consumption, investment, government, net exports) and income.",
+   "Unpaid household work and black-market activity are left out.",
+   "Real GDP removes price changes, so growth in real GDP shows more output, not higher prices.",
+   "GDP per person is a rough measure of living standards, not of well-being."
+  ],
+  "raw": []
+ },
+ {
+  "id": "economy-imf-externalities",
+  "title": "Externalities: Prices Do Not Capture All Costs (Back to Basics)",
+  "authors": "Thomas Helbling (IMF, Finance & Development)",
+  "year": 2017,
+  "type": "article",
+  "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Externalities",
+  "free": true,
+  "access": "open",
+  "area": "economy",
+  "serves": [
+   "market model: costs that prices do not show"
+  ],
+  "review": "main parts",
+  "review_note": "Read the page that the IMF serves to automated readers: a structured summary of the article in full (negative and positive externalities, market failure, Pigou taxes, Coase). The original article text was not served.",
+  "credibility": 88,
+  "relevancy": 55,
+  "impact": 60,
+  "evidence": {
+   "credibility": "IMF teaching series, signed author; seen as an IMF summary.",
+   "relevancy": "Background: when the price leaves out a cost or a benefit.",
+   "impact": "not checked"
+  },
+  "license": "IMF terms: personal, noncommercial use",
+  "license_evidence": "https://www.imf.org/en/about/copyright-and-terms",
+  "quotes": [
+   {
+    "text": "Most externalities are \"technical externalities\"",
+    "file": "cache/txt/economy-imf-externalities/0-page.txt"
+   }
+  ],
+  "key_points": [
+   "An externality is an effect of a deal on people who are not part of it; the price does not include it.",
+   "Negative example: pollution, so too much is produced when only private costs count.",
+   "Positive example: research, so too little is produced.",
+   "Pigou: tax the harm or pay a subsidy equal to the benefit to others.",
+   "Inference: a tutor who teaches well also helps the reputation of the whole marketplace, a positive externality that the fee does not show."
+  ],
+  "raw": []
+ },
+ {
+  "id": "economy-hayek-1945",
+  "title": "The Use of Knowledge in Society",
+  "authors": "Friedrich A. Hayek",
+  "year": 1945,
+  "type": "paper",
+  "url": "https://www.econlib.org/library/Essays/hykKnw.html",
+  "free": true,
+  "access": "open",
+  "area": "economy",
+  "serves": [
+   "market model: what prices tell people",
+   "matching: local knowledge of staff and tutors"
+  ],
+  "review": "full",
+  "review_note": "Read the essay in full in the Econlib copy (originally American Economic Review 35(4), 1945).",
+  "credibility": 85,
+  "relevancy": 64,
+  "impact": 95,
+  "evidence": {
+   "credibility": "Classic paper in a leading journal; the author later won the Nobel memorial prize.",
+   "relevancy": "Explains why prices carry information; background for price setting.",
+   "impact": "among the most cited papers in economics (not counted here)"
+  },
+  "license": "Econlib copy; original 1945 journal text (license not checked)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "It does not matter for our purpose—and it is very significant that it does not matter—which of these two causes has made tin more scarce.",
+    "file": "cache/txt/economy-hayek-1945/0-page.txt"
+   }
+  ],
+  "key_points": [
+   "The economic problem is not to allocate known resources but to use knowledge that is spread over many people and never given to one mind.",
+   "Much useful knowledge is of particular circumstances of time and place, held by people on the spot.",
+   "A price change tells thousands of people to use a scarce input more sparingly, without anyone knowing the cause.",
+   "Hayek calls this a marvel: the price system as a way to communicate information.",
+   "Inference: a fee that moves with demand tells tutors where and when they are needed, better than a central plan."
+  ],
+  "raw": []
+ },
+ {
+  "id": "economy-nobel-2017",
+  "title": "The Prize in Economic Sciences 2017: Popular information (Richard H. Thaler)",
+  "authors": "The Royal Swedish Academy of Sciences",
+  "year": 2017,
+  "type": "article",
+  "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/popular-information/",
+  "free": true,
+  "access": "open",
+  "area": "economy",
+  "serves": [
+   "write to families: fees, discounts, packages",
+   "set prices: how people judge prices"
+  ],
+  "review": "full",
+  "review_note": "Read the popular science background in full.",
+  "credibility": 92,
+  "relevancy": 68,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Official explanation by the prize committee.",
+   "relevancy": "Mental accounting and reference points explain how families judge a package price.",
+   "impact": "not checked; the prize text is widely read"
+  },
+  "license": "Nobel Prize outreach terms (not checked)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "One example of such limitations is found in Richard Thaler’s theory of mental accounting, which describes how people organise, formulate, and evaluate financial decisions.",
+    "file": "cache/txt/economy-nobel-2017/0-popular.txt"
+   }
+  ],
+  "key_points": [
+   "Behavioural economics adds realistic psychology to economic decisions: limited rationality, social preferences, lack of self-control.",
+   "Mental accounting: people put money in separate mental accounts and judge each by itself.",
+   "People use reference points; a loss from the reference point weighs more than an equal gain.",
+   "Fairness matters: people punish prices that seem unfair, even at a cost to themselves.",
+   "The Save More Tomorrow programme used these insights to raise pension saving."
+  ],
+  "raw": []
+ },
+ {
+  "id": "economy-nobel-2021",
+  "title": "The Prize in Economic Sciences 2021: Popular information (Card, Angrist, Imbens)",
+  "authors": "The Royal Swedish Academy of Sciences",
+  "year": 2021,
+  "type": "article",
+  "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/popular-information/",
+  "free": true,
+  "access": "open",
+  "area": "economy",
+  "serves": [
+   "judge evidence: natural experiments",
+   "know the tutors: minimum wages"
+  ],
+  "review": "full",
+  "review_note": "Read the popular science background in full.",
+  "credibility": 92,
+  "relevancy": 74,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Official explanation by the prize committee.",
+   "relevancy": "Natural experiments are the method behind several studies in the reading; the minimum wage case is close to tutor pay.",
+   "impact": "not checked; the prize text is widely read"
+  },
+  "license": "Nobel Prize outreach terms (not checked)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Contrary to previous research, they found that an increase in the minimum wage had no effect on the number of employees.",
+    "file": "cache/txt/economy-nobel-2021/0-popular.txt"
+   }
+  ],
+  "key_points": [
+   "A natural experiment is a real event that splits people into groups almost as a lottery would.",
+   "Card and Krueger compared fast-food jobs in New Jersey, where the minimum wage rose from 4.25 to 5.05 dollars an hour, with eastern Pennsylvania, where it did not.",
+   "They found no fall in employment in New Jersey from the raise.",
+   "Angrist and Imbens showed what such a study can conclude when people react differently: the effect for those whom the event moved.",
+   "Lesson: a comparison needs a control group, not only a before-and-after."
+  ],
+  "raw": []
+ },
+ {
+  "id": "economy-owid-growth",
+  "title": "What is economic growth? And why is it so important?",
+  "authors": "Max Roser (Our World in Data)",
+  "year": 2021,
+  "type": "article",
+  "url": "https://ourworldindata.org/what-is-economic-growth",
+  "free": true,
+  "access": "open",
+  "area": "economy",
+  "serves": [
+   "read the economic news",
+   "charts for the reading"
+  ],
+  "review": "main parts",
+  "review_note": "Read the first part (what growth is, why it is hard to measure) and the discussion of GDP per capita and its limits. Not read: the later sections with the latest data.",
+  "credibility": 80,
+  "relevancy": 58,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Oxford-based data publication; signed author.",
+   "relevancy": "Background: growth means more and better goods and services.",
+   "impact": "not checked"
+  },
+  "license": "CC BY 4.0",
+  "license_evidence": "https://ourworldindata.org/faqs#can-i-use-or-reproduce-your-data",
+  "quotes": [
+   {
+    "text": "Growth means that their quality and quantity increase.",
+    "file": "cache/txt/economy-owid-growth/0-page.txt"
+   }
+  ],
+  "key_points": [
+   "Growth means that the quantity and quality of goods and services rise.",
+   "Money measures such as GDP per capita are abstract; behind them is access to goods and services.",
+   "Growth is hard to measure when products change quality, for example phones.",
+   "Inference: when family incomes grow, demand for extra schooling grows too, because education is a normal good."
+  ],
+  "raw": []
+ },
+ {
+  "id": "economy-rochet-tirole-2006",
+  "title": "Two-Sided Markets: A Progress Report",
+  "authors": "Jean-Charles Rochet, Jean Tirole",
+  "year": 2006,
+  "type": "paper",
+  "url": "https://publications.ut-capitole.fr/id/eprint/1184/1/rochet_tirole.pdf",
+  "free": true,
+  "access": "open",
+  "area": "economy",
+  "serves": [
+   "set prices: which side of the marketplace pays",
+   "market model: a platform with two sides"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction and section 3.1 (the definition of a two-sided market, with the reasons why price structure matters). Not read: the model sections and proofs.",
+  "credibility": 92,
+  "relevancy": 88,
+  "impact": 90,
+  "evidence": {
+   "credibility": "Peer-reviewed (RAND Journal of Economics 2006) by a later Nobel laureate.",
+   "relevancy": "A tutoring marketplace is a platform with two sides; this defines when the split of the price between them matters.",
+   "impact": "very widely cited; a founding paper of the field (count not checked here)"
+  },
+  "license": "author copy in a university repository (license not checked)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "If by contrast V varies with aB while a is kept constant, the market is said to be two-sided.",
+    "file": "cache/txt/economy-rochet-tirole-2006/0-paper-flow.txt"
+   }
+  ],
+  "key_points": [
+   "A market is two-sided when the volume of deals depends on how the total price is split between the two sides, not only on its level.",
+   "Example in symbols: the platform charges aB to buyers and aS to sellers; if volume changes when aB rises and aS falls by the same amount, the market is two-sided.",
+   "Platforms often make little money on one side, or use it as a loss leader, and recover costs on the other side.",
+   "The model joins usage charges (per deal) and membership charges (per member).",
+   "Inference: a tutoring marketplace must decide how much of its margin comes from families and how much from tutors; the split changes how many lessons happen."
+  ],
+  "raw": []
+ },
+ {
+  "id": "economy-delcarpio-2015",
+  "title": "Do minimum wages affect employment? Evidence from the manufacturing sector in Indonesia",
+  "authors": "Ximena Del Carpio, Ha Nguyen, Laura Pabon, Liang Choon Wang",
+  "year": 2015,
+  "type": "paper",
+  "url": "https://doi.org/10.1186/s40175-015-0040-8",
+  "free": true,
+  "access": "open",
+  "area": "economy",
+  "serves": [
+   "know the tutors: wages and other job options",
+   "set the tutor fee: minimum wage"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction (with the literature review) and the main employment results for small firms and women. Not read: the data section and the robustness tables.",
+  "credibility": 82,
+  "relevancy": 70,
+  "impact": 45,
+  "evidence": {
+   "credibility": "Peer-reviewed open-access journal (IZA Journal of Labor and Development); World Bank and Monash authors.",
+   "relevancy": "Indonesian evidence on the effect of minimum wages, which set the outside option of tutors.",
+   "impact": "not checked"
+  },
+  "license": "CC BY 4.0 (open access, SpringerOpen)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "A 10 percent increase in minimum wage leads to 0.6 percent – 0.7 percent decline in female non-production employment in small firms.",
+    "file": "cache/txt/economy-delcarpio-2015/0-paper-flow.txt"
+   }
+  ],
+  "key_points": [
+   "Firm data for Indonesian manufacturing, 1993 to 2006.",
+   "Within firms, a higher minimum wage lowers employment a little.",
+   "The effect is negative and significant in small firms and for non-production, less-educated and female workers.",
+   "A 10 percent rise in the minimum wage lowers female non-production employment in small firms by 0.6 to 0.7 percent.",
+   "Minimum wages bind more in small firms than in large ones."
+  ],
+  "raw": []
+ },
+ {
+  "id": "economy-bps-home",
+  "title": "Badan Pusat Statistik (Statistics Indonesia): official statistics portal",
+  "authors": "Badan Pusat Statistik",
+  "year": 2026,
+  "type": "website",
+  "url": "https://www.bps.go.id/",
+  "free": true,
+  "access": "blocked",
+  "area": "economy",
+  "serves": [
+   "market model: official numbers on prices, income and population"
+  ],
+  "review": "search results only",
+  "review_note": "bps.go.id refused every request with 403 (cache/log.tsv and the research notes). The reading uses BPS numbers only through other copies (World Bank, IMF, news). Scores provisional, based on public information.",
+  "credibility": 95,
+  "relevancy": 88,
+  "impact": 85,
+  "evidence": {
+   "credibility": "The national statistics office of Indonesia.",
+   "relevancy": "The first source for Indonesian prices, wages, spending and population.",
+   "impact": "not checked; the official source for the country"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "economy-oecd-survey-indonesia-2024",
+  "title": "OECD Economic Surveys: Indonesia 2024",
+  "authors": "OECD",
+  "year": 2024,
+  "type": "report",
+  "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-indonesia-2024_de87555a-en.html",
+  "free": true,
+  "access": "blocked",
+  "area": "economy",
+  "serves": [
+   "plan next year",
+   "read the economic news"
+  ],
+  "review": "search results only",
+  "review_note": "oecd.org refused the request with 403. Scores provisional, based on public information.",
+  "credibility": 90,
+  "relevancy": 60,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Official report of an international organisation.",
+   "relevancy": "Background on the Indonesian economy.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "economy-dube-2020",
+  "title": "Monopsony in Online Labor Markets",
+  "authors": "Arindrajit Dube, Jeff Jacobs, Suresh Naidu, Siddharth Suri",
+  "year": 2020,
+  "type": "paper",
+  "url": "https://www.nber.org/papers/w24416",
+  "free": true,
+  "access": "blocked",
+  "area": "economy",
+  "serves": [
+   "set the tutor fee: how tutors react to fee changes"
+  ],
+  "review": "search results only",
+  "review_note": "nber.org refused the PDF with 403. Scores provisional, based on public information.",
+  "credibility": 85,
+  "relevancy": 75,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Peer-reviewed (American Economic Review: Insights 2020).",
+   "relevancy": "How workers on an online platform react to pay; close to how tutors react to a fee change.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "economy-rysman-2009",
+  "title": "The Economics of Two-Sided Markets",
+  "authors": "Marc Rysman",
+  "year": 2009,
+  "type": "paper",
+  "url": "https://www.aeaweb.org/articles?id=10.1257/jep.23.3.125",
+  "free": true,
+  "access": "blocked",
+  "area": "economy",
+  "serves": [
+   "market model: a platform with two sides"
+  ],
+  "review": "search results only",
+  "review_note": "The AEA PDF refused the download (403). See economy-rochet-tirole-2006, which was read. Scores provisional.",
+  "credibility": 88,
+  "relevancy": 78,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Peer-reviewed survey in the Journal of Economic Perspectives.",
+   "relevancy": "A readable survey of platform pricing.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "economy-akresh-2018",
+  "title": "School Construction and Long-Term Outcomes (NBER working paper 25265)",
+  "authors": "Richard Akresh, Daniel Halim, Marieke Kleemans",
+  "year": 2018,
+  "type": "paper",
+  "url": "https://www.nber.org/papers/w25265",
+  "free": true,
+  "access": "blocked",
+  "area": "economy",
+  "serves": [
+   "value of schooling: what education is worth"
+  ],
+  "review": "search results only",
+  "review_note": "nber.org refused the PDF with 403. The later World Bank version economy-akresh-2022 was read. Scores provisional.",
+  "credibility": 82,
+  "relevancy": 45,
+  "impact": 40,
+  "evidence": {
+   "credibility": "Working paper of a known research network.",
+   "relevancy": "Earlier version of economy-akresh-2022.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "economy-ruggeri-2020-prospect",
+  "title": "Replicating patterns of prospect theory for decision under risk",
+  "authors": "Kai Ruggeri and others",
+  "year": 2020,
+  "type": "paper",
+  "url": "https://www.nature.com/articles/s41562-020-0886-x",
+  "free": true,
+  "access": "human",
+  "area": "economy",
+  "serves": [
+   "judge evidence: can a famous result be repeated",
+   "set prices: how people judge losses"
+  ],
+  "review": "public page only",
+  "review_note": "The article page was downloaded, but nature.com asks AI crawlers not to use its pages (robots.txt), so its content is not used. Scores provisional, based on public information.",
+  "credibility": 90,
+  "relevancy": 62,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Peer-reviewed (Nature Human Behaviour), a large multi-country replication.",
+   "relevancy": "Shows that loss aversion and related patterns replicate across many countries.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "economy-mankiw-principles",
+  "title": "Principles of Economics (10th edition)",
+  "authors": "N. Gregory Mankiw",
+  "year": 2023,
+  "type": "book",
+  "url": "https://www.cengage.com/c/principles-of-economics-10e-mankiw/",
+  "free": false,
+  "access": "paid",
+  "area": "economy",
+  "serves": [
+   "market model: demand, supply, elasticity"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book, named from general knowledge; its page was not opened. Scores provisional.",
+  "credibility": 80,
+  "relevancy": 80,
+  "impact": 90,
+  "evidence": {
+   "credibility": "Edited textbook by a known expert.",
+   "relevancy": "The best-selling first course; same content as the free Saylor and MIT texts.",
+   "impact": "used by millions of students (from general knowledge)"
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "economy-cowen-tabarrok",
+  "title": "Modern Principles of Economics",
+  "authors": "Tyler Cowen, Alex Tabarrok",
+  "year": 2021,
+  "type": "book",
+  "url": "https://www.macmillanlearning.com/college/us/product/Modern-Principles-of-Economics/p/1319245404",
+  "free": false,
+  "access": "paid",
+  "area": "economy",
+  "serves": [
+   "market model: demand, supply, elasticity"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book, named from general knowledge; its page was not opened. Scores provisional. Its videos are free at Marginal Revolution University (economy-mru-micro).",
+  "credibility": 80,
+  "relevancy": 78,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Edited textbook by known experts.",
+   "relevancy": "A first course with many real cases.",
+   "impact": "widely used (from general knowledge)"
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "economy-kahneman-thinking",
+  "title": "Thinking, Fast and Slow",
+  "authors": "Daniel Kahneman",
+  "year": 2011,
+  "type": "book",
+  "url": "https://us.macmillan.com/books/9780374533557/thinkingfastandslow",
+  "free": false,
+  "access": "paid",
+  "area": "economy",
+  "serves": [
+   "set prices: how people judge losses",
+   "write to families: fees and packages"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book, named from general knowledge; its page was not opened. Scores provisional. Some primed-behaviour studies in it did not replicate.",
+  "credibility": 82,
+  "relevancy": 62,
+  "impact": 95,
+  "evidence": {
+   "credibility": "Nobel laureate; parts rest on studies that did not replicate.",
+   "relevancy": "Background on judgement and loss aversion.",
+   "impact": "millions of copies sold (from general knowledge)"
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "economy-thaler-sunstein-nudge",
+  "title": "Nudge: The Final Edition",
+  "authors": "Richard H. Thaler, Cass R. Sunstein",
+  "year": 2021,
+  "type": "book",
+  "url": "https://www.penguinrandomhouse.com/books/671593/nudge-by-richard-h-thaler-and-cass-r-sunstein/",
+  "free": false,
+  "access": "paid",
+  "area": "economy",
+  "serves": [
+   "write to families: defaults and renewals"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book, named from general knowledge; its page was not opened. Scores provisional.",
+  "credibility": 78,
+  "relevancy": 66,
+  "impact": 90,
+  "evidence": {
+   "credibility": "Nobel laureate and a known legal scholar.",
+   "relevancy": "Defaults and choice design for renewals of packages.",
+   "impact": "widely read (from general knowledge)"
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "economy-banerjee-duflo-poor",
+  "title": "Poor Economics",
+  "authors": "Abhijit V. Banerjee, Esther Duflo",
+  "year": 2011,
+  "type": "book",
+  "url": "https://www.pooreconomics.com/",
+  "free": false,
+  "access": "paid",
+  "area": "economy",
+  "serves": [
+   "know the families: income and spending",
+   "value of schooling: what education is worth"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book, named from general knowledge; its page was not opened. Scores provisional. It has a chapter on schooling with examples from Indonesia.",
+  "credibility": 85,
+  "relevancy": 62,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Nobel laureates, based on field experiments.",
+   "relevancy": "How poor families decide on schooling and spending.",
+   "impact": "widely read (from general knowledge)"
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "economy-harford-undercover",
+  "title": "The Undercover Economist",
+  "authors": "Tim Harford",
+  "year": 2005,
+  "type": "book",
+  "url": "https://timharford.com/books/undercovereconomist/",
+  "free": false,
+  "access": "paid",
+  "area": "economy",
+  "serves": [
+   "set prices: price discrimination"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book, named from general knowledge; its page was not opened. Scores provisional.",
+  "credibility": 70,
+  "relevancy": 60,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Journalist and economist; popular book.",
+   "relevancy": "Price targeting and scarcity in plain words.",
+   "impact": "widely read (from general knowledge)"
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ }
+]

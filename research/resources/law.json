@@ -1,0 +1,1590 @@
+[
+ {
+  "id": "law-jdih-komdigi",
+  "title": "JDIH Komdigi: legal database of the Ministry of Communication and Digital Affairs",
+  "authors": "Ministry of Communication and Digital Affairs, Indonesia",
+  "year": 2026,
+  "type": "tool",
+  "url": "https://jdih.komdigi.go.id/",
+  "free": true,
+  "area": "law",
+  "serves": [
+   "find the current text of a rule",
+   "check if a rule has changed",
+   "data protection, electronic systems and child protection"
+  ],
+  "review": "main parts",
+  "review_note": "Used the home page, the lists of 2019, 2020, 2023, 2025 and 2026, and the pages and PDFs of 8 rules. Did not use the translation section or the court section. Access note: the robots.txt of jdih.komdigi.go.id blocks the crawlers GPTBot and ClaudeBot. I saw this only after the download. The site has no \"noai\" tag. Status on 2026-12-17: the text copies from this site are no longer kept and must not be used; keep claims that rest only on this text out of the reading until a permitted copy is found. Scores provisional.",
+  "credibility": 95,
+  "relevancy": 78,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Official database of the ministry.",
+   "relevancy": "The fastest free way to check the rules for an app in their official text.",
+   "impact": "not checked"
+  },
+  "license": "Site terms not read. The regulations in it have no copyright (UU 28/2014 Article 42)",
+  "license_evidence": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_28_Tahun_2014",
+  "quotes": [],
+  "key_points": [
+   "The content of this rule is not summarised here: the site that holds the text does not permit AI tools. Read it yourself."
+  ],
+  "raw": [],
+  "access": "human"
+ },
+ {
+  "id": "law-kepmen-140-2026",
+  "title": "Keputusan Menteri Komunikasi dan Digital Nomor 140 Tahun 2026 (social networks and social media with a high-risk profile)",
+  "authors": "Minister of Communication and Digital Affairs, Indonesia",
+  "year": 2026,
+  "type": "law",
+  "url": "https://jdih.komdigi.go.id/produk_hukum/view/id/1008/t/keputusan+menteri+komunikasi+dan+digital+nomor+140+tahun+2026",
+  "free": true,
+  "area": "law",
+  "serves": [
+   "ads: which audience you can still reach",
+   "ads: rules for minors",
+   "learning platform: sign-in and links to social media"
+  ],
+  "review": "full",
+  "review_note": "Read the whole decree and its annex (5 pages). The exact day in March 2026 is empty in the text copy. Access note: the robots.txt of jdih.komdigi.go.id blocks the crawlers GPTBot and ClaudeBot. I saw this only after the download. The site has no \"noai\" tag. Status on 2026-12-17: the text copies from this site are no longer kept and must not be used; keep claims that rest only on this text out of the reading until a permitted copy is found. Scores provisional.",
+  "credibility": 97,
+  "relevancy": 70,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Official decree.",
+   "relevancy": "Shows that pupils under 16 are not a lawful audience on the main ad platforms, so ads must address parents.",
+   "impact": "Names 8 services with very large audiences. No user number checked."
+  },
+  "license": "Government decree: UU 28/2014 Article 43 letter b permits copying of material made by or for the government, unless it is declared protected. Regulations have no copyright (Article 42)",
+  "license_evidence": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_28_Tahun_2014",
+  "quotes": [],
+  "key_points": [
+   "The content of this rule is not summarised here: the site that holds the text does not permit AI tools. Read it yourself."
+  ],
+  "raw": [],
+  "access": "human"
+ },
+ {
+  "id": "law-kepmen-142-2026-risk",
+  "title": "Keputusan Menteri Komunikasi dan Digital Nomor 142 Tahun 2026 (risk score sheet for products that children use), as amended by Nomor 219 Tahun 2026",
+  "authors": "Minister of Communication and Digital Affairs, Indonesia",
+  "year": 2026,
+  "type": "law",
+  "url": "https://jdih.komdigi.go.id/produk_hukum/view/id/1009/t/keputusan+menteri+komunikasi+dan+digital+nomor+142+tahun+2026",
+  "free": true,
+  "area": "law",
+  "serves": [
+   "learning platform: which game features are safe to build",
+   "leaderboards and rewards",
+   "push notifications",
+   "payments by children",
+   "ads: targeting of minors"
+  ],
+  "review": "main parts",
+  "review_note": "Decree 142: read the decision, Annex I and the parameter tables, formula and threshold of Annex II. Not read: Annex III (how the ministry verifies). Decree 219: read the list of changes, the definitions, the procedure and the physical health table. I looked at the page images of row GF02 in both decrees. Access note: the robots.txt of jdih.komdigi.go.id blocks the crawlers GPTBot and ClaudeBot. I saw this only after the download. The site has no \"noai\" tag. Status on 2026-12-17: the text copies from this site are no longer kept and must not be used; keep claims that rest only on this text out of the reading until a permitted copy is found. Scores provisional.",
+  "credibility": 96,
+  "relevancy": 95,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Official decree with the score sheet of the regulator. One row looks reversed (see key points).",
+   "relevancy": "Gives exact weights for leaderboards, rewards, notifications, public names and missing time limits. This answers a design question of the learning platform directly.",
+   "impact": "New in 2026 and valid for every operator in scope. Use in practice not checked."
+  },
+  "license": "Government decree: UU 28/2014 Article 43 letter b permits copying of material made by or for the government, unless it is declared protected. Regulations have no copyright (Article 42)",
+  "license_evidence": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_28_Tahun_2014",
+  "quotes": [],
+  "key_points": [
+   "The content of this rule is not summarised here: the site that holds the text does not permit AI tools. Read it yourself."
+  ],
+  "raw": [],
+  "access": "human"
+ },
+ {
+  "id": "law-permen-komdigi-9-2026",
+  "title": "Peraturan Menteri Komunikasi dan Digital Nomor 9 Tahun 2026 (rules to carry out PP 17/2025 on child protection)",
+  "authors": "Minister of Communication and Digital Affairs, Indonesia",
+  "year": 2026,
+  "type": "law",
+  "url": "https://jdih.komdigi.go.id/produk_hukum/view/id/1007/t/peraturan+menteri+komunikasi+dan+digital+nomor+9+tahun+2026",
+  "free": true,
+  "area": "law",
+  "serves": [
+   "learning platform: self-assessment and report to the ministry",
+   "learning platform: age limits",
+   "deadlines",
+   "payments by children"
+  ],
+  "review": "main parts",
+  "review_note": "Read Articles 1 to 30 and 55 to 63. Not read: Articles 31 to 54 (supervision and examination). The PDF in the official database still has the word RANCANGAN (draft) at the top and no promulgation date; the list page of the same database shows number 9, 6 March 2026, and the gazette number BN 2026/163. Access note: the robots.txt of jdih.komdigi.go.id blocks the crawlers GPTBot and ClaudeBot. I saw this only after the download. The site has no \"noai\" tag. Status on 2026-12-17: the text copies from this site are no longer kept and must not be used; keep claims that rest only on this text out of the reading until a permitted copy is found. Scores provisional.",
+  "credibility": 95,
+  "relevancy": 88,
+  "impact": 62,
+  "evidence": {
+   "credibility": "The ministerial rule, from the database of the ministry. The PDF carries a draft mark, so compare it with the gazette copy.",
+   "relevancy": "Tells an operator which steps to take, what to report and when.",
+   "impact": "Applies to every operator in scope of PP 17/2025. No usage number checked."
+  },
+  "license": "No copyright: laws and regulations are not protected (UU 28/2014 Article 42 letter b)",
+  "license_evidence": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_28_Tahun_2014",
+  "quotes": [],
+  "key_points": [
+   "The content of this rule is not summarised here: the site that holds the text does not permit AI tools. Read it yourself."
+  ],
+  "raw": [],
+  "access": "human"
+ },
+ {
+  "id": "law-pp-17-2025-tunas",
+  "title": "Peraturan Pemerintah Nomor 17 Tahun 2025 tentang Tata Kelola Penyelenggaraan Sistem Elektronik dalam Pelindungan Anak (PP Tunas: child protection in electronic systems)",
+  "authors": "Republic of Indonesia (President); text hosted by the Ministry of Communication and Digital Affairs (Komdigi)",
+  "year": 2025,
+  "type": "law",
+  "url": "https://jdih.komdigi.go.id/produk_hukum/view/id/965/t/peraturan+pemerintah+nomor+17+tahun+2025",
+  "free": true,
+  "area": "law",
+  "serves": [
+   "learning platform: children's privacy",
+   "learning platform: accounts, leaderboards, recommendations",
+   "parent consent flow",
+   "matching: location data of a child",
+   "ads: rules for minors"
+  ],
+  "review": "main parts",
+  "review_note": "Read Articles 1 to 40, Articles 49 and 50, and the official explanation of Articles 4 to 30. Not read: Articles 41 to 48 and the rest of the explanation. The PDF is a scan, so the text copy has reading errors and some missing words. Same regulation as the old record learning-pp-tunas, which nobody had opened; merge them if you want one row. Access note: the robots.txt of jdih.komdigi.go.id blocks the crawlers GPTBot and ClaudeBot. I saw this only after the download. The site has no \"noai\" tag. Status on 2026-12-17: the text copies from this site are no longer kept and must not be used; keep claims that rest only on this text out of the reading until a permitted copy is found. Scores provisional.",
+  "credibility": 98,
+  "relevancy": 95,
+  "impact": 72,
+  "evidence": {
+   "credibility": "The regulation itself, from the legal database of the ministry that enforces it.",
+   "relevancy": "Sets consent, age, privacy, location and profiling rules for any app that children use. It decides how the learning platform may work.",
+   "impact": "National rule for every electronic system that children are likely to use. No usage number checked."
+  },
+  "license": "No copyright: laws and regulations are not protected (UU 28/2014 Article 42 letter b)",
+  "license_evidence": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_28_Tahun_2014",
+  "quotes": [],
+  "key_points": [
+   "The content of this rule is not summarised here: the site that holds the text does not permit AI tools. Read it yourself."
+  ],
+  "raw": [],
+  "access": "human"
+ },
+ {
+  "id": "law-wikisource-id-statutes",
+  "title": "Wikisource Indonesia: full text of Indonesian statutes (opened at UU 27/2022)",
+  "authors": "Wikisource volunteers; statutes by the Republic of Indonesia",
+  "year": 2026,
+  "type": "website",
+  "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_27_Tahun_2022",
+  "free": true,
+  "area": "law",
+  "serves": [
+   "read a statute in a searchable page",
+   "copy statute text without a copyright problem"
+  ],
+  "review": "main parts",
+  "review_note": "Read the copyright box and the top of the UU 27/2022 page, and used the site as the source of 17 statutes read for this area (see the records law-uu-*). Read Articles 41 to 43 of UU 28/2014 on the site.",
+  "credibility": 74,
+  "relevancy": 74,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Volunteers copy the official text. Compare the wording with the official PDF before you rely on it.",
+   "relevancy": "Gives the base statutes as clean text: consumers, copyright, work, education, tax, electronic transactions.",
+   "impact": "not checked"
+  },
+  "license": "Statutes: no copyright (UU 28/2014 Article 42, quoted on the page). Licence of the site itself not checked",
+  "license_evidence": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_27_Tahun_2022",
+  "quotes": [
+   {
+    "text": "Karya ini berada pada domain publik di Indonesia, karena tidak dilindungi hak cipta berdasarkan Pasal 42 Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta.",
+    "file": "cache/txt/law-wikisource-id-statutes/0-uu27.txt"
+   },
+   {
+    "text": "setiap ide, prosedur, sistem, metode, konsep, prinsip, temuan atau data walaupun telah diungkapkan",
+    "file": "cache/txt/law-uu-28-2014-copyright/0-uu28-2014.txt"
+   }
+  ],
+  "key_points": [
+   "Each statute page carries a box that says the text has no copyright under Article 42 of UU 28/2014.",
+   "The site holds full texts and some consolidated versions, for example UU 13/2003 with Perppu 2/2022.",
+   "Texts are volunteer transcriptions with some typing errors; government regulations such as PP 49/2022, PP 55/2022 and PP 80/2019 had no page on 2026-12-16.",
+   "Use it to read and search; check an article against the official gazette before a legal act."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "law-uu-27-2022-pdp",
+  "title": "Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (personal data protection law)",
+  "authors": "Republic of Indonesia (DPR and President)",
+  "year": 2022,
+  "type": "law",
+  "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_27_Tahun_2022",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "children's data: consent of a parent",
+   "lawful basis for each use of personal data",
+   "data breach notice within 3 x 24 hours",
+   "privacy notice and rights of families and tutors"
+  ],
+  "review": "main parts",
+  "review_note": "Read on Wikisource (7,156 words of the main text, no official explanation): the scope (Article 2), the kinds of data (Article 4), the lawful bases (Article 20), children's data (Article 25), breach notice (Article 46), the data protection officer (Article 53), administrative fines (Article 57), criminal penalties (Articles 67 and 68), the transition (Article 74) and the dates. The official gazette copies on government sites were not used (one site forbids robots, others refused).",
+  "credibility": 92,
+  "relevancy": 95,
+  "impact": 90,
+  "evidence": {
+   "credibility": "The statute itself, in a volunteer transcription of the official text; check an article against the gazette copy before a legal act.",
+   "relevancy": "Every family record, child's score and tutor's identity number is personal data under this law; children's data is a specific kind.",
+   "impact": "Binds every person and firm that processes data of people in Indonesia."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "Copyright box on the Wikisource page; UU 28/2014 Article 42",
+  "quotes": [
+   {
+    "text": "Pemrosesan Data Pribadi anak sebagaimana dimaksud pada ayat (1) wajib mendapat persetujuan dari orang tua anak dan/atau wali anak sesuai dengan ketentuan peraturan perundang-undangan.",
+    "file": "cache/txt/probe-wikisource/0-uu27.txt"
+   },
+   {
+    "text": "paling tinggi 2 (dua) persen dari pendapatan tahunan atau penerimaan tahunan terhadap variabel pelanggaran",
+    "file": "cache/txt/probe-wikisource/0-uu27.txt"
+   }
+  ],
+  "key_points": [
+   "Signed and promulgated on 17 October 2022; firms had at most 2 years to adjust (Article 74), so until October 2024.",
+   "It applies inside Indonesia and also abroad when the effect is in Indonesia or on Indonesian data subjects (Article 2).",
+   "Data of children is a specific kind of personal data, like health, biometric and financial data (Article 4).",
+   "A controller needs a lawful basis for each use, for example explicit consent for a stated purpose or the performance of a contract (Article 20).",
+   "Processing a child's data needs the consent of a parent or guardian (Article 25).",
+   "After a breach, tell the data subjects and the authority in writing within 3 x 24 hours, with what leaked, when and how, and the fix (Article 46).",
+   "A data protection officer is required for large-scale regular monitoring or large-scale processing of specific data (Article 53).",
+   "Administrative fines reach up to 2 % of annual revenue; some criminal offences carry up to 6 years in prison (Articles 57 and 68)."
+  ],
+  "raw": []
+ },
+ {
+  "id": "law-uu-8-1999-consumer",
+  "title": "Undang-Undang Nomor 8 Tahun 1999 tentang Perlindungan Konsumen (consumer protection law)",
+  "authors": "Republic of Indonesia",
+  "year": 1999,
+  "type": "law",
+  "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_8_Tahun_1999",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "terms of a lesson package: refunds and standard clauses",
+   "honest description of tutors and results in ads",
+   "complaints of families"
+  ],
+  "review": "main parts",
+  "review_note": "Read on Wikisource (6,934 words): consumer rights (Article 4), duties of the business (Article 7), banned standard clauses (Article 18), compensation within 7 days (Article 19), advertisers (Article 20) and penalties (Articles 62 and 63). The text copy has some typing errors.",
+  "credibility": 90,
+  "relevancy": 85,
+  "impact": 88,
+  "evidence": {
+   "credibility": "The statute in a volunteer transcription with visible typing errors; still the official wording in substance.",
+   "relevancy": "A family that buys a package of lessons is a consumer; the terms and the ads must follow this law.",
+   "impact": "The general consumer law of Indonesia since 1999."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "Copyright box on the Wikisource page; UU 28/2014 Article 42",
+  "quotes": [
+   {
+    "text": "Pemberian ganti rugi dilaksanakan dalam tenggang waktu 7 (tujuh) hari setelah tanggal transaksi.",
+    "file": "cache/txt/law-uu-8-1999-consumer/0-uu8-1999.txt"
+   }
+  ],
+  "key_points": [
+   "Consumers have the right to true, clear and honest information and to be heard on complaints (Article 4).",
+   "The business must act in good faith, inform honestly and compensate when the service does not match the agreement (Article 7).",
+   "Standard clauses are banned when they shift the business's liability, refuse a refund of money paid, or let the business cut the service on its own (Article 18).",
+   "Compensation can be a refund or an equal service, given within 7 days after the transaction (Article 19).",
+   "Breaking Article 18 can bring up to 5 years in prison or a fine of up to Rp 2 billion (Article 62).",
+   "Lesson: write package terms with a clear refund rule for unused meetings."
+  ]
+ },
+ {
+  "id": "law-uu-13-2003-manpower",
+  "title": "Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan, consolidated with Perppu 2/2022 (Cipta Kerja) and Constitutional Court decisions",
+  "authors": "Republic of Indonesia; consolidation by Wikisource volunteers",
+  "year": 2023,
+  "type": "law",
+  "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_13_Tahun_2003/Konsolidasi",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "employment status of tutors: employee or independent partner",
+   "contracts of customer service staff",
+   "minimum wage and fixed-term contracts"
+  ],
+  "review": "main parts",
+  "review_note": "Read on Wikisource (26,399 words): the note on what the consolidation includes, the definitions (Article 1, especially 'hubungan kerja'), the employment agreement (Articles 50 to 52), the rules on fixed-term contracts, the minimum wage sentences and Articles 81 to 83. Not read: termination and severance in detail.",
+  "credibility": 86,
+  "relevancy": 90,
+  "impact": 90,
+  "evidence": {
+   "credibility": "A volunteer consolidation of the statute with Perppu 2/2022 and court rulings; not an official consolidated text, so check against the sources it names.",
+   "relevancy": "Whether a tutor is an employee depends on the three elements of this law: work, wage and command.",
+   "impact": "The main employment law of Indonesia."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "Copyright box on the Wikisource page",
+  "quotes": [
+   {
+    "text": "Hubungan kerja adalah hubungan antara pengusaha dengan pekerja/buruh berdasarkan perjanjian kerja, yang mempunyai unsur pekerjaan, upah, dan perintah.",
+    "file": "cache/txt/law-uu-13-2003-manpower/0-uu13-2003-konsolidasi.txt"
+   },
+   {
+    "text": "Perjanjian kerja waktu tertentu tidak dapat diadakan untuk pekerjaan yang bersifat tetap.",
+    "file": "cache/txt/law-uu-13-2003-manpower/0-uu13-2003-konsolidasi.txt"
+   }
+  ],
+  "key_points": [
+   "The consolidation joins the 2003 text, the granted court reviews and Perppu 2/2022 on job creation (enacted as UU 6/2023).",
+   "An employment relationship exists when there is work, a wage and a command, based on an employment agreement (Article 1 number 15 and Article 50).",
+   "An employment agreement can be written or oral (Article 51).",
+   "A fixed-term contract is only for work that ends in a set time, never for permanent work, and has no probation period.",
+   "An employer may not pay below the minimum wage, also not during probation.",
+   "Lesson: a tutor who sets own hours, may refuse requests and is paid per lesson looks less like an employee; fixed schedules, orders and a monthly wage look more like one. This is an inference, not a court ruling."
+  ]
+ },
+ {
+  "id": "law-uu-7-2021-hpp",
+  "title": "Undang-Undang Nomor 7 Tahun 2021 tentang Harmonisasi Peraturan Perpajakan (tax harmonization law)",
+  "authors": "Republic of Indonesia",
+  "year": 2021,
+  "type": "law",
+  "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_7_Tahun_2021",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "VAT on tutoring fees: when education is exempt",
+   "income tax brackets of a tutor",
+   "income tax of a small company"
+  ],
+  "review": "main parts",
+  "review_note": "Read on Wikisource (25,978 words): the new income tax brackets (Article 17 as amended), the Rp 500 million tax-free turnover of small individual businesses, the VAT rates of 11 % and 12 % with their dates, the list of strategic services in the new Article 16B (education services), and the date of signing. Not read: tax procedure, carbon tax in detail, the voluntary disclosure programme.",
+  "credibility": 92,
+  "relevancy": 88,
+  "impact": 90,
+  "evidence": {
+   "credibility": "The statute in a volunteer transcription; numbers agree with the checked cascade answer on VAT.",
+   "relevancy": "Sets the VAT rate, moves education to the list of facilities, and gives the tax brackets that a tutor or a small firm pays.",
+   "impact": "Changes the main tax laws for every taxpayer in Indonesia."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "Copyright box on the Wikisource page",
+  "quotes": [
+   {
+    "text": "tidak dikenai Pajak Penghasilan atas bagian peredaran bruto sampai dengan Rp500.000.000,00 (lima ratus juta rupiah) dalam 1 (satu) tahun pajak",
+    "file": "cache/txt/law-uu-7-2021-hpp/0-uu7-2021.txt"
+   },
+   {
+    "text": "sebesar 11% (sebelas persen) yang mulai berlaku pada tanggal 1 April 2022",
+    "file": "cache/txt/law-uu-7-2021-hpp/0-uu7-2021.txt"
+   }
+  ],
+  "key_points": [
+   "Signed on 29 October 2021.",
+   "VAT rate: 11 % from 1 April 2022 and 12 % from 1 January 2025 at the latest.",
+   "Education services move to the strategic services that can get a VAT facility (Article 16B, number 6); a government regulation sets the exemption.",
+   "Individual small businesses pay no income tax on the first Rp 500 million of turnover in a year.",
+   "Personal income tax: 5 % up to Rp 60 million, 15 % to Rp 250 million, 25 % to Rp 500 million, 30 % to Rp 5 billion, 35 % above.",
+   "Company income tax: 22 % from tax year 2022.",
+   "Example (invented numbers): a tutor with a turnover of Rp 60 million a year under the final small business scheme pays no income tax on it."
+  ]
+ },
+ {
+  "id": "law-uu-36-2008-income-tax",
+  "title": "Undang-Undang Nomor 36 Tahun 2008 tentang Pajak Penghasilan (income tax law, fourth amendment)",
+  "authors": "Republic of Indonesia",
+  "year": 2008,
+  "type": "law",
+  "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_36_Tahun_2008",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "income tax of a small company: the 50 % rate cut",
+   "what counts as income of a tutor"
+  ],
+  "review": "main parts",
+  "review_note": "Read on Wikisource (20,249 words): Article 31E on the rate cut for companies with turnover up to Rp 50 billion, and checked the amended Article 17 against UU 7/2021. Other articles were not read.",
+  "credibility": 90,
+  "relevancy": 72,
+  "impact": 88,
+  "evidence": {
+   "credibility": "The statute in a volunteer transcription; some articles were later amended by UU 7/2021.",
+   "relevancy": "Gives the 50 % rate cut that a small tutoring company can use; rates must be read with UU 7/2021.",
+   "impact": "The basic income tax law of Indonesia."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "Copyright box on the Wikisource page",
+  "quotes": [
+   {
+    "text": "mendapat fasilitas berupa pengurangan tarif sebesar 50% (lima puluh persen) dari tarif sebagaimana dimaksud dalam Pasal 17 ayat (1) huruf b",
+    "file": "cache/txt/law-uu-36-2008-income-tax/0-wikisource.txt"
+   }
+  ],
+  "key_points": [
+   "A domestic company with turnover up to Rp 50 billion gets a 50 % cut of the company rate (Article 31E).",
+   "The cut applies to the taxable income of the part of turnover up to Rp 4.8 billion.",
+   "Rates in Article 17 were changed later by UU 7/2021 (company rate 22 %), so read both laws together.",
+   "Example (invented numbers): a company with Rp 1 billion turnover and Rp 200 million taxable income pays 11 % instead of 22 % on it, Rp 22 million."
+  ]
+ },
+ {
+  "id": "law-uu-20-2003-sisdiknas",
+  "title": "Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (national education system law)",
+  "authors": "Republic of Indonesia",
+  "year": 2003,
+  "type": "law",
+  "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_20_Tahun_2003",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "is a tutoring service non-formal education",
+   "permit for a course institution (and its effect on VAT)"
+  ],
+  "review": "main parts",
+  "review_note": "Read on Wikisource (7,688 words): Article 26 on non-formal education and course institutions and Article 62 on permits; skimmed the structure of the law.",
+  "credibility": 90,
+  "relevancy": 84,
+  "impact": 88,
+  "evidence": {
+   "credibility": "The statute in a volunteer transcription.",
+   "relevancy": "Defines course institutions (lembaga kursus) as non-formal education and requires a permit; the VAT exemption for education depends on such a permit.",
+   "impact": "The framework law of all education in Indonesia."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "Copyright box on the Wikisource page",
+  "quotes": [
+   {
+    "text": "Satuan pendidikan nonformal terdiri atas lembaga kursus, lembaga pelatihan, kelompok belajar, pusat kegiatan belajar masyarakat, dan majelis taklim, serta satuan pendidikan yang sejenis.",
+    "file": "cache/txt/law-uu-20-2003-sisdiknas/0-uu20-2003.txt"
+   }
+  ],
+  "key_points": [
+   "Non-formal education replaces, adds to or completes formal schooling (Article 26).",
+   "Units of non-formal education include course institutions, training institutions and study groups.",
+   "Every formal and non-formal education unit that is set up must get a permit from the central or regional government (Article 62).",
+   "Permit conditions cover content, number and qualification of educators, facilities, funding, evaluation and management.",
+   "Link: the VAT exemption for education requires a non-formal education permit from the regional government (cascade answer, see PP 49/2022)."
+  ]
+ },
+ {
+  "id": "law-uu-14-2005-teachers",
+  "title": "Undang-Undang Nomor 14 Tahun 2005 tentang Guru dan Dosen (teachers and lecturers law)",
+  "authors": "Republic of Indonesia",
+  "year": 2005,
+  "type": "law",
+  "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_14_Tahun_2005",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "what a private tutor may call themself",
+   "certification rules that apply to school teachers, not to tutors"
+  ],
+  "review": "main parts",
+  "review_note": "Read on Wikisource (8,468 words): the definitions of Article 1 and Articles 8 to 11 on qualification, competence and certificate.",
+  "credibility": 90,
+  "relevancy": 58,
+  "impact": 80,
+  "evidence": {
+   "credibility": "The statute in a volunteer transcription.",
+   "relevancy": "Shows that the legal word 'guru' covers formal schooling; a private tutor is not bound by its certification rules, but many tutors are school teachers.",
+   "impact": "Governs all school teachers and lecturers of Indonesia."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "Copyright box on the Wikisource page",
+  "quotes": [
+   {
+    "text": "Guru adalah pendidik profesional dengan tugas utama mendidik, mengajar, membimbing, mengarahkan, melatih, menilai, dan mengevaluasi peserta didik pada pendidikan anak usia dini jalur pendidikan formal, pendidikan dasar, dan pendidikan menengah.",
+    "file": "cache/txt/law-uu-14-2005-teachers/0-wikisource.txt"
+   }
+  ],
+  "key_points": [
+   "A 'guru' in this law is a professional educator in formal early, primary and secondary education.",
+   "A teacher needs an academic qualification (a bachelor or four-year diploma), four competences and a certificate of educator (Articles 8 to 10).",
+   "The law does not regulate private tutors of non-formal education directly.",
+   "Many tutors are also school teachers; their school duties come first under their own employment."
+  ]
+ },
+ {
+  "id": "law-uu-ite",
+  "title": "Undang-Undang Nomor 1 Tahun 2024 (second amendment of UU 11/2008 on electronic information and transactions)",
+  "authors": "Republic of Indonesia",
+  "year": 2024,
+  "type": "law",
+  "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_1_Tahun_2024",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "learning app: duties toward child users",
+   "age information, child verification and abuse reports"
+  ],
+  "review": "main parts",
+  "review_note": "Read on Wikisource the amending law UU 1/2024 (11,681 words), mainly the new Articles 16A and 16B on child protection; skimmed the consolidated UU 11/2008 (14,503 words) for its structure.",
+  "credibility": 90,
+  "relevancy": 88,
+  "impact": 88,
+  "evidence": {
+   "credibility": "The statute in a volunteer transcription.",
+   "relevancy": "Article 16A is the statutory basis of the children's online protection rules that a learning app must follow.",
+   "impact": "Applies to every electronic system operator in Indonesia."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "Copyright box on the Wikisource page",
+  "quotes": [
+   {
+    "text": "Penyelenggara Sistem Elektronik wajib memberikan perlindungan bagi anak yang menggunakan atau mengakses Sistem Elektronik.",
+    "file": "cache/txt/law-uu-ite/0-uu1-2024.txt"
+   }
+  ],
+  "key_points": [
+   "An electronic system operator must protect children who use or access its system (Article 16A(1)).",
+   "Protection must apply from development to operation of the product.",
+   "The operator must give information on the minimum age, a way to verify child users, and a way to report abuse (Article 16A(4)).",
+   "Breaches bring administrative sanctions such as a written warning, a fine or blocking (Article 16B).",
+   "A government regulation sets the details; that is PP 17/2025."
+  ]
+ },
+ {
+  "id": "law-uu-23-2002-child",
+  "title": "Undang-Undang Nomor 23 Tahun 2002 tentang Perlindungan Anak (child protection law)",
+  "authors": "Republic of Indonesia",
+  "year": 2002,
+  "type": "law",
+  "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_23_Tahun_2002",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "who is a child",
+   "safe conduct of adults who visit children at home"
+  ],
+  "review": "main parts",
+  "review_note": "Read on Wikisource (7,518 words): the definitions of Article 1 and the rights of the child in Articles 4 to 9. The amending laws UU 35/2014 and UU 17/2016 were not read (no copy opened).",
+  "credibility": 88,
+  "relevancy": 70,
+  "impact": 85,
+  "evidence": {
+   "credibility": "The original statute in a volunteer transcription; amended twice since, so it is not the current full text.",
+   "relevancy": "Tutors meet children alone at home; the definition of a child and the child's rights frame safeguarding rules.",
+   "impact": "The base child protection law of Indonesia."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "Copyright box on the Wikisource page",
+  "quotes": [
+   {
+    "text": "Anak adalah seseorang yang belum berusia 18 (delapan belas) tahun, termasuk anak yang masih dalam kandungan.",
+    "file": "cache/txt/law-uu-23-2002-child/0-wikisource.txt"
+   }
+  ],
+  "key_points": [
+   "A child is a person under 18 (Article 1).",
+   "Every child has the right to live, grow and take part, and to be protected from violence and discrimination (Article 4), and the right to education that fits interest and talent (Article 9).",
+   "The law was amended by UU 35/2014 and UU 17/2016, which raised penalties; those texts were not read here.",
+   "Lesson: a tutoring service needs a safeguarding rule for home visits, for example a parent present in the house."
+  ]
+ },
+ {
+  "id": "law-uu-20-2008-umkm",
+  "title": "Undang-Undang Nomor 20 Tahun 2008 tentang Usaha Mikro, Kecil, dan Menengah (micro, small and medium enterprises law)",
+  "authors": "Republic of Indonesia",
+  "year": 2008,
+  "type": "law",
+  "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_20_Tahun_2008",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "is the business micro or small",
+   "support programmes for small firms"
+  ],
+  "review": "main parts",
+  "review_note": "Read on Wikisource (5,617 words): the criteria of Article 6 and Article 21 on funding. The criteria were later changed by the job creation law and PP 7/2021, which were not read.",
+  "credibility": 86,
+  "relevancy": 66,
+  "impact": 80,
+  "evidence": {
+   "credibility": "The original statute; its size limits are out of date.",
+   "relevancy": "The size class decides support and some licensing paths of a new tutoring firm.",
+   "impact": "Frames policy for millions of small firms."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "Copyright box on the Wikisource page",
+  "quotes": [
+   {
+    "text": "memiliki hasil penjualan tahunan paling banyak Rp300.000.000,00 (tiga ratus juta rupiah).",
+    "file": "cache/txt/law-uu-20-2008-umkm/0-wikisource.txt"
+   }
+  ],
+  "key_points": [
+   "In the 2008 text a micro business has net assets up to Rp 50 million or annual sales up to Rp 300 million.",
+   "A small business has net assets above Rp 50 million up to Rp 500 million, or sales above Rp 300 million up to Rp 2.5 billion.",
+   "These limits were replaced later (job creation law, PP 7/2021); check the current numbers before use.",
+   "Central and regional government provide funding for micro and small businesses; state firms and large firms may lend, guarantee or grant (Article 21)."
+  ]
+ },
+ {
+  "id": "law-uu-12-2011-lawmaking",
+  "title": "Undang-Undang Nomor 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan (law on making laws)",
+  "authors": "Republic of Indonesia",
+  "year": 2011,
+  "type": "law",
+  "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_12_Tahun_2011",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "read Indonesian rules: which rule beats which"
+  ],
+  "review": "main parts",
+  "review_note": "Read on Wikisource (8,318 words): Articles 7 and 8 on the kinds and hierarchy of rules. The chapters on the law-making process were not read.",
+  "credibility": 90,
+  "relevancy": 62,
+  "impact": 80,
+  "evidence": {
+   "credibility": "The statute in a volunteer transcription.",
+   "relevancy": "Background: helps a beginner see that a ministerial decree carries out a regulation, which carries out a statute.",
+   "impact": "Governs the making of all Indonesian rules."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "Copyright box on the Wikisource page",
+  "quotes": [
+   {
+    "text": "Kekuatan hukum Peraturan Perundang-undangan sesuai dengan hierarki sebagaimana dimaksud pada ayat (1).",
+    "file": "cache/txt/law-uu-12-2011-lawmaking/0-uu12-2011.txt"
+   }
+  ],
+  "key_points": [
+   "The hierarchy: Constitution, MPR decrees, statutes or Perppu, government regulations, presidential regulations, provincial and then district regulations (Article 7).",
+   "A higher rule has more legal force than a lower one.",
+   "Ministerial regulations and rules of other bodies also exist and bind when a higher rule orders them (Article 8)."
+  ]
+ },
+ {
+  "id": "law-kuhperdata",
+  "title": "Kitab Undang-Undang Hukum Perdata, Buku Ketiga: Perikatan (Civil Code, Book 3: obligations and contracts)",
+  "authors": "Colonial Civil Code still in force; Wikisource transcription",
+  "year": 1847,
+  "type": "law",
+  "url": "https://id.wikisource.org/wiki/Kitab_Undang-Undang_Hukum_Perdata/Buku_Ketiga",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "partner agreement with a tutor: valid contract",
+   "service contract or employment contract"
+  ],
+  "review": "main parts",
+  "review_note": "Read on Wikisource (35,479 words) Articles 1320 and 1321 (validity of consent), 1338 and 1339 (binding force, good faith) and 1601 to 1601b (contracts for services, employment and work). The rest of Book 3 was not read.",
+  "credibility": 86,
+  "relevancy": 82,
+  "impact": 88,
+  "evidence": {
+   "credibility": "Old code in an unofficial Indonesian translation, still applied by courts.",
+   "relevancy": "A partner agreement with a tutor is a contract for services under Article 1601, not an employment contract under Article 1601a, when the elements fit.",
+   "impact": "Base of contract law in Indonesia."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "Copyright box on the Wikisource page",
+  "quotes": [
+   {
+    "text": "Semua persetujuan yang dibuat sesuai dengan undang-undang berlaku sebagai undang-undang bagi mereka yang membuatnya.",
+    "file": "cache/txt/law-kuhperdata/1-buku3.txt"
+   },
+   {
+    "text": "Perjanjian kerja ialah suatu persetujuan bahwa pihak kesatu, yaitu buruh, mengikatkan diri untuk menyerahkan tenaganya kepada pihak lain, yaitu majikan, dengan upah selama waktu yang tertentu.",
+    "file": "cache/txt/law-kuhperdata/1-buku3.txt"
+   }
+  ],
+  "key_points": [
+   "A contract is valid with four conditions: agreement, capacity, a definite subject and a lawful cause (Article 1320).",
+   "A lawful contract binds its parties like a law and must be carried out in good faith (Article 1338).",
+   "Consent given by mistake, force or fraud has no force (Article 1321).",
+   "The code separates a contract to perform certain services from an employment contract and a contract for work (Articles 1601 to 1601b).",
+   "Lesson: write the tutor agreement as a service contract and run it that way; the label alone does not decide the status."
+  ]
+ },
+ {
+  "id": "law-uu-28-2014-copyright",
+  "title": "Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta (copyright law, Indonesian text)",
+  "authors": "Republic of Indonesia",
+  "year": 2014,
+  "type": "law",
+  "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_28_Tahun_2014",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "may we copy law texts and old exam questions",
+   "use of works for education"
+  ],
+  "review": "main parts",
+  "review_note": "Read on Wikisource (13,677 words): Articles 41 to 43 in the Indonesian text; Articles 44 and 58 were read in the English translation (record law-wipo-copyright-en).",
+  "credibility": 90,
+  "relevancy": 76,
+  "impact": 85,
+  "evidence": {
+   "credibility": "The statute in a volunteer transcription.",
+   "relevancy": "Decides whether practice questions and texts may be copied into a learning app; laws themselves are free to copy.",
+   "impact": "The copyright law of Indonesia."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "Copyright box on the Wikisource page",
+  "quotes": [
+   {
+    "text": "setiap ide, prosedur, sistem, metode, konsep, prinsip, temuan atau data walaupun telah diungkapkan",
+    "file": "cache/txt/law-uu-28-2014-copyright/0-uu28-2014.txt"
+   }
+  ],
+  "key_points": [
+   "Ideas, procedures, methods, concepts and data are not protected, even when expressed (Article 41).",
+   "Laws and regulations, court decisions and state speeches have no copyright (Article 42).",
+   "Use for education with the source named is not an infringement if it does not harm the author's reasonable interests (Article 44).",
+   "Books and other written works are protected for the life of the author plus 70 years (Article 58).",
+   "Lesson: write your own practice questions; copy statutes freely."
+  ]
+ },
+ {
+  "id": "law-wipo-copyright-en",
+  "title": "Law of the Republic of Indonesia No. 28 of 2014 on Copyright (English translation in WIPO Lex)",
+  "authors": "WIPO Lex (translation)",
+  "year": 2014,
+  "type": "law",
+  "url": "https://www.wipo.int/wipolex/en/legislation/details/15600",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "read the copyright law in English"
+  ],
+  "review": "main parts",
+  "review_note": "Read the WIPO Lex page (34,245 words with the English text): Articles 40 to 44 and 58 and the elucidation of Articles 42 and 43.",
+  "credibility": 84,
+  "relevancy": 60,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Translation on the site of the World Intellectual Property Organization; the Indonesian text prevails.",
+   "relevancy": "Helps a reader without Indonesian; same content as the Indonesian record.",
+   "impact": "WIPO Lex is the reference database of IP laws; page use not checked."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright); translation terms of WIPO not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "There is no Copyright to works of: a. results of open meetings of State institutions; b. laws and regulations;",
+    "file": "cache/txt/law-wipo-copyright/0-wipo.txt"
+   }
+  ],
+  "key_points": [
+   "Article 42 lists works with no copyright, including laws and regulations and court decisions.",
+   "Article 44 lets you use works for education, research and review when you cite the source and do not harm the author.",
+   "Article 58 protects books and lectures for the author's life plus 70 years.",
+   "The English text is a translation; the Indonesian text is the law."
+  ]
+ },
+ {
+  "id": "law-uu-8-1997-documents",
+  "title": "Undang-Undang Nomor 8 Tahun 1997 tentang Dokumen Perusahaan (company documents law)",
+  "authors": "Republic of Indonesia",
+  "year": 1997,
+  "type": "law",
+  "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_8_Tahun_1997",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "how long to keep payment records and invoices",
+   "electronic copies of company documents"
+  ],
+  "review": "main parts",
+  "review_note": "Read on Wikisource (4,530 words): the preamble and Articles 1 to 15 (kinds of documents, duty to keep records, 10-year retention, transfer to microfilm or other media, legalisation). The rest was skimmed.",
+  "credibility": 88,
+  "relevancy": 58,
+  "impact": 70,
+  "evidence": {
+   "credibility": "The statute in a volunteer transcription.",
+   "relevancy": "Sets how long the firm keeps its financial records; useful when you design data deletion.",
+   "impact": "Applies to every company; niche topic."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "Copyright box on the Wikisource page",
+  "quotes": [
+   {
+    "text": "wajib disimpan selama 10 (sepuluh) tahun terhitung sejak akhir tahun buku perusahaan yang bersangkutan.",
+    "file": "cache/txt/law-uu-8-1997-documents/0-wikisource.txt"
+   }
+  ],
+  "key_points": [
+   "Company documents are financial documents and other documents (Article 2).",
+   "Every company must keep records such as the annual balance sheet and profit and loss account in Latin letters, Arabic numerals and rupiah (Article 8).",
+   "Financial records must be kept 10 years from the end of the financial year (Article 11); supporting data follow the company's own need.",
+   "Documents may be moved to microfilm or other media and, once legalised, the copy is valid evidence (Articles 12 to 15).",
+   "Lesson: the duty to keep payment records limits how fast you can delete a family's payment data."
+  ]
+ },
+ {
+  "id": "law-ftc-coppa",
+  "title": "Complying with COPPA: Frequently Asked Questions",
+  "authors": "United States Federal Trade Commission",
+  "year": 2025,
+  "type": "docs",
+  "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "children's data: a mature foreign model for parent consent",
+   "design of a learning app for children"
+  ],
+  "review": "main parts",
+  "review_note": "Read the general questions (who is covered, why under 13) and the first questions of the section on verifiable parental consent with the exceptions, in the FAQ page (18,776 words). Not read: the sections on schools, safe harbours and data security.",
+  "credibility": 92,
+  "relevancy": 66,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Official guidance of the United States regulator.",
+   "relevancy": "Not Indonesian law, but a detailed model of parent consent that helps design a consent flow.",
+   "impact": "Shapes children's apps worldwide."
+  },
+  "license": "public domain (work of the United States government)",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Provide direct notice to parents and obtain verifiable parental consent, with limited exceptions, before collecting personal information online from children",
+    "file": "cache/txt/law-ftc-coppa/0-faq.txt"
+   }
+  ],
+  "key_points": [
+   "The rule covers online services directed to children under 13 and general services with actual knowledge of child users.",
+   "The operator gives direct notice to parents and obtains verifiable parental consent before it collects a child's data.",
+   "Congress chose under 13 because young children may not understand online data collection.",
+   "Indonesian rules use under 18 as the age of a child, so the Indonesian scope is wider."
+  ]
+ },
+ {
+  "id": "law-ilo-platform-work",
+  "title": "Digital labour platforms (topic portal) and the Decent Work in the Platform Economy Convention, 2026 (No. 193)",
+  "authors": "International Labour Organization",
+  "year": 2026,
+  "type": "website",
+  "url": "https://www.ilo.org/topics-and-sectors/digital-labour-platforms",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "status and protection of platform workers such as tutors",
+   "what may change in labour rules"
+  ],
+  "review": "full",
+  "review_note": "Read the whole topic page (721 words) with its list of resources. The text of Convention No. 193 itself was not opened.",
+  "credibility": 92,
+  "relevancy": 72,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Official page of the United Nations labour agency.",
+   "relevancy": "A tutoring marketplace is a digital labour platform; the new convention may guide future Indonesian rules.",
+   "impact": "First international labour standard on the platform economy; ratifications not checked."
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "In June 2026, the International Labour Conference adopted the Decent Work in the Platform Economy Convention, 2026 (No. 193).",
+    "file": "cache/txt/law-ilo-platform-work/0-topic.txt"
+   }
+  ],
+  "key_points": [
+   "The International Labour Conference adopted Convention No. 193 on decent work in the platform economy in June 2026.",
+   "It is the first international labour standard on the platform economy.",
+   "It aims at decent work, formalization and protections for platform workers.",
+   "A convention binds a country only after ratification; Indonesian ratification was not checked."
+  ]
+ },
+ {
+  "id": "law-saylor-legal-environment-contracts",
+  "title": "The Legal and Ethical Environment of Business, Chapter 6: Contracts",
+  "authors": "Saylor Academy (author not named at the licensor's request)",
+  "year": 2012,
+  "type": "book",
+  "url": "https://saylordotorg.github.io/text_the-legal-and-ethical-environment-of-business/s09-contracts.html",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "learn what a contract is before writing tutor and family agreements"
+  ],
+  "review": "main parts",
+  "review_note": "Read sections 6.1 (formation) and 6.4 (concluding thoughts) in the HTML files on GitHub (saylordotorg/text_the-legal-and-ethical-environment-of-business) and the license page. It explains United States law.",
+  "credibility": 64,
+  "relevancy": 50,
+  "impact": 45,
+  "evidence": {
+   "credibility": "An open textbook adapted without a named author.",
+   "relevancy": "Teaches contract ideas in plain words, but for United States law; Indonesian rules are in the Civil Code.",
+   "impact": "Used in open courses; not checked."
+  },
+  "license": "CC BY-NC-SA 3.0",
+  "license_evidence": "https://raw.githubusercontent.com/saylordotorg/text_the-legal-and-ethical-environment-of-business/master/s00-license.html",
+  "quotes": [
+   {
+    "text": "A contract is a legally enforceable promise.",
+    "file": "sources/law-saylor-legal-environment-contracts/s09-01-formation.html"
+   }
+  ],
+  "key_points": [
+   "A contract is a legally enforceable promise.",
+   "Formation needs offer, acceptance and consideration in United States common law.",
+   "The law presumes that people who sign have read the contract.",
+   "Breach lets the other party recover its loss."
+  ]
+ },
+ {
+  "id": "law-uu-6-2023-jobs",
+  "title": "Undang-Undang Nomor 6 Tahun 2023 (enacts Perppu 2/2022 on job creation as law)",
+  "authors": "Republic of Indonesia",
+  "year": 2023,
+  "type": "law",
+  "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_6_Tahun_2023",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "which version of labour and licensing rules is in force"
+  ],
+  "review": "full",
+  "review_note": "Read the whole Wikisource page (963 words): the short enacting law. The long annex (the Perppu with its changes to many laws) is not on this page; its labour parts were read in the consolidated UU 13/2003.",
+  "credibility": 88,
+  "relevancy": 56,
+  "impact": 88,
+  "evidence": {
+   "credibility": "The statute in a volunteer transcription.",
+   "relevancy": "Background: it makes the job creation changes to labour, licensing and company law permanent.",
+   "impact": "Changes dozens of laws for all firms."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "Copyright box on the Wikisource page",
+  "quotes": [],
+  "key_points": [
+   "It enacts Perppu 2/2022 on job creation as a statute.",
+   "The Perppu changed labour, licensing and company rules; the risk-based licensing of the OSS system rests on it.",
+   "Read the changes in consolidated texts, for example the consolidated manpower law."
+  ]
+ },
+ {
+  "id": "law-uu-40-2007-company",
+  "title": "Undang-Undang Nomor 40 Tahun 2007 tentang Perseroan Terbatas (limited liability company law, original text)",
+  "authors": "Republic of Indonesia",
+  "year": 2007,
+  "type": "law",
+  "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_40_Tahun_2007",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "choose a legal form: company (PT) or sole trader"
+  ],
+  "review": "main parts",
+  "review_note": "Read on Wikisource (8,371 words): founding (Article 7) and authorized capital (Article 32). This is the original 2007 text; the job creation law changed the capital rules and added the single-founder PT, which were not read.",
+  "credibility": 84,
+  "relevancy": 62,
+  "impact": 85,
+  "evidence": {
+   "credibility": "The original statute; out of date on capital.",
+   "relevancy": "Background for the choice of legal form of a tutoring firm.",
+   "impact": "Governs all limited liability companies."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "Copyright box on the Wikisource page",
+  "quotes": [
+   {
+    "text": "Modal dasar Perseroan paling sedikit Rp 50.000.000,00 (lima puluh juta rupiah).",
+    "file": "cache/txt/law-uu-40-2007-company/0-wikisource.txt"
+   }
+  ],
+  "key_points": [
+   "In the 2007 text a PT is founded by 2 or more persons by a notarial deed in Indonesian, and gains legal personality when the minister approves it (Article 7).",
+   "In the 2007 text the authorized capital is at least Rp 50 million (Article 32).",
+   "The job creation law later let the founders set the capital and allowed a single-founder PT for micro and small firms (not read here; check).",
+   "Other laws may set a higher minimum capital for some sectors (Article 32(2))."
+  ]
+ },
+ {
+  "id": "law-pp-71-2019-pste",
+  "title": "Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik (electronic systems and transactions)",
+  "authors": "Republic of Indonesia",
+  "year": 2019,
+  "type": "law",
+  "url": "https://jdih.komdigi.go.id/produk_hukum/view/id/695/t/peraturan+pemerintah+nomor+71+tahun+2019",
+  "free": true,
+  "access": "human",
+  "area": "law",
+  "serves": [
+   "registration duty of an app or website (PSE)",
+   "duties of electronic system operators"
+  ],
+  "review": "search results only",
+  "review_note": "An earlier agent downloaded it on 2026-12-16 before it saw the robots.txt; that copy is not used. The Wikisource page did not exist (404). The copy is on jdih.komdigi.go.id, whose robots.txt forbids robots and AI crawlers, so a person must read it. Not requested in this session. Scores provisional, based on public information.",
+  "credibility": 96,
+  "relevancy": 82,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Government regulation, official text.",
+   "relevancy": "Sets the registration and duties of private electronic system operators, which covers a booking website and app.",
+   "impact": "Applies to every electronic system operator in Indonesia."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "law-permenkominfo-5-2020-pse",
+  "title": "Peraturan Menteri Kominfo Nomor 5 Tahun 2020 tentang Penyelenggara Sistem Elektronik Lingkup Privat (private electronic system operators)",
+  "authors": "Ministry of Communication and Informatics",
+  "year": 2020,
+  "type": "law",
+  "url": "https://jdih.komdigi.go.id/produk_hukum/view/id/759/t/peraturan+menteri+komunikasi+dan+informatika+nomor+5+tahun+2020",
+  "free": true,
+  "access": "human",
+  "area": "law",
+  "serves": [
+   "PSE registration of a tutoring app",
+   "data access requests of authorities"
+  ],
+  "review": "search results only",
+  "review_note": "An earlier agent downloaded it on 2026-12-16 before it saw the robots.txt; that copy is not used. The copy is on jdih.komdigi.go.id, whose robots.txt forbids robots and AI crawlers, so a person must read it. Not requested in this session. Scores provisional, based on public information.",
+  "credibility": 95,
+  "relevancy": 78,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Ministerial regulation, official text.",
+   "relevancy": "Gives the steps and duties of PSE registration for private apps.",
+   "impact": "Known for the 2022 registration deadline; reach not checked."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "law-pp-28-2025-licensing",
+  "title": "Peraturan Pemerintah Nomor 28 Tahun 2025 tentang Penyelenggaraan Perizinan Berusaha Berbasis Risiko (risk-based business licensing)",
+  "authors": "Republic of Indonesia",
+  "year": 2025,
+  "type": "law",
+  "url": "https://jdih.komdigi.go.id/produk_hukum/view/id/979/t/peraturan+pemerintah+nomor+28+tahun+2025",
+  "free": true,
+  "access": "human",
+  "area": "law",
+  "serves": [
+   "business licensing in OSS: NIB and risk level",
+   "which permit a tutoring firm needs"
+  ],
+  "review": "search results only",
+  "review_note": "The PDF download was cut off at 22 MB by a time limit on 2026-12-16, and the only copy found is on jdih.komdigi.go.id. The copy is on jdih.komdigi.go.id, whose robots.txt forbids robots and AI crawlers, so a person must read it. Not requested in this session. Scores provisional, based on public information.",
+  "credibility": 96,
+  "relevancy": 86,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Government regulation, official text.",
+   "relevancy": "Decides the risk level and the permits of a tutoring firm under its business code (KBLI 85595, checked by the cascade).",
+   "impact": "Applies to every new business in Indonesia."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "law-oss",
+  "title": "OSS (Online Single Submission): risk-based business licensing system",
+  "authors": "Ministry of Investment and Downstreaming / BKPM",
+  "year": 2026,
+  "type": "tool",
+  "url": "https://oss.go.id/",
+  "free": true,
+  "access": "open",
+  "area": "law",
+  "serves": [
+   "get a business identity number (NIB)",
+   "check the permits for a business code"
+  ],
+  "review": "abstract only",
+  "review_note": "Opened the home page only (213 words): the NIB as the official business identity and the four risk levels of risk-based licensing; a news item on the transition to KBLI 2025 (24 June 2026). The licensing search was not used.",
+  "credibility": 88,
+  "relevancy": 84,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Official government licensing portal.",
+   "relevancy": "The place where a new tutoring firm gets its NIB and sees the permits for its KBLI code.",
+   "impact": "Used by millions of Indonesian businesses; number not checked."
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Nomor Induk Berusaha (NIB) adalah identitas resmi untuk memulai atau menjalankan usaha di Indonesia.",
+    "file": "cache/txt/law-oss/0-home.txt"
+   }
+  ],
+  "key_points": [
+   "The NIB is the official identity to start or run a business in Indonesia.",
+   "Risk-based licensing groups businesses into 4 risk levels that decide permits and duties.",
+   "The portal has a search to find the permits for a business code.",
+   "News on 24 June 2026 explained the transition to KBLI 2025."
+  ],
+  "raw": []
+ },
+ {
+  "id": "law-kbli-2025",
+  "title": "Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025",
+  "authors": "Badan Pusat Statistik",
+  "year": 2025,
+  "type": "standard",
+  "url": "https://jdih-storage.bkpm.go.id/jdih/jdih/Booklet-Klasifikasi-Baku-Lapangan-Usaha-Indonesia-Tahun-2025-.pdf",
+  "free": true,
+  "access": "blocked",
+  "area": "law",
+  "serves": [
+   "business code of a tutoring firm: 85595",
+   "licensing in OSS"
+  ],
+  "review": "search results only",
+  "review_note": "The cascade check (laptop, open web) read the official booklet: code 85595 'Pendidikan Bimbingan Belajar dan Konseling Swasta', KBLI 2025, page 933, which maps from KBLI 2020 code 85495. Not reachable from the research sandbox (network closed) on 2026-12-17; scores provisional, based on public information.",
+  "credibility": 95,
+  "relevancy": 86,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Official statistical classification of the statistics agency.",
+   "relevancy": "The business code decides the licensing path in OSS.",
+   "impact": "Used by every business registration in Indonesia."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "law-pp-49-2022-vat-education",
+  "title": "Peraturan Pemerintah Nomor 49 Tahun 2022 (VAT facilities: exemption of education services)",
+  "authors": "Republic of Indonesia",
+  "year": 2022,
+  "type": "law",
+  "url": "https://peraturan.bpk.go.id/",
+  "free": true,
+  "access": "blocked",
+  "area": "law",
+  "serves": [
+   "VAT on tutoring fees: exempt with a non-formal education permit"
+  ],
+  "review": "search results only",
+  "review_note": "Wikisource had no page (404) and peraturan.bpk.go.id answered 403 on 2026-12-16. The cascade check (laptop) read it on a legal database: Article 10 letter f and Article 16 exempt education services, and Article 16(5) requires a non-formal education permit from the regional government. Scores provisional.",
+  "credibility": 96,
+  "relevancy": 90,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Government regulation, official text.",
+   "relevancy": "Directly answers whether the fees of a tutoring service carry VAT.",
+   "impact": "Applies to all VAT-exempt supplies; reach not checked."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "law-pp-55-2022-small-business-tax",
+  "title": "Peraturan Pemerintah Nomor 55 Tahun 2022 (income tax: the 0.5 % final tax for small businesses)",
+  "authors": "Republic of Indonesia",
+  "year": 2022,
+  "type": "law",
+  "url": "https://peraturan.bpk.go.id/",
+  "free": true,
+  "access": "blocked",
+  "area": "law",
+  "serves": [
+   "income tax of a tutor or small firm: 0.5 % of turnover"
+  ],
+  "review": "search results only",
+  "review_note": "Wikisource had no page (404); pajak.go.id gave 404 and peraturan.bpk.go.id 403 on 2026-12-16. Scores provisional, based on public information (not checked: the time limits of the 0.5 % scheme in 2026).",
+  "credibility": 96,
+  "relevancy": 86,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Government regulation, official text.",
+   "relevancy": "Sets the simple tax of small businesses that many tutors and new firms use.",
+   "impact": "Used by millions of small taxpayers; not checked."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "law-pp-80-2019-ecommerce",
+  "title": "Peraturan Pemerintah Nomor 80 Tahun 2019 tentang Perdagangan Melalui Sistem Elektronik (e-commerce)",
+  "authors": "Republic of Indonesia",
+  "year": 2019,
+  "type": "law",
+  "url": "https://peraturan.bpk.go.id/",
+  "free": true,
+  "access": "blocked",
+  "area": "law",
+  "serves": [
+   "online offers and terms of a marketplace"
+  ],
+  "review": "search results only",
+  "review_note": "Wikisource had no page (404) on 2026-12-16; jdih.kemendag.go.id forbids AI use and was not requested. Scores provisional.",
+  "credibility": 95,
+  "relevancy": 70,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Government regulation, official text.",
+   "relevancy": "Rules for online trade, including information that an online offer must show.",
+   "impact": "Applies to all online trade."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "law-uu-35-2014-child",
+  "title": "Undang-Undang Nomor 35 Tahun 2014 (amendment of the child protection law)",
+  "authors": "Republic of Indonesia",
+  "year": 2014,
+  "type": "law",
+  "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_35_Tahun_2014",
+  "free": true,
+  "access": "blocked",
+  "area": "law",
+  "serves": [
+   "safeguarding of children during home lessons"
+  ],
+  "review": "search results only",
+  "review_note": "Wikisource had no page (404) and peraturan.bpk.go.id answered 403 on 2026-12-16. Scores provisional.",
+  "credibility": 95,
+  "relevancy": 66,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Statute, official text.",
+   "relevancy": "Raises protection and penalties for violence against children; frames safeguarding rules for tutors.",
+   "impact": "National law."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "law-pp-35-2021-contracts",
+  "title": "Peraturan Pemerintah Nomor 35 Tahun 2021 (fixed-term contracts, outsourcing, working time, termination)",
+  "authors": "Republic of Indonesia",
+  "year": 2021,
+  "type": "law",
+  "url": "https://jdih.kemnaker.go.id/",
+  "free": true,
+  "access": "blocked",
+  "area": "law",
+  "serves": [
+   "contracts of staff: fixed-term limits",
+   "status of tutors"
+  ],
+  "review": "search results only",
+  "review_note": "The home page of jdih.kemnaker.go.id opened on 2026-12-16, but the regulation was never requested. Not reachable from the research sandbox (network closed) on 2026-12-17; scores provisional, based on public information.",
+  "credibility": 96,
+  "relevancy": 80,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Government regulation, official text.",
+   "relevancy": "Gives the detailed rules on fixed-term contracts that a small team uses for staff.",
+   "impact": "Applies to all employers."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "law-pbi-payment-system",
+  "title": "Peraturan Bank Indonesia Nomor 22/23/PBI/2020 tentang Sistem Pembayaran (payment system)",
+  "authors": "Bank Indonesia",
+  "year": 2020,
+  "type": "law",
+  "url": "https://jdih.bi.go.id/",
+  "free": true,
+  "access": "blocked",
+  "area": "law",
+  "serves": [
+   "payments: rules for payment service providers and merchants",
+   "why a marketplace uses a licensed payment gateway"
+  ],
+  "review": "search results only",
+  "review_note": "Not reachable from the research sandbox (network closed) on 2026-12-17; scores provisional, based on public information.",
+  "credibility": 96,
+  "relevancy": 70,
+  "impact": 78,
+  "evidence": {
+   "credibility": "Central bank regulation, official text.",
+   "relevancy": "Explains why a marketplace that holds families' money must work through licensed payment firms.",
+   "impact": "Applies to all payment providers."
+  },
+  "license": "Indonesian law (UU 28/2014 Article 42: no copyright)",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "law-un-comment-25",
+  "title": "General comment No. 25 (2021) on children's rights in relation to the digital environment",
+  "authors": "UN Committee on the Rights of the Child",
+  "year": 2021,
+  "type": "standard",
+  "url": "https://www.ohchr.org/en/documents/general-comments-and-recommendations/general-comment-no-25-2021-childrens-rights-relation",
+  "free": true,
+  "access": "blocked",
+  "area": "law",
+  "serves": [
+   "children's rights in a learning app"
+  ],
+  "review": "search results only",
+  "review_note": "ohchr.org answered 403 on 2026-12-16. Scores provisional.",
+  "credibility": 92,
+  "relevancy": 62,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Official interpretation of the UN Convention on the Rights of the Child.",
+   "relevancy": "Background for a child-safe design of a learning app.",
+   "impact": "Widely cited in child online safety; not checked."
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "law-fairwork-indonesia",
+  "title": "Fairwork Indonesia ratings of platform work",
+  "authors": "Fairwork (Oxford Internet Institute and partners)",
+  "year": 2023,
+  "type": "report",
+  "url": "https://fair.work/en/fw/ratings/indonesia/",
+  "free": true,
+  "access": "blocked",
+  "area": "law",
+  "serves": [
+   "fair conditions for tutors on a platform"
+  ],
+  "review": "search results only",
+  "review_note": "Both pages answered 404 on 2026-12-16 (moved or removed); no other copy opened. Scores provisional.",
+  "credibility": 78,
+  "relevancy": 64,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Research project with published principles.",
+   "relevancy": "Scores platforms on fair pay, conditions, contracts, management and representation.",
+   "impact": "Known among platform labour researchers."
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "law-etika-pariwara",
+  "title": "Etika Pariwara Indonesia (Indonesian advertising code of ethics)",
+  "authors": "Dewan Periklanan Indonesia",
+  "year": 2020,
+  "type": "standard",
+  "url": "https://dpi.or.id/",
+  "free": true,
+  "access": "blocked",
+  "area": "law",
+  "serves": [
+   "ads: claims about results, ads that address children"
+  ],
+  "review": "search results only",
+  "review_note": "Not reachable from the research sandbox (network closed) on 2026-12-17; scores provisional, based on public information.",
+  "credibility": 80,
+  "relevancy": 72,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Self-regulatory code of the advertising industry.",
+   "relevancy": "Sets rules for claims and for ads that involve children.",
+   "impact": "Used by Indonesian agencies and media."
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "law-butt-lindsey-indonesian-law",
+  "title": "Indonesian Law",
+  "authors": "Simon Butt, Tim Lindsey",
+  "year": 2018,
+  "type": "book",
+  "url": "https://global.oup.com/",
+  "free": false,
+  "access": "paid",
+  "area": "law",
+  "serves": [
+   "understand the Indonesian legal system as a whole"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book (Oxford University Press). Named from the planning notes and general knowledge; its page was not opened. Provisional scores.",
+  "credibility": 86,
+  "relevancy": 70,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Academic book by known scholars of Indonesian law.",
+   "relevancy": "A full map of Indonesian law in English.",
+   "impact": "Standard reference in its niche."
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "law-subekti-hukum-perjanjian",
+  "title": "Hukum Perjanjian",
+  "authors": "R. Subekti",
+  "year": 1963,
+  "type": "book",
+  "url": "https://www.google.com/search?q=Subekti+Hukum+Perjanjian",
+  "free": false,
+  "access": "paid",
+  "area": "law",
+  "serves": [
+   "contracts under Indonesian civil law"
+  ],
+  "review": "search results only",
+  "review_note": "Paid book (many editions by Intermasa). Named from the planning notes and general knowledge; no page opened. Provisional scores.",
+  "credibility": 84,
+  "relevancy": 66,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Classic Indonesian textbook by a former chief justice.",
+   "relevancy": "Explains the Civil Code rules on contracts.",
+   "impact": "Read by generations of Indonesian law students."
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "law-resmi-perpajakan",
+  "title": "Perpajakan: Teori dan Kasus",
+  "authors": "Siti Resmi",
+  "year": 2019,
+  "type": "book",
+  "url": "https://www.google.com/search?q=Siti+Resmi+Perpajakan+Teori+dan+Kasus",
+  "free": false,
+  "access": "paid",
+  "area": "law",
+  "serves": [
+   "income tax and VAT with worked cases"
+  ],
+  "review": "search results only",
+  "review_note": "Paid textbook (Salemba Empat). Named from the planning notes and general knowledge; no page opened. Provisional scores; the edition may not cover UU 7/2021.",
+  "credibility": 74,
+  "relevancy": 66,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Widely used Indonesian tax textbook.",
+   "relevancy": "Worked cases of income tax and VAT.",
+   "impact": "Common in Indonesian accounting courses."
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "law-hukumonline-pro",
+  "title": "Hukumonline Pro (database of Indonesian regulations and analysis)",
+  "authors": "Hukumonline",
+  "year": 2026,
+  "type": "tool",
+  "url": "https://pro.hukumonline.com/",
+  "free": false,
+  "access": "paid",
+  "area": "law",
+  "serves": [
+   "find current consolidated rules and their status"
+  ],
+  "review": "search results only",
+  "review_note": "Paid subscription. Named from the planning notes; no page opened. Provisional scores.",
+  "credibility": 78,
+  "relevancy": 72,
+  "impact": 62,
+  "evidence": {
+   "credibility": "Commercial legal database with editors.",
+   "relevancy": "Gives consolidated texts and status of rules, which free sites often lack.",
+   "impact": "Widely used by Indonesian lawyers."
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "law-husni-hukum-ketenagakerjaan",
+  "title": "Pengantar Hukum Ketenagakerjaan Indonesia",
+  "authors": "Lalu Husni",
+  "year": 2014,
+  "type": "book",
+  "url": "https://www.google.com/search?q=Lalu+Husni+Pengantar+Hukum+Ketenagakerjaan",
+  "free": false,
+  "access": "paid",
+  "area": "law",
+  "serves": [
+   "employment status and labour contracts"
+  ],
+  "review": "search results only",
+  "review_note": "Paid textbook (RajaGrafindo). Named from general knowledge; no page opened. Provisional scores; older editions predate the job creation law.",
+  "credibility": 72,
+  "relevancy": 68,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Indonesian university textbook on labour law.",
+   "relevancy": "Explains employment relationships and contracts.",
+   "impact": "Used in Indonesian law faculties."
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ }
+]

@@ -1,0 +1,1481 @@
+[
+  {
+    "id": "learning-broder-1997",
+    "title": "On the resemblance and containment of documents",
+    "authors": "Andrei Z. Broder",
+    "year": 1997,
+    "type": "paper",
+    "url": "https://www.cs.princeton.edu/courses/archive/spring13/cos598C/broder97resemblance.pdf",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning app: refuse AI questions that copy a source"
+    ],
+    "review": "main parts",
+    "review_note": "Read the PDF copy (cache/txt/learning-broder-1997/0-paper.txt): abstract, introduction (AltaVista clustering numbers) and section 2 (shingles, resemblance and containment, the rose example). The sampling and fingerprint sections were skimmed.",
+    "credibility": 92,
+    "relevancy": 78,
+    "impact": 90,
+    "evidence": {
+      "credibility": "Peer-reviewed (Compression and Complexity of Sequences 1997), a foundational paper.",
+      "relevancy": "Gives the method to refuse an AI-drafted question that copies a source question.",
+      "impact": "MinHash is a standard technique for near-duplicate detection on the web scale."
+    },
+    "license": "all rights reserved (IEEE); a course copy",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Two measures: resemblance r(A,B) for 'roughly the same' and containment c(A,B) for 'roughly inside another', both between 0 and 1.",
+      "A document is first reduced to canonical tokens (formatting, punctuation and capitals ignored).",
+      "A w-shingle is a run of w consecutive tokens. Resemblance = |S(A) ∩ S(B)| / |S(A) ∪ S(B)|; containment = |S(A) ∩ S(B)| / |S(A)|.",
+      "A small fixed-size sketch of each document is enough to estimate resemblance; containment needs a sketch that grows with document size.",
+      "AltaVista test: over 30 million web documents (over 150 GB) clustered at 50 % resemblance gave 3.6 million clusters with 12.3 million documents.",
+      "Inference: normalise text (lower case, remove punctuation), use short shingles because questions are short, refuse an AI-drafted question above a set resemblance to any source question, and test the rule with fixtures."
+    ],
+    "access": "open",
+    "quotes": [
+      {
+        "text": "A contiguous subsequence contained in D is called a shingle.",
+        "file": "cache/txt/learning-broder-1997/0-paper.txt"
+      }
+    ]
+  },
+  {
+    "id": "learning-clark-2016",
+    "title": "Digital games, design, and learning: a systematic review and meta-analysis",
+    "authors": "Douglas B. Clark, Emily E. Tanner-Smith, Stephen S. Killingsworth",
+    "year": 2016,
+    "type": "paper",
+    "url": "https://doi.org/10.3102/0034654315582065",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning Goal (learn through play)",
+      "learning app: game editor without code"
+    ],
+    "review": "main parts",
+    "review_note": "Read the PubMed Central copy (cache/txt/learning-clark-2016/0-pmc.txt): abstract, the summary of three earlier meta-analyses, the moderator results on sessions and duration, the research-quality filters and the Discussion.",
+    "credibility": 92,
+    "relevancy": 80,
+    "impact": 82,
+    "evidence": {
+      "credibility": "Meta-analysis in Review of Educational Research 86(1), 2016, with robust variance estimation.",
+      "relevancy": "Tells which designs of learning games work (several sessions, scaffolding); the evidence behind a game library for students.",
+      "impact": "Highly cited meta-analysis of game-based learning; count not checked."
+    },
+    "license": "CC BY-NC 3.0 (stated at the top of the PMC article)",
+    "license_evidence": "cache/txt/learning-clark-2016/0-pmc.txt (first lines)",
+    "raw": [],
+    "key_points": [
+      "Digital games beat non-game teaching by g = 0.33 (95% CI 0.19 to 0.48; 57 comparisons).",
+      "Better game designs beat standard versions by g = 0.34 (20 comparisons): design matters as much as the medium.",
+      "Several play sessions work; a single session showed no difference (g = 0.08), and the gap was significant (b = -0.37).",
+      "Total play time did not predict the effect; the average intervention was 11 sessions over 38 days, about 347 minutes.",
+      "Enhanced scaffolding gave g = 0.41 over standard versions; schematic visuals did at least as well as realistic ones.",
+      "Only a few studies passed all quality filters, and their pooled effects were not significant; read the averages with care.",
+      "Inference: build short games that students replay over weeks, with hints and feedback, rather than one long session."
+    ],
+    "access": "open",
+    "quotes": [
+      {
+        "text": "digital games significantly enhanced student learning relative to nongame conditions",
+        "file": "cache/txt/learning-clark-2016/0-pmc.txt"
+      }
+    ]
+  },
+  {
+    "id": "learning-classquiz",
+    "title": "ClassQuiz: open-source quiz platform (a self-hostable Kahoot alternative)",
+    "authors": "Marlon W (mawoka) and contributors",
+    "year": 2026,
+    "type": "tool",
+    "url": "https://github.com/mawoka-myblock/ClassQuiz",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning app: lesson and question editor",
+      "learning app: self-paced play, not live rooms",
+      "learning app: leaderboards"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw: https://raw.githubusercontent.com/mawoka-myblock/ClassQuiz/master/README.md and LICENSE. Stars and last release not checked (GitHub API blocked).",
+    "credibility": 60,
+    "relevancy": 70,
+    "impact": 45,
+    "evidence": {
+      "credibility": "The maker's own README; a single main maintainer.",
+      "relevancy": "An open Kahoot-like reference for questions with points and time limits, though it focuses on live play rather than self-paced practice.",
+      "impact": "Niche project; hosted at classquiz.de; stars not checked."
+    },
+    "license": "MPL-2.0",
+    "license_evidence": "https://raw.githubusercontent.com/mawoka-myblock/ClassQuiz/master/LICENSE",
+    "raw": [],
+    "key_points": [
+      "ClassQuiz lets a teacher create a quiz and lets students play it remotely, competing against each other (README).",
+      "It is open source under MPL-2.0 (file-level copyleft: changed MPL files stay MPL, other files may use other licenses).",
+      "Inference: a live room-code mode is not needed for self-paced practice. Its question model (question, answers, time, points) can guide a JSON shape; reuse of code is unlikely on a Worker and D1 stack."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "learning-cp-merdeka",
+    "title": "Capaian Pembelajaran Kurikulum Merdeka (Keputusan Kepala BSKAP 032/H/KR/2024, and 046/H/KR/2025)",
+    "authors": "BSKAP, Kemendikbudristek / Kemendikdasmen",
+    "year": 2024,
+    "type": "law",
+    "url": "https://kurikulum.kemdikbud.go.id/",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning app: curriculum topics by grade",
+      "learning app: list of games as data",
+      "learning app: check AI-drafted games"
+    ],
+    "review": "search results only",
+    "review_note": "Not reachable from the research sandbox (network closed) on 2026-12-17; no copy in the cache. Scores provisional, based on public information.",
+    "credibility": 95,
+    "relevancy": 88,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Official decree of the curriculum agency (primary source, but read only through search).",
+      "relevancy": "Directly gives the list that maps a grade and a subject to topics in Indonesian schools.",
+      "impact": "National curriculum for all Indonesian schools."
+    },
+    "license": "Indonesian government decree (official regulations are not protected by copyright under UU 28/2014 Pasal 42; not checked on the text)",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Capaian Pembelajaran (CP) are learning outcomes per phase, not per grade. Phases: A = grades 1-2, B = 3-4, C = 5-6, D = 7-9, E = 10, F = 11-12.",
+      "SK 032/H/KR/2024 replaced the earlier decrees 033/H/KR/2022 and 033/H/KR/2023.",
+      "Some sites name SK BSKAP 046/H/KR/2025 as the newest CP; at least one CP Matematika document for phase D cites 046/2025. So some phases may already be replaced. Not verified.",
+      "Mathematics CP is written per element (for example numbers, algebra, measurement, geometry, data and probability).",
+      "Inference: store the topic list as data keyed by phase, subject and element, with the decree number as its version. A game for grade 2 maps to phase A."
+    ],
+    "access": "blocked"
+  },
+  {
+    "id": "learning-eef-toolkit",
+    "title": "Teaching and Learning Toolkit",
+    "authors": "Education Endowment Foundation",
+    "year": 2021,
+    "type": "website",
+    "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "decide the length and number of meetings",
+      "decide group size",
+      "train tutors",
+      "honest claims in marketing"
+    ],
+    "review": "main parts",
+    "review_note": "Read the pages on one to one tuition, small group tuition, feedback, homework, metacognition and learning styles. The other pages of the toolkit were not opened.",
+    "credibility": 90,
+    "relevancy": 89,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Independent English charity; every page gives the number of studies and a rating of the evidence.",
+      "relevancy": "Gives effect, cost, best length and best group size of tutoring in plain words.",
+      "impact": "Used by most schools in England; cited worldwide."
+    },
+    "license": "not stated (the terms page gave \"not found\")",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "Effects in mathematics appear to be substantially lower (+2 months) than in literacy (+6 months).",
+        "file": "cache/txt/learning-eef-toolkit/0-one-to-one.txt"
+      },
+      {
+        "text": "Short, regular sessions (about 30 minutes, three to five times a week) over a set period of time (up to ten weeks) appear to result in optimum impact.",
+        "file": "cache/txt/learning-eef-toolkit/0-one-to-one.txt"
+      },
+      {
+        "text": "Learners are very unlikely to have a single learning style, so restricting pupils to activities matched to their reported preferences may damage their progress.",
+        "file": "cache/txt/learning-eef-toolkit/4-learning-styles.txt"
+      }
+    ],
+    "key_points": [
+      "The toolkit turns effects into \"months of extra progress\" in one school year. This is a translation, not a direct measure.",
+      "One to one tuition: +5 months (primary +6, secondary +4; literacy +6, mathematics +2), from 123 studies, evidence rated moderate.",
+      "Best form: about 30 minutes, three to five times a week, for up to ten weeks.",
+      "Small groups of 2 to 5: +4 months. The effect drops above 6 or 7 students. So a pair or a trio can give almost the same effect at a lower price per family.",
+      "Feedback: +6 months from 155 studies (spoken +7, digital +4), but some studies found harm.",
+      "Homework: +5 months from 43 studies, evidence rated low. Metacognition (plan, check and judge your own work): +8 months.",
+      "Cost in England: 167 to 180 pounds per pupil for 15 hours in 2020-21.",
+      "Learning styles: no effect shown, too few good studies, and a label can harm."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "learning-gdunit4",
+    "title": "gdUnit4: Godot embedded unit testing framework (README)",
+    "authors": "Mike Schulze and the godot-gdunit-labs contributors",
+    "year": 2026,
+    "type": "tool",
+    "url": "https://github.com/godot-gdunit-labs/gdUnit4",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning app: headless Godot tests",
+      "learning app: games defined as data",
+      "learning app: test that a game runs to its end"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw: https://raw.githubusercontent.com/MikeSchulze/gdUnit4/master/README.md (the repo now shows the godot-gdunit-labs organisation) and its LICENSE. Exact CLI command not read (docs site not reachable).",
+    "credibility": 88,
+    "relevancy": 85,
+    "impact": 60,
+    "evidence": {
+      "credibility": "Maker's own README.",
+      "relevancy": "The second candidate runner for headless Godot tests.",
+      "impact": "Known in the Godot niche; stars not checked."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/MikeSchulze/gdUnit4/master/LICENSE",
+    "raw": [],
+    "key_points": [
+      "Tests GDScript and C# scripts and scenes inside the editor; has a command-line tool and a GitHub Action integration (README feature list).",
+      "Version table: v6.2.x for Godot 4.5 to 4.7.1; master (v7.0.0) for Godot 4.7 and 4.8 dev; v5.x for Godot 4.3/4.4. Choose the version that matches the pinned Godot version.",
+      "Features: mocks and spies, waiting for signals, input simulation including touch, session-level setup and teardown.",
+      "Inference: for a game that plays from a JSON definition, a scene runner with input simulation (gdUnit4) can prove that a sample game runs to its end state; GUT is lighter for pure logic tests."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "learning-godot-docs",
+    "title": "Godot Engine documentation (export for Android and Web, command line, JSON class, Android plugins)",
+    "authors": "Godot Engine contributors",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://docs.godotengine.org/en/stable/",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning Constraints (Godot app)",
+      "learning app: games defined as data",
+      "learning app: test that a game runs to its end",
+      "learning app: exam in a web browser",
+      "learning app: web content inside the game app",
+      "learning app: headless Godot tests",
+      "stack: Godot"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from the master branch: https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/export/exporting_for_android.rst, tutorials/export/exporting_for_web.rst, tutorials/editor/command_line_tutorial.rst, classes/class_json.rst, tutorials/platform/android/android_plugin.rst, LICENSE.txt. Also fetched gdscript_basics.rst, saving_games.rst, resources.rst and runtime_file_loading_and_saving.rst but only skimmed them. Master branch = the newest (development) docs, not a fixed stable release.",
+    "credibility": 95,
+    "relevancy": 95,
+    "impact": 90,
+    "evidence": {
+      "credibility": "Maker's own documentation, maintained in godotengine/godot-docs.",
+      "relevancy": "Official reference of a game engine for a learning app; answers how to export Android/Web, run headless tests, parse JSON game definitions and write an Android plugin.",
+      "impact": "Godot is a major open-source engine; docs used by a very large community (star count not checked: GitHub API was blocked)."
+    },
+    "license": "CC BY 3.0 (docs text); code samples under the engine's MIT license per the docs repo",
+    "license_evidence": "https://raw.githubusercontent.com/godotengine/godot-docs/master/LICENSE.txt",
+    "raw": [
+      {
+        "file": "sources/learning-godot-docs/exporting_for_android.rst",
+        "from": "https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/export/exporting_for_android.rst",
+        "what": "Exporting for Android"
+      },
+      {
+        "file": "sources/learning-godot-docs/exporting_for_web.rst",
+        "from": "https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/export/exporting_for_web.rst",
+        "what": "Exporting for the Web"
+      },
+      {
+        "file": "sources/learning-godot-docs/command_line_tutorial.rst",
+        "from": "https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/editor/command_line_tutorial.rst",
+        "what": "Command line tutorial"
+      },
+      {
+        "file": "sources/learning-godot-docs/class_json.rst",
+        "from": "https://raw.githubusercontent.com/godotengine/godot-docs/master/classes/class_json.rst",
+        "what": "JSON class reference"
+      },
+      {
+        "file": "sources/learning-godot-docs/android_plugin.rst",
+        "from": "https://raw.githubusercontent.com/godotengine/godot-docs/master/tutorials/platform/android/android_plugin.rst",
+        "what": "Godot Android plugins"
+      },
+      {
+        "file": "sources/learning-godot-docs/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/godotengine/godot-docs/master/LICENSE.txt",
+        "what": "CC BY 3.0 Unported license text"
+      }
+    ],
+    "key_points": [
+      "Android export needs OpenJDK 17 (higher JDKs work, 17 recommended) and the Android SDK; the master docs say Godot 4.8 can set up the Android and Java SDKs automatically from the editor.",
+      "Google Play needs an AAB (Android App Bundle) for new apps since August 2021; an AAB needs the Gradle build, and the upload needs a non-debug keystore. Keystore settings can come from environment variables such as GODOT_ANDROID_KEYSTORE_RELEASE_PATH (useful in CI).",
+      "Web export uses WebAssembly and WebGL 2.0 and only the Compatibility renderer; Forward+ and Mobile renderers do not run on the web. Godot 4 C# projects cannot export to the web.",
+      "Since Godot 4.3 a single-threaded web export exists; it avoids the SharedArrayBuffer cross-origin isolation headers that the threaded export needs, at some cost in speed. Mobile browsers work with caveats; the docs advise a size-optimized export template to cut load time.",
+      "Command line: --headless (headless display + dummy audio) is required for exports on machines without a GPU; --import imports resources then quits; --export-release <preset> <path> and --export-debug export with a preset from export_presets.cfg; -s/--script runs a script; --check-only only parses.",
+      "JSON class: JSON.parse() returns an error code with line and message; JSON.parse_string() returns null on failure without detail. Neither follows the JSON standard strictly (trailing commas ignored, lax number parsing), so the server, not the app, must be the strict validator.",
+      "Android plugins: v1 plugins are deprecated since Godot 4.2; v2 plugins are Android libraries (AAR) with a GodotPlugin init class, built with Gradle; an official template repo (m4gr3d/Godot-Android-Plugin-Template) is the quickstart. This is the route for a system WebView plugin."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "learning-godot-wry",
+    "title": "Godot WRY: native webview extension for Godot (README)",
+    "authors": "Doce Fernandes and contributors",
+    "year": 2026,
+    "type": "tool",
+    "url": "https://github.com/doceazedo/godot_wry",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning Constraints (godot_wry)",
+      "learning app: web content inside the game app",
+      "learning app: exam in a web browser"
+    ],
+    "review": "full",
+    "review_note": "Read the whole README raw: https://raw.githubusercontent.com/doceazedo/godot_wry/main/README.md (fetched 2026-12-16) and the LICENSE file. Stars and last release not checked: the GitHub API was blocked for this repository.",
+    "credibility": 90,
+    "relevancy": 92,
+    "impact": 55,
+    "evidence": {
+      "credibility": "The maker's own README.",
+      "relevancy": "Directly answers whether a web exam can run inside a Godot app on Android.",
+      "impact": "Niche plugin in the Godot Asset Library (asset 3426); stars not checked."
+    },
+    "license": "MIT (extension); WRY itself Apache-2.0/MIT",
+    "license_evidence": "https://raw.githubusercontent.com/doceazedo/godot_wry/main/LICENSE",
+    "raw": [],
+    "key_points": [
+      "The README support table, read 2026-12-16: Windows 10/11 supported (WebView2), macOS supported (WebKit), Linux X11 supported with an asterisk (WebKitGTK, no transparency), Android 'Planned' (Android WebView, Chromium), iOS 'Planned', Browser/HTML5 'Planned'.",
+      "So 'Android planned, not available' (checked 2026-12-13) was still true on 2026-12-16.",
+      "The README says WRY itself has mobile support and that contributions for Android/iOS in this extension are welcome; there is no Android build to use today.",
+      "Caveats listed: the webview always renders on top of the game, browser engines differ per platform, no automatic dependency checks.",
+      "Requires Godot 4.1 or later; install from the Asset Library or GitHub releases. It names similar projects: gdcef (CEF/Chromium), Godot-HTML (Ultralight), godot-webview (commercial, Qt6)."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "learning-gpp",
+    "title": "Game Programming Patterns (chapters Bytecode, Component, Type Object)",
+    "authors": "Robert Nystrom",
+    "year": 2014,
+    "type": "book",
+    "url": "https://gameprogrammingpatterns.com/",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning Design (a game is data)",
+      "learning app: game editor without code",
+      "learning app: test that a game runs to its end",
+      "learning app: check AI-drafted games"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw: https://raw.githubusercontent.com/munificent/game-programming-patterns/master/book/bytecode.markdown (intent, motivation, sandbox parts), the README and the LICENSE; component.markdown fetched (size only).",
+    "credibility": 75,
+    "relevancy": 80,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Known expert (language designer); free online book, edited and printed.",
+      "relevancy": "Explains why behaviour as data is safer than shipping code, for example downloaded scenes.",
+      "impact": "Widely read free book on game architecture (citation count not checked)."
+    },
+    "license": "CC BY-NC-ND 4.0 for prose (.markdown, .html); MIT for code",
+    "license_evidence": "https://raw.githubusercontent.com/munificent/game-programming-patterns/master/LICENSE",
+    "raw": [],
+    "key_points": [
+      "Bytecode pattern intent: give behaviour the flexibility of data by encoding it as instructions for a virtual machine.",
+      "Motivation: content authors should change behaviour without a programmer and without a rebuild; the behaviour must be sandboxed so it cannot break the game.",
+      "Data over code: if behaviour is defined in data files that the engine loads, the engine decides what each piece of data may do.",
+      "The chapter compares an interpreter of a tree of objects with a compact bytecode VM; both keep the safety of the interpreter, the bytecode is faster.",
+      "Component pattern: an entity is a container of independent components (for example physics, graphics, input), so new kinds of entity are new combinations, not new classes.",
+      "Inference: a game definition can be the most restricted form of this: a list of library components with typed values and no instruction set at all. That is safer than any VM, and free code in a game stays out."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "learning-gut",
+    "title": "GUT (Godot Unit Test) README and command-line documentation",
+    "authors": "Butch Wesley (bitwes) and contributors",
+    "year": 2026,
+    "type": "tool",
+    "url": "https://github.com/bitwes/Gut",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning app: headless Godot tests",
+      "learning app: games defined as data",
+      "learning app: test that a game runs to its end"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw: https://raw.githubusercontent.com/bitwes/Gut/main/README.md and https://raw.githubusercontent.com/bitwes/Gut/main/documentation/docs/Command-Line.md (grep for the command and options). Stars not checked (GitHub API blocked).",
+    "credibility": 88,
+    "relevancy": 88,
+    "impact": 65,
+    "evidence": {
+      "credibility": "Maker's own README and docs.",
+      "relevancy": "A candidate runner for headless Godot tests with one exact command.",
+      "impact": "Long-lived, widely mentioned Godot test framework; in the Asset Library; stars not checked."
+    },
+    "license": "MIT (README states it; license file is addons/gut/LICENSE.md)",
+    "license_evidence": "https://raw.githubusercontent.com/bitwes/Gut/main/README.md (License section)",
+    "raw": [],
+    "key_points": [
+      "GUT tests GDScript with GDScript. Version 9.x is for Godot 4.x (9.7.1 for 4.7.x, main branch for 4.6.x per the README table); 7.x is for Godot 3.x.",
+      "Command line form from its docs: godot -s addons/gut/gut_cmdln.gd -d --path \"$PWD\" -gdir=res://test -gexit (add --headless on CI; the Godot docs say --headless is for machines without a GPU).",
+      "Options include -gdir (test folders), -ginclude_subdirs, -gprefix (default test_), -gexit and -gexit_on_success; results export to JUnit XML for CI.",
+      "Features: asserts, inner test classes, doubles, stubs, spies, parameterized tests, a VS Code extension."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "learning-h5p",
+    "title": "H5P: open-source framework for interactive HTML5 content",
+    "authors": "H5P Group (Joubel) and community",
+    "year": 2026,
+    "type": "tool",
+    "url": "https://h5p.org/",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning app: lesson and question editor",
+      "learning app: game editor without code",
+      "learning Design (a game is data)"
+    ],
+    "review": "main parts",
+    "review_note": "Read the h5p.org home page (cache/txt/learning-h5p/0-home.txt) and, on GitHub, the files of two content types: h5p/h5p-greeting-card (README, library.json, semantics.json) and h5p/h5p-multi-choice (semantics.json, first part), plus the README of h5p-question-set. Read on 2026-12-17; these GitHub files are not in the cache.",
+    "credibility": 85,
+    "relevancy": 72,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Maker's site plus a 2021 peer-reviewed article that describes it.",
+      "relevancy": "Shows a mature model of content types defined as JSON plus a library, close to a lesson and game editor without code.",
+      "impact": "Used inside Moodle, WordPress and Drupal by very many schools."
+    },
+    "license": "MIT for H5P content types (README files on GitHub); h5p-php-library GPL-3.0",
+    "license_evidence": "https://raw.githubusercontent.com/h5p/h5p-greeting-card/master/README.md",
+    "raw": [],
+    "key_points": [
+      "H5P lets authors create, share and reuse interactive HTML5 content in a browser; it plugs into Moodle, WordPress, Drupal, Canvas and other platforms.",
+      "Each content type is a library: library.json names it (machineName, version, JavaScript and CSS files).",
+      "semantics.json lists the fields an author fills in (name, type, label, importance, default, optional); the editor form is generated from it.",
+      "The multiple-choice type has a list of answers, each with text, a 'correct' flag and optional tips and feedback.",
+      "A question set combines several tasks into one quiz.",
+      "Inference: describe each game or question type as data with a field list, so one generic editor can serve all types and the server can validate them."
+    ],
+    "access": "open",
+    "quotes": [
+      {
+        "text": "H5P is a completely free and open technology, licensed with the MIT license.",
+        "file": "cache/txt/learning-h5p/0-home.txt"
+      }
+    ]
+  },
+  {
+    "id": "learning-handbook-test-development",
+    "title": "Handbook of Test Development (2nd edition)",
+    "authors": "Suzanne Lane, Mark R. Raymond, Thomas M. Haladyna (eds.)",
+    "year": 2016,
+    "type": "book",
+    "url": "https://www.routledge.com/Handbook-of-Test-Development/Lane-Raymond-Haladyna/p/book/9780415626026",
+    "free": false,
+    "area": "learning",
+    "serves": [
+      "learning app: exam simulation as data",
+      "learning app: the server decides time and score",
+      "learning app: exam blueprint and sections",
+      "learning app: question writing and review",
+      "learning app: scoring an exam simulation"
+    ],
+    "review": "public page only",
+    "review_note": "Paid book. WebSearch: Routledge product page and library records (32 chapters in five sections, 659 pages).",
+    "credibility": 88,
+    "relevancy": 78,
+    "impact": 70,
+    "evidence": {
+      "credibility": "Edited handbook by leading measurement scholars.",
+      "relevancy": "Covers blueprints, item writing, test security and scoring that an exam simulation needs.",
+      "impact": "Standard reference in test development; citations not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Public description: 32 chapters by scholars and practitioners in five sections on test development. Content not reviewed."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "learning-json-schema",
+    "title": "JSON Schema Core and Validation specifications (next draft, json-schema-spec main branch)",
+    "authors": "JSON Schema specification authors",
+    "year": 2026,
+    "type": "standard",
+    "url": "https://json-schema.org/specification",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning app: game editor without code",
+      "learning app: check AI-drafted games",
+      "learning app: log why an AI draft was refused",
+      "learning Security and privacy (definitions validated)"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw: https://raw.githubusercontent.com/json-schema-org/json-schema-spec/main/README.md, https://raw.githubusercontent.com/json-schema-org/json-schema-spec/main/specs/jsonschema-core.md (headings, extension rules, Security Considerations), https://raw.githubusercontent.com/json-schema-org/json-schema-spec/main/specs/jsonschema-validation.md (saved, skimmed), LICENSE. Note: main is the work in progress after release 2020-12; json-schema.org (released 2020-12 text) is blocked here.",
+    "credibility": 92,
+    "relevancy": 85,
+    "impact": 92,
+    "evidence": {
+      "credibility": "The specification authors' own text.",
+      "relevancy": "Gives one shared validation for the server, the staff web app and AI output of game and lesson definitions.",
+      "impact": "The de-facto schema language for JSON, used by OpenAPI and very many tools."
+    },
+    "license": "BSD-3-Clause and Academic Free License 3.0 (both in LICENSE)",
+    "license_evidence": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/main/LICENSE",
+    "raw": [
+      {
+        "file": "sources/learning-json-schema/jsonschema-core.md",
+        "from": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/main/specs/jsonschema-core.md",
+        "what": "JSON Schema: A Language for Validating and Annotating JSON (core, draft)"
+      },
+      {
+        "file": "sources/learning-json-schema/jsonschema-validation.md",
+        "from": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/main/specs/jsonschema-validation.md",
+        "what": "JSON Schema Validation vocabulary (draft)"
+      },
+      {
+        "file": "sources/learning-json-schema/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/main/LICENSE",
+        "what": "BSD-3-Clause + AFL-3.0 license text"
+      }
+    ],
+    "key_points": [
+      "JSON Schema is a vocabulary to validate, annotate and manipulate JSON documents. A schema is itself JSON.",
+      "The main branch holds the next draft; the latest released version is 2020-12 (README). Pin one dialect with $schema so that the server, the web app and any test use the same rules.",
+      "Security Considerations: schemas and instances are often authored by untrusted parties; nested anyOf/oneOf grow the evaluation paths exponentially (5 x 5 = 25, then 125), so bound depth and breadth and guard against pathological regexes.",
+      "Validation with dynamic references is PSPACE-complete (Caroni et al. 2024, cited in the core document). Inference: a game-definition schema should avoid $dynamicRef and keep oneOf shallow (one level: the component type).",
+      "Unknown keywords have defined handling; set additionalProperties to false on each component so a definition can hold no extra field such as a script or a URL to another host.",
+      "Inference: the app keeps its own list of known components; the server schema can be newer than the app, so the app must skip (not crash on) an unknown component type."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "learning-leaderboard-negative",
+    "title": "Negative effects of gamification in education software: systematic mapping and practitioner perceptions (and related leaderboard studies)",
+    "authors": "Almeida et al. (author list not verified)",
+    "year": 2023,
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2305.08346",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning app: leaderboards",
+      "learning app: leaderboard names for children",
+      "learning Security and privacy (children)"
+    ],
+    "review": "abstract only",
+    "review_note": "Read the arXiv abstract page (cache/txt/learning-leaderboard-negative/0-abs.txt). The PDF was not downloaded, and arxiv.org is closed in the sandbox on 2026-12-17.",
+    "credibility": 62,
+    "relevancy": 85,
+    "impact": 45,
+    "evidence": {
+      "credibility": "Mapping study (preprint) plus small empirical studies; mixed quality.",
+      "relevancy": "Directly about the risk of a leaderboard for low performers and young children.",
+      "impact": "Niche; citation counts not checked."
+    },
+    "license": "arXiv (license not checked)",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "A systematic mapping study found 87 papers that report undesired effects of game design elements in education.",
+      "Badges, leaderboards, competitions and points are the elements most often linked to negative effects.",
+      "The most cited negative effects: no effect, worse performance, motivation problems, lack of understanding and irrelevance.",
+      "Gaming the system and cheating were often reported.",
+      "A focus group showed that developers did not know many of these effects.",
+      "Inference: show each student the top few plus their own neighbourhood, allow opting out of the public list, and never show a full name."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "learning-llm-mcq",
+    "title": "Doughty and Wan et al. (2024): A comparative study of AI-generated (GPT-4) and human-crafted MCQs in programming education",
+    "authors": "Doughty, Wan et al. (full author list not verified)",
+    "year": 2024,
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2312.03173",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning app: check AI-drafted games",
+      "learning app: log why an AI draft was refused",
+      "learning app: question writing and review",
+      "learning app: refuse AI questions that copy a source",
+      "learning Risk (AI teaches a wrong fact)"
+    ],
+    "review": "abstract only",
+    "review_note": "Read the arXiv abstract page (cache/txt/learning-llm-mcq/0-abs.txt). The PDF was not downloaded; arxiv.org is closed in the sandbox on 2026-12-17.",
+    "credibility": 72,
+    "relevancy": 82,
+    "impact": 45,
+    "evidence": {
+      "credibility": "Peer-reviewed conference paper (ACE 2024) with a large item sample; read only through search.",
+      "relevancy": "Gives evidence for the rule that AI-drafted questions stay drafts until a person checks them.",
+      "impact": "Recent; citation count not checked."
+    },
+    "license": "arXiv (author rights; license not checked)",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "A GPT-4 system generated multiple-choice questions from course context and module-level learning objectives.",
+      "651 generated and 449 human-written questions, aligned to 246 objectives of 6 Python courses, were evaluated.",
+      "Generated questions had clear language, one correct choice and good distractors, and fit the objectives well.",
+      "The study covers university Python courses only, not school mathematics or Indonesian.",
+      "Inference: AI drafts can save writing time, but each draft stays a draft until a person checks and publishes it."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "learning-make-it-stick",
+    "title": "Make It Stick: The Science of Successful Learning",
+    "authors": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel",
+    "year": 2014,
+    "type": "book",
+    "url": "https://www.hup.harvard.edu/",
+    "free": false,
+    "area": "learning",
+    "serves": [
+      "learning Goal",
+      "learning app: lesson and question editor"
+    ],
+    "review": "public page only",
+    "review_note": "Paid book. The publisher page was not reached (search budget ran out before a search for this title). Details from general bibliographic knowledge; content not used.",
+    "credibility": 80,
+    "relevancy": 70,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Written by two leading memory researchers (Roediger, McDaniel); trade press.",
+      "relevancy": "Plain-language background for authors of lessons.",
+      "impact": "Very widely read popular book on learning (sales not checked)."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Provisional: a popular account of retrieval practice, spacing and interleaving by researchers of the testing effect. Content not reviewed."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "learning-mayer-multimedia-learning",
+    "title": "Multimedia Learning (3rd edition)",
+    "authors": "Richard E. Mayer",
+    "year": 2020,
+    "type": "book",
+    "url": "https://www.cambridge.org/",
+    "free": false,
+    "area": "learning",
+    "serves": [
+      "learning app: game editor without code",
+      "learning app: test that a game runs to its end",
+      "learning Goal"
+    ],
+    "review": "public page only",
+    "review_note": "Paid book. The search for its public page returned nothing; edition details from general bibliographic knowledge. Content not used.",
+    "credibility": 90,
+    "relevancy": 70,
+    "impact": 90,
+    "evidence": {
+      "credibility": "Research monograph by the leading author in this field; academic press.",
+      "relevancy": "Principles for combining words and pictures in games and lessons for young children.",
+      "impact": "Field-defining work on multimedia learning (citations not checked)."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Provisional: the evidence-based principles of multimedia instruction (for example coherence, signalling, segmenting). Content not reviewed."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "learning-oatutor",
+    "title": "OATutor: open-source adaptive tutoring system and content library",
+    "authors": "Zachary A. Pardos and the CAHL research lab, UC Berkeley",
+    "year": 2023,
+    "type": "tool",
+    "url": "https://github.com/CAHLR/OATutor",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning app: lesson and question editor",
+      "learning app: check AI-drafted games",
+      "learning app: curriculum topics by grade"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw: https://raw.githubusercontent.com/CAHLR/OATutor/main/README.md (first part) and LICENSE.",
+    "credibility": 85,
+    "relevancy": 65,
+    "impact": 50,
+    "evidence": {
+      "credibility": "Research lab, with a CHI 2023 paper and a PLOS ONE paper on learning gains and LLM hints.",
+      "relevancy": "Useful pattern for mastery tracking and for a JSON content library with hints; not a game engine.",
+      "impact": "Research tool with classroom pilots; stars not checked."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/CAHLR/OATutor/main/LICENSE",
+    "raw": [],
+    "key_points": [
+      "OATutor uses Bayesian Knowledge Tracing to estimate skill mastery and is written in React; it can run on static hosting without a backend, with optional logging.",
+      "Its content library (OATutor-Content) holds problems from OpenStax books with hints and scaffolds, all in JSON.",
+      "The team reports learning gains and LLM-based hint generation in a PLOS ONE paper (doi 10.1371/journal.pone.0304013, not read).",
+      "Inference: the skill-per-problem tagging and BKT mastery estimate are a model for later adaptive practice; the JSON content format shows that content can be data separate from the app."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "learning-play-families",
+    "title": "Google Play Families policy and Families Self-Certified Ads SDK policy",
+    "authors": "Google",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://support.google.com/googleplay/android-developer/answer/9893335",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning Constraints (no ads)",
+      "learning Release (internal test track)",
+      "learning app: publish to an app store test track"
+    ],
+    "review": "full",
+    "review_note": "Read the whole Families policy page of the Google Play Console Help (cache/txt/learning-play-families/0-policy.txt): target audience, the eight requirements for apps that target children, and the list of common violations.",
+    "credibility": 95,
+    "relevancy": 88,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Google's own policy pages.",
+      "relevancy": "Any Godot app on Play whose target audience includes children must meet this policy before release.",
+      "impact": "Applies to every child-directed app on Google Play."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "The developer declares the target age groups in the Play Console; imagery and words that look aimed at children can change Google's judgement.",
+      "An app for children must not merely show a webview of a website.",
+      "Apps that solely target children must not send the advertising ID, SIM or build serials, MAC, IMEI and similar identifiers, and should not request AD_ID on API 33 or higher.",
+      "Apps that solely target children may not request location permission or collect precise location.",
+      "Only APIs and SDKs approved for child-directed services may be used; mixed-audience apps need a neutral age screen.",
+      "Social features for children need an in-app safety reminder and an 'adult action' gate; anonymous chat apps must not target children.",
+      "The app must comply with COPPA, GDPR and other applicable laws.",
+      "Inference: a learning app for children should collect no location, no device IDs and no ads, and should be more than a wrapper around a web page."
+    ],
+    "access": "open",
+    "quotes": [
+      {
+        "text": "Apps that solely target children may not request location permission, or collect, use, and transmit precise location.",
+        "file": "cache/txt/learning-play-families/0-policy.txt"
+      },
+      {
+        "text": "Your app must not merely provide a webview of a website",
+        "file": "cache/txt/learning-play-families/0-policy.txt"
+      }
+    ]
+  },
+  {
+    "id": "learning-pp-tunas",
+    "title": "Peraturan Pemerintah Nomor 17 Tahun 2025 (PP Tunas): governance of electronic systems for child protection",
+    "authors": "Republic of Indonesia (Government); Komdigi",
+    "year": 2025,
+    "type": "law",
+    "url": "https://peraturan.bpk.go.id/Details/316698/pp-no-17-tahun-2025",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning Security and privacy",
+      "learning Constraints (children)",
+      "learning app: leaderboards",
+      "learning app: leaderboard names for children"
+    ],
+    "review": "search results only",
+    "review_note": "The only copy requested was on jdih.komdigi.go.id, whose robots.txt forbids downloads by robots and the whole site to AI crawlers; the text is not used. A person must read it there. Scores provisional, based on public information.",
+    "credibility": 98,
+    "relevancy": 92,
+    "impact": 75,
+    "evidence": {
+      "credibility": "The regulation itself (primary source), read only through search snippets.",
+      "relevancy": "The newest Indonesian rule for apps used by children; it shapes leaderboard, profiling and consent design.",
+      "impact": "National rule for every electronic system operator that children can use; new, so uptake is still growing."
+    },
+    "license": "Indonesian regulation (not protected by copyright under UU 28/2014 Pasal 42)",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Gazette 2025 No. 36; set and promulgated 27 March 2025 (BPK); media say the President signed on 28 March 2025.",
+      "Operators such as social media, game platforms and digital finance must give child-friendly features and put the best interest of the child before commercial interest (media).",
+      "Risk-based duties: filter harmful content, give easy reporting channels, act fast and transparently (media).",
+      "Age tiers reported: children aged 16-17 may use high-risk services (for example general social media) with parental consent; accounts for under-16s are restricted. The implementing rule Permen Komdigi No. 9 of 2026 took effect on 28 March 2026 (media).",
+      "Platforms must verify age and limit profiling of children (Kontan headline); exact wording not verified.",
+      "Implementation in stages with a two-year adjustment period (media).",
+      "Inference: a learning app with no chat, no ads, display names only and no profiling for ranking or ads is likely a low-risk design. The risk-class criteria are not verified; ask a lawyer before release."
+    ],
+    "access": "human"
+  },
+  {
+    "id": "learning-qti",
+    "title": "1EdTech Question and Test Interoperability (QTI) 3.0",
+    "authors": "1EdTech Consortium",
+    "year": 2022,
+    "type": "standard",
+    "url": "https://www.imsglobal.org/spec/qti/v3p0/guide",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning app: lesson and question editor",
+      "learning app: exam simulation as data",
+      "learning app: the server decides time and score",
+      "learning app: exam blueprint and sections"
+    ],
+    "review": "main parts",
+    "review_note": "Read the QTI 3 Beginner's Guide (cache/txt/learning-qti/0-guide.txt): overview, test structure (parts, sections, items), the item file and its parts, time limits, response declarations and cardinality. The accessibility and packaging chapters were skimmed.",
+    "credibility": 95,
+    "relevancy": 78,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Official standard of the 1EdTech consortium.",
+      "relevancy": "Shows a proven data model for items, sections and tests and how to keep answers out of the file that the student device receives.",
+      "impact": "The main interchange standard for digital assessment items worldwide."
+    },
+    "license": "1EdTech specification license (not an open content license; not checked in detail)",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "QTI (since 1999, now version 3.0) is the 1EdTech standard to exchange items, tests and results between products.",
+      "A test has at least one part, a part at least one section, a section at least one item; sections can nest.",
+      "An item file holds, in a fixed order: response declaration (the correct answer), outcome declaration (scoring), item body (stimulus, prompt, interaction) and response processing.",
+      "Responses have a base type (identifier, string, number) and a cardinality (single, multiple, ordered).",
+      "Time limits can be set on a test, a part, a section or an item; the item only flags time-dependent.",
+      "Inference: keep the correct answers in a separate part of the data that never goes to the student device before submission."
+    ],
+    "access": "open",
+    "quotes": [
+      {
+        "text": "In QTI, a test must include at least one test \"Part,\" which has at least one test \"Section,\" which has at least one item.",
+        "file": "cache/txt/learning-qti/0-guide.txt"
+      },
+      {
+        "text": "Time limits are set for a whole test, a portion of a test, or an individual item.",
+        "file": "cache/txt/learning-qti/0-guide.txt"
+      }
+    ]
+  },
+  {
+    "id": "learning-roediger-karpicke-2006",
+    "title": "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention",
+    "authors": "Henry L. Roediger III, Jeffrey D. Karpicke",
+    "year": 2006,
+    "type": "paper",
+    "url": "http://learninglab.psych.purdue.edu/downloads/2006/2006_Roediger_Karpicke_PsychSci.pdf",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning platform: recall before re-reading",
+      "plan a tutoring meeting: start with questions",
+      "study for yourself"
+    ],
+    "review": "main parts",
+    "review_note": "Read the abstract and the method and all results of both experiments, in the PDF on the lab page at Purdue University.",
+    "credibility": 90,
+    "relevancy": 89,
+    "impact": 92,
+    "evidence": {
+      "credibility": "Peer-reviewed (Psychological Science), two experiments; students and short texts only.",
+      "relevancy": "Shows with clear numbers that a test beats one more reading after a week.",
+      "impact": "Field-defining paper on retrieval practice (citation count not checked)."
+    },
+    "license": "All rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "Testing is a powerful means of improving learning, not just assessing it.",
+        "file": "cache/txt/learning-roediger-karpicke-2006/0-purdue-reading-order.txt"
+      },
+      {
+        "text": "recalled much more after a week than did students in the repeated-study condition (61% vs. 40%)",
+        "file": "cache/txt/learning-roediger-karpicke-2006/0-purdue-reading-order.txt"
+      }
+    ],
+    "key_points": [
+      "Experiment 1: 120 students read two short texts (256 and 275 words). They read one text again. For the other text they wrote down all they could remember. They got no corrections.",
+      "After 5 minutes, reading again was better: 81 against 75 percent.",
+      "After 2 days the test was better: 68 against 54 percent. After one week it was 56 against 42 percent (d = 0.83).",
+      "Experiment 2, after one week: four readings gave 40 percent, three readings and one test gave 56, one reading and three tests gave 61.",
+      "In that week the three groups forgot 52, 28 and 14 percent of what they had known.",
+      "The reading-only group read the text 14.2 times and the test group 3.4 times. The reading-only group still felt more sure.",
+      "Limit: university students, short texts, and recall of the text, not new problems."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "learning-sailer-homner-2020",
+    "title": "The gamification of learning: a meta-analysis",
+    "authors": "Michael Sailer, Lisa Homner",
+    "year": 2020,
+    "type": "paper",
+    "url": "https://link.springer.com/article/10.1007/s10648-019-09498-w",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning Goal (learn through play)",
+      "learning app: leaderboards",
+      "learning app: lesson and question editor"
+    ],
+    "review": "main parts",
+    "review_note": "Read the open-access article on Springer (cache/txt/learning-sailer-homner-2020/0-article.txt): abstract, the theory section on competition and collaboration, the moderator results for social interaction, the discussion of learner skill levels, and the practical implications. Its license line (CC BY 4.0) is at the end of the text.",
+    "credibility": 92,
+    "relevancy": 80,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Peer-reviewed meta-analysis in a top educational psychology journal.",
+      "relevancy": "Directly about points, badges and leaderboards in learning, for example an exam leaderboard.",
+      "impact": "Widely cited meta-analysis (count not checked)."
+    },
+    "license": "CC BY 4.0",
+    "license_evidence": "cache/txt/learning-sailer-homner-2020/0-article.txt (end of article)",
+    "raw": [],
+    "key_points": [
+      "Gamification had small positive effects on cognitive (g = 0.49, k = 19), motivational (g = 0.36, k = 16) and behavioural (g = 0.25, k = 9) learning outcomes.",
+      "Only the cognitive effect stayed stable in studies with high methodological rigour.",
+      "Game fiction and competition combined with collaboration helped behavioural outcomes most.",
+      "Mere competition can undermine intrinsic motivation; how competition feels depends on the people involved.",
+      "Competition between learners of very different skill is a problem because the weaker cannot win.",
+      "Inference: prefer team challenges and personal-best goals over one public ranking of all children."
+    ],
+    "access": "open",
+    "quotes": [
+      {
+        "text": "Competition may be problematic if it occurs between learners with widely different skill levels because succeeding can be unattainable for learners with lower skill levels",
+        "file": "cache/txt/learning-sailer-homner-2020/0-article.txt"
+      }
+    ]
+  },
+  {
+    "id": "learning-schell-art-of-game-design",
+    "title": "The Art of Game Design: A Book of Lenses (3rd edition)",
+    "authors": "Jesse Schell",
+    "year": 2019,
+    "type": "book",
+    "url": "https://www.routledge.com/The-Art-of-Game-Design-A-Book-of-Lenses-Third-Edition/Schell/p/book/9781138632059",
+    "free": false,
+    "area": "learning",
+    "serves": [
+      "learning app: game editor without code",
+      "learning app: check AI-drafted games",
+      "learning Design"
+    ],
+    "review": "public page only",
+    "review_note": "Paid book. WebSearch: Routledge/CRC product page and O'Reilly listing (third edition, 2019, 652 pages).",
+    "credibility": 85,
+    "relevancy": 70,
+    "impact": 88,
+    "evidence": {
+      "credibility": "Standard text by a known designer and CMU teacher; edited publisher.",
+      "relevancy": "Gives content writers a vocabulary ('lenses') to judge a game from components, useful for a game editor and for reviewing AI-drafted games.",
+      "impact": "Widely used design textbook."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Public description: over 100 sets of questions ('lenses') to ask while building, playing and changing a game; third edition adds VR/AR examples. Content not reviewed."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "learning-tka",
+    "title": "Tes Kemampuan Akademik (TKA) 2025/2026 for SMA: subjects, item counts, time, score scale (media reports of Kemendikdasmen)",
+    "authors": "Kemendikdasmen / Pusmendik (via medcom.id, wartaekonomi, antaranews, detik.com)",
+    "year": 2026,
+    "type": "website",
+    "url": "https://pusmendik.kemdikbud.go.id/tka/",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning app: exam simulation as data",
+      "learning app: blueprint of a national exam"
+    ],
+    "review": "search results only",
+    "review_note": "Not reachable from the research sandbox (network closed) on 2026-12-17; no copy in the cache. Scores provisional, based on public information (2026 news reports seen in version 1 search results).",
+    "credibility": 55,
+    "relevancy": 85,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Media reports; official Pusmendik documents not opened.",
+      "relevancy": "Gives the blueprint facts for a simulation of the TKA national test.",
+      "impact": "National test for all SMA/SMK students from 2025."
+    },
+    "license": "all rights reserved (news pages)",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Subjects (SMA): three mandatory subjects (Bahasa Indonesia, Matematika, Bahasa Inggris) plus elective subjects by specialisation; 2026 reports say two electives over four test days.",
+      "2025: Matematika 30 items in 75 minutes (medcom); three subjects in one day. Counts for the other subjects were not confirmed by any search result.",
+      "2026: one subject per day; Matematika cut to 25 items in 75 minutes (3 minutes per item, quoted from the head of Pusmendik). Counts for Bahasa Indonesia and Bahasa Inggris in 2026 were not found.",
+      "Score scale: 0-100 in the first year; 200-800 under Kepmendikdasmen Nomor 56 Tahun 2026 (media).",
+      "The kisi-kisi (topic grid) is set by Peraturan Kepala BSKAP Nomor 045/H/AN/2025; Detik reports three item types for SMA, but the snippet did not list them.",
+      "Inference: TKA changed counts and scale between its first and second year, so keep a blueprint as data, not as code."
+    ],
+    "access": "blocked"
+  },
+  {
+    "id": "learning-uk-aadc",
+    "title": "Age appropriate design: a code of practice for online services (the Children's Code), version 2.1",
+    "authors": "Information Commissioner's Office (UK)",
+    "year": 2020,
+    "type": "standard",
+    "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/age-appropriate-design-a-code-of-practice-for-online-services/",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning Security and privacy",
+      "learning app: leaderboards",
+      "learning app: leaderboard names for children"
+    ],
+    "review": "search results only",
+    "review_note": "ico.org.uk refused both requests with 403 on 2026-12-16 (cache/log.tsv). Scores provisional, based on public information about the 15 standards of the code.",
+    "credibility": 95,
+    "relevancy": 72,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Statutory code of the UK regulator.",
+      "relevancy": "Not Indonesian law, but a clear design checklist for a child app (leaderboard, defaults, profiling).",
+      "impact": "Copied by other jurisdictions; widely cited in child-privacy design."
+    },
+    "license": "Open Government Licence likely (ICO content); not checked",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "15 standards; a child is anyone under 18.",
+      "Standard 7: settings are 'high privacy' by default unless there is a compelling reason in the child's best interest.",
+      "Standard 12: options that use profiling are off by default, with the same exception.",
+      "Standard 13: no nudge techniques that lead children to give unnecessary data or to weaken their privacy settings.",
+      "The ICO says the code explains how data-protection law applies to children; it can order processing to stop and fine up to 4% of global turnover under that law.",
+      "Inference: a public leaderboard is a privacy setting. Default it to the smallest audience (only signed-in students of that exam) and to a chosen display name."
+    ],
+    "access": "blocked"
+  },
+  {
+    "id": "learning-utbk-snbt",
+    "title": "UTBK-SNBT blueprint 2025 and 2026: subtests, item counts, minutes, and IRT scoring (media reports of SNPMB)",
+    "authors": "SNPMB (via detik.com, kompas.tv, tirto.id, IDN Times, medcom.id)",
+    "year": 2026,
+    "type": "website",
+    "url": "https://snpmb.id/",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning app: exam simulation as data",
+      "learning app: exam timer on the server",
+      "learning app: scoring an exam simulation",
+      "learning Risk (blueprint changes each year)"
+    ],
+    "review": "abstract only",
+    "review_note": "Read the SNPMB home page (cache/txt/learning-utbk-snbt/0-home.txt): the news items about the UTBK 2026 schedule and the SNBP 2025 press release. The pages with the UTBK test structure were not saved, and snpmb.id is closed in the sandbox on 2026-12-17; facts on sections come from version 1 search results and are provisional.",
+    "credibility": 60,
+    "relevancy": 95,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Media reports that cite the official SNPMB portal; not the primary document (blocked).",
+      "relevancy": "Directly gives the structure of a UTBK simulation and the reasoning for how to score it.",
+      "impact": "National university entrance test taken by hundreds of thousands each year (exact count not checked)."
+    },
+    "license": "all rights reserved (news pages); the official blueprint is a government publication",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "2026 (detik citing the SNPMB portal and other media): total 160 items in 195 minutes, no break. TPS: Penalaran Umum 30 items / 30 min (10 inductive, 10 deductive, 10 quantitative); Pengetahuan dan Pemahaman Umum 20 / 15 min; Pemahaman Bacaan dan Menulis 20 / 25 min; Pengetahuan Kuantitatif 20 / 20 min (some sites say 15 to 20 items). Tes Literasi: Literasi Bahasa Indonesia 30 / 42.5 min; Literasi Bahasa Inggris 20 / 20 min; Penalaran Matematika 20 / 42.5 min.",
+      "Check: 30+20+20+20+30+20+20 = 160 items and 30+15+25+20+42.5+20+42.5 = 195 minutes, so the per-subtest numbers agree with the totals.",
+      "2025: media agree on the seven subtests and most counts, but disagree on the total (tirto: 150 items; others: 160). Tirto reports that Penalaran Matematika time went from 37.5 to 42.5 minutes versus the year before. Exact 2025 numbers are not verified.",
+      "Media say the 2026 material is unchanged from 2025, with slightly different item models. Item types reported include single-answer multiple choice and other formats; not verified on the official site.",
+      "Scoring: UTBK uses Item Response Theory (IRT) since 2018 (media). Item weights are set after the test from all candidates' responses; hard items (few correct) weigh more; no minus score for a wrong answer. An SNPMB secretary is quoted by IDN Times on this for 2024.",
+      "Inference: a small simulation cannot reproduce IRT weights (no calibration sample, secret parameters). A per-section share of correct answers scaled to 0-1000, labelled as not official, is honest and testable."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "learning-uu-pdp",
+    "title": "Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (Article 25: children's data)",
+    "authors": "Republic of Indonesia (DPR and President)",
+    "year": 2022,
+    "type": "law",
+    "url": "https://jdih.komdigi.go.id/produk_hukum/view/id/832/t/undangundang%2Bnomor%2B27%2Btahun%2B2022",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning Security and privacy",
+      "learning Must not change (privacy export and erase)",
+      "learning Constraints (children, guardian consent)",
+      "learning app: leaderboards"
+    ],
+    "review": "public page only",
+    "review_note": "This copy of UU 27/2022 is on jdih.komdigi.go.id, whose robots.txt forbids AI crawlers. Its content is not used. The same law was read from a permitted copy: see law-uu-27-2022-pdp. Scores provisional.",
+    "credibility": 98,
+    "relevancy": 92,
+    "impact": 90,
+    "evidence": {
+      "credibility": "The statute itself (primary source), read through search snippets.",
+      "relevancy": "Sets the legal base for guardian consent and special handling of child data in the app.",
+      "impact": "The national data-protection law for every operator in Indonesia."
+    },
+    "license": "Indonesian statute (not protected by copyright under UU 28/2014 Pasal 42)",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "The content of this rule is not summarised here: the site that holds the text does not permit AI tools. Read it yourself."
+    ],
+    "access": "human",
+    "quotes": []
+  },
+  {
+    "id": "learning-vanlehn-2011",
+    "title": "The relative effectiveness of human tutoring, intelligent tutoring systems, and other tutoring systems (with Bloom's 2 sigma claim)",
+    "authors": "Kurt VanLehn",
+    "year": 2011,
+    "type": "paper",
+    "url": "https://eric.ed.gov/?id=EJ946764",
+    "free": true,
+    "area": "learning",
+    "serves": [
+      "learning Goal",
+      "learning app: lesson and question editor",
+      "tutoring: one-to-one lessons"
+    ],
+    "review": "abstract only",
+    "review_note": "Read the ERIC record with the full abstract (cache/txt/learning-vanlehn-2011/2-eric-record.txt). The author PDF returned an empty page and the ERIC PDF returned 404.",
+    "credibility": 92,
+    "relevancy": 72,
+    "impact": 82,
+    "evidence": {
+      "credibility": "Peer-reviewed review in Educational Psychologist 46(4).",
+      "relevancy": "Sets realistic expectations for tutoring and step-based app practice; corrects the popular 2-sigma number.",
+      "impact": "Highly cited review in tutoring research (count not checked)."
+    },
+    "license": "all rights reserved (journal)",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "The review compares human tutoring, computer tutoring and no tutoring on the same content.",
+      "Computer tutors are grouped by granularity: answer-based, step-based and substep-based.",
+      "The common belief was effect sizes of d = 0.3 (answer-based), 1.0 (intelligent tutors) and 2.0 (human tutors).",
+      "The review found human tutoring at d = 0.79 and intelligent tutoring systems at d = 0.76, nearly as effective.",
+      "Inference: a human tutor is not two standard deviations better than good software; the value of a tutor lies in step-level help, which a learning app can partly copy."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "learning",
+    "id": "learning-stan-irt",
+    "title": "Stan User's Guide: Item-response theory models (1PL Rasch and multilevel 2PL)",
+    "authors": "Stan Development Team",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://mc-stan.org/docs/stan-users-guide/regression.html#item-response-models.section",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "learning app: scoring an exam simulation",
+      "learning app: exam simulation as data"
+    ],
+    "review": "main parts",
+    "review_note": "Read the section 'Item-response theory models' in full (data with missing answers, the 1PL Rasch model, identifiability, the multilevel 2PL model) and the repository LICENSE, from the GitHub source stan-dev/docs (src/stan-users-guide/regression.qmd, read 2026-12-17; copy kept unedited in sources/learning-stan-irt/). The other regression sections were skimmed.",
+    "credibility": 90,
+    "relevancy": 80,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Official documentation of Stan, a widely used statistics language; cites Gelman and Hill (2007).",
+      "relevancy": "Explains IRT, the model behind official exam scores, in a few equations; shows why a small simulation cannot copy it without calibration data.",
+      "impact": "Stan is widely used in applied statistics; numbers not checked."
+    },
+    "license": "text CC BY-ND 4.0; code BSD-3-Clause",
+    "license_evidence": "sources/learning-stan-irt/LICENSE.txt",
+    "quotes": [
+      {
+        "text": "Item-response theory (IRT) models the situation in which a number of students each answer one or more of a group of test questions.",
+        "file": "sources/learning-stan-irt/regression.qmd"
+      },
+      {
+        "text": "the posterior is fairly sensitive to the prior even with 400 students and 100 questions and only 25% missingness at random.",
+        "file": "sources/learning-stan-irt/regression.qmd"
+      }
+    ],
+    "key_points": [
+      "IRT has parameters for each student's ability and each question's difficulty; richer models add discrimination and a guessing chance.",
+      "Data are student-question pairs with a 0/1 correctness; not every student must answer every question.",
+      "1PL (Rasch): Pr(correct) = inverse-logit(ability - difficulty + mean ability).",
+      "Adding the same number to every ability and every difficulty gives the same predictions, so the model needs priors or constraints to be identified.",
+      "Even with 400 students and 100 questions, results depended noticeably on the priors; real use needs hierarchical priors.",
+      "The 2PL model adds a discrimination parameter per question, which says how sharply the question separates weak from strong students.",
+      "Inference: a small exam simulation should report a share of correct answers per section and label it 'not an official score' until it has enough answers to calibrate items."
+    ]
+  },
+  {
+    "area": "learning",
+    "id": "learning-cf-do-alarms",
+    "title": "Cloudflare Durable Objects: Alarms API",
+    "authors": "Cloudflare",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://developers.cloudflare.com/durable-objects/api/alarms/",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "learning app: exam timer on the server",
+      "learning app: the server decides time and score"
+    ],
+    "review": "full",
+    "review_note": "Read the whole page from the GitHub source cloudflare/cloudflare-docs (src/content/docs/durable-objects/api/alarms.mdx, production branch, read 2026-12-17; copy kept unedited in sources/learning-cf-do-alarms/): background, retries, the comparison with Cron Triggers, scheduling many events with one alarm, storage methods.",
+    "credibility": 95,
+    "relevancy": 82,
+    "impact": 70,
+    "evidence": {
+      "credibility": "Official Cloudflare documentation.",
+      "relevancy": "A server-side clock that closes a timed exam even when the student's device goes silent.",
+      "impact": "Part of the Durable Objects docs; numbers not checked."
+    },
+    "license": "CC BY 4.0",
+    "license_evidence": "cache/txt/license-pages/3-cloudflare-docs.txt",
+    "quotes": [
+      {
+        "text": "Alarms have guaranteed at-least-once execution and are retried automatically when the `alarm()` handler throws.",
+        "file": "sources/learning-cf-do-alarms/alarms.mdx"
+      }
+    ],
+    "key_points": [
+      "A Durable Object can schedule one alarm at a time with setAlarm(); at that time its alarm() handler runs.",
+      "Alarms run at least once; a failing handler is retried with exponential backoff from 2 seconds, up to 6 retries.",
+      "Alarms are finer grained than Cron Triggers, which have a per-account limit; each Durable Object can have its own alarm.",
+      "Many events can share one alarm: store the schedule, process due events in alarm(), then set the next alarm.",
+      "Because execution is at-least-once, the handler must be idempotent.",
+      "Inference: store the exam deadline on the server when the exam starts, and let an alarm close the attempt; never trust the device clock."
+    ]
+  },
+  {
+    "area": "learning",
+    "id": "learning-ink",
+    "title": "Writing with ink (inkle's narrative scripting language)",
+    "authors": "inkle Ltd (Joseph Humfrey, Jon Ingold)",
+    "year": 2025,
+    "type": "docs",
+    "url": "https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "learning app: games defined as data",
+      "learning app: game editor without code"
+    ],
+    "review": "main parts",
+    "review_note": "Read the introduction and Part One (content, comments, tags, choices, knots, diverts, branching, includes and stitches) of WritingWithInk.md from GitHub (master branch, read 2026-12-17; copy kept unedited in sources/learning-ink/), and the MIT license. Parts 2 to 4 (weave, variables, advanced flow) were skimmed by headings.",
+    "credibility": 80,
+    "relevancy": 72,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Documentation of an open-source language used in commercial games by its makers.",
+      "relevancy": "A worked example of game content as data that non-programmers write, with the engine deciding what each line may do.",
+      "impact": "Used in several well-known narrative games; numbers not checked."
+    },
+    "license": "MIT",
+    "license_evidence": "sources/learning-ink/LICENSE.txt",
+    "quotes": [
+      {
+        "text": "**ink** offers several features to enable non-technical writers to branch often, and play out the consequences of those branches, in both minor and major ways, without fuss.",
+        "file": "sources/learning-ink/WritingWithInk.md"
+      }
+    ],
+    "key_points": [
+      "ink marks up plain text with flow so that writers can build branching dialogue and stories.",
+      "The simplest script is just text; choices start with *, and the chosen line flows on.",
+      "Content is split into knots and stitches; diverts (->) jump between them; -> END stops the flow.",
+      "Hashtag tags pass extra information to the game without showing it to the player.",
+      "The compiler checks the script and warns about problems; the game engine then runs it.",
+      "Inference: a quiz or story game for children can be written as data by a teacher, validated on the server and run by a fixed engine, with no free code."
+    ]
+  },
+  {
+    "area": "learning",
+    "id": "learning-catsim",
+    "title": "catsim: computerized adaptive testing simulations in Python (README and Introduction to IRT and CAT)",
+    "authors": "Douglas De Rizzo Meneghetti, Plinio Thomaz Aquino Junior",
+    "year": 2025,
+    "type": "tool",
+    "url": "https://github.com/douglasrizzo/catsim",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "learning app: scoring an exam simulation",
+      "learning app: exam blueprint and sections"
+    ],
+    "review": "main parts",
+    "review_note": "Read the README and the documentation chapter 'Introduction' in full (sphinx/introduction.rst: latent traits, linear tests, CAT, the 4-parameter logistic model, information and standard error, the item matrix) from GitHub on 2026-12-17; copies kept unedited in sources/learning-catsim/ (BSD-3-Clause). The API pages were not opened.",
+    "credibility": 75,
+    "relevancy": 76,
+    "impact": 50,
+    "evidence": {
+      "credibility": "Open-source package with a peer-reviewed companion article; documentation cites Lord, Rasch and de Ayala.",
+      "relevancy": "A plain introduction to the IRT parameters and adaptive tests that national computer-based exams build on.",
+      "impact": "Niche research package; numbers not checked."
+    },
+    "license": "BSD-3-Clause",
+    "license_evidence": "sources/learning-catsim/LICENSE.txt",
+    "quotes": [
+      {
+        "text": "It is possible to see that an item is most informative when its difficulty parameter is close the examinee's ability.",
+        "file": "sources/learning-catsim/introduction.rst"
+      }
+    ],
+    "key_points": [
+      "Tests measure latent traits, such as knowledge, that cannot be observed directly.",
+      "Linear tests give everyone the same items: strong students waste time and weak students get frustrated.",
+      "Computerized adaptive testing (since the 1970s) re-estimates ability after each item and picks the next item to match it.",
+      "An item has discrimination (a), difficulty (b), pseudo-guessing (c) and upper asymptote (d); with c = 0 the 3PL model reduces to 2PL, and with equal a to 1PL.",
+      "An item is most informative near the student's ability; test information is the sum over items, and the standard error falls as more items are answered.",
+      "A CAT run needs an item bank, an initializer, an item selector, an ability estimator and a stopping rule (for example error below 0.4 or at most 20 items).",
+      "Inference: adaptive tests need calibrated item parameters; a new question bank should start with fixed forms and collect data first."
+    ]
+  },
+  {
+    "area": "learning",
+    "id": "learning-godot-resources",
+    "title": "Godot docs: Resources (data containers, custom Resource scripts)",
+    "authors": "Juan Linietsky, Ariel Manzur and the Godot community",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/resources.html",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "learning app: games defined as data",
+      "learning app: game editor without code"
+    ],
+    "review": "full",
+    "review_note": "Read the whole page from the GitHub source godotengine/godot-docs (tutorials/scripting/resources.rst, master branch, read 2026-12-17; copy kept unedited in sources/learning-godot-resources/ with the CC BY 3.0 LICENSE): nodes versus resources, external and built-in resources, load and preload, custom Resource scripts, and the warnings.",
+    "credibility": 95,
+    "relevancy": 76,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Official Godot documentation.",
+      "relevancy": "Shows how a Godot game keeps its content as data, and where that data may still carry code.",
+      "impact": "Part of the docs of a widely used open engine; numbers not checked."
+    },
+    "license": "CC BY 3.0",
+    "license_evidence": "sources/learning-godot-resources/LICENSE.txt",
+    "quotes": [
+      {
+        "text": "**Resources** are **data containers**. They don't\ndo anything on their own: instead, nodes use the data contained in resources.",
+        "file": "sources/learning-godot-resources/resources.rst"
+      }
+    ],
+    "key_points": [
+      "Nodes give behaviour (draw, simulate, lay out); resources are data containers that nodes use.",
+      "Anything Godot saves or loads from disk is a resource: scenes, images, scripts.",
+      "A resource loads only once; loading it again returns the same copy in memory.",
+      "load() reads at run time; preload() reads at compile time with a constant path.",
+      "Custom Resource scripts add typed properties, methods and signals, and save as text .tres (friendly to version control) or binary .res.",
+      "A .tres file stores the path of its script and loads that script when the file loads.",
+      "Inference: because resource files can pull in scripts, content downloaded at run time should be plain JSON that the app validates, not .tres files."
+    ]
+  },
+  {
+    "area": "learning",
+    "id": "learning-godot-saving",
+    "title": "Godot docs: Saving games (JSON and binary serialization)",
+    "authors": "Juan Linietsky, Ariel Manzur and the Godot community",
+    "year": 2026,
+    "type": "docs",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "learning app: keep answers offline and send them later",
+      "learning app: games that work offline"
+    ],
+    "review": "full",
+    "review_note": "Read the whole page from the GitHub source godotengine/godot-docs (tutorials/io/saving_games.rst, master branch, read 2026-12-17; copy kept unedited in sources/learning-godot-saving/ with the CC BY 3.0 LICENSE): the Persist group, serializing to JSON, saving and loading with FileAccess under user://, JSON limitations and binary serialization.",
+    "credibility": 95,
+    "relevancy": 72,
+    "impact": 70,
+    "evidence": {
+      "credibility": "Official Godot documentation.",
+      "relevancy": "How a Godot learning app can keep progress and unsent answers on the device between sessions.",
+      "impact": "Part of the docs of a widely used open engine; numbers not checked."
+    },
+    "license": "CC BY 3.0",
+    "license_evidence": "sources/learning-godot-saving/LICENSE.txt",
+    "quotes": [
+      {
+        "text": "For simple game state, JSON may work and it generates human-readable files that are easy to debug.",
+        "file": "sources/learning-godot-saving/saving_games.rst"
+      }
+    ],
+    "key_points": [
+      "First decide which objects to keep between sessions; the tutorial marks them with a 'Persist' group.",
+      "Each object returns a dictionary from a save function; the JSON helper class turns it into a string.",
+      "The file is written with FileAccess to user://savegame.save, one JSON object per line, and read back with JSON parse.",
+      "JSON files are larger than binary files and lack types such as Vector2, Vector3 and Color, so those must be converted by hand.",
+      "Binary serialization (store_var, get_var) gives smaller files and handles most Godot types.",
+      "Inference: keep unsent exam answers as small JSON lines with an id and a time, and delete each line only after the server confirms it."
+    ]
+  },
+  {
+    "area": "learning",
+    "id": "learning-embretson-reise-irt",
+    "title": "Item Response Theory for Psychologists",
+    "authors": "Susan E. Embretson, Steven P. Reise",
+    "year": 2000,
+    "type": "book",
+    "url": "https://www.routledge.com/Item-Response-Theory/Embretson-Reise/p/book/9780805828191",
+    "free": false,
+    "access": "paid",
+    "serves": [
+      "learning app: scoring an exam simulation"
+    ],
+    "review": "search results only",
+    "review_note": "Named from general knowledge; the publisher page was not opened (network closed on 2026-12-17). Scores provisional.",
+    "credibility": 88,
+    "relevancy": 62,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Standard textbook by two measurement researchers (provisional).",
+      "relevancy": "Deep reference for IRT scoring; more than a small exam simulation needs (provisional).",
+      "impact": "Much cited textbook; count not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "key_points": [],
+    "price": "not seen"
+  },
+  {
+    "area": "learning",
+    "id": "learning-koster-theory-of-fun",
+    "title": "A Theory of Fun for Game Design (2nd edition)",
+    "authors": "Raph Koster",
+    "year": 2013,
+    "type": "book",
+    "url": "https://www.theoryoffun.com/",
+    "free": false,
+    "access": "paid",
+    "serves": [
+      "learning app: games defined as data",
+      "learning app: check AI-drafted games"
+    ],
+    "review": "search results only",
+    "review_note": "Named from general knowledge; the book page was not opened (network closed on 2026-12-17). Scores provisional.",
+    "credibility": 75,
+    "relevancy": 66,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Known game designer; an essay book, not research (provisional).",
+      "relevancy": "Argues that fun is learning patterns, a useful lens for learning games (provisional).",
+      "impact": "Widely read in game design; numbers not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "key_points": [],
+    "price": "not seen"
+  }
+]

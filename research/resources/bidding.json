@@ -1,0 +1,1143 @@
+[
+  {
+    "id": "bidding-asker-cantillon-2008",
+    "title": "Properties of Scoring Auctions",
+    "authors": "John Asker, Estelle Cantillon",
+    "year": 2008,
+    "type": "paper",
+    "url": "https://pages.stern.nyu.edu/~jasker/Scoring.pdf",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "matching: score price and quality together",
+      "set tutor fees"
+    ],
+    "review": "main parts",
+    "review_note": "Read the NYU archive copy (cache/txt/bidding-asker-cantillon-2008/1-nyu-pdf.txt): abstract, introduction (examples, the two sets of results, related literature) and the definition of a scoring rule in section 2. The proofs were not read.",
+    "credibility": 92,
+    "relevancy": 76,
+    "impact": 58,
+    "evidence": {
+      "credibility": "Peer-reviewed theory paper (RAND Journal of Economics, 2008) by known auction economists.",
+      "relevancy": "Explains why a published score of price and quality beats price-only buying with a minimum quality; the concept behind scoring tutors by fee and ability.",
+      "impact": "Known in the procurement niche; citation count not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "We show that, from the buyer's perspective, scoring auctions strictly dominate price-only auctions with minimum quality standards.",
+        "file": "cache/txt/bidding-asker-cantillon-2008/1-nyu-pdf.txt"
+      }
+    ],
+    "key_points": [
+      "A scoring auction: the buyer publishes a scoring rule; suppliers offer a price and non-price attributes; the highest score wins.",
+      "Real examples: A+B bidding for US highway work (cost plus time weighted by a road user cost) and EU procurement on 'best economic value' with published weights.",
+      "When the score is linear in price, a supplier's many private traits reduce to one number (a 'pseudotype'), so the auction behaves like a standard one-dimensional auction.",
+      "For the buyer, scoring auctions strictly beat price-only auctions with minimum quality standards.",
+      "Open ascending scoring auctions weakly beat menu auctions and beauty contests; first-price menu auctions are always inefficient.",
+      "Inference: a published, linear score of fee and ability is simpler and fairer than a hidden judgement of each offer."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "bidding-castillo-wild-goose-chase",
+    "title": "Surge Pricing Solves the Wild Goose Chase",
+    "authors": "Juan Camilo Castillo, Dan Knoepfle, E. Glen Weyl",
+    "year": 2017,
+    "type": "paper",
+    "url": "https://www.microsoft.com/en-us/research/?p=391988",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "matching: travel time",
+      "matching: few tutors in an area"
+    ],
+    "review": "abstract only",
+    "review_note": "Read the abstract on the Microsoft Research page. The PDF links gave 404, and ssrn.com refused (403).",
+    "credibility": 86,
+    "relevancy": 72,
+    "impact": 58,
+    "evidence": {
+      "credibility": "Conference paper with Uber data, later in Management Science.",
+      "relevancy": "Shows how long trips to the customer use up supply when free drivers are few.",
+      "impact": "358 citations in OpenAlex for the 2017 paper, 142 for the later version."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "When supply is too low relative to demand, idle drivers end up being too thinly spread throughout a city, forcing matches between drivers and passengers that are far away from each other.",
+        "file": "cache/txt/bidding-castillo-wild-goose-chase/1-ms-page.txt"
+      }
+    ],
+    "key_points": [
+      "When free drivers are few, the app sends them to far customers.",
+      "Long pick-up trips take cars off the road and lower driver pay, so supply falls again.",
+      "The authors show evidence of this circle for Uber in Manhattan.",
+      "In their model only a very high price at all times avoids it without surge pricing."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "bidding-che-1993",
+    "title": "Design Competition through Multidimensional Auctions",
+    "authors": "Yeon-Koo Che",
+    "year": 1993,
+    "type": "paper",
+    "url": "https://ideas.repec.org/a/rje/randje/v24y1993iwinterp668-680.html",
+    "free": false,
+    "area": "bidding",
+    "serves": [
+      "matching: score tutors by price and ability",
+      "matching: weight of price against ability"
+    ],
+    "review": "public page only",
+    "review_note": "WebSearch only; RAND Journal of Economics 24(4): 668-680, behind JSTOR. Saw the abstract on IDEAS/RePEc and quotes in Asker and Cantillon. Content not used beyond the abstract.",
+    "credibility": 92,
+    "relevancy": 90,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Peer-reviewed, RAND Journal of Economics.",
+      "relevancy": "The founding model of a scoring auction with price and quality, the same shape as score = w x ability + (1-w) x price value.",
+      "impact": "Standard reference for scoring auctions; citation count not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Firms bid price and quality; a buyer-designed scoring rule ranks the bids.",
+      "Three formats: first score, second score, second preferred offer.",
+      "A buyer who can commit picks a scoring rule that under-rewards quality relative to its true utility (abstract)."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "bidding-clotfelter-ladd-vigdor-2007",
+    "title": "How and Why Do Teacher Credentials Matter for Student Achievement?",
+    "authors": "Charles T. Clotfelter, Helen F. Ladd, Jacob L. Vigdor",
+    "year": 2007,
+    "type": "paper",
+    "url": "https://www.nber.org/papers/w12828",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "score teachers: test scores and licences"
+    ],
+    "review": "main parts",
+    "review_note": "Read the ERIC copy (cache/txt/bidding-clotfelter-ladd-vigdor-2007/1-eric-pdf.txt): abstract, introduction, the experience results (section IV), the teacher test score results and the conclusion (section VI). Tables were skimmed.",
+    "credibility": 90,
+    "relevancy": 80,
+    "impact": 72,
+    "evidence": {
+      "credibility": "NBER/CALDER working paper with ten years of statewide North Carolina data and student fixed effects; later published in Economics of Education Review.",
+      "relevancy": "Tells which visible tutor credentials (experience, test scores, licence) predict learning, which an ability score of tutors needs.",
+      "impact": "Widely cited in teacher-quality research; exact count not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "We conclude that a teacher's experience, test scores and regular licensure all have positive effects on student achievement, with larger effects for math than for reading.",
+        "file": "cache/txt/bidding-clotfelter-ladd-vigdor-2007/1-eric-pdf.txt"
+      }
+    ],
+    "key_points": [
+      "Data: all teachers and students of North Carolina over ten years, with student fixed effects.",
+      "Experience helps: the gain rises to 0.092 to 0.119 standard deviations after 21-27 years, and more than half of it comes in the first couple of years.",
+      "Teacher test scores matter: teachers 2 or more SD above average raised gains by 0.068 SD; teachers 2 or more SD below reduced them by 0.062 SD.",
+      "National Board Certification identifies effective teachers but does not make them more effective.",
+      "Master's degrees obtained after 5 years of teaching go with slightly negative effects.",
+      "Effects are larger for maths than for reading.",
+      "Inference: in an ability score, the first two years of experience and a subject test say more than extra degrees."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "bidding-de-ree-2018-double-for-nothing",
+    "title": "Double for Nothing? Experimental Evidence on an Unconditional Teacher Salary Increase in Indonesia",
+    "authors": "Joppe de Ree, Karthik Muralidharan, Menno Pradhan, Halsey Rogers",
+    "year": 2018,
+    "type": "paper",
+    "url": "https://hdl.handle.net/10986/28987",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "score teachers: Indonesian certificate",
+      "set tutor fees: what higher pay changes"
+    ],
+    "review": "main parts",
+    "review_note": "Read the World Bank working paper copy (cache/txt/bidding-de-ree-2018-double-for-nothing/2-wb-pdf.txt): abstract, introduction with the design (120 treated of 360 schools, 20 districts) and the first-stage numbers. Results tables and section VI were skimmed only.",
+    "credibility": 95,
+    "relevancy": 80,
+    "impact": 62,
+    "evidence": {
+      "credibility": "Large randomized experiment across Indonesia, published in the Quarterly Journal of Economics (2018).",
+      "relevancy": "Indonesian evidence that more pay alone does not make existing teachers teach better; matters for how a marketplace sets tutor fees and rewards.",
+      "impact": "Well cited in development and teacher-pay research; count not checked."
+    },
+    "license": "CC BY 3.0 IGO",
+    "license_evidence": "https://openknowledge.worldbank.org/handle/10986/28987",
+    "quotes": [
+      {
+        "text": "The reform moved teacher salaries from the 50th to the 90th percentile of the college-graduate salary distribution.",
+        "file": "cache/txt/bidding-de-ree-2018-double-for-nothing/2-wb-pdf.txt"
+      }
+    ],
+    "key_points": [
+      "Indonesia permanently doubled the base pay of certified civil-service teachers; the reform moved them from the 50th to the 90th percentile of college-graduate pay.",
+      "The experiment gave all eligible teachers in 120 randomly chosen schools (of 360, in 20 districts) immediate access to the doubled pay.",
+      "Treatment raised the share of certified, paid teachers by 29 points after two years and 24 points after three years.",
+      "The pay rise raised satisfaction and lowered second jobs and financial stress.",
+      "Student learning did not improve after two or three years, and the estimate is precise enough to rule out even modest gains.",
+      "Inference: a higher fee alone does not buy better teaching; tie rewards to visible quality signals and keep checking learning."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "bidding-einav-2018-auctions-posted-prices",
+    "title": "Auctions versus Posted Prices in Online Markets",
+    "authors": "Liran Einav, Chiara Farronato, Jonathan Levin, Neel Sundaresan",
+    "year": 2018,
+    "type": "paper",
+    "url": "https://web.stanford.edu/~jdlevin/Papers/AFP.pdf",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "set prices: fixed fee or bidding"
+    ],
+    "review": "main parts",
+    "review_note": "Read the author PDF (cache/txt/bidding-einav-2018-auctions-posted-prices/0-author-pdf.txt): abstract, introduction with the main findings, the summary of sections 5 to 7 and the related literature. The model and estimation sections were not read.",
+    "credibility": 92,
+    "relevancy": 72,
+    "impact": 60,
+    "evidence": {
+      "credibility": "Peer-reviewed in the Journal of Political Economy (2018); data of all eBay listings 2003 to 2009.",
+      "relevancy": "Explains why most online markets use posted prices instead of auctions, which supports a fixed package price for families.",
+      "impact": "Known in industrial organization; count not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "By 2009, the discount had grown to over sixteen percent.",
+        "file": "cache/txt/bidding-einav-2018-auctions-posted-prices/0-author-pdf.txt"
+      }
+    ],
+    "key_points": [
+      "The choice between auction and posted price is a trade-off between price discovery and convenience.",
+      "On eBay, auctions are used more by inexperienced sellers and for unusual items; auction listings sell more often but at a discount.",
+      "The auction discount grew from within 5 percent in 2003 to over 16 percent in 2009.",
+      "In 2009, 42 percent of auction listings sold against 25 percent of posted-price listings.",
+      "The shift away from auctions came mostly from a fall in buyer demand for auctions, not from a change in sellers or items.",
+      "Inference: families want a known price; a marketplace can post a package price and do the price discovery on the tutor side."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "bidding-gale-shapley-1962",
+    "title": "College Admissions and the Stability of Marriage",
+    "authors": "David Gale, Lloyd S. Shapley",
+    "year": 1962,
+    "type": "paper",
+    "url": "https://www.rand.org/pubs/papers/P2240.html",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "matching: idea of a stable pair",
+      "matching: who proposes first"
+    ],
+    "review": "search results only",
+    "review_note": "Not opened. rand.org and apps.dtic.mil refused (403), archive.org did not answer. I read how the method works in the Nobel Prize 2012 public background (operations-nobel-2012-matching), not in the paper.",
+    "credibility": 95,
+    "relevancy": 74,
+    "impact": 90,
+    "evidence": {
+      "credibility": "Founding paper of matching theory; the 2012 economics prize rests on it.",
+      "relevancy": "Gives the idea of a stable pair; a one-sided pick by a family needs only part of it.",
+      "impact": "7,940 citations in OpenAlex (seen 16 Dec 2026)."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [],
+    "key_points": [
+      "A matching is stable when no student and no teacher would both prefer each other to the partner they have.",
+      "One side proposes, the other side keeps the best offer so far and rejects the rest.",
+      "The process ends when nobody wants to propose again (read in the Nobel text).",
+      "The old record says the proposing side gets its best stable result; I did not confirm this in an opened source."
+    ],
+    "raw": [],
+    "access": "blocked"
+  },
+  {
+    "id": "bidding-geofabrik-indonesia",
+    "title": "Geofabrik download server: OpenStreetMap extract for Indonesia (with East Timor)",
+    "authors": "Geofabrik GmbH, OpenStreetMap contributors",
+    "year": 2026,
+    "type": "dataset",
+    "url": "https://download.geofabrik.de/asia/indonesia.html",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "matching: travel time",
+      "matching: map data"
+    ],
+    "review": "main parts",
+    "review_note": "Read the description, the file list and the license line of the page. I did not download the data.",
+    "credibility": 86,
+    "relevancy": 82,
+    "impact": 70,
+    "evidence": {
+      "credibility": "Long-running distributor of OpenStreetMap data.",
+      "relevancy": "The usual input for a route engine that covers Indonesia.",
+      "impact": "Not checked."
+    },
+    "license": "ODbL 1.0",
+    "license_evidence": "https://download.geofabrik.de/asia/indonesia.html",
+    "quotes": [
+      {
+        "text": "This file was last modified 3 hours ago and contains all OSM data up to 5 hours ago. File size: 1.6 GB.",
+        "file": "cache/txt/bidding-geofabrik-indonesia/0-page.txt"
+      }
+    ],
+    "key_points": [
+      "The Indonesia file is 1.6 GB (indonesia-latest.osm.pbf) and was 3 hours old when I looked.",
+      "The extract includes East Timor.",
+      "Shapefiles are not offered for the whole country, only for sub-regions.",
+      "The public files hold no user names, because these count as personal data."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "bidding-graphhopper-docs",
+    "title": "GraphHopper documentation: routing API, isochrone and profiles",
+    "authors": "GraphHopper GmbH and contributors",
+    "year": null,
+    "type": "docs",
+    "url": "https://github.com/graphhopper/graphhopper/blob/master/docs/web/api-doc.md",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "matching: choose a routing engine (isochrones, motorcycles)",
+      "matching: 30-minute travel areas (isochrones)"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw: https://raw.githubusercontent.com/graphhopper/graphhopper/master/docs/web/api-doc.md (Isochrone section), .../docs/core/profiles.md (custom models), LICENSE.txt.",
+    "credibility": 95,
+    "relevancy": 72,
+    "impact": 75,
+    "evidence": {
+      "credibility": "The maker's own documentation.",
+      "relevancy": "An alternative routing engine with an isochrone endpoint and a motorcycle custom model.",
+      "impact": "Major open-source Java engine; stars not checked."
+    },
+    "license": "Apache-2.0",
+    "license_evidence": "https://raw.githubusercontent.com/graphhopper/graphhopper/master/LICENSE.txt",
+    "raw": [],
+    "key_points": [
+      "Endpoint /isochrone: profile, point, time_limit in seconds (default 600), buckets, reverse_flow.",
+      "reverse_flow=true answers 'who can reach this point in 30 minutes', the direction a tutor search needs.",
+      "Internal custom models include motorcycle.json, truck.json, bus.json and others."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "bidding-h3-docs",
+    "title": "H3 documentation: indexing and polygonToCells",
+    "authors": "Uber Technologies and H3 contributors",
+    "year": null,
+    "type": "docs",
+    "url": "https://h3geo.org/docs/",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "matching: find tutors inside a travel area",
+      "bidding constraint: index the candidate query"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw: https://raw.githubusercontent.com/uber/h3/master/website/docs/highlights/indexing.md, .../website/docs/api/regions.mdx (polygonToCells), .../website/docs/core-library/overview.md, LICENSE. h3geo.org itself not opened.",
+    "credibility": 95,
+    "relevancy": 60,
+    "impact": 85,
+    "evidence": {
+      "credibility": "The maker's own documentation.",
+      "relevancy": "An option to index teachers by cell so D1 reads fewer rows before the exact point-in-polygon test.",
+      "impact": "Used widely in industry geospatial work; stars not checked."
+    },
+    "license": "Apache-2.0",
+    "license_evidence": "https://raw.githubusercontent.com/uber/h3/master/LICENSE",
+    "raw": [],
+    "key_points": [
+      "H3 is a hierarchical hexagon index; each cell has about seven children (aperture 7).",
+      "polygonToCells returns the cells whose centroids lie inside a polygon.",
+      "Containment of children in parents is only approximate; use H3 as a pre-filter plus an exact point-in-polygon test."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "bidding-haeringer-2017",
+    "title": "Market Design: Auctions and Matching",
+    "authors": "Guillaume Haeringer",
+    "year": 2017,
+    "type": "book",
+    "url": "https://mitpress.mit.edu/9780262037549/market-design/",
+    "free": false,
+    "area": "bidding",
+    "serves": [
+      "matching: score tutors by price and ability",
+      "matching: assign tutors to students",
+      "matching: weight of price against ability"
+    ],
+    "review": "public page only",
+    "review_note": "Not opened; seen in search (MIT Press, ISBN 9780262037549, 392 pages; catalogue year 2017, retail date March 2018). Content not used. The MIT Press URL pattern was not opened.",
+    "credibility": 85,
+    "relevancy": 72,
+    "impact": 55,
+    "evidence": {
+      "credibility": "University press textbook by an economics professor.",
+      "relevancy": "Introductory, example-led coverage of both auctions and matching, the two halves of tutor matching by price and ability.",
+      "impact": "Course textbook; count not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Public description: simple auctions, eBay auctions, VCG, spectrum auctions, the basic matching model, school choice and kidney exchange, with light formal modelling."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "bidding-hanushek-rivkin-2010",
+    "title": "Generalizations about Using Value-Added Measures of Teacher Quality",
+    "authors": "Eric A. Hanushek, Steven G. Rivkin",
+    "year": 2010,
+    "type": "paper",
+    "url": "https://hanushek.stanford.edu/publications/generalizations-about-using-value-added-measures-teacher-quality",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "score teachers: which facts predict results"
+    ],
+    "review": "abstract only",
+    "review_note": "Read the summary on the author page (286 words). The page links a PDF that I did not open.",
+    "credibility": 92,
+    "relevancy": 86,
+    "impact": 72,
+    "evidence": {
+      "credibility": "Two leading authors, American Economic Review.",
+      "relevancy": "States directly that visible teacher facts do not show teacher quality.",
+      "impact": "1,123 citations in OpenAlex."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "Together these findings underscore explicitly that observed teacher characteristics do not represent teacher quality.",
+        "file": "cache/txt/bidding-hanushek-rivkin-2010/0-author-page.txt"
+      }
+    ],
+    "key_points": [
+      "Teachers differ a lot in how much their students learn.",
+      "Higher degrees, experience and licence test scores explain little of that difference.",
+      "Early experience is the exception.",
+      "The old record gives average effects of 0.11 SD (reading) and 0.15 SD (math); I did not see these numbers."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "bidding-horton-price-floors",
+    "title": "Price Floors and Employer Preferences: Evidence from a Minimum Wage Experiment",
+    "authors": "John J. Horton",
+    "year": 2025,
+    "type": "paper",
+    "url": "https://john-joseph-horton.com/papers/minimum_wage.pdf",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "set tutor fees: lowest allowed fee"
+    ],
+    "review": "main parts",
+    "review_note": "Read the author PDF of 2018 (cache/txt/bidding-horton-price-floors/2-author-pdf.txt): abstract and the whole introduction (design, sample, main results, equilibrium results). Also the AEA page (3-aea-page.txt) for the published version. Sections 5 to 7 were not read.",
+    "credibility": 93,
+    "relevancy": 82,
+    "impact": 50,
+    "evidence": {
+      "credibility": "Randomized experiment with nearly 160,000 job openings on an online labour platform; published in the American Economic Review 115(1), January 2025.",
+      "relevancy": "A minimum fee on a matching platform shifts hiring to the most productive workers; directly about fee floors for tutors.",
+      "impact": "Recent paper; count not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "Treated firms hired more productive workers, which can explain, in part, the reduction in hours-worked",
+        "file": "cache/txt/bidding-horton-price-floors/2-author-pdf.txt"
+      }
+    ],
+    "key_points": [
+      "Minimum hourly wages were randomly imposed on firms that posted jobs on an online labour market; the sample has nearly 160,000 job openings.",
+      "A higher minimum raised the wages of hired workers, reduced hiring a little and reduced hours worked a lot.",
+      "Firms facing a minimum hired more productive workers (more past earnings, higher past wages); this explains about half of the fall in hours.",
+      "After the platform imposed a market-wide minimum, firms still shifted to more productive workers.",
+      "Workers who had earned below the new minimum raised their bids and were then hired less often; they did not leave the market.",
+      "Inference: a fee floor for tutors protects pay but can push new tutors without a record out of the choice set."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "bidding-kane-rockoff-staiger-2008",
+    "title": "What Does Certification Tell Us About Teacher Effectiveness? Evidence from New York City",
+    "authors": "Thomas J. Kane, Jonah E. Rockoff, Douglas O. Staiger",
+    "year": 2008,
+    "type": "paper",
+    "url": "https://www.nber.org/papers/w12155",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "score teachers: certificates",
+      "matching: nobody checks the pair first"
+    ],
+    "review": "full",
+    "review_note": "Read the whole Education Next article 'Photo Finish' (cache/txt/bidding-kane-rockoff-staiger-2008/1-ednext.txt), the plain-language version of the study, including the box on the replication by Boyd et al. The NBER paper itself was refused (403).",
+    "credibility": 90,
+    "relevancy": 86,
+    "impact": 72,
+    "evidence": {
+      "credibility": "Peer-reviewed study (Economics of Education Review 2008) with about 10,000 New York City teachers; this record rests on the authors' own magazine summary.",
+      "relevancy": "Shows that certification says little about teaching effect while the spread inside each group is wide; key for scoring tutors by ability.",
+      "impact": "Widely cited in teacher-quality debates; count not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "Simply put, a teacher's certification status matters little for student learning.",
+        "file": "cache/txt/bidding-kane-rockoff-staiger-2008/1-ednext.txt"
+      },
+      {
+        "text": "the top quarter of elementary-school teachers improve student achievement in math by 33 percent of a standard deviation more than the bottom quarter of teachers do.",
+        "file": "cache/txt/bidding-kane-rockoff-staiger-2008/1-ednext.txt"
+      }
+    ],
+    "key_points": [
+      "Data: New York City, school years 1998-99 to 2004-05, grades 4 to 8, about 10,000 teachers in four groups.",
+      "Certification status matters little: Teach For America classes scored 2 percent of a standard deviation higher in maths; teaching fellows were 1 percent lower in reading.",
+      "Teachers improve a lot in their first three years: students of third-year teachers score 6 and 3 percent of a SD higher in maths and reading than those of first-year teachers.",
+      "Top-quarter elementary teachers raise maths by 33 percent of a SD more than bottom-quarter teachers; in middle school the gap is 20 percent.",
+      "That gap is about three times the novice-versus-experienced gap and more than ten times any effect of certification.",
+      "After five years about 50 percent of certified teachers and fellows remain, but only about 18 percent of Teach For America teachers.",
+      "Inference: judge tutors by measured results over time, not by papers; a new tutor needs a fair trial period."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "bidding-milgrom-2004",
+    "title": "Putting Auction Theory to Work",
+    "authors": "Paul Milgrom",
+    "year": 2004,
+    "type": "book",
+    "url": "https://doi.org/10.1017/CBO9780511813825",
+    "free": false,
+    "area": "bidding",
+    "serves": [
+      "matching: score tutors by price and ability"
+    ],
+    "review": "public page only",
+    "review_note": "Not opened. Cambridge University Press. The DOI URL is from memory and was not verified (search budget used up, cambridge.org blocked). Content not used.",
+    "credibility": 95,
+    "relevancy": 60,
+    "impact": 85,
+    "evidence": {
+      "credibility": "Graduate text by a 2020 prize winner in auction theory.",
+      "relevancy": "Auction design background; a marketplace with a standing fee does not run a live auction.",
+      "impact": "Standard reference; count not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Public description: auction theory applied to real designs such as spectrum auctions."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "bidding-nickow-2020-tutoring",
+    "title": "The Impressive Effects of Tutoring on PreK-12 Learning: A Systematic Review and Meta-Analysis of the Experimental Evidence",
+    "authors": "Andre Nickow, Philip Oreopoulos, Vincent Quan",
+    "year": 2020,
+    "type": "paper",
+    "url": "https://www.nber.org/papers/w27476",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "score teachers: who tutors well",
+      "sell: what tutoring can promise"
+    ],
+    "review": "main parts",
+    "review_note": "Read the J-PAL evidence review that summarizes the meta-analysis (cache/txt/bidding-nickow-2020-tutoring/1-jpal-review.txt): key lessons, methodology and inclusion rules, the table of effect sizes, the sections on tutor type, grade and subject, and timing. The NBER paper was refused (403).",
+    "credibility": 90,
+    "relevancy": 90,
+    "impact": 72,
+    "evidence": {
+      "credibility": "Meta-analysis of 96 randomized evaluations (NBER working paper 27476), summarized by J-PAL.",
+      "relevancy": "The core evidence that tutoring works and which tutors work best; the base of the whole business and of an ability score for tutors.",
+      "impact": "Much cited since 2020 in policy on catch-up tutoring; count not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "tutoring programs consistently lead to large improvements in learning outcomes for students, with an overall pooled effect size of 0.37 standard deviations.",
+        "file": "cache/txt/bidding-nickow-2020-tutoring/1-jpal-review.txt"
+      }
+    ],
+    "key_points": [
+      "96 randomized evaluations, mostly from high-income countries, pre-K to grade 12.",
+      "Pooled effect: 0.37 standard deviations, about moving a student from the 50th to nearly the 66th percentile.",
+      "By tutor type: teachers 0.50 SD (17 studies), paraprofessionals 0.40 (47), volunteers 0.21 (24), parents 0.23 (11).",
+      "Effects are strongest in early grades; reading tutoring works best in pre-K to grade 1, maths in grades 2 to 5.",
+      "Tutoring during the school day beats after-school tutoring, possibly because it surely happens.",
+      "Inference: trained, accountable tutors are worth a higher fee than casual helpers; check that each paid meeting really happens."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "bidding-ors-docs",
+    "title": "openrouteservice documentation: profiles and isochrones endpoint",
+    "authors": "HeiGIT / GIScience Heidelberg",
+    "year": null,
+    "type": "docs",
+    "url": "https://github.com/GIScience/openrouteservice/tree/main/docs",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "matching: choose a routing engine (isochrones, motorcycles)",
+      "matching: 30-minute travel areas (isochrones)",
+      "bidding design: rejected public ORS API"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw from a sparse clone (commit 72d30dd) and raw URLs: https://raw.githubusercontent.com/GIScience/openrouteservice/main/docs/run-instance/configuration/engine/profiles/index.md, .../docs/run-instance/configuration/endpoints/isochrones.md, .../docs/api-reference/endpoints/isochrones/index.md, .../docs/technical-details/tag-filtering.md, LICENSE. Searched all current docs for 'motorcycle' and 'scooter'.",
+    "credibility": 95,
+    "relevancy": 90,
+    "impact": 78,
+    "evidence": {
+      "credibility": "The maker's own documentation in the source repository.",
+      "relevancy": "Checks whether OpenRouteService has a motorcycle profile for 30-minute travel areas.",
+      "impact": "Widely used open routing service with a public API; stars not checked."
+    },
+    "license": "GPL-3.0",
+    "license_evidence": "https://raw.githubusercontent.com/GIScience/openrouteservice/main/LICENSE",
+    "raw": [
+      {
+        "file": "sources/bidding-ors-docs/engine-profiles-index.md",
+        "from": "https://raw.githubusercontent.com/GIScience/openrouteservice/main/docs/run-instance/configuration/engine/profiles/index.md",
+        "what": "ors.engine.profiles (encoder names)"
+      },
+      {
+        "file": "sources/bidding-ors-docs/endpoints-isochrones-config.md",
+        "from": "https://raw.githubusercontent.com/GIScience/openrouteservice/main/docs/run-instance/configuration/endpoints/isochrones.md",
+        "what": "ors.endpoints.isochrones (limits)"
+      },
+      {
+        "file": "sources/bidding-ors-docs/api-reference-isochrones.md",
+        "from": "https://raw.githubusercontent.com/GIScience/openrouteservice/main/docs/api-reference/endpoints/isochrones/index.md",
+        "what": "Isochrones endpoint"
+      },
+      {
+        "file": "sources/bidding-ors-docs/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/GIScience/openrouteservice/main/LICENSE",
+        "what": "GNU GPL v3"
+      }
+    ],
+    "key_points": [
+      "The allowed encoder_name values are driving-car, driving-hgv, cycling-regular, cycling-mountain, cycling-road, cycling-electric, foot-walking, foot-hiking, wheelchair and public-transport (experimental).",
+      "No motorcycle or scooter encoder exists; the current docs mention neither.",
+      "The isochrones endpoint returns GeoJSON polygons and takes the same profile options as directions.",
+      "Self-host defaults: maximum_locations 2, maximum_intervals 1, maximum_range_time_default 18000 s.",
+      "The server is GPL-3.0; a self-hosted copy keeps coordinates in-house."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "bidding-osrm-docs",
+    "title": "OSRM HTTP server documentation and profiles",
+    "authors": "Project OSRM contributors",
+    "year": null,
+    "type": "docs",
+    "url": "https://github.com/Project-OSRM/osrm-backend/blob/master/docs/http.md",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "matching: choose a routing engine (isochrones, motorcycles)",
+      "matching: 30-minute travel areas (isochrones)"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw: https://raw.githubusercontent.com/Project-OSRM/osrm-backend/master/docs/http.md (service list, table service), profiles/car.lua header, LICENSE.TXT; checked that profiles/bicycle.lua and foot.lua exist and motorcycle.lua does not (HTTP 404).",
+    "credibility": 95,
+    "relevancy": 65,
+    "impact": 85,
+    "evidence": {
+      "credibility": "The maker's own documentation.",
+      "relevancy": "An alternative routing engine, but without an isochrone service.",
+      "impact": "Very widely used routing engine; stars not checked."
+    },
+    "license": "BSD-2-Clause",
+    "license_evidence": "https://raw.githubusercontent.com/Project-OSRM/osrm-backend/master/LICENSE.TXT",
+    "raw": [],
+    "key_points": [
+      "Services: route, nearest, table, match, trip, tile. No isochrone service.",
+      "The table service gives a duration matrix (one-to-many), the pattern of the archived Valhalla matrix client.",
+      "Shipped profiles are car, bicycle and foot (Lua); no motorcycle profile file in the repository."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "bidding-papay-kraft-2015",
+    "title": "Productivity Returns to Experience in the Teacher Labor Market: Methodological Challenges and New Evidence on Long-Term Career Improvement",
+    "authors": "John P. Papay, Matthew A. Kraft",
+    "year": 2015,
+    "type": "paper",
+    "url": "https://doi.org/10.1016/j.jpubeco.2015.02.008",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "score teachers: experience"
+    ],
+    "review": "search results only",
+    "review_note": "Not opened: scholar.harvard.edu refused (403), and OpenAlex lists no free copy. The key points come from the old record.",
+    "credibility": 88,
+    "relevancy": 82,
+    "impact": 62,
+    "evidence": {
+      "credibility": "Peer-reviewed, Journal of Public Economics.",
+      "relevancy": "Bears on how many years of experience should count in a score.",
+      "impact": "472 citations in OpenAlex."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [],
+    "key_points": [
+      "The study follows the same teachers over time (from the old record).",
+      "Teachers keep improving after the first years (from the old record).",
+      "The shape of the curve depends on the assumptions of the method (from the old record)."
+    ],
+    "raw": [],
+    "access": "blocked"
+  },
+  {
+    "id": "bidding-rank-reversal",
+    "title": "Rank reversals in decision-making",
+    "authors": "Wikipedia contributors",
+    "year": 2026,
+    "type": "website",
+    "url": "https://en.wikipedia.org/wiki/Rank_reversals_in_decision-making",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "matching: fair scoring formula"
+    ],
+    "review": "full",
+    "review_note": "Read the whole Wikipedia article (cache/txt/bidding-rank-reversal/0-wiki.txt): definition, the five types, the methods that show them (AHP, TOPSIS, ELECTRE, WSM, WPM) and the car example.",
+    "credibility": 55,
+    "relevancy": 76,
+    "impact": 45,
+    "evidence": {
+      "credibility": "Encyclopedia article with references to Triantaphyllou and Belton and Gear; not peer-reviewed.",
+      "relevancy": "A weighted score of tutors can change the order of two tutors when a third is added or removed; the test to run on any scoring rule.",
+      "impact": "Niche topic in decision science."
+    },
+    "license": "CC BY-SA 4.0 (usual Wikipedia text license; not read on the page)",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "a rank reversal is a change in the rank ordering of the preferability of alternative possible decisions when, for example, the method of choosing changes or the set of other available alternatives changes.",
+        "file": "cache/txt/bidding-rank-reversal/0-wiki.txt"
+      }
+    ],
+    "key_points": [
+      "A rank reversal: the order of two options changes when the method changes or when another option is added or removed.",
+      "Belton and Gear (1983) first showed it in AHP: adding a copy of a non-best option changed the best option.",
+      "Five types: add a copy, replace with a worse option, split into pairs, pairs that contradict each other (A>B, B>C, C>A), and different formulas on the same data.",
+      "AHP, TOPSIS and ELECTRE and their additive variants show these reversals; the weighted product model avoids the first types.",
+      "Inference: if tutor scores are normalised against the current candidates (for example dividing by the highest fee in the list), the order of two tutors can flip; normalise against fixed bounds instead."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "bidding-rockoff-2004",
+    "title": "The Impact of Individual Teachers on Student Achievement: Evidence from Panel Data",
+    "authors": "Jonah E. Rockoff",
+    "year": 2004,
+    "type": "paper",
+    "url": "https://econwpa.ub.uni-muenchen.de/econ-wp/pe/papers/0304/0304002.pdf",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "score teachers: experience"
+    ],
+    "review": "main parts",
+    "review_note": "Read the EconWPA copy of the working paper (cache/txt/bidding-rockoff-2004/1-econwpa-pdf.txt): abstract, introduction, the identification of experience effects (section 3), the experience results around figures 2 and 3, and the conclusion. Tables were skimmed.",
+    "credibility": 92,
+    "relevancy": 82,
+    "impact": 80,
+    "evidence": {
+      "credibility": "Peer-reviewed in the American Economic Review (2004), panel data with teacher fixed effects.",
+      "relevancy": "Shows large differences between teachers that credentials do not capture; supports scoring tutors by results.",
+      "impact": "A classic of the teacher value-added literature; count not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "a one standard deviation increase in teacher quality raises reading and math test scores by approximately .20 and .24 standard deviations, respectively",
+        "file": "cache/txt/bidding-rockoff-2004/1-econwpa-pdf.txt"
+      }
+    ],
+    "key_points": [
+      "Panel data of two New Jersey districts with teacher fixed effects and student fixed effects.",
+      "One SD of teacher quality raises reading by about 0.20 SD and maths by about 0.24 SD.",
+      "Ten years of experience raise reading scores by about 0.20 SD (about 4 NCE points); most gains come in the first years.",
+      "Many observable teacher traits do not relate to quality.",
+      "Conclusion: rewarding performance may work better than recruiting by credentials.",
+      "Inference: an ability score should lean on observed results (tests, retention, reviews) more than on degrees."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "bidding-roth-2008-market-design",
+    "title": "What Have We Learned from Market Design?",
+    "authors": "Alvin E. Roth",
+    "year": 2008,
+    "type": "paper",
+    "url": "https://www.nber.org/papers/w13530",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "matching: few tutors at the start",
+      "matching: offer speed",
+      "matching: honest answers"
+    ],
+    "review": "main parts",
+    "review_note": "Read the Harvard DASH copy (cache/txt/bidding-roth-2008-market-design/1-dash-pdf.txt): abstract, introduction with the five lessons, the medical clearinghouse section (Roth-Peranson algorithm), the New York City school choice section with its numbers, and the start of section 7 (Discussion). Kidney exchange and the economists' job market were skimmed.",
+    "credibility": 94,
+    "relevancy": 88,
+    "impact": 72,
+    "evidence": {
+      "credibility": "Hahn Lecture by a Nobel laureate, peer-reviewed in The Economic Journal 118 (2008).",
+      "relevancy": "Thickness, congestion and safety are the three tests that any small matching marketplace must pass; it teaches the concepts behind tutor matching.",
+      "impact": "Classic of applied market design; citation count not checked in this session."
+    },
+    "license": "unknown (OpenAlex lists CC BY for the Harvard repository copy; not confirmed)",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "To work well, marketplaces have to provide thickness, i.e. they need to attract a large enough proportion of the potential participants in the market",
+        "file": "cache/txt/bidding-roth-2008-market-design/1-dash-pdf.txt"
+      },
+      {
+        "text": "approximately 30,000 students had been assigned to a school that was nowhere on their choice list.",
+        "file": "cache/txt/bidding-roth-2008-market-design/1-dash-pdf.txt"
+      }
+    ],
+    "key_points": [
+      "A marketplace works when it is thick (enough participants come), uncongested (there is time to consider enough options) and safe and simple (people do not gain by going around it or by gaming it).",
+      "Two more lessons: some transactions are repugnant, which limits design; and experiments help to test a design before use.",
+      "The Roth-Peranson algorithm of the US medical match is a modified student-proposing deferred acceptance (Gale-Shapley) algorithm; since 1998 it has been adopted by over three dozen labour clearinghouses.",
+      "In the old New York City high school process, about 90,000 to 100,000 students could list at most 5 of over 500 programs; about 30,000 ended at a school that was nowhere on their list.",
+      "After the stable clearinghouse started in 2003, only about 3,000 students a year needed an administrative assignment, down from 30,000.",
+      "Boston changed its system because the old one did not make it safe for families to state their true preferences.",
+      "Inference: a small tutoring marketplace must first make the market thick (enough tutors near each family) before clever matching rules matter."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "bidding-roth-sotomayor-1990",
+    "title": "Two-Sided Matching: A Study in Game-Theoretic Modeling and Analysis",
+    "authors": "Alvin E. Roth, Marilda A. Oliveira Sotomayor",
+    "year": 1990,
+    "type": "book",
+    "url": "https://doi.org/10.1017/CCOL052139015X",
+    "free": false,
+    "area": "bidding",
+    "serves": [
+      "matching: assign tutors to students"
+    ],
+    "review": "public page only",
+    "review_note": "Not opened. Econometric Society Monographs, Cambridge University Press. The DOI URL is from memory and was not verified (search budget used up, cambridge.org blocked). Content not used.",
+    "credibility": 95,
+    "relevancy": 55,
+    "impact": 85,
+    "evidence": {
+      "credibility": "The standard monograph of the field.",
+      "relevancy": "Deep theory of two-sided matching; a small marketplace that offers a choice does not run a full stable match.",
+      "impact": "Standard reference; count not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Public description: the formal theory of stable matching, one-to-one and many-to-one, with strategic questions."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "bidding-roth-who-gets-what",
+    "title": "Who Gets What - and Why: The New Economics of Matchmaking and Market Design",
+    "authors": "Alvin E. Roth",
+    "year": 2015,
+    "type": "book",
+    "url": "https://openlibrary.org/isbn/9780544291133",
+    "free": false,
+    "area": "bidding",
+    "serves": [
+      "matching: assign tutors to students",
+      "matching: candidate list for customer service",
+      "matching: few tutors at the start"
+    ],
+    "review": "public page only",
+    "review_note": "Not opened. Houghton Mifflin Harcourt, 2015. The ISBN URL is from memory and was not verified (search budget used up). Content not used.",
+    "credibility": 85,
+    "relevancy": 70,
+    "impact": 75,
+    "evidence": {
+      "credibility": "Book for a general audience by the 2012 prize winner.",
+      "relevancy": "Plain-language entry to thickness, congestion and safety for the person who designs a matching market.",
+      "impact": "Widely read; count not checked."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "raw": [],
+    "key_points": [
+      "Public description: an accessible account of matching markets such as school choice, kidney exchange and labour markets."
+    ],
+    "access": "paid"
+  },
+  {
+    "id": "bidding-scheibehenne-2010-choice-overload",
+    "title": "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload",
+    "authors": "Benjamin Scheibehenne, Rainer Greifeneder, Peter M. Todd",
+    "year": 2010,
+    "type": "paper",
+    "url": "https://archive-ouverte.unige.ch/unige:76440",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "matching: offer a choice of two"
+    ],
+    "review": "abstract only",
+    "review_note": "Read the abstract on the University of Geneva repository page. The old PDF address gives 404; the Basel repository copy did not open.",
+    "credibility": 90,
+    "relevancy": 86,
+    "impact": 74,
+    "evidence": {
+      "credibility": "Peer-reviewed meta-analysis of 50 experiments.",
+      "relevancy": "Tests the claim that fewer options always help.",
+      "impact": "1,374 citations in OpenAlex."
+    },
+    "license": "all rights reserved",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "In a meta‐analysis of 63 conditions from 50 published and unpublished experiments (N = 5,036), we found a mean effect size of virtually zero but considerable variance between studies.",
+        "file": "cache/txt/bidding-scheibehenne-2010-choice-overload/1-unige-page.txt"
+      }
+    ],
+    "key_points": [
+      "The study joins 63 conditions from 50 experiments with 5,036 people.",
+      "The mean effect of more options is virtually zero.",
+      "Results differ a lot between studies.",
+      "The authors found no condition that is sufficient for choice overload."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "bidding-singh-joachims-2018",
+    "title": "Fairness of Exposure in Rankings",
+    "authors": "Ashudeep Singh, Thorsten Joachims",
+    "year": 2018,
+    "type": "paper",
+    "url": "https://arxiv.org/abs/1802.07281",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "matching: spread students over tutors"
+    ],
+    "review": "main parts",
+    "review_note": "Read the arXiv version (cache/txt/bidding-singh-joachims-2018/0-arxiv-pdf.txt): abstract, introduction with the three examples (the job applicant example in full) and the framework section with the doubly stochastic matrix. The experiments were skimmed.",
+    "credibility": 90,
+    "relevancy": 80,
+    "impact": 70,
+    "evidence": {
+      "credibility": "Peer-reviewed at KDD 2018 by Cornell researchers.",
+      "relevancy": "Showing families a short list of tutors allocates exposure; small score gaps can give one group far less exposure.",
+      "impact": "Founding paper of fairness of exposure in ranking; count not checked."
+    },
+    "license": "not stated in the parts I read",
+    "license_evidence": "not checked",
+    "quotes": [
+      {
+        "text": "will get 30% less exposure – even though the average difference",
+        "file": "cache/txt/bidding-singh-joachims-2018/0-arxiv-pdf.txt"
+      }
+    ],
+    "key_points": [
+      "A ranking allocates exposure, and exposure falls with position (for example 1/log(1+j) as in DCG).",
+      "Example: 3 male and 3 female applicants with relevance 0.80-0.78 against 0.77-0.75; ranking by relevance gives the women 30 percent less exposure for a 0.03 gap.",
+      "The paper ranks with a probabilistic policy (a doubly stochastic matrix) that maximizes utility under a fairness constraint.",
+      "Constraints can express demographic parity, disparate treatment and disparate impact.",
+      "Inference: when a marketplace shows a family two tutors, near-equal tutors should rotate in the top places, or new tutors never get a first student."
+    ],
+    "raw": [],
+    "access": "open"
+  },
+  {
+    "id": "bidding-turf-pip-distance",
+    "title": "Turf.js: booleanPointInPolygon and distance",
+    "authors": "Turf.js contributors",
+    "year": null,
+    "type": "docs",
+    "url": "https://github.com/Turfjs/turf",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "matching: find tutors inside a travel area",
+      "matching: distance and travel-time checks",
+      "bidding constraint: geometry in code"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw: https://raw.githubusercontent.com/Turfjs/turf/master/packages/turf-boolean-point-in-polygon/README.md and index.ts, .../packages/turf-distance/README.md and index.ts, LICENSE.",
+    "credibility": 90,
+    "relevancy": 72,
+    "impact": 80,
+    "evidence": {
+      "credibility": "The library's own docs and source.",
+      "relevancy": "Gives the two geometry operations (point in area, distance) that server code needs for travel areas.",
+      "impact": "Widely used JavaScript geospatial library; downloads not checked."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/Turfjs/turf/master/LICENSE",
+    "raw": [],
+    "key_points": [
+      "booleanPointInPolygon works for convex and concave Polygon or MultiPolygon and handles holes; ignoreBoundary is an option.",
+      "It wraps the package point-in-polygon-hao.",
+      "distance uses the haversine formula to account for the curvature of the Earth."
+    ],
+    "access": "open"
+  },
+  {
+    "id": "bidding-valhalla-docs",
+    "title": "Valhalla documentation: Isochrone API and route costing models",
+    "authors": "Valhalla contributors",
+    "year": null,
+    "type": "docs",
+    "url": "https://github.com/valhalla/valhalla/tree/master/docs/docs",
+    "free": true,
+    "area": "bidding",
+    "serves": [
+      "matching: choose a routing engine (isochrones, motorcycles)",
+      "matching: 30-minute travel areas (isochrones)",
+      "matching: distance and travel-time checks",
+      "stack: archive/valhalla"
+    ],
+    "review": "main parts",
+    "review_note": "Read raw: https://raw.githubusercontent.com/valhalla/valhalla/master/docs/docs/api/isochrone.md (inputs, outputs), .../docs/docs/api/route/api-reference.md (costing models, motor_scooter and motorcycle options), .../docs/docs/contributing/architecture/thor/isochrones.md, .../scripts/valhalla_build_config (isochrone limits), and COPYING.",
+    "credibility": 95,
+    "relevancy": 95,
+    "impact": 80,
+    "evidence": {
+      "credibility": "The maker's own documentation in the source repository.",
+      "relevancy": "Answers the routing question directly: isochrone endpoint, motorcycle and motor_scooter costing.",
+      "impact": "Major open routing engine (Mapzen origin); stars not checked (GitHub API blocked)."
+    },
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/valhalla/valhalla/master/COPYING",
+    "raw": [
+      {
+        "file": "sources/bidding-valhalla-docs/isochrone.md",
+        "from": "https://raw.githubusercontent.com/valhalla/valhalla/master/docs/docs/api/isochrone.md",
+        "what": "Isochrone & isodistance API reference"
+      },
+      {
+        "file": "sources/bidding-valhalla-docs/route-api-reference.md",
+        "from": "https://raw.githubusercontent.com/valhalla/valhalla/master/docs/docs/api/route/api-reference.md",
+        "what": "Turn-by-turn API reference (costing models and options)"
+      },
+      {
+        "file": "sources/bidding-valhalla-docs/thor-isochrones.md",
+        "from": "https://raw.githubusercontent.com/valhalla/valhalla/master/docs/docs/contributing/architecture/thor/isochrones.md",
+        "what": "How isochrones are built (thor)"
+      },
+      {
+        "file": "sources/bidding-valhalla-docs/LICENSE.txt",
+        "from": "https://raw.githubusercontent.com/valhalla/valhalla/master/COPYING",
+        "what": "MIT license"
+      }
+    ],
+    "key_points": [
+      "Endpoint /isochrone takes locations, a costing and up to 4 contours by default; each contour has time in minutes or distance in km.",
+      "polygons=true returns Polygon or MultiPolygon; the default returns lines. denoise (default 1) keeps only the largest contour.",
+      "reverse=true gives the area from which the location can be reached in the time: the right direction for teachers travelling to a student.",
+      "Isochrones use every costing model of the route service, including motor_scooter and motorcycle.",
+      "motor_scooter: top_speed 20-120 km/h, default 45 km/h; avoids higher-class roads by default.",
+      "motorcycle is marked BETA; it defaults to higher-class roads.",
+      "Default service limits in valhalla_build_config: max_contours 4, max_time_contour 120 minutes, max_distance_contour 200 km.",
+      "Method: a Dijkstra expansion marks a 2-D grid with travel times, then a contouring method draws the lines."
+    ],
+    "access": "open"
+  },
+  {
+    "area": "bidding",
+    "id": "bidding-matching-lib",
+    "title": "matching: a Python package for solving matching games (stable marriage, hospital-resident, student allocation, roommates)",
+    "authors": "Henry Wilde, Vincent Knight, Jonathan Gillard",
+    "year": 2024,
+    "type": "tool",
+    "url": "https://github.com/daffidwilde/matching",
+    "free": true,
+    "access": "open",
+    "serves": [
+      "matching: assign tutors to students",
+      "matching: few tutors at the start"
+    ],
+    "review": "full",
+    "review_note": "Read the whole README on GitHub (main branch, read 2026-12-17; copy kept unedited in sources/bidding-matching-lib/ with the MIT LICENSE): the four game types, a solved stable marriage example, the Matching and Player objects, and the note on performance. The online documentation and the JOSS paper were not opened.",
+    "credibility": 78,
+    "relevancy": 74,
+    "impact": 55,
+    "evidence": {
+      "credibility": "Open-source package with a peer-reviewed software paper in the Journal of Open Source Software (2020).",
+      "relevancy": "Runs the Gale-Shapley family of algorithms on small examples, to test whether stable matching would help a tutor marketplace.",
+      "impact": "Niche package; numbers not checked."
+    },
+    "license": "MIT",
+    "license_evidence": "sources/bidding-matching-lib/LICENSE.txt",
+    "quotes": [
+      {
+        "text": "Matching games allow for the allocation of resources and partnerships in a fair way.",
+        "file": "sources/bidding-matching-lib/README.md"
+      }
+    ],
+    "key_points": [
+      "A matching game has two sets of players, each with preferences over members of the other set; the goal is a mapping where everyone is happy enough.",
+      "The package solves four games: stable marriage, hospital-resident (with capacities), student allocation and stable roommates.",
+      "Example: suitors A, B, C and reviewers D, E, F with ranked lists give the stable matching {A: E, B: D, C: F}.",
+      "The hospital-resident game takes capacities, which fits tutors who can take several students.",
+      "A hospital-resident instance with 400 applicants and 20 hospitals solves in under a tenth of a second.",
+      "Inference: with few tutors, a stable match matters less than thickness; test the algorithm on real preference lists before building it in."
+    ]
+  }
+]

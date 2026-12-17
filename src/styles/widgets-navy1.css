@@ -1,1 +1,102 @@
-/* Styles of the interactive parts in navy1.jsx */
+/* Styles of the interactive parts in navy1.jsx (business, marketing, sales, operations). */
+
+/* unit */
+.unit-split { display: flex; gap: 2px; margin: 0 0 12px; min-height: 58px; font-size: 0.82rem; }
+.unit-part { display: flex; flex-direction: column; justify-content: center; padding: 6px 8px; min-width: 0; overflow: hidden; color: #fff; flex-basis: 0; }
+.unit-part b { font-weight: 700; white-space: nowrap; }
+.unit-part span { line-height: 1.2; overflow: hidden; text-overflow: ellipsis; }
+.unit-fee { background: var(--c1); }
+.unit-other { background: var(--c4); color: #17233c; }
+.unit-margin { background: var(--c3); }
+.unit-loss { background: var(--red); }
+.unit-line { fill: none; stroke: var(--c1); stroke-width: 2.5; }
+.unit-be { stroke: var(--grey); stroke-dasharray: 4 4; }
+.unit-lab { fill: var(--muted); font-size: 12px; }
+.unit-dot { fill: var(--c3); stroke: var(--panel); stroke-width: 2; }
+.unit-dot.neg { fill: var(--red); }
+
+/* cash */
+.cash-zero { stroke: var(--ink); stroke-width: 1; }
+.cash-book { fill: none; stroke: var(--c2); stroke-width: 2.5; stroke-dasharray: 6 4; }
+.cash-bank { fill: none; stroke: var(--c1); stroke-width: 2.5; }
+.cash-pt { fill: var(--c1); }
+.cash-pt.neg { fill: var(--red); }
+
+/* density */
+.density-map { width: 100%; margin-bottom: 8px; }
+.density-map svg { display: block; }
+.density-town { fill: var(--page); stroke: var(--line); stroke-width: 1.5; }
+.density-town.ok { stroke: var(--c3); stroke-width: 2.5; }
+.density-tutor { fill: none; stroke: var(--grey); stroke-width: 1.2; }
+.density-tutor.fit { fill: var(--c3); stroke: var(--c3); }
+.density-req { fill: var(--c2); }
+.density-curve { fill: none; stroke: var(--c1); stroke-width: 2.5; }
+.density-now { fill: var(--c2); stroke: var(--panel); stroke-width: 2; }
+
+/* funnel */
+.funnel-hint { color: var(--muted); font-size: 0.85rem; margin: 6px 0 0; }
+
+/* lifetime */
+.lifetime-bar { fill: var(--c1); opacity: 0.8; }
+.lifetime-cum { fill: none; stroke: var(--c2); stroke-width: 2.5; }
+.lifetime-cac { stroke: var(--red); stroke-width: 2; stroke-dasharray: 6 4; }
+.lifetime-lab { fill: var(--red); font-size: 12px; }
+
+/* negotiation */
+.negotiation-line { width: 100%; }
+.negotiation-line svg { display: block; }
+.negotiation-fam { fill: var(--c1); opacity: 0.85; }
+.negotiation-firm { fill: var(--c2); opacity: 0.85; }
+.negotiation-zone { fill: none; stroke: var(--c3); stroke-width: 3; }
+.negotiation-zlab { fill: var(--ink); font-size: 13px; font-weight: 700; paint-order: stroke; stroke: var(--panel); stroke-width: 4px; }
+.negotiation-lab { fill: var(--ink); font-size: 12.5px; }
+.negotiation-tick { stroke: var(--muted); }
+
+/* reply */
+.reply-curve { fill: none; stroke: var(--c1); stroke-width: 2.5; }
+.reply-pub { fill: var(--c2); stroke: var(--panel); stroke-width: 2; }
+.reply-now { stroke: var(--grey); stroke-dasharray: 4 4; }
+.reply-dot { fill: var(--c1); stroke: var(--panel); stroke-width: 2; }
+
+/* queue */
+.queue-now { fill: none; stroke: var(--c1); stroke-width: 2.5; }
+.queue-more { fill: none; stroke: var(--c3); stroke-width: 2; stroke-dasharray: 6 4; }
+.queue-cap { stroke: var(--grey); stroke-dasharray: 3 4; }
+.queue-dot { fill: var(--c2); stroke: var(--panel); stroke-width: 2; }
+
+/* bottleneck */
+.bottleneck-pic { width: 100%; }
+.bottleneck-pic svg { display: block; }
+.bottleneck-bar { fill: var(--c1); opacity: 0.45; }
+.bottleneck-bar.min { fill: var(--c2); opacity: 0.9; }
+.bottleneck-flow { fill: var(--c3); opacity: 0.85; }
+.bottleneck-lab { fill: var(--ink); font-size: 12.5px; }
+.bottleneck-num { fill: var(--muted); font-size: 12px; }
+.bottleneck-dem { stroke: var(--ink); stroke-width: 2; stroke-dasharray: 5 3; }
+
+/* bullwhip */
+.bullwhip-d { fill: none; stroke: var(--c1); stroke-width: 2.5; }
+.bullwhip-1 { fill: none; stroke: var(--c2); stroke-width: 2; }
+.bullwhip-2 { fill: none; stroke: var(--c3); stroke-width: 2; }
+
+/* buffer */
+.buffer-curve { fill: none; stroke: var(--ink); stroke-width: 2; }
+.buffer-short { fill: var(--c2); opacity: 0.55; }
+.buffer-s { stroke: var(--c1); stroke-width: 2.5; }
+.buffer-best { stroke: var(--c3); stroke-width: 2; stroke-dasharray: 6 4; }
+
+/* route */
+.route-pick { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.route-pick button { font: inherit; padding: 6px 10px; border: 1px solid var(--line); background: var(--page); color: var(--ink); border-radius: 4px; cursor: pointer; min-height: 36px; }
+.route-pick button:disabled { opacity: 0.45; cursor: default; }
+.route-pick button:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+.route-map { width: 100%; }
+.route-map svg { display: block; }
+.route-mine { fill: none; stroke: var(--c1); stroke-width: 3; }
+.route-best { fill: none; stroke: var(--c3); stroke-width: 6; opacity: 0.5; }
+.route-start { fill: var(--ink); }
+.route-home { fill: var(--page); stroke: var(--grey); stroke-width: 2; }
+.route-home.on { fill: var(--c1); stroke: var(--c1); }
+.route-name { fill: var(--ink); font-size: 12px; font-weight: 700; }
+.route-name.on { fill: var(--page); }
+.route-step { fill: var(--ink); font-size: 12px; font-weight: 700; }

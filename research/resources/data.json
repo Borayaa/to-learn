@@ -1,0 +1,1249 @@
+[
+ {
+  "id": "data-bank-indonesia-inflation",
+  "title": "Data Inflasi (monthly inflation)",
+  "authors": "Bank Indonesia",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://www.bi.go.id/id/statistik/indikator/data-inflasi.aspx",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "set prices: how fast costs rise"
+  ],
+  "review": "main parts",
+  "review_note": "Read: the first page of the table, February to November 2026. Older months are on later pages of the table, which were not opened. The table does not say whether the rate is against the same month of the year before.",
+  "credibility": 96,
+  "relevancy": 78,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Official page of the central bank.",
+   "relevancy": "The current inflation rate belongs in every price and fee review.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [
+   "Inflation was 3.01 % in November 2026, 3.23 % in October and 3.28 % in September.",
+   "In 2026 the highest rate on the page is 4.76 % (February) and the lowest is 2.42 % (April).",
+   "Bank Indonesia's target is 2.5 % plus or minus 1 (from the record economy-bi-indicators); all months shown from March to November 2026 are inside the band."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "data-bps-konsumsi-september-2025",
+  "title": "Pengeluaran untuk Konsumsi Penduduk Indonesia, September 2025, and its executive summary on education spending",
+  "authors": "Badan Pusat Statistik",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://www.bps.go.id/id/publication/2026/05/29/8e17bb92aa7082b2dd52475f/ringkasan-eksekutif-pengeluaran-dan-konsumsi-penduduk-indonesia-september-2025.html",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "market model: what households spend on education"
+  ],
+  "review": "search results only",
+  "review_note": "Tried again on 2026-12-16: bps.go.id refused the download (403). No figure was read.",
+  "credibility": 90,
+  "relevancy": 85,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Official household survey publication, not opened.",
+   "relevancy": "Newest official view of household spending on education.",
+   "impact": "not checked"
+  },
+  "license": "BPS terms (not checked)",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "The September 2025 executive summary has a special section on household education spending (search summary); numbers not read."
+  ],
+  "quotes": [],
+  "access": "blocked"
+ },
+ {
+  "id": "data-bps-statistik-penunjang-pendidikan-2024",
+  "title": "Statistik Penunjang Pendidikan 2024 (Education Support Statistics), Susenas MSBP 2024",
+  "authors": "Badan Pusat Statistik",
+  "year": 2025,
+  "type": "dataset",
+  "url": "https://www.bps.go.id/id/publication/2025/05/28/1d3b07ea55c4e8d8ce5d5859/statistik-penunjang-pendidikan-2024.htm",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "market model: share of pupils who buy tutoring",
+   "marketing: size of the target group"
+  ],
+  "review": "search results only",
+  "review_note": "Tried again on 2026-12-16: bps.go.id refused the download (403). The 16.06 % still comes from an earlier search summary. A tutoring company page that cites this publication was read in full; see data-masukptn-bimbel-provinsi.",
+  "credibility": 88,
+  "relevancy": 92,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Official statistics office, but read only through others.",
+   "relevancy": "The only national source found for the share of pupils in courses or tutoring.",
+   "impact": "not checked"
+  },
+  "license": "BPS terms (free to use with attribution; not checked)",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "In 2024 about 16.06 % of learners attended or had attended a course, training, bimbel or skills education (GoodStats summary of BPS).",
+   "For tertiary students the share rose from 7.86 % to 18.06 % (summary; years not stated).",
+   "Tables are by province, sex, level, expenditure quintile and urban/rural (publication description)."
+  ],
+  "quotes": [],
+  "access": "blocked"
+ },
+ {
+  "id": "data-ceic-indonesia",
+  "title": "CEIC Indonesia database (wages, CPI components, education)",
+  "authors": "CEIC Data (ISI Emerging Markets)",
+  "year": null,
+  "type": "dataset",
+  "url": "https://www.ceicdata.com/en/country/indonesia",
+  "free": false,
+  "area": "data",
+  "serves": [
+   "market model: price of tutoring by city and year",
+   "market model: cost of inputs (people, travel, devices)"
+  ],
+  "review": "public page only",
+  "review_note": "Public page NOT opened in this run (host blocked; search budget used up). Scores provisional. No content used.",
+  "credibility": 80,
+  "relevancy": 60,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Re-publishes official BPS and Bank Indonesia series.",
+   "relevancy": "Could give the CPI sub-index for education and bimbel prices over time.",
+   "impact": "Used by banks and analysts."
+  },
+  "license": "all rights reserved (subscription)",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Paid. Not reviewed."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "data-dapodik-scrape-2026",
+  "title": "Scrape of school records from the Dapodik public portal (SD, SMP, SMA, SMK), 2026",
+  "authors": "paber26 (GitHub user); data from Kemendikdasmen Dapodik",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://github.com/paber26/scrap_datasekolah_indonesia",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "market model: estimate demand from few data points",
+   "market model: demand by city",
+   "set the tutor fee: lower and upper limits",
+   "marketing: choose regions"
+  ],
+  "review": "main parts",
+  "review_note": "Read README.md raw. Downloaded output_indonesia/data_sekolah_indonesia.csv (39 MB, 223,443 school rows) and summed students, schools and PTK myself by level and province. 221,743 rows last synced in 2026.",
+  "credibility": 70,
+  "relevancy": 88,
+  "impact": 35,
+  "evidence": {
+   "credibility": "Official Dapodik numbers, but collected by an individual's scraper with no stated date of the run; totals match the order of size of the GoodStats figures.",
+   "relevancy": "Gives student counts by province and level: a demand model by area needs exactly this.",
+   "impact": "New repo, no stars seen."
+  },
+  "license": "none stated (no LICENSE file; README has no license)",
+  "license_evidence": "https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/LICENSE returns 404",
+  "raw": [
+   {
+    "file": "sources/data-dapodik-scrape-2026/aggregate_by_area_level.csv",
+    "from": "https://raw.githubusercontent.com/paber26/scrap_datasekolah_indonesia/HEAD/output_indonesia/data_sekolah_indonesia.csv",
+    "what": "My own sums by province and level (raw file not copied: 39 MB, no license)"
+   }
+  ],
+  "key_points": [
+   "Indonesia, Kemendikdasmen schools only: 23.8 million SD, 10.1 million SMP, 5.37 million SMA and 4.99 million SMK students.",
+   "DKI Jakarta: 717 thousand SD, 352 thousand SMP, 178 thousand SMA and 193 thousand SMK students.",
+   "Jawa Tengah: 2.59 million SD, 1.21 million SMP, 471 thousand SMA and 834 thousand SMK students.",
+   "Madrasah (MI, MTs, MA) are not in these files; the same repo has a separate EMIS folder for them."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "data-euromonitor-education",
+  "title": "Euromonitor Passport: consumer expenditure on education, Indonesia",
+  "authors": "Euromonitor International",
+  "year": null,
+  "type": "dataset",
+  "url": "https://www.euromonitor.com/",
+  "free": false,
+  "area": "data",
+  "serves": [
+   "market model: estimate demand from few data points",
+   "market model: surplus of families and tutors"
+  ],
+  "review": "public page only",
+  "review_note": "Public page NOT opened in this run (host blocked; search budget used up). Scores provisional. No content used.",
+  "credibility": 70,
+  "relevancy": 55,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Established research house; consumer-spend series built on official data.",
+   "relevancy": "Could give household education spend over time; not checked if tutoring is split.",
+   "impact": "Used by many firms."
+  },
+  "license": "all rights reserved (subscription)",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Paid. Not reviewed."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "data-fuel-price-2026",
+  "title": "Pertalite and Pertamax retail prices by city, 1 August 2026",
+  "authors": "raafiandyghani/city-value-index-indonesia, citing RRI (Pertamina price list)",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://github.com/raafiandyghani/city-value-index-indonesia/blob/HEAD/data/processed/fuel_options_2026-08-20.csv",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "market model: cost of inputs (people, travel, devices)",
+   "market model: split costs into people and other inputs"
+  ],
+  "review": "full",
+  "review_note": "Downloaded the raw CSV (13 cities) and the MIT LICENSE.",
+  "credibility": 55,
+  "relevancy": 72,
+  "impact": 25,
+  "evidence": {
+   "credibility": "Cites a named RRI article on the Pertamina list; third-party processing.",
+   "relevancy": "Travel fuel is the main non-labour cost of home tutoring.",
+   "impact": "Small personal project."
+  },
+  "license": "MIT (repo); source data under the publisher's terms",
+  "license_evidence": "https://raw.githubusercontent.com/raafiandyghani/city-value-index-indonesia/HEAD/LICENSE",
+  "raw": [
+   {
+    "file": "sources/data-fuel-price-2026/fuel_options_2026-08-20.csv",
+    "from": "https://raw.githubusercontent.com/raafiandyghani/city-value-index-indonesia/HEAD/data/processed/fuel_options_2026-08-20.csv",
+    "what": "Fuel price by city"
+   },
+   {
+    "file": "sources/data-fuel-price-2026/LICENSE.txt",
+    "from": "https://raw.githubusercontent.com/raafiandyghani/city-value-index-indonesia/HEAD/LICENSE",
+    "what": "MIT license"
+   }
+  ],
+  "key_points": [
+   "Pertalite costs Rp10,000 per litre in every listed city (1 August 2026).",
+   "Pertamax costs Rp15,950 in Java cities and Rp16,300-16,650 outside Java.",
+   "Inference: a tutor who rides 20 km to a lesson on a motorbike that uses 1 litre per 40 km spends about Rp5,000 on Pertalite (example numbers)."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "data-goodstats-jumlah-sekolah-siswa",
+  "title": "Berapa jumlah sekolah negeri dan swasta di Indonesia 2025?",
+  "authors": "Fadhlan Firdaus Syafrudin, GoodStats (citing the ministry’s reference portal)",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://goodstats.id/article/berapa-jumlah-sekolah-negeri-dan-swasta-di-indonesia-2025-ini-perbandingannya-rhjWY",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "market model: pupils and teachers in public and private schools"
+  ],
+  "review": "full",
+  "review_note": "The page of September 30, 2026 was read in full. It names the ministry’s reference portal as the source; that portal returned no page. The article covers SD, SMP, SMA and SMK only.",
+  "credibility": 60,
+  "relevancy": 72,
+  "impact": 35,
+  "evidence": {
+   "credibility": "Data blog that names its official source; its sums are correct (checked).",
+   "relevancy": "Splits pupils and teachers by level and by public or private school.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "44,612,216 pupils in 2025: 75.92 % in public and 24.08 % in private schools.",
+   "SD 20,050,679 public and 3,933,386 private; SMP 7,399,231 and 2,762,329; SMA 3,984,997 and 1,415,170; SMK 2,433,182 and 2,633,242.",
+   "3,064,783 teachers: 76.57 % in public schools.",
+   "These totals are lower than UNESCO’s pupil counts; see the notes, \"Facts in dispute\"."
+  ],
+  "quotes": [
+   {
+    "text": "Secara total, terdapat 221.621 sekolah di Indonesia pada jenjang SD, SMP, SMA, dan SMK.",
+    "file": "cache/txt/data-goodstats-jumlah-sekolah-siswa/0-goodstats.txt"
+   }
+  ],
+  "access": "open"
+ },
+ {
+  "id": "data-holoniq-sea-edtech",
+  "title": "HolonIQ: Southeast Asia EdTech funding and market intelligence",
+  "authors": "HolonIQ",
+  "year": null,
+  "type": "dataset",
+  "url": "https://www.holoniq.com/",
+  "free": false,
+  "area": "data",
+  "serves": [
+   "market model: capital and profit of a tutoring company"
+  ],
+  "review": "public page only",
+  "review_note": "Public page NOT opened in this run (host blocked; search budget used up). Scores provisional. No content used.",
+  "credibility": 60,
+  "relevancy": 65,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Specialist education-market analyst; funding data from deal tracking.",
+   "relevancy": "Funding rounds of Ruangguru, Zenius and others could give capital points for a capital model.",
+   "impact": "Known in the EdTech niche."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Paid. Not reviewed."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "data-ilostat-api",
+  "title": "ILOSTAT data service: earnings of employees in Indonesia",
+  "authors": "International Labour Organization, from the National Labour Force Survey",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://rplumber.ilo.org/__docs__/",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "set the tutor fee: what education workers earn for an hour",
+   "teach mean and median with real data"
+  ],
+  "review": "main parts",
+  "review_note": "Read: mean and median monthly earnings 1996 to 2024, and the 2024 values by sector, occupation, education level and area. Also the list of earnings indicators. The developer page of ILOSTAT refused the download, so the data terms were not read. No split by province was seen.",
+  "credibility": 94,
+  "relevancy": 92,
+  "impact": 84,
+  "evidence": {
+   "credibility": "Official international statistics, calculated by the ILO from the national labour force survey.",
+   "relevancy": "Earnings for an hour of work in education are the outside option of a tutor.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Indonesia,LFS - National Labour Force Survey,Median monthly earnings of employees by sex (local currency),Total,2024,2302539.127",
+    "file": "cache/txt/data-ilostat-api/5-emtm-median.txt"
+   }
+  ],
+  "key_points": [
+   "Employees in 2024: mean Rp2,861,252 a month, median Rp2,302,539. The mean is 24 % higher because a few people earn much more.",
+   "Education sector in 2024: mean Rp2,845,138 and median Rp2,449,598 a month; mean Rp20,655 an hour.",
+   "Women: mean Rp2,416,247, median Rp1,653,557. Men: mean Rp3,084,828, median Rp2,461,062.",
+   "Workers with a bachelor’s degree earn Rp4,469,686 on average; with upper secondary school, Rp2,880,145.",
+   "Urban mean Rp3,207,855; rural mean Rp2,147,606."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "data-imf-datamapper",
+  "title": "IMF DataMapper API",
+  "authors": "International Monetary Fund",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://www.imf.org/external/datamapper/api/help",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "market model: long series and projections for inflation and growth"
+  ],
+  "review": "full",
+  "review_note": "Read the API help page in full and the downloaded JSON of indicator PCPIPCH (consumer price inflation, annual average) for all countries; extracted the Indonesia values 1980 to 2031 (2026 onward are projections).",
+  "credibility": 95,
+  "relevancy": 66,
+  "impact": 84,
+  "evidence": {
+   "credibility": "Official data service of the IMF.",
+   "relevancy": "Useful for a projection of inflation; less detail than national data.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "The IMF DataMapper API can be used to retrieve time series as used in the DataMapper.",
+    "file": "cache/txt/data-imf-datamapper/1-help.txt"
+   },
+   {
+    "text": "The IMF DataMapper API can be used to retrieve time series as used in the DataMapper.",
+    "file": "cache/txt/data-imf-datamapper/1-help.txt"
+   }
+  ],
+  "key_points": [
+   "The DataMapper API (v2) serves the time series of the World Economic Outlook by indicator and country code.",
+   "PCPIPCH = inflation, average consumer prices, annual percent change.",
+   "Indonesia: 58.4 percent in 1998 (crisis), 20.5 in 1999, 3.7 in 2000, 13.1 in 2006, 2.0 in 2020, 1.6 in 2021, 1.9 in 2025.",
+   "Values from 2026 are IMF projections (3.3 in 2026, 2.8 in 2027, then 2.5)."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "data-katadata-biaya-pendidikan",
+  "title": "Infografik: Tren kenaikan biaya pendidikan di Indonesia",
+  "authors": "Puja Pratama, Katadata (citing BPS)",
+  "year": 2025,
+  "type": "dataset",
+  "url": "https://katadata.co.id/amp/infografik/68955a1b0672e/infografik-tren-kenaikan-biaya-pendidikan-di-indonesia/",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "set prices: what families already spend on a pupil"
+  ],
+  "review": "full",
+  "review_note": "The page of August 8, 2025 was read in full (the picture itself was not read). It names BPS as the source; the BPS table was not read.",
+  "credibility": 62,
+  "relevancy": 75,
+  "impact": 40,
+  "evidence": {
+   "credibility": "National data journalism that names BPS as its source; numbers are rounded.",
+   "relevancy": "Yearly spending for each pupil by level: a ceiling check for tutoring prices.",
+   "impact": "not checked"
+  },
+  "license": "all rights reserved",
+  "license_evidence": "https://katadata.co.id/amp/infografik/68955a1b0672e/infografik-tren-kenaikan-biaya-pendidikan-di-indonesia/",
+  "raw": [],
+  "key_points": [
+   "Average yearly spending for each pupil in 2024: Rp4.56 million (SD), Rp7.34 million (SMP), Rp10.19 million (SMA) and Rp19.01 million (higher education).",
+   "From 2015 to 2024 the page reports rises of 467 % (SD), 438 % (SMP), 401 % (SMA) and 282 % (higher education).",
+   "From SD to SMA, pocket money and transport are 74.4 % of the spending; in higher education 53.4 %.",
+   "BPS named school fees and tutoring (bimbingan belajar) among the drivers of core inflation in July 2025."
+  ],
+  "quotes": [
+   {
+    "text": "Rata-rata pengeluaran untuk biaya pendidikan pada jenjang ini pada 2024 menjadi Rp4,56 juta per tahun.",
+    "file": "cache/txt/data-katadata-biaya-pendidikan/0-infografik.txt"
+   }
+  ],
+  "access": "open"
+ },
+ {
+  "id": "data-kemendikdasmen-portal",
+  "title": "Portal Data Kemendikdasmen (data portal of the ministry of primary and secondary education)",
+  "authors": "Kementerian Pendidikan Dasar dan Menengah",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://data.kemendikdasmen.go.id/",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "market model: pupils and teachers by region"
+  ],
+  "review": "public page only",
+  "review_note": "Read: the home page and the pages that describe Data Induk and Publikasi. The tables load by script and were not visible in the download, so no figure was read here.",
+  "credibility": 94,
+  "relevancy": 88,
+  "impact": 68,
+  "evidence": {
+   "credibility": "Official portal of the ministry.",
+   "relevancy": "The primary source of pupils and teachers by region. Provisional score: only the public home page was read.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "Data induk peserta didik diperbarui setiap minggu.",
+    "file": "cache/txt/data-kemendikdasmen-portal/1-data-induk.txt"
+   }
+  ],
+  "key_points": [
+   "Tables of schools, teachers and pupils can be downloaded as XLSX, CSV or PDF.",
+   "School and teacher data are updated daily, pupil data weekly.",
+   "The portal lists 135 statistical publications."
+  ],
+  "raw": [],
+  "access": "human"
+ },
+ {
+  "id": "data-masukptn-bimbel-provinsi",
+  "title": "Top 20 provinsi dengan siswa paling banyak mengikuti bimbel",
+  "authors": "masuk-ptn.com (tutoring company blog, citing BPS)",
+  "year": 2025,
+  "type": "dataset",
+  "url": "https://masuk-ptn.com/artikel/detail/didominasi-dari-pulau-jawa-top-20-provinsi-dengan-siswa-paling-banyak-mengikuti-bimbel",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "marketing: provinces where tutoring is common",
+   "market model: demand by province"
+  ],
+  "review": "full",
+  "review_note": "The page was read in full. It gives 20 provinces and names the BPS publication Statistik Penunjang Pendidikan 2024 as the source; the BPS table was not read. The year is the release year of that publication.",
+  "credibility": 45,
+  "relevancy": 70,
+  "impact": 20,
+  "evidence": {
+   "credibility": "Company blog, but it names the exact official publication, its survey and its release date.",
+   "relevancy": "The only split by province found for pupils in tutoring or courses.",
+   "impact": "not checked"
+  },
+  "license": "all rights reserved",
+  "license_evidence": "https://masuk-ptn.com/artikel/detail/didominasi-dari-pulau-jawa-top-20-provinsi-dengan-siswa-paling-banyak-mengikuti-bimbel",
+  "raw": [],
+  "key_points": [
+   "Highest shares of pupils in tutoring or courses in 2024: DKI Jakarta 24.90 %, Jawa Timur 24.75 %, DI Yogyakarta 23.79 %, Kepulauan Riau 23.72 %.",
+   "Jawa Barat 16.71 %, Banten 16.22 %, Jawa Tengah 16.15 %.",
+   "Place 20 is Kalimantan Timur with 11.77 %.",
+   "The data comes from the national household survey (Susenas MSBP 2024), released on May 28, 2025."
+  ],
+  "quotes": [
+   {
+    "text": "BPS telah merilis Statistik Penunjang Pendidikan 2024.",
+    "file": "cache/txt/data-masukptn-bimbel-provinsi/0-masukptn.txt"
+   }
+  ],
+  "access": "open"
+ },
+ {
+  "id": "data-nielsen-ad-intel-indonesia",
+  "title": "Nielsen Ad Intel Indonesia: advertising expenditure",
+  "authors": "Nielsen",
+  "year": null,
+  "type": "dataset",
+  "url": "https://www.nielsen.com/id/",
+  "free": false,
+  "area": "data",
+  "serves": [
+   "marketing: budget levels",
+   "marketing: a monthly ad budget limit"
+  ],
+  "review": "public page only",
+  "review_note": "Public page NOT opened in this run (host blocked; search budget used up). Scores provisional. No content used.",
+  "credibility": 70,
+  "relevancy": 50,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Established ad-measurement firm; gross rate-card spend, not net.",
+   "relevancy": "Sector ad spend gives a benchmark for the monthly ad cap.",
+   "impact": "Industry reference in Indonesia."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Paid. Not reviewed."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "data-owid-grapher",
+  "title": "Our World in Data: chart data as CSV (internet use, age groups, PISA, education spending)",
+  "authors": "Our World in Data, with data of the World Bank, UNESCO, the United Nations and the OECD",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://docs.owid.io/projects/etl/api/chart-api/",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "market model: children by age",
+   "marketing: share of people online",
+   "context for school results"
+  ],
+  "review": "main parts",
+  "review_note": "Read: the rows for Indonesia in four files (internet users 2000 to 2024, population by age group 2015 to 2023, PISA mathematics 2003 to 2025, education spending 2005 to 2023). The API guide, the FAQ with the license, the metadata files and three more data files were downloaded and not read.",
+  "credibility": 88,
+  "relevancy": 84,
+  "impact": 88,
+  "evidence": {
+   "credibility": "Research group that republishes official data with its source named.",
+   "relevancy": "One simple link gives each series, without an account.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [
+   "Internet users in Indonesia: 10.9 % of people in 2010, 53.7 % in 2020 and 72.8 % in 2024.",
+   "PISA mathematics average of Indonesia: 360 in 2003, 391 in 2006, 386 in 2015, 366 in 2022 and 364 in 2025.",
+   "Population in 2023: 47.8 million aged 5 to 14 and 45.0 million aged 15 to 24.",
+   "A filtered request for the internet chart returned the map view for all countries; the full file was needed for the series."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "data-owid-harmonised-learning-outcomes",
+  "title": "Average harmonised learning outcome score 2005-2015 (Altinok, Angrist and Patrinos 2018), OWID export",
+  "authors": "Nadir Altinok, Noam Angrist, Harry Anthony Patrinos; exported by Our World in Data",
+  "year": 2018,
+  "type": "dataset",
+  "url": "https://github.com/owid/owid-datasets/tree/master/datasets",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "learning-platform background",
+   "market background"
+  ],
+  "review": "main parts",
+  "review_note": "Downloaded the raw CSV and README.md of the dataset folder; read the Indonesia row.",
+  "credibility": 82,
+  "relevancy": 40,
+  "impact": 72,
+  "evidence": {
+   "credibility": "World Bank researchers' dataset, exported by OWID with source notes.",
+   "relevancy": "One averaged score; context only.",
+   "impact": "Widely used in global learning-poverty work (citation count not checked)."
+  },
+  "license": "unknown (owid-datasets has no LICENSE file; archived repo)",
+  "license_evidence": "https://raw.githubusercontent.com/owid/owid-datasets/master/LICENSE returns 404",
+  "raw": [],
+  "key_points": [
+   "Indonesia's average harmonised score for 2005-2015 is 396.7 (latest test year 2015).",
+   "On this scale 300 is the minimum benchmark and 625 the advanced benchmark (from the paper behind the dataset).",
+   "One averaged value only: use it to compare countries, not years."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "data-owid-lays",
+  "title": "Learning-Adjusted Years of Schooling, World Bank (2018), OWID export",
+  "authors": "World Bank (Filmer et al. 2018); exported by Our World in Data",
+  "year": 2018,
+  "type": "dataset",
+  "url": "https://github.com/owid/owid-datasets/tree/master/datasets",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "learning-platform background"
+  ],
+  "review": "main parts",
+  "review_note": "Downloaded the raw CSV and README.md; read the Indonesia row.",
+  "credibility": 85,
+  "relevancy": 38,
+  "impact": 70,
+  "evidence": {
+   "credibility": "World Bank Human Capital Index component.",
+   "relevancy": "Context only: schooling time versus learning.",
+   "impact": "Part of the World Bank Human Capital Index."
+  },
+  "license": "unknown (no LICENSE in repo)",
+  "license_evidence": "https://raw.githubusercontent.com/owid/owid-datasets/master/LICENSE returns 404",
+  "raw": [],
+  "key_points": [
+   "Indonesia: 7.9 learning-adjusted years of schooling (2018).",
+   "The World Bank Human Capital Index adjusts expected school years by test scores.",
+   "Inference: the expected school years are higher, so a large part of school time does not turn into learning."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "data-pisa-trend-2025",
+  "title": "PISA mean scores 2000-2025 by country and domain (derived from OECD PISA 2025 annex tables)",
+  "authors": "Anonymous replication repository (uygarcatal6/pisa-turkiye-replication); underlying data OECD",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://github.com/uygarcatal6/pisa-turkiye-replication",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "learning-platform (motivation: low maths and reading levels)",
+   "marketing: a list of checked facts for ads",
+   "market background"
+  ],
+  "review": "main parts",
+  "review_note": "Downloaded raw data/derived/pisa_scores_long.csv (204 kB), README.md and LICENSE. Parsed rows for IDN, OECD and OECD_A23. Each row names the OECD annex table and cell it came from. Did not open the OECD tables (blocked).",
+  "credibility": 78,
+  "relevancy": 70,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Numbers are OECD's, copied with a cell reference for each row; the copier is anonymous and the repo has 0 stars.",
+   "relevancy": "Shows the learning gap that tutoring sells against; no spec requirement needs it directly.",
+   "impact": "The repo itself is new and little used; PISA as a source is field-defining."
+  },
+  "license": "Derived data CC BY 4.0; code MIT; underlying PISA data under OECD terms",
+  "license_evidence": "https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/LICENSE",
+  "raw": [
+   {
+    "file": "sources/data-pisa-trend-2025/pisa_idn_oecd_rows.csv",
+    "from": "https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/data/derived/pisa_scores_long.csv",
+    "what": "Rows with iso3 in IDN, OECD, OECD_A23 (filter only; columns unchanged)"
+   },
+   {
+    "file": "sources/data-pisa-trend-2025/LICENSE.txt",
+    "from": "https://raw.githubusercontent.com/uygarcatal6/pisa-turkiye-replication/HEAD/LICENSE",
+    "what": "License file"
+   }
+  ],
+  "key_points": [
+   "Indonesia mathematics: 360 (2003), 391 (2006), 386 (2015), 366 (2022), 364 (2025).",
+   "Indonesia reading: 371 (2000), 402 (2009, the peak), 359 (2022), 365 (2025).",
+   "Indonesia science: 393 (2006), 403 (2015), 383 (2022), 389 (2025).",
+   "The OECD-23 average fell too: mathematics 502 (2003) to 469 (2025); the gap to Indonesia stays about 100 points.",
+   "The file also has the new PISA 2025 creative problem solving score: Indonesia 427 against an OECD average of 500."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "data-statista-indonesia-edtech",
+  "title": "Statista: Online Education / EdTech market outlook, Indonesia",
+  "authors": "Statista",
+  "year": null,
+  "type": "dataset",
+  "url": "https://www.statista.com/outlook/emo/online-education/indonesia",
+  "free": false,
+  "area": "data",
+  "serves": [
+   "market model: capital and profit of a tutoring company",
+   "marketing (ad spend)"
+  ],
+  "review": "public page only",
+  "review_note": "Public page NOT opened in this run (host blocked; the shared search budget ran out before a search). URL and description from general knowledge; scores are provisional. No content used.",
+  "credibility": 55,
+  "relevancy": 55,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Market models from a commercial vendor; many figures are estimates.",
+   "relevancy": "Market size estimates; the market spec prefers official data to sales estimates.",
+   "impact": "Widely cited by media and students."
+  },
+  "license": "all rights reserved (subscription)",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Paid. Not reviewed. Use only if the business buys access; prefer BPS for the same questions."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "data-susenas-urban-expenditure-2025",
+  "title": "Urban consumption expenditure per capita by province, Susenas September 2025 (transcribed table)",
+  "authors": "BPS (Pengeluaran untuk Konsumsi Penduduk Indonesia September 2025, Table 2.4); transcribed by raafiandyghani/city-value-index-indonesia",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://github.com/raafiandyghani/city-value-index-indonesia",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "market model: estimate demand from few data points",
+   "market model: price of tutoring by city and year",
+   "market model: demand by city"
+  ],
+  "review": "full",
+  "review_note": "Downloaded raw data/raw/bps_urban_expenditure_september_2025.csv (3 kB). Each row cites the BPS publication URL and table. Did not open the BPS publication (blocked).",
+  "credibility": 72,
+  "relevancy": 75,
+  "impact": 30,
+  "evidence": {
+   "credibility": "Official Susenas table, hand-transcribed by a third party with the table number.",
+   "relevancy": "Monthly spend per person in urban Jakarta and Jawa Tengah: an anchor for what households can pay for tutoring.",
+   "impact": "Small personal project."
+  },
+  "license": "repo MIT for code and original docs; third-party data under the publisher's terms (BPS)",
+  "license_evidence": "https://raw.githubusercontent.com/raafiandyghani/city-value-index-indonesia/HEAD/LICENSE and README section 'License and source data'",
+  "raw": [
+   {
+    "file": "sources/data-susenas-urban-expenditure-2025/urban_expenditure_rows.csv",
+    "from": "https://raw.githubusercontent.com/raafiandyghani/city-value-index-indonesia/HEAD/data/raw/bps_urban_expenditure_september_2025.csv",
+    "what": "Unique province rows (duplicates dropped)"
+   }
+  ],
+  "key_points": [
+   "Urban DKI Jakarta: Rp2,924,796 per person per month (food Rp1,185,299; non-food Rp1,739,497), September 2025.",
+   "Urban Jawa Tengah: Rp1,493,785 per person per month (food Rp725,038; non-food Rp768,746).",
+   "Education is part of non-food; this table does not split it out."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "data-uis-api",
+  "title": "UNESCO Institute for Statistics: public data API (education indicators for Indonesia)",
+  "authors": "UNESCO Institute for Statistics",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://api.uis.unesco.org/api/public/documentation/",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "market model: number of pupils and teachers by level",
+   "show why a jump in a chart can be a change of source"
+  ],
+  "review": "main parts",
+  "review_note": "Read: all values for Indonesia from 2000 to 2026 of 17 indicators (pupils, teachers, pupils per teacher, education spending) with the footnotes around each jump, and the version page (release of December 8, 2026). The data terms were not read.",
+  "credibility": 95,
+  "relevancy": 91,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Official United Nations statistics; most values come from the country itself.",
+   "relevancy": "Gives the size of the market by school level up to 2026, without an account.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [
+   {
+    "text": "UIS Dynamic template based on Statistical Yearbook of Indonesia 2017",
+    "file": "cache/txt/data-uis-api/5-idn-education.txt"
+   },
+   {
+    "text": "Country's submission to UIS SFE Questionnaire A/B/C",
+    "file": "cache/txt/data-uis-api/5-idn-education.txt"
+   }
+  ],
+  "key_points": [
+   "Pupils in 2025: 28,684,389 in primary, 14,209,879 in lower secondary and 13,625,612 in upper secondary education.",
+   "Teachers in 2025: 1,509,890 in primary, 682,846 in lower secondary and 670,613 in upper secondary education.",
+   "Primary pupils per teacher: 22.1 in 2000 and 19.0 in 2025.",
+   "Government spending on education falls from 3.58 % of GDP in 2015 to 1.21 % in 2016. The footnotes show that the source changed in the same year, so the fall is not proof of a real cut.",
+   "Lower secondary teachers fall from 889,803 in 2018 to 635,414 in 2019 with the same footnote; the reason was not found."
+  ],
+  "raw": [],
+  "access": "open"
+ },
+ {
+  "id": "data-umk-jateng-2026",
+  "title": "UMK Jawa Tengah 2026 (35 regencies and cities)",
+  "authors": "Pemerintah Provinsi Jawa Tengah (Kepgub 100.3.3.1/505); reported by detik Jateng, Bisnis.com, ANTARA",
+  "year": 2025,
+  "type": "dataset",
+  "url": "https://jatengprov.go.id/?p=182990",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "set the tutor fee: wage floor of one city",
+   "market model: cost of people"
+  ],
+  "review": "search results only",
+  "review_note": "Tried again on 2026-12-16: the address opens, but the download holds only the chat assistant of the site, not the article. The numbers still come from one earlier search summary.",
+  "credibility": 75,
+  "relevancy": 88,
+  "impact": 40,
+  "evidence": {
+   "credibility": "Provincial government list, but seen only as a search summary.",
+   "relevancy": "Wage floors at regency level: the cost side of a tutor fee outside the big cities.",
+   "impact": "not checked"
+  },
+  "license": "public government information (terms not checked)",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "The province sets one monthly wage floor (UMK) for each of its 35 regencies and cities, by a governor decree (Kepgub 100.3.3.1/505).",
+   "Regency floors differ inside one province; a search summary showed a range of a few hundred thousand rupiah between regencies (not verified).",
+   "Use the provincial UMP series of the reading instead; these regency numbers were seen only in a search summary."
+  ],
+  "quotes": [],
+  "access": "blocked"
+ },
+ {
+  "id": "data-ump-2018-2025-xlsx",
+  "title": "UMP Indonesia 2018-2025 (xlsx, 38 provinces)",
+  "authors": "Dhimas Fauzi Wiratama (GitHub user); README names Kementerian Ketenagakerjaan as the source",
+  "year": 2025,
+  "type": "dataset",
+  "url": "https://github.com/DhimasFauzi11/Analisis-Upah-Minimum-Provinsi--UMP--Indonesia",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "market model: cost of inputs (people, travel, devices)",
+   "set the tutor fee: lower and upper limits",
+   "market model: price of tutoring by city and year"
+  ],
+  "review": "full",
+  "review_note": "Downloaded raw 'UMP Indonesia 2018 - 2025.xlsx' (6 kB) and README.md; parsed the sheet with openpyxl.",
+  "credibility": 52,
+  "relevancy": 82,
+  "impact": 30,
+  "evidence": {
+   "credibility": "Names Kemnaker as the source; values have decimals as in the governors' decrees; student project.",
+   "relevancy": "Provincial wage floors for 2018-2025, including the three new Papua provinces from 2024.",
+   "impact": "Student project, no uptake seen."
+  },
+  "license": "none stated",
+  "license_evidence": "README.md has no license; no LICENSE file in the tree",
+  "raw": [
+   {
+    "file": "sources/data-ump-2018-2025-xlsx/ump_2018_2025_all_rows.csv",
+    "from": "https://raw.githubusercontent.com/DhimasFauzi11/Analisis-Upah-Minimum-Provinsi--UMP--Indonesia/HEAD/UMP%20Indonesia%202018%20-%202025.xlsx",
+    "what": "All sheet rows written as CSV by me (xlsx is not a text format)"
+   }
+  ],
+  "key_points": [
+   "DKI Jakarta: Rp3,648,036 (2018) to Rp5,396,761 (2025).",
+   "Jawa Tengah: Rp1,486,065 (2018) to Rp2,169,349 (2025); Jakarta's floor is about 2.5 times Jawa Tengah's.",
+   "Several provinces kept the same UMP in 2020 and 2021 (the pandemic freeze)."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "data-ump-2026-2027-news",
+  "title": "Provincial minimum wage (UMP) 2027 for 38 provinces (Katadata report of the governors’ decrees)",
+  "authors": "Nur Hana Putri Nabila, Katadata",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://katadata.co.id/berita/industri/6b18ec5e7995c/dki-jakarta-pimpin-ump-2027-ini-daftar-upah-minimum-di-38-provinsi",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "set the tutor fee: legal wage floor by province",
+   "market model: cost of people"
+  ],
+  "review": "full",
+  "review_note": "The Katadata page of December 9, 2026 was read in full, with its table of 38 provinces. The pages with the UMP 2026 list (Bisnis.com, Kompas TV) were not opened, so the 2026 values below marked \"summary\" still come from search results.",
+  "credibility": 66,
+  "relevancy": 86,
+  "impact": 45,
+  "evidence": {
+   "credibility": "National business medium; the table is its own compilation (\"Diolah Katadata\") of provincial decrees.",
+   "relevancy": "The newest legal wage floor for each province.",
+   "impact": "not checked"
+  },
+  "license": "all rights reserved",
+  "license_evidence": "https://katadata.co.id/berita/industri/6b18ec5e7995c/dki-jakarta-pimpin-ump-2027-ini-daftar-upah-minimum-di-38-provinsi",
+  "raw": [],
+  "key_points": [
+   "Highest UMP 2027: DKI Jakarta Rp6,136,941. Lowest: Nusa Tenggara Timur Rp2,602,441.",
+   "Java: Jawa Tengah Rp2,655,454, DI Yogyakarta Rp2,725,000, Jawa Timur Rp2,730,000, Jawa Barat Rp3,000,000, Banten Rp3,372,828.",
+   "Bali rises most: by Rp1,351,828 (42.15 %) to Rp4,559,287.",
+   "Summary only: DKI Jakarta Rp5,729,876 and Jawa Tengah Rp2,327,386 in 2026."
+  ],
+  "quotes": [
+   {
+    "text": "Bali menjadi provinsi dengan persentase kenaikan UMP paling tinggi.",
+    "file": "cache/txt/data-ump-2026-2027-news/0-katadata-ump2027.txt"
+   }
+  ],
+  "access": "open"
+ },
+ {
+  "id": "data-ump-history-mirror",
+  "title": "Provincial minimum wage (UMP) of Indonesia 1997-2025 (SALARY_bersih.csv)",
+  "authors": "tifaniyy (GitHub user); upstream not named",
+  "year": 2025,
+  "type": "dataset",
+  "url": "https://github.com/tifaniyy/ump-dashboard",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "market model: cost of inputs (people, travel, devices)",
+   "set the tutor fee: lower and upper limits",
+   "market model: price of tutoring by city and year"
+  ],
+  "review": "full",
+  "review_note": "Downloaded raw SALARY_bersih.csv (24 kB, 3 columns PROVINCE, SALARY, YEAR) and README.md. Compared 2018-2025 against data-ump-2018-2025-xlsx.",
+  "credibility": 38,
+  "relevancy": 80,
+  "impact": 30,
+  "evidence": {
+   "credibility": "No source named; 2015-2016 values for Jawa Tengah and Jawa Barat are clearly wrong; later years agree with the Kemnaker-sourced xlsx.",
+   "relevancy": "Long wage history is the cost side of teachers.",
+   "impact": "Student dashboard; no uptake seen."
+  },
+  "license": "none stated",
+  "license_evidence": "not checked beyond README (README states no license)",
+  "raw": [
+   {
+    "file": "sources/data-ump-history-mirror/ump_rows_dki_jateng_jabar.csv",
+    "from": "https://raw.githubusercontent.com/tifaniyy/ump-dashboard/HEAD/SALARY_bersih.csv",
+    "what": "Rows for DKI Jakarta, Jawa Tengah, Jawa Barat (filter only)"
+   }
+  ],
+  "key_points": [
+   "DKI Jakarta UMP: Rp2.7 million (2015) to Rp5.40 million (2025), nominal.",
+   "Jawa Tengah UMP: Rp1.37 million (2017) to Rp2.17 million (2025), nominal.",
+   "DKI 2022 is Rp4,452,724 here but Rp4,641,854 in the xlsx; the 2022 Jakarta wage changed after a court case (inference, not checked)."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "data-wdi-education",
+  "title": "World Development Indicators: education indicators for Indonesia (open-numbers DDF mirror)",
+  "authors": "World Bank (data from UNESCO Institute for Statistics); mirror by Gapminder / open-numbers",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://github.com/open-numbers/ddf--open_numbers--world_development_indicators",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "market model: size and shape of the tutoring market",
+   "market model: price of tutoring by city and year",
+   "market model: estimate demand from few data points",
+   "market model: demand by city",
+   "learning-platform background"
+  ],
+  "review": "main parts",
+  "review_note": "Downloaded 16 raw indicator files (datapoints/ddf--datapoints--<indicator>--by--geo--time.csv) from raw.githubusercontent.com and the datapackage.json (2.9 MB, version 1.1.0, created 2026-10-18). Parsed the Indonesia rows myself. Did not read the World Bank metadata pages (blocked).",
+  "credibility": 85,
+  "relevancy": 82,
+  "impact": 92,
+  "evidence": {
+   "credibility": "Official World Bank / UIS numbers, but through a third-party mirror; 39 stars on the mirror repo (GitHub search).",
+   "relevancy": "Gives student counts, enrolment rates and teacher counts over time: the base of the demand side for a demand model and the data points of a price model.",
+   "impact": "WDI is the most used development dataset in the world (used by millions)."
+  },
+  "license": "MIT (stated in the mirror's datapackage.json); upstream World Bank data is CC BY 4.0 (not checked here)",
+  "license_evidence": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapackage.json (field license = MIT); the repo has no LICENSE file (404)",
+  "raw": [
+   {
+    "file": "sources/data-wdi-education/idn_rows.csv",
+    "from": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/",
+    "what": "Extracted rows geo=idn of 16 education indicators (all years)"
+   }
+  ],
+  "key_points": [
+   "Primary enrolment (SD + MI) fell slowly from 30.3 million (2010) to 28.7 million (2025).",
+   "Secondary enrolment rose from 20.0 million (2010) to 27.8 million (2025).",
+   "Gross secondary enrolment ratio rose from 75.7 % (2010) to 97.2 % (2025); tertiary from 23.4 % (2010) to 44.9 % (2023).",
+   "About 41-43 % of secondary pupils were in private schools in 2010-2018.",
+   "Government education spending shows a break in 2016 (3.58 % to 1.21 % of GDP); treat it as a coverage change, not a real cut."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "data-wdi-ict",
+  "title": "World Development Indicators: internet users and mobile subscriptions, Indonesia (open-numbers mirror)",
+  "authors": "World Bank (data from ITU); mirror by Gapminder / open-numbers",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://github.com/open-numbers/ddf--open_numbers--world_development_indicators",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "marketing: devices that families use",
+   "learning platform: Android first",
+   "market model: cost of inputs (people, travel, devices)"
+  ],
+  "review": "main parts",
+  "review_note": "Downloaded raw it_net_user_zs and it_cel_sets_p2 files from raw.githubusercontent.com; parsed the idn rows.",
+  "credibility": 85,
+  "relevancy": 65,
+  "impact": 90,
+  "evidence": {
+   "credibility": "ITU estimates published by the World Bank, through a mirror.",
+   "relevancy": "Shows the online reach of ads and apps; useful background for marketing and the Android-first choice, but it does not give the OS split.",
+   "impact": "ITU / WDI ICT series are the standard global reference."
+  },
+  "license": "MIT (mirror datapackage.json); upstream CC BY 4.0 (not checked)",
+  "license_evidence": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapackage.json",
+  "raw": [
+   {
+    "file": "sources/data-wdi-ict/idn_rows.csv",
+    "from": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/",
+    "what": "Extracted rows geo=idn of it_net_user_zs and it_cel_sets_p2"
+   }
+  ],
+  "key_points": [
+   "Internet users rose from 10.9 % of the population (2010) to 72.8 % (2024).",
+   "Mobile subscriptions were 122.5 per 100 people in 2024; subscriptions count SIM cards, not persons.",
+   "Mobile subscriptions peaked at 132.2 per 100 people in 2021."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "data-wdi-macro",
+  "title": "World Development Indicators: GDP per capita, CPI inflation and exchange rate, Indonesia (open-numbers mirror)",
+  "authors": "World Bank (data from national accounts and IMF IFS); mirror by Gapminder / open-numbers",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://github.com/open-numbers/ddf--open_numbers--world_development_indicators",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "market model: price of tutoring by city and year",
+   "market model: estimate demand from few data points",
+   "market model: cost of inputs (people, travel, devices)",
+   "market constraint: rupiah with the year"
+  ],
+  "review": "main parts",
+  "review_note": "Downloaded raw ny_gdp_pcap_cn, ny_gdp_pcap_cd, fp_cpi_totl_zg, fp_cpi_totl and pa_nus_fcrf; parsed the idn rows.",
+  "credibility": 86,
+  "relevancy": 78,
+  "impact": 92,
+  "evidence": {
+   "credibility": "Official macro series, through a mirror.",
+   "relevancy": "The CPI lets the model put prices of different years into one year's rupiah (market spec risk: prices from different years do not compare).",
+   "impact": "Standard macro reference."
+  },
+  "license": "MIT (mirror datapackage.json); upstream CC BY 4.0 (not checked)",
+  "license_evidence": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapackage.json",
+  "raw": [
+   {
+    "file": "sources/data-wdi-macro/idn_rows.csv",
+    "from": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/",
+    "what": "Extracted rows geo=idn of 5 macro indicators"
+   }
+  ],
+  "key_points": [
+   "GDP per capita was Rp83.4 million in 2025 (current prices), up from Rp27.9 million in 2010.",
+   "CPI inflation was 1.9 % in 2025 and 2.2 % in 2024; the CPI index (2010 = 100) reached 176.0 in 2025.",
+   "The CPI index was 12.65 in 1990, 22.24 in 1997 and 35.23 in 1998: prices rose by about 58 % in the crisis year 1998.",
+   "The official rate averaged Rp16,478 per US dollar in 2025."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "data-wdi-population",
+  "title": "World Development Indicators: population aged 0-14, Indonesia (open-numbers mirror)",
+  "authors": "World Bank (UN World Population Prospects); mirror by Gapminder / open-numbers",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://github.com/open-numbers/ddf--open_numbers--world_development_indicators",
+  "free": true,
+  "area": "data",
+  "serves": [
+   "market model: estimate demand from few data points",
+   "market model: demand by city"
+  ],
+  "review": "main parts",
+  "review_note": "Downloaded raw sp_pop_0014_to and parsed the idn rows. Searched the 1,499-indicator list for an ages 5-19 count; none exists (only % shares by sex for 5-year groups).",
+  "credibility": 85,
+  "relevancy": 62,
+  "impact": 88,
+  "evidence": {
+   "credibility": "UN population estimates via World Bank, through a mirror.",
+   "relevancy": "A proxy for the number of school-age children; the wanted 5-19 band is not in the mirror.",
+   "impact": "UN WPP is the standard population source."
+  },
+  "license": "MIT (mirror datapackage.json); upstream CC BY 4.0 (not checked)",
+  "license_evidence": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapackage.json",
+  "raw": [
+   {
+    "file": "sources/data-wdi-population/idn_rows.csv",
+    "from": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/",
+    "what": "Extracted rows geo=idn of sp_pop_0014_to and sp_pop_totl (the second added on 2026-12-17)"
+   }
+  ],
+  "key_points": [
+   "Children aged 0-14 peaked at about 71.1 million in 2018-2019 and fell to 69.3 million in 2025.",
+   "Total population rose from 216.1 million (2000) to 283.5 million (2024) and 285.7 million (2025).",
+   "Inference: the school-age pool is now shrinking slowly, so tutoring demand growth must come from a higher share or a higher spend, not from more children."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "data-un-wpp-2024",
+  "title": "World Population Prospects 2024",
+  "authors": "United Nations, Department of Economic and Social Affairs, Population Division",
+  "year": 2024,
+  "type": "dataset",
+  "url": "https://population.un.org/wpp/",
+  "free": true,
+  "access": "blocked",
+  "area": "data",
+  "serves": [
+   "market model: children by age in future years"
+  ],
+  "review": "search results only",
+  "review_note": "The site opened without text (a script page). The network of the sandbox was closed on 2026-12-17. Population series of the reading come from the World Bank and Our World in Data. Scores provisional.",
+  "credibility": 96,
+  "relevancy": 78,
+  "impact": 90,
+  "evidence": {
+   "credibility": "Official UN population estimates and projections.",
+   "relevancy": "Children by age group for the coming years.",
+   "impact": "the standard population source worldwide"
+  },
+  "license": "CC BY 3.0 IGO (not checked)",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "data-kemnaker-satudata",
+  "title": "Satu Data Ketenagakerjaan (labour data portal of the Ministry of Manpower)",
+  "authors": "Kementerian Ketenagakerjaan",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://satudata.kemnaker.go.id/",
+  "free": true,
+  "access": "blocked",
+  "area": "data",
+  "serves": [
+   "set the tutor fee: legal wage floor by province"
+  ],
+  "review": "search results only",
+  "review_note": "The portal opened without text (a script page). The wage floors of the reading come from other copies. Scores provisional.",
+  "credibility": 88,
+  "relevancy": 74,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Official ministry portal.",
+   "relevancy": "Minimum wages and labour data by province.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "data-worldbank-api",
+  "title": "World Bank Indicators API (v2)",
+  "authors": "World Bank",
+  "year": 2026,
+  "type": "tool",
+  "url": "https://api.worldbank.org/v2/",
+  "free": true,
+  "access": "blocked",
+  "area": "data",
+  "serves": [
+   "market model: long series for Indonesia"
+  ],
+  "review": "search results only",
+  "review_note": "The API answered 502 five times and data.worldbank.org 403. The same indicators were read through the CSV route (records data-wdi-*). Scores provisional.",
+  "credibility": 95,
+  "relevancy": 60,
+  "impact": 85,
+  "evidence": {
+   "credibility": "Official World Bank service.",
+   "relevancy": "A route to WDI series; the reading used the CSV route instead.",
+   "impact": "widely used"
+  },
+  "license": "CC BY 4.0 (World Bank data, not checked here)",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ },
+ {
+  "id": "data-apjii-2025",
+  "title": "Survei Penetrasi Internet Indonesia (APJII internet survey)",
+  "authors": "Asosiasi Penyelenggara Jasa Internet Indonesia (APJII)",
+  "year": 2025,
+  "type": "report",
+  "url": "https://survei.apjii.or.id/",
+  "free": true,
+  "access": "blocked",
+  "area": "data",
+  "serves": [
+   "marketing: share of people online",
+   "learning platform: devices"
+  ],
+  "review": "public page only",
+  "review_note": "The survey home page opened (82 words, no figures). The full report was not downloaded, and the site was not reachable from the research sandbox (network closed) on 2026-12-17. Scores provisional, based on public information.",
+  "credibility": 75,
+  "relevancy": 78,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Industry association survey, widely quoted in Indonesian media.",
+   "relevancy": "Internet use by age and region in Indonesia.",
+   "impact": "not checked"
+  },
+  "license": "not checked",
+  "license_evidence": "not checked",
+  "quotes": [],
+  "key_points": [],
+  "raw": []
+ }
+]

@@ -1,0 +1,940 @@
+[
+ {
+  "id": "market-angrist-krueger-2001",
+  "title": "Instrumental Variables and the Search for Identification: From Supply and Demand to Natural Experiments",
+  "authors": "Joshua D. Angrist, Alan B. Krueger",
+  "year": 2001,
+  "type": "paper",
+  "url": "https://www.aeaweb.org/articles?id=10.1257/jep.15.4.69",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: separate demand from supply"
+  ],
+  "review": "abstract only",
+  "review_note": "Read the abstract on the AEA page. The PDF refused the download (403). Scores provisional. One key point comes from search results only, as marked.",
+  "credibility": 92,
+  "relevancy": 90,
+  "impact": 82,
+  "evidence": {
+   "credibility": "Peer-reviewed survey, Journal of Economic Perspectives 15(4):69-85; one author is a Nobel laureate.",
+   "relevancy": "Directly addresses demand and supply estimation: why a line through price-quantity pairs is not a demand curve, and what an instrument must do.",
+   "impact": "1,717 citations (Crossref)"
+  },
+  "license": "all rights reserved (AEA); the page marks the PDF as complimentary",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "The method was first used in the 1920s to measure how demand and supply react to price.",
+   "It uses only the part of the variation that has no link to the hidden causes.",
+   "The paper explains what makes a good instrument and gives examples from natural experiments.",
+   "A line through past pairs of price and quantity is not a demand curve, because both curves move (from search results, not from the page)."
+  ],
+  "quotes": [
+   {
+    "text": "Instrumental variables was first used in the 1920s to estimate supply and demand elasticities",
+    "file": "cache/txt/market-angrist-krueger-2001/1-aea-landing.txt"
+   }
+  ],
+  "access": "blocked"
+ },
+ {
+  "id": "market-angrist-pischke-mastering-metrics",
+  "title": "Mastering 'Metrics: The Path from Cause to Effect",
+  "authors": "Joshua D. Angrist, Jorn-Steffen Pischke",
+  "year": 2014,
+  "type": "book",
+  "url": "https://press.princeton.edu/books/paperback/9780691152844/mastering-metrics",
+  "free": false,
+  "area": "market",
+  "serves": [
+   "market model: estimate demand from few data points",
+   "market model: estimate supply from few data points"
+  ],
+  "review": "public page only",
+  "review_note": "Publisher page known; not opened (host blocked). Content not used. URL from memory, not verified.",
+  "credibility": 90,
+  "relevancy": 78,
+  "impact": 75,
+  "evidence": {
+   "credibility": "Princeton University Press; same authors as MHE.",
+   "relevancy": "Undergraduate-level IV chapter; easier than MHE for a beginner analyst.",
+   "impact": "Widely used undergraduate text (count not checked)."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Paid book; has an instrumental-variables chapter at an introductory level. Not read."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "market-angrist-pischke-mhe",
+  "title": "Mostly Harmless Econometrics: An Empiricist's Companion",
+  "authors": "Joshua D. Angrist, Jorn-Steffen Pischke",
+  "year": 2009,
+  "type": "book",
+  "url": "https://press.princeton.edu/books/paperback/9780691120355/mostly-harmless-econometrics",
+  "free": false,
+  "area": "market",
+  "serves": [
+   "market model: estimate demand from few data points",
+   "market model: estimate supply from few data points",
+   "market model: borrow elasticities from studies"
+  ],
+  "review": "public page only",
+  "review_note": "Publisher page known; not opened (host blocked). Content not used. URL from memory, not verified.",
+  "credibility": 92,
+  "relevancy": 80,
+  "impact": 90,
+  "evidence": {
+   "credibility": "Princeton University Press; authors are a Nobel laureate and a leading labor economist.",
+   "relevancy": "Graduate-level treatment of IV and 2SLS for demand and supply estimation.",
+   "impact": "Very widely cited (count not checked)."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Paid book; chapter 4 covers instrumental variables. Not read."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "market-bps-consumer-prices-2024",
+  "title": "Harga Konsumen Beberapa Barang dan Jasa Kelompok Kesehatan, Transportasi, dan Pendidikan 150 Kabupaten/Kota di Indonesia 2024",
+  "authors": "Badan Pusat Statistik (BPS)",
+  "year": 2025,
+  "type": "dataset",
+  "url": "https://www.bps.go.id/en/publication/2025/04/28/ed4d29c5d13ba67371799c58/harga-konsumen-beberapa-barang-dan-jasa-kelompok-kesehatan--transportasi--dan-pendidikan-150-kabupaten-kota-di-indonesia-2024.html",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: price of tutoring by city"
+  ],
+  "review": "search results only",
+  "review_note": "Still not read. On 2026-12-16: the BPS site refused every download (403). It is still open if the book has a row for tutoring. The points come from search results of an earlier session.",
+  "credibility": 95,
+  "relevancy": 85,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Official statistics office; data from the monthly Survei Harga Konsumen.",
+   "relevancy": "If it has a tutoring row, it gives the price p by city and year that a price model needs; not confirmed.",
+   "impact": "Official series; uptake not measured."
+  },
+  "license": "BPS terms of use (not checked)",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Annual BPS series of average consumer prices for health, transport and education items by city; 82 cities (2017), 90 (2020), 150 regencies and cities (2024, base year 2022=100).",
+   "BPS warns that price differences between cities can reflect quality differences.",
+   "Inference: a price series by city and year, with a shifter that moves only supply or only demand, is the raw material for an IV fit."
+  ],
+  "quotes": [],
+  "access": "blocked"
+ },
+ {
+  "id": "market-bps-msbp-2024",
+  "title": "Statistik Penunjang Pendidikan 2024 (Education Support Statistics 2024)",
+  "authors": "Badan Pusat Statistik (BPS)",
+  "year": 2025,
+  "type": "dataset",
+  "url": "https://www.bps.go.id/id/publication/2025/05/28/1d3b07ea55c4e8d8ce5d5859/statistik-penunjang-pendidikan-2024.html",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: how many students take tutoring",
+   "know the families: education cost"
+  ],
+  "review": "search results only",
+  "review_note": "Still not read. On 2026-12-16: the BPS site refused every download (403). The points come from search results of an earlier session.",
+  "credibility": 95,
+  "relevancy": 92,
+  "impact": 55,
+  "evidence": {
+   "credibility": "Official statistics office; source is the Susenas MSBP 2024 module.",
+   "relevancy": "Gives the share of students in courses and tutoring and education costs by level and province: the quantity side of a demand model by city.",
+   "impact": "National official series; uptake not measured."
+  },
+  "license": "BPS terms of use (not checked)",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Source: Susenas Modul Sosial Budaya Pendidikan 2024; covers education costs, aid, transport, and participation in courses, extracurricular activities, sport and reading.",
+   "GoodStats reports that 16.06 percent of students in 2024 took a course, training, bimbingan belajar or skills class, up from 2021 (not verified against the BPS table).",
+   "Katadata reports average yearly education spending per student in 2024: SD Rp4.56 million, SMP Rp7.34 million, SMA Rp10.19 million, higher education Rp19.01 million (not verified).",
+   "Katadata reports education took about 3.6 to 4.0 percent of yearly spending for poor households and 6.87 percent for upper-class households (not verified)."
+  ],
+  "quotes": [],
+  "access": "blocked"
+ },
+ {
+  "id": "market-bray-2009",
+  "title": "Confronting the Shadow Education System: What Government Policies for What Private Tutoring?",
+  "authors": "Mark Bray",
+  "year": 2009,
+  "type": "book",
+  "url": "https://unesdoc.unesco.org/ark:/48223/pf0000185106",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: tutoring market and rules"
+  ],
+  "review": "search results only",
+  "review_note": "Still not read. On 2026-12-16: the UNESCO page opened without text. The points come from search results of an earlier session.",
+  "credibility": 85,
+  "relevancy": 80,
+  "impact": 75,
+  "evidence": {
+   "credibility": "UNESCO IIEP book by the leading scholar of the field; reviewed in journals.",
+   "relevancy": "Depth-1 source on the tutoring industry; defines the tutoring market.",
+   "impact": "Widely cited in the field (citation count not checked); a Chinese edition followed in 2012."
+  },
+  "license": "UNESCO copyright; free PDF (exact terms not checked)",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Shadow education = private supplementary tutoring that mimics the school system, paid for by households.",
+   "The book compares the scale and effects of tutoring in many countries and lists policy responses for governments.",
+   "It grew from an IIEP policy forum in Paris, July 2007; ISBN 978-92-803-1333-8, about 132 pages."
+  ],
+  "quotes": [],
+  "access": "blocked"
+ },
+ {
+  "id": "market-bray-lykins-2012",
+  "title": "Shadow Education: Private Supplementary Tutoring and Its Implications for Policy Makers in Asia",
+  "authors": "Mark Bray, Chad Lykins",
+  "year": 2012,
+  "type": "book",
+  "url": "https://www.adb.org/publications/shadow-education-private-supplementary-tutoring-and-its-implications-policy-makers-asia",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: tutoring market in Asia"
+  ],
+  "review": "search results only",
+  "review_note": "Still not read. On 2026-12-16: the university copy did not answer and the ADB copy refused the download (403). The points come from search results of an earlier session.",
+  "credibility": 85,
+  "relevancy": 82,
+  "impact": 65,
+  "evidence": {
+   "credibility": "ADB and HKU CERC monograph (No. 9) by the field's leading scholar.",
+   "relevancy": "Maps tutoring across Asia including Indonesia; household spending tables feed the demand side.",
+   "impact": "Citation count not checked."
+  },
+  "license": "ADB copyright; free PDF (terms not checked; ADB often uses CC BY 3.0 IGO but not verified for this title)",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Covers the scale, drivers and effects of tutoring across Asia with country tables of household spending.",
+   "ADB's press summary says tutoring can deepen competition and inequality and absorbs household income.",
+   "Print ISBN 978-92-9092-658-0, PDF ISBN 978-92-9092-659-7, May 2012."
+  ],
+  "quotes": [],
+  "access": "blocked"
+ },
+ {
+  "id": "market-damodaran-big-market-2019",
+  "title": "The Market is Huge! Revisiting the Big Market Delusion",
+  "authors": "Aswath Damodaran",
+  "year": 2019,
+  "type": "article",
+  "url": "https://aswathdamodaran.blogspot.com/2019/12/the-market-is-huge-revisiting-big.html",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: judge market-size numbers"
+  ],
+  "review": "full",
+  "review_note": "Read the blog post in full in the saved copy: the three ingredients (big market, overconfidence, pricing game), the three cases (internet retail 1999, online advertising 2015 and 2019, cannabis 2018) and the common elements.",
+  "credibility": 75,
+  "relevancy": 75,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Named finance professor (NYU Stern); the related FAJ paper was not peer-reviewed.",
+   "relevancy": "Explains why big 'market size' claims lead to collective overpricing; supports the risk on sales-material numbers.",
+   "impact": "Widely read finance blog; citation count not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Three ingredients: a big market story, overconfidence of founders and investors, and young firms that are priced on raw metrics, not valued.",
+   "The result: each firm may be fine, but the firms in a big market are collectively overpriced.",
+   "Internet retail: 295 internet IPOs in 1999; of the listed retail firms in March 2000, more than two thirds failed and even Amazon lost 90 percent of its value.",
+   "Online advertising: the market values of listed ad firms in 2015 implied $523 billion of ad revenue in 2025, near the size of the whole world ad market of about $545 billion in 2014.",
+   "Cannabis: listed firms traded at more than 20 times revenues in October 2018 and lost more than half of their value within about a year.",
+   "Inference: a market-size figure from a firm that sells reports or raises money is an input with a motive, not a measurement."
+  ],
+  "quotes": [
+   {
+    "text": "it does mean that the companies will be collectively over priced",
+    "file": "cache/txt/market-damodaran-big-market-2019/0-page.txt"
+   }
+  ],
+  "access": "open"
+ },
+ {
+  "id": "market-dang-rogers-2008",
+  "title": "The Growing Phenomenon of Private Tutoring: Does It Deepen Human Capital, Widen Inequalities, or Waste Resources?",
+  "authors": "Hai-Anh Dang, F. Halsey Rogers",
+  "year": 2008,
+  "type": "paper",
+  "url": "https://openknowledge.worldbank.org/handle/10986/6587",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: who buys tutoring and why",
+   "value of tutoring: does it work"
+  ],
+  "review": "main parts",
+  "review_note": "Read in the working paper version WPS 4530 (February 2008): introduction, how common tutoring is, part of the household factors (section 4.1), the evidence on results, the Vietnam case, and the rows of Table 3 for Indonesia and Israel. Not read: the model in section 3, inequality and policy sections.",
+  "credibility": 92,
+  "relevancy": 88,
+  "impact": 62,
+  "evidence": {
+   "credibility": "World Bank working paper; the journal version is peer-reviewed (World Bank Research Observer).",
+   "relevancy": "The standard economic survey of demand for tutoring and its results.",
+   "impact": "222 citations for the journal version (Crossref)"
+  },
+  "license": "CC BY 3.0 IGO (working paper version)",
+  "license_evidence": "https://openknowledge.worldbank.org/handle/10986/6587",
+  "raw": [],
+  "key_points": [
+   "The survey covers 22 countries. In almost all of them, 25 to 90 percent of students at some school levels take tutoring.",
+   "In five countries, richer, better educated and urban families buy more tutoring. Families with more children buy less.",
+   "Korean families spent 0.7 percent of GDP on tutoring in 1977, 1.2 in 1990 and 2.9 in 1998.",
+   "Students near a final exam year buy more tutoring.",
+   "Studies with a credible method mostly find that tutoring helps. The one exception is Indonesia, for pupils in grade 4.",
+   "In Vietnam the tutoring price served as the instrument; in 1998 about US$1.50 a year already improved results.",
+   "In about three quarters of 41 countries (1995 test data), pupils weak in mathematics used tutoring more often than strong pupils."
+  ],
+  "quotes": [
+   {
+    "text": "sole exception is in Indonesia (Suryadarma et al., 2006), where tutoring was not associated with higher performance by 4th-graders.",
+    "file": "cache/txt/market-dang-rogers-2008/0-paper.txt"
+   },
+   {
+    "text": "in almost all these countries, between a quarter and 90 percent of students at certain levels of education are taking or have recently taken private tutoring",
+    "file": "cache/txt/market-dang-rogers-2008/0-paper.txt"
+   }
+  ],
+  "access": "open"
+ },
+ {
+  "id": "market-dwita-2018-west-sumatra",
+  "title": "Factors comprising Motivation to Participate in Shadow Education in West Sumatera",
+  "authors": "Sany Dwita, Charoline Cheisviyanny, Herlina Helmy, Marwan",
+  "year": 2018,
+  "type": "paper",
+  "url": "https://www.atlantis-press.com/proceedings/piceeba-18/25902634",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "marketing: why families choose tutoring"
+  ],
+  "review": "abstract only",
+  "review_note": "Read the article page with the abstract, the keywords and the license (CC BY-NC 4.0). The full PDF was not downloaded, and the site was closed to the sandbox on 2026-12-17.",
+  "credibility": 55,
+  "relevancy": 65,
+  "impact": 15,
+  "evidence": {
+   "credibility": "Conference proceedings paper (PICEEBA 2018) by named university authors; light review.",
+   "relevancy": "One of few Indonesian studies of tutoring demand drivers.",
+   "impact": "0 citations (Crossref)"
+  },
+  "license": "CC BY-NC 4.0",
+  "license_evidence": "https://www.atlantis-press.com/proceedings/piceeba-18/25902634",
+  "raw": [],
+  "key_points": [
+   "Survey of 433 tutoring participants in 13 cities and regencies of West Sumatra.",
+   "Five groups of reasons to join tutoring: personal, family, school, the tutoring provider, and peers.",
+   "Focus on secondary school students; published as open access under CC BY-NC 4.0."
+  ],
+  "quotes": [
+   {
+    "text": "Data for this research were collected by using a survey questionnaire administered to 433 private tutoring participants at 13 cities and municipalities in West Sumatera.",
+    "file": "cache/txt/market-dwita-2018-west-sumatra/0-page.txt"
+   }
+  ],
+  "access": "open"
+ },
+ {
+  "id": "market-facure-iv",
+  "title": "Causal Inference for the Brave and True, chapter 08: Instrumental Variables",
+  "authors": "Matheus Facure",
+  "year": 2022,
+  "type": "book",
+  "url": "https://matheusfacure.github.io/python-causality-handbook/08-Instrumental-Variables.html",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: estimate demand from few data points",
+   "market model: estimate supply from few data points",
+   "market model: borrow elasticities from studies"
+  ],
+  "review": "main parts",
+  "review_note": "Read all markdown cells of the raw notebook https://raw.githubusercontent.com/matheusfacure/python-causality-handbook/master/causal-inference-for-the-brave-and-true/08-Instrumental-Variables.ipynb; code outputs not inspected. License read at https://raw.githubusercontent.com/matheusfacure/python-causality-handbook/master/LICENSE.",
+  "credibility": 62,
+  "relevancy": 85,
+  "impact": 72,
+  "evidence": {
+   "credibility": "Practitioner text with a named author and worked data; not peer-reviewed.",
+   "relevancy": "Shows the IV formula and 2SLS in code, the tool that recovers a demand or supply slope from equilibrium data.",
+   "impact": "Repo has 3,527 GitHub stars (GitHub search API, 2026-12-16)."
+  },
+  "license": "MIT",
+  "license_evidence": "https://raw.githubusercontent.com/matheusfacure/python-causality-handbook/master/LICENSE",
+  "raw": [],
+  "key_points": [
+   "An instrument Z must move the treatment T (first stage, testable) and affect the outcome only through T (exclusion restriction, not testable, only argued).",
+   "IV estimate = reduced form / first stage = [Cov(Y,Z)/Var(Z)] / [Cov(T,Z)/Var(Z)].",
+   "Two-stage least squares (2SLS): regress T on Z, then regress Y on the fitted T. Use a library for correct standard errors; manual second-stage errors are wrong.",
+   "Worked example (Angrist and Krueger quarter-of-birth data): first stage about 0.1 extra school years, reduced form about 0.8 percent higher wage, IV return about 8 to 10 percent per school year.",
+   "Weak instruments give wild estimates and wide intervals. 2SLS is biased toward OLS in small samples and the bias grows with the number of instruments."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "market-imbens-2014",
+  "title": "Instrumental Variables: An Econometrician's Perspective",
+  "authors": "Guido W. Imbens",
+  "year": 2014,
+  "type": "paper",
+  "url": "https://arxiv.org/abs/1410.0163",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: separate demand from supply"
+  ],
+  "review": "main parts",
+  "review_note": "Read the abstract, the introduction and section 3 in full (supply and demand of fish at the Fulton market: demand and supply functions, equilibrium, the weather instrument and the estimate). Not read: sections 4 to 9 (noncompliance, LATE details) and the discussion papers.",
+  "credibility": 90,
+  "relevancy": 75,
+  "impact": 52,
+  "evidence": {
+   "credibility": "Peer-reviewed, Statistical Science 29(3), 2014; author is a Nobel laureate.",
+   "relevancy": "Uses the estimation of supply and demand functions as the canonical IV example.",
+   "impact": "134 citations (Crossref)"
+  },
+  "license": "arXiv non-exclusive distribution license (not checked)",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Instrumental variables began in the 1920s to estimate supply and demand; the paper calls it the canonical example in economics.",
+   "A regression of quantity on observed price does not give the demand curve, because each observed price is where demand and supply met on that day.",
+   "Worked example (Graddy's Fulton fish market data, 111 days): stormy weather at sea cuts supply but does not change what buyers want.",
+   "Reduced forms: log quantity falls by 0.36 and log price rises by 0.34 on stormy days, so the demand elasticity is -0.36/0.34 = -1.08 (standard error 0.46).",
+   "Without a second instrument that moves demand only, the supply curve cannot be identified from these data."
+  ],
+  "quotes": [
+   {
+    "text": "I discuss some of the older, economic, applications including supply and demand models",
+    "file": "cache/txt/market-imbens-2014/0-paper-flow.txt"
+   }
+  ],
+  "access": "open"
+ },
+ {
+  "id": "market-kim-lee-2010",
+  "title": "Private Tutoring and Demand for Education in South Korea",
+  "authors": "Sunwoong Kim, Ju-Ho Lee",
+  "year": 2010,
+  "type": "paper",
+  "url": "https://doi.org/10.1086/648186",
+  "free": false,
+  "area": "market",
+  "serves": [
+   "market model: estimate demand from few data points",
+   "market model: borrow elasticities from studies"
+  ],
+  "review": "public page only",
+  "review_note": "Public listing and abstract snippets only (IDEAS, EconBiz via WebSearch). Paywalled at University of Chicago Press. Content not used.",
+  "credibility": 88,
+  "relevancy": 80,
+  "impact": 60,
+  "evidence": {
+   "credibility": "Peer-reviewed, Economic Development and Cultural Change 58(2):259-296.",
+   "relevancy": "Gives an income elasticity of tutoring demand, a parameter for an 'assumed' demand line.",
+   "impact": "Citation count not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Abstract: estimated income elasticity of private tutoring about 0.5.",
+   "Korean household tutoring spending was about 2.57 percent of GDP in 2006.",
+   "Tutoring demand is driven by competition for elite universities under a uniform, regulated school system."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "market-kontan-bimbel-inflation-2025",
+  "title": "Biaya pendidikan berpotensi naik hingga September 2025, mendorong kenaikan inflasi",
+  "authors": "Kontan (news report of a BPS press conference)",
+  "year": 2025,
+  "type": "article",
+  "url": "https://nasional.kontan.co.id/news/biaya-pendidikan-berpotensi-naik-hingga-september-2025-mendorong-kenaikan-inflasi",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "set prices: the school year"
+  ],
+  "review": "search results only",
+  "review_note": "Still not read. On 2026-12-16: the news page refused the download (403). The points come from search results of an earlier session.",
+  "credibility": 60,
+  "relevancy": 75,
+  "impact": 40,
+  "evidence": {
+   "credibility": "News report quoting BPS figures; the primary BPS release was not opened.",
+   "relevancy": "Shows that BPS tracks a CPI item 'bimbingan belajar', a price series for tutoring.",
+   "impact": "Local news; little uptake."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "BPS tracks 'bimbingan belajar' as a CPI item in the education group.",
+   "Reported month-on-month price rise for bimbingan belajar in July (school-year start): about 1.30 percent (2023), 1.49 percent (2024), 1.91 percent (2025).",
+   "Education group inflation in July 2025: 0.82 percent month on month, 1.95 percent year on year."
+  ],
+  "quotes": [],
+  "access": "blocked"
+ },
+ {
+  "id": "market-mixtape-iv",
+  "title": "Causal Inference: The Mixtape (The Remix), chapter 7: Instrumental Variables",
+  "authors": "Scott Cunningham",
+  "year": 2021,
+  "type": "book",
+  "url": "https://mixtape.scunning.com/07-instrumental_variables",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: separate demand from supply"
+  ],
+  "review": "main parts",
+  "review_note": "Read sections 7.1 to 7.3 (the intuition, the Wald estimator as a ratio of two covariances, two-stage least squares), the list of identifying assumptions in the fish market example (section 7.7) and the chapter introduction. Not read: weak instruments and LATE sections in detail, the code exercises.",
+  "credibility": 72,
+  "relevancy": 75,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Edited book (Yale University Press, 2021) by a named economist; online second edition is a work in progress.",
+   "relevancy": "Teaches IV intuition, the covariance ratio and weak instruments; background for demand and supply estimation.",
+   "impact": "Widely used free textbook; citation count not checked."
+  },
+  "license": "all rights reserved (free to read online)",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "IV uses variation from a third variable (the instrument) that moves the treatment but has no direct path to the outcome.",
+   "The Wald estimator is a ratio of two covariances: C(Y,Z) / C(D,Z).",
+   "Two-stage least squares: regress the treatment on the instrument, then the outcome on the fitted treatment; without covariates it equals the Wald estimate.",
+   "Four conditions in the fish market example: a strong first stage, independence, the exclusion restriction, and monotonicity.",
+   "The exclusion restriction cannot be tested directly; arguments for it are indirect."
+  ],
+  "quotes": [
+   {
+    "text": "The exclusion restriction, more formally, means that the instrument cannot directly cause the outcome.",
+    "file": "cache/txt/market-mixtape-iv/0-chapter.txt"
+   }
+  ],
+  "access": "open"
+ },
+ {
+  "id": "market-mordor-indonesia-edtech",
+  "title": "Indonesia EdTech Market Size and Share (industry report)",
+  "authors": "Mordor Intelligence",
+  "year": 2026,
+  "type": "dataset",
+  "url": "https://www.mordorintelligence.com/industry-reports/indonesia-edtech-market",
+  "free": false,
+  "area": "market",
+  "serves": [
+   "market risk: market-size numbers are sales material"
+  ],
+  "review": "public page only",
+  "review_note": "Public teaser numbers only through WebSearch; the report itself is paid. Also seen: Ken Research and Statista teaser pages. Content not used.",
+  "credibility": 35,
+  "relevancy": 55,
+  "impact": 40,
+  "evidence": {
+   "credibility": "Commercial market-research vendor; method not public.",
+   "relevancy": "An example of the web market-size numbers many plans warns about.",
+   "impact": "Niche commercial report."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Public teaser: Indonesia EdTech market about US$4.21 billion in 2026, K-12 share 46.4 percent.",
+   "Other vendors disagree: Ken Research gives online private tutoring US$1.3 billion (2025); Statista gives online learning platforms US$561.78 million (2025) and online education EUR 1,438 million (2025).",
+   "Inference: the spread of several times between vendors shows that definitions, not data, drive these numbers."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "market-new-oriental-fy2025",
+  "title": "New Oriental Education & Technology Group: results for fiscal year ended May 31, 2025, and Form 20-F",
+  "authors": "New Oriental Education & Technology Group Inc.",
+  "year": 2025,
+  "type": "dataset",
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0925/2025092501682.pdf",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: capital and profit of a tutoring company"
+  ],
+  "review": "main parts",
+  "review_note": "Searched the 151,000-word annual report and read in full: the risk factor on fluctuating revenues, the risk factors on the after-school tutoring rules (the 2021 'Alleviating Burden' policy) and the passage on the number of schools and learning centers. Not read: the financial statements in detail.",
+  "credibility": 92,
+  "relevancy": 75,
+  "impact": 70,
+  "evidence": {
+   "credibility": "Audited filed company report (SEC Form 20-F); figures here come from its earnings release.",
+   "relevancy": "A filed tutoring-company report gives the capital and profit pairs that a capital and profit model needs.",
+   "impact": "One of the largest listed private-education companies; uptake not measured."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Net revenues rose from US$2,997.8 million (FY2023) to US$4,313.6 million (FY2024) and US$4,900.3 million (FY2025, year ended 31 May 2025).",
+   "The firm stopped academic after-school tutoring for grades K-9 in all its centers in China at the end of 2021, after a national policy.",
+   "Schools and learning centers fell from 1,669 (31 May 2021) to 1,318 (31 May 2025).",
+   "The firm warns that past results do not predict future results because the rules for after-school tutoring can change.",
+   "Inference: one firm gives one point per year; a capital model needs several firms or years, and a firm in China is not the Indonesian home-tutoring market."
+  ],
+  "quotes": [
+   {
+    "text": "The total number of schools and learning centers was 1,318 as of May 31, 2025",
+    "file": "cache/txt/market-new-oriental-fy2025/0-filing-flow.txt"
+   }
+  ],
+  "access": "open"
+ },
+ {
+  "id": "market-openstax-costs",
+  "title": "Principles of Microeconomics 3e, section 7.2: Costs in the Short Run",
+  "authors": "OpenStax (Steven A. Greenlaw, David Shapiro, Daniel MacDonald and others)",
+  "year": 2022,
+  "type": "book",
+  "url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-2-the-structure-of-costs-in-the-short-run",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: cost of inputs (people, travel, devices)",
+   "market model: cost and production",
+   "market model: split costs into people and other inputs"
+  ],
+  "review": "main parts",
+  "review_note": "Read the opening part of module m63679 as CNXML text: https://raw.githubusercontent.com/openstax/osbooks-principles-economics-bundle/main/modules/m63679/index.cnxml (factor payments, cost function, widget example). Rest of the section skimmed only.",
+  "credibility": 85,
+  "relevancy": 78,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Peer-reviewed open textbook (OpenStax).",
+   "relevancy": "Explains how a cost function C(Q) comes from inputs and their prices; matches a split of costs into labor and non-labor inputs.",
+   "impact": "Same book as market-openstax-demand-supply; adoption not checked."
+  },
+  "license": "CC BY-NC-SA 4.0",
+  "license_evidence": "https://raw.githubusercontent.com/openstax/osbooks-principles-economics-bundle/main/LICENSE",
+  "raw": [],
+  "key_points": [
+   "Each factor of production has a factor payment: raw material prices, rent for land and buildings, wages for labor, interest and dividends for financial capital, and profit for the entrepreneur.",
+   "A cost function gives the cost of each output level. It comes from inverting the production function (workers needed for each output) and multiplying by the input prices.",
+   "Example: with workers at 10 dollars per hour, 1, 2, 3 and 4 widgets cost 32.50, 44, 52 and 90 dollars.",
+   "Profit is revenue minus all costs; the book treats profit as the payment for entrepreneurial risk."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "market-openstax-demand-supply",
+  "title": "Principles of Microeconomics 3e, chapter 3: Demand and Supply (sections 3.1 and 3.2)",
+  "authors": "OpenStax (Steven A. Greenlaw, David Shapiro, Daniel MacDonald and others)",
+  "year": 2022,
+  "type": "book",
+  "url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: estimate demand from few data points",
+   "market model: estimate supply from few data points",
+   "market model: equilibrium of demand and supply",
+   "market model: judge a fitted line"
+  ],
+  "review": "main parts",
+  "review_note": "Read the CNXML text of modules m63601 (Demand, Supply, and Equilibrium) and m63602 (Shifts in Demand and Supply, the ceteris paribus part) from https://raw.githubusercontent.com/openstax/osbooks-principles-economics-bundle/main/modules/<id>/index.cnxml, and the book outline https://raw.githubusercontent.com/openstax/osbooks-principles-economics-bundle/main/collections/principles-microeconomics-3e.collection.xml.",
+  "credibility": 85,
+  "relevancy": 85,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Peer-reviewed open textbook from Rice University's OpenStax.",
+   "relevancy": "Defines demand, quantity demanded, supply, equilibrium and the ceteris paribus condition that a fitted line needs.",
+   "impact": "OpenStax books are used in many US college courses; adoption count for this title not checked."
+  },
+  "license": "CC BY-NC-SA 4.0 (the collection file and the repo LICENSE say so; not CC BY 4.0 as the task brief assumed)",
+  "license_evidence": "https://raw.githubusercontent.com/openstax/osbooks-principles-economics-bundle/main/LICENSE and https://raw.githubusercontent.com/openstax/osbooks-principles-economics-bundle/main/collections/principles-microeconomics-3e.collection.xml (md:license element)",
+  "raw": [],
+  "key_points": [
+   "Demand is the whole relation between price and quantity; quantity demanded is one point on it. The same split holds for supply.",
+   "Law of demand: a higher price almost always lowers the quantity demanded, other things equal. Law of supply: a higher price raises the quantity supplied.",
+   "A demand or supply curve relates two variables only, under ceteris paribus (all other factors held constant). Income, tastes, prices of related goods and population shift the whole curve.",
+   "Economists put price on the vertical axis and quantity on the horizontal axis, the reverse of the math habit; many plans writes Q as a function of p.",
+   "Example schedule for gasoline: at 1.00 dollar, 800 million gallons; at 2.20 dollars, 420 million gallons."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "market-openstax-elasticity",
+  "title": "Principles of Microeconomics 3e, section 5.1: Price Elasticity of Demand and Price Elasticity of Supply",
+  "authors": "OpenStax (Steven A. Greenlaw, David Shapiro, Daniel MacDonald and others)",
+  "year": 2022,
+  "type": "book",
+  "url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-1-price-elasticity-of-demand-and-price-elasticity-of-supply",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: estimate demand from few data points",
+   "market model: estimate supply from few data points",
+   "market model: borrow elasticities from studies"
+  ],
+  "review": "main parts",
+  "review_note": "Read the first half of module m63916 as CNXML text: https://raw.githubusercontent.com/openstax/osbooks-principles-economics-bundle/main/modules/m63916/index.cnxml.",
+  "credibility": 85,
+  "relevancy": 80,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Peer-reviewed open textbook (OpenStax, Rice University).",
+   "relevancy": "Elasticity converts a slope b into a unit-free number; this lets the model borrow elasticities from other studies when a demand line is only assumed.",
+   "impact": "Same book as market-openstax-demand-supply; adoption not checked."
+  },
+  "license": "CC BY-NC-SA 4.0",
+  "license_evidence": "https://raw.githubusercontent.com/openstax/osbooks-principles-economics-bundle/main/LICENSE",
+  "raw": [],
+  "key_points": [
+   "Price elasticity of demand = percent change in quantity demanded / percent change in price. Above 1 (absolute value) is elastic, below 1 is inelastic, equal to 1 is unitary.",
+   "Midpoint method: percent change = (new - old) / average of new and old. It gives the same answer for a rise and a fall.",
+   "Worked example: price from 70 to 60 and quantity from 2,800 to 3,000 gives elasticity 0.45 (inelastic); from 120 to 130 with 1,800 to 1,600 gives 1.47 (elastic).",
+   "On a straight demand line the elasticity changes along the line: it is larger at high prices. So one slope does not mean one elasticity.",
+   "Inference: for a line Q = a + b*p, the point elasticity is b*p/Q."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "market-quantecon-supply-demand",
+  "title": "Introduction to Supply and Demand (A First Course in Quantitative Economics with Python)",
+  "authors": "Thomas J. Sargent, John Stachurski",
+  "year": 2023,
+  "type": "course",
+  "url": "https://intro.quantecon.org/intro_supply_demand.html",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: estimate demand from few data points",
+   "market model: estimate supply from few data points",
+   "market model: equilibrium of demand and supply",
+   "market model: surplus of families and tutors"
+  ],
+  "review": "main parts",
+  "review_note": "Read the raw lecture source https://raw.githubusercontent.com/QuantEcon/lecture-python-intro/main/lectures/intro_supply_demand.md (text, formulas, code; plots skipped) and https://raw.githubusercontent.com/QuantEcon/lecture-python-intro/main/lectures/_toc.yml. Did not read supply_demand_multiple_goods.md or supply_demand_heterogeneity.md beyond their titles.",
+  "credibility": 80,
+  "relevancy": 85,
+  "impact": 65,
+  "evidence": {
+   "credibility": "Authors are known economists (Sargent is a Nobel laureate); QuantEcon is an edited lecture series.",
+   "relevancy": "Gives the affine (straight-line) inverse demand and supply, the equilibrium formula and surplus, the base of demand, supply and equilibrium models.",
+   "impact": "Repo has 72 GitHub stars (GitHub search API); QuantEcon lectures are widely used in courses, usage count not checked."
+  },
+  "license": "unknown (GitHub API reports no license; no LICENSE file found in the repo root; the CC BY-SA claim in the task brief is not verified)",
+  "license_evidence": "not checked: https://raw.githubusercontent.com/QuantEcon/lecture-python-intro/main/LICENSE returns 404",
+  "raw": [],
+  "key_points": [
+   "The lecture writes inverse demand as p = d0 - d1*q and inverse supply as p = s0 + s1*q, with d0, d1, s0, s1 > 0. The form Q = a + b*p is the same line solved for Q (a_d = d0/d1, b_d = -1/d1).",
+   "Equilibrium quantity is q* = (d0 - s0)/(d1 + s1); the price follows from either curve at q*. A positive q* needs d0 > s0 (demand intercept above supply intercept).",
+   "Consumer surplus is the area under inverse demand minus p*q: Sc(q) = d0*q - d1*q^2/2 - p*q. Producer surplus is p*q minus the area under inverse supply: Sp(q) = p*q - s0*q - s1*q^2/2.",
+   "Total welfare W(q) = (d0 - s0)*q - (d1 + s1)*q^2/2 is largest at the competitive equilibrium quantity (a version of the first welfare theorem).",
+   "Willingness to pay is a list of buyer valuations; sorting them gives a step demand curve. Example: 10 buyers with values 98 down to 10; at price 25, five buyers buy."
+  ],
+  "access": "open"
+ },
+ {
+  "id": "market-stock-trebbi-2003",
+  "title": "Retrospectives: Who Invented Instrumental Variable Regression?",
+  "authors": "James H. Stock, Francesco Trebbi",
+  "year": 2003,
+  "type": "paper",
+  "url": "https://www.aeaweb.org/articles?id=10.1257/089533003769204416",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: separate demand from supply"
+  ],
+  "review": "search results only",
+  "review_note": "The AEA page opened but holds only a general text about the series. The PDF refused the download (403). The points come from search results of an earlier session and from Imbens (2014), which cites the paper. Scores provisional.",
+  "credibility": 90,
+  "relevancy": 85,
+  "impact": 50,
+  "evidence": {
+   "credibility": "Peer-reviewed, Journal of Economic Perspectives 17(3):177-194; authors are leading econometricians.",
+   "relevancy": "Explains the origin of IV as the answer to the supply-and-demand identification problem that demand and supply estimation faces.",
+   "impact": "132 citations (Crossref)"
+  },
+  "license": "all rights reserved (AEA); JEP is free to read",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "IV regression first appears in Appendix B of Philip G. Wright's 1928 book 'The Tariff on Animal and Vegetable Oils'.",
+   "Wright used IV to estimate demand and supply elasticities for butter and flaxseed, where ordinary regression cannot separate the two curves.",
+   "A stylometric test of writing style points to Philip Wright, not his son Sewall Wright, as the author of the appendix.",
+   "The method was mostly ignored by econometricians for many years after 1928."
+  ],
+  "quotes": [],
+  "access": "blocked"
+ },
+ {
+  "id": "market-tradegov-indonesia-education",
+  "title": "Indonesia Country Commercial Guide: Education and Training",
+  "authors": "U.S. International Trade Administration",
+  "year": 2024,
+  "type": "website",
+  "url": "https://www.trade.gov/country-commercial-guides/indonesia-education-and-training",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: education sector"
+  ],
+  "review": "full",
+  "review_note": "Read the Education and Training page of the guide in full in the saved copy: market overview, the school system, vocational schools, LPDP scholarships and the ed tech section.",
+  "credibility": 80,
+  "relevancy": 50,
+  "impact": 45,
+  "evidence": {
+   "credibility": "Government export guide; edited but not a statistics office.",
+   "relevancy": "Background on Indonesia's education sector; no tutoring numbers.",
+   "impact": "Niche export guide."
+  },
+  "license": "public domain (US government work; not checked)",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Over 283 million people; half of the citizens are under 30.",
+   "12 years of compulsory schooling (6 elementary, 3 junior, 3 senior); 84 percent of schools under the Ministry of Education and 16 percent under the Ministry of Religious Affairs.",
+   "About 14,325 vocational schools with 5,066,424 students and 337,306 teachers in 2023-2024.",
+   "Named ed tech players: Ruangguru, Cakap, Zenius, Quipper, and newer CoLearn, Pahamify and Sekolahmu; the sector is still emerging.",
+   "Internet penetration 74.6 percent; many rural and lower-income students lack connectivity or devices."
+  ],
+  "quotes": [
+   {
+    "text": "While the country has a high internet penetration of 74.6%",
+    "file": "cache/txt/market-tradegov-indonesia-education/0-page.txt"
+   }
+  ],
+  "access": "open"
+ },
+ {
+  "id": "market-varian-intermediate-micro",
+  "title": "Intermediate Microeconomics: A Modern Approach",
+  "authors": "Hal R. Varian",
+  "year": 2019,
+  "type": "book",
+  "url": "https://wwnorton.com/books/9780393689860",
+  "free": false,
+  "area": "market",
+  "serves": [
+   "market model: estimate demand from few data points",
+   "market model: estimate supply from few data points",
+   "market model: equilibrium of demand and supply",
+   "market model: cost of inputs (people, travel, devices)",
+   "market model: cost and production"
+  ],
+  "review": "public page only",
+  "review_note": "Publisher page known; not opened (host blocked). Content not used. Edition year and URL from memory, not verified.",
+  "credibility": 90,
+  "relevancy": 75,
+  "impact": 90,
+  "evidence": {
+   "credibility": "Standard textbook by a leading economist.",
+   "relevancy": "Covers demand, supply, equilibrium, cost curves and profit maximization at calculus level.",
+   "impact": "Used in courses worldwide for decades; citation count not checked."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Paid textbook; listed as a reference for the micro theory behind demand, supply and cost models. Not read."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "market-working-1927",
+  "title": "What Do Statistical \"Demand Curves\" Show?",
+  "authors": "Elmer J. Working",
+  "year": 1927,
+  "type": "paper",
+  "url": "https://doi.org/10.2307/1883501",
+  "free": false,
+  "area": "market",
+  "serves": [
+   "market model: estimate demand from few data points",
+   "market model: estimate supply from few data points",
+   "market model: borrow elasticities from studies",
+   "market model: judge a fitted line"
+  ],
+  "review": "public page only",
+  "review_note": "Public listing only (IDEAS/RePEc, Wikipedia via WebSearch). Full text is paywalled at OUP/JSTOR. Content not used.",
+  "credibility": 95,
+  "relevancy": 90,
+  "impact": 80,
+  "evidence": {
+   "credibility": "Peer-reviewed, Quarterly Journal of Economics 41(2):212-235.",
+   "relevancy": "The founding statement of the identification problem that demand and supply estimation faces.",
+   "impact": "Field-defining classic; citation count not checked."
+  },
+  "license": "all rights reserved (publisher); Inference: a 1927 US publication is likely public domain in the US since 2023, not verified",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Price-quantity pairs from a market are intersections of shifting demand and supply curves, so a line through them need not be either curve.",
+   "If supply shifts much and demand little, the points trace demand; if demand shifts much, they trace supply; if both shift, the line is neither.",
+   "Note: do not confuse with Holbrook Working (1925, QJE), a different author."
+  ],
+  "access": "paid"
+ },
+ {
+  "id": "market-zenius-halt-2024",
+  "title": "After 20 Years, Edutech Startup Zenius Temporarily Halts Operation",
+  "authors": "Jakarta Globe",
+  "year": 2024,
+  "type": "article",
+  "url": "https://jakartaglobe.id/tech/after-20-years-edutech-startup-zenius-temporarily-halts-operation",
+  "free": true,
+  "area": "market",
+  "serves": [
+   "market model: capital and profit of a tutoring company"
+  ],
+  "review": "search results only",
+  "review_note": "Still not read. On 2026-12-16: the news page refused the download (403). The points come from search results of an earlier session.",
+  "credibility": 60,
+  "relevancy": 60,
+  "impact": 40,
+  "evidence": {
+   "credibility": "News report with named sources; no company financial statements.",
+   "relevancy": "Shows that raised capital does not map to profit in Indonesian tutoring and that private firms give no filed numbers.",
+   "impact": "Local news; little uptake."
+  },
+  "license": "all rights reserved",
+  "license_evidence": "not checked",
+  "raw": [],
+  "key_points": [
+   "Zenius, an Indonesian online learning firm of about 20 years, announced a halt on 4 January 2024; services ended about 22 January 2024.",
+   "Total funding reported at about US$40 million (last round from MDI Ventures, March 2022).",
+   "Layoff rounds in May 2022, August 2022 and February 2023 before the halt.",
+   "Ruangguru, the largest peer, raised over US$200 million by 2021 but publishes no audited revenue (aggregator reports)."
+  ],
+  "quotes": [],
+  "access": "blocked"
+ }
+]

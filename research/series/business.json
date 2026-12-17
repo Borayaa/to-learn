@@ -1,0 +1,196 @@
+[
+ {
+  "series_id": "business-closing-indonesia",
+  "title": "Household businesses in Indonesia that had closed, by years since first survey",
+  "unit": "percent closed",
+  "place": "Indonesia",
+  "resource_id": "business-mckenzie-paffhausen-death-2019",
+  "source_url": "http://documents.worldbank.org/curated/en/215441510078083132/pdf/Small-firm-death-in-developing-countries.pdf",
+  "access_date": "2026-12-16",
+  "how_obtained": "Read from table A.2, column IFLS, on the page image (pages 66 and 67 of the paper)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "7",
+    "y": 53
+   },
+   {
+    "x": "8",
+    "y": 56
+   },
+   {
+    "x": "15",
+    "y": 76
+   }
+  ],
+  "note": "Indonesian Family Life Survey, baselines 2000 and 2007/2008. x is years. Ranges for missing firms: 37 to 67, 38 to 71 and 52 to 84 percent."
+ },
+ {
+  "series_id": "business-closing-pooled",
+  "title": "Small firms that had closed, by years since first survey, 12 developing countries",
+  "unit": "percent closed",
+  "place": "12 developing countries",
+  "resource_id": "business-mckenzie-paffhausen-death-2019",
+  "source_url": "http://documents.worldbank.org/curated/en/215441510078083132/pdf/Small-firm-death-in-developing-countries.pdf",
+  "access_date": "2026-12-16",
+  "how_obtained": "Read from table A.2, column Pooled sample, on the page image (page 66 of the paper)",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "1",
+    "y": 13
+   },
+   {
+    "x": "2",
+    "y": 20
+   },
+   {
+    "x": "3",
+    "y": 30
+   },
+   {
+    "x": "4",
+    "y": 36
+   },
+   {
+    "x": "5",
+    "y": 41
+   },
+   {
+    "x": "6",
+    "y": 50
+   },
+   {
+    "x": "7",
+    "y": 58
+   },
+   {
+    "x": "8",
+    "y": 65
+   }
+  ],
+  "note": "Whole years 1 to 8 only. Each year uses a different mix of surveys, so half-year values in the table go up and down."
+ },
+ {
+  "series_id": "business-closing-causes",
+  "title": "Main reason that owners gave for closing the firm",
+  "unit": "percent of 1,455 closed firms",
+  "place": "9 surveys in developing countries (not Indonesia)",
+  "resource_id": "business-mckenzie-paffhausen-death-2019",
+  "source_url": "http://documents.worldbank.org/curated/en/215441510078083132/pdf/Small-firm-death-in-developing-countries.pdf",
+  "access_date": "2026-12-16",
+  "how_obtained": "Read from table 5 in the text copy",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "Making a loss",
+    "y": 40.55
+   },
+   {
+    "x": "Sickness",
+    "y": 13.54
+   },
+   {
+    "x": "Care for family",
+    "y": 12.37
+   },
+   {
+    "x": "Better wage job",
+    "y": 6.53
+   },
+   {
+    "x": "Better business opportunity",
+    "y": 4.88
+   },
+   {
+    "x": "Other",
+    "y": 22.13
+   }
+  ],
+  "note": "Answers of the owners themselves."
+ },
+ {
+  "series_id": "business-practices-use",
+  "title": "Share of small firms that use a business habit",
+  "unit": "percent of firms",
+  "place": "Bangladesh, Chile, Ghana, Kenya, Mexico, Nigeria, Sri Lanka",
+  "resource_id": "business-mckenzie-woodruff-practices-2017",
+  "source_url": "http://documents.worldbank.org/curated/en/812381467999130334/pdf/WPS7405.pdf",
+  "access_date": "2026-12-16",
+  "how_obtained": "Read from section 2.4 in the text copy",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "Know which goods earn most per item",
+    "y": 83
+   },
+   {
+    "x": "Do not run out of stock often",
+    "y": 70
+   },
+   {
+    "x": "Work out cost of each main product",
+    "y": 66
+   },
+   {
+    "x": "Negotiate with suppliers",
+    "y": 58
+   },
+   {
+    "x": "Advertise",
+    "y": 17
+   },
+   {
+    "x": "Income and expenditure statement",
+    "y": 16
+   },
+   {
+    "x": "Cash flow statement",
+    "y": 7
+   },
+   {
+    "x": "Balance sheet",
+    "y": 5
+   }
+  ],
+  "note": "More than 20,000 firms, surveys 2008 to 2014. The samples do not represent each country."
+ },
+ {
+  "series_id": "business-training-effects",
+  "title": "Average effect of business training in randomized experiments",
+  "unit": "percent change",
+  "place": "Developing countries",
+  "resource_id": "business-mckenzie-training-2021",
+  "source_url": "https://openknowledge.worldbank.org/handle/10986/34506",
+  "access_date": "2026-12-16",
+  "how_obtained": "Read from sections 3 and 4 in the text copy",
+  "verified_raw": true,
+  "points": [
+   {
+    "x": "Classic training: profit",
+    "y": 10.1,
+    "low": 4.1,
+    "high": 16.1
+   },
+   {
+    "x": "Classic training: sales",
+    "y": 4.7,
+    "low": 0.2,
+    "high": 9.2
+   },
+   {
+    "x": "Newer forms: profit",
+    "y": 14.8,
+    "low": 7.8,
+    "high": 22.9
+   },
+   {
+    "x": "Newer forms: sales",
+    "y": 11.3,
+    "low": 2.9,
+    "high": 19.7
+   }
+  ],
+  "note": "low and high are the 95 percent confidence interval. The intervals of classic and newer forms overlap."
+ }
+]
