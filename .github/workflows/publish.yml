@@ -29,9 +29,5 @@ jobs:
         run: pnpm run build && pnpm run check
       - name: Publish
         if: ${{ github.event_name != 'pull_request' && env.CLOUDFLARE_API_TOKEN != '' }}
-        # A pasted secret can carry spaces, a line break or the word "Bearer". Wrangler refuses such a header.
-        run: |
-          token="$(printf '%s' "$CLOUDFLARE_API_TOKEN" | tr -d '[:space:]')"
-          token="${token#Bearer}"
-          [ -n "$CLOUDFLARE_ACCOUNT_ID" ] || unset CLOUDFLARE_ACCOUNT_ID
-          CLOUDFLARE_API_TOKEN="$token" pnpm exec wrangler deploy
+        # tools/publish.sh cleans the token, says plainly when the secret is the wrong kind of key, then deploys.
+        run: bash tools/publish.sh
